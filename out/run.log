@@ -1,0 +1,72 @@
+[K=2] 313 sign classes of matrices with entries in [-2,2]
+[K=2] 48828 sets of distinct sign classes -> 7372 canonical representatives (0.1s)
+{
+  "k": 2,
+  "bound": 2,
+  "representatives": 7372,
+  "raw_sets": 195312,
+  "by_method": {
+    "immortal:all_invertible": 4754,
+    "immortal:arcs": 567,
+    "immortal:colines": 72,
+    "immortal:lines": 797,
+    "immortal:mod": 225,
+    "mortal:orbit_bfs": 877,
+    "mortal:zero": 80
+  },
+  "by_method_raw": {
+    "immortal:all_invertible": 122512,
+    "immortal:arcs": 16960,
+    "immortal:colines": 2304,
+    "immortal:lines": 23792,
+    "immortal:mod": 6912,
+    "mortal:orbit_bfs": 21584,
+    "mortal:zero": 1248
+  },
+  "seconds": 0.5
+}
+[K=3] 313 sign classes of matrices with entries in [-2,2]
+[K=3] 5061836 sets of distinct sign classes -> 660812 canonical representatives (6.5s)
+  ... 50000/660812
+  ... 100000/660812
+  ... 150000/660812
+  ... 200000/660812
+  ... 250000/660812
+  ... 300000/660812
+  ... 350000/660812
+  ... 400000/660812
+  ... 450000/660812
+  ... 500000/660812
+  ... 550000/660812
+  ... 600000/660812
+  ... 650000/660812
+{
+  "k": 3,
+  "bound": 2,
+  "representatives": 660812,
+  "raw_sets": 40494688,
+  "by_method": {
+    "holdout:likely_immortal": 7531,
+    "holdout:stagnant": 3101,
+    "immortal:all_invertible": 331678,
+    "immortal:arcs": 33101,
+    "immortal:colines": 2432,
+    "immortal:lines": 16433,
+    "immortal:mod": 44444,
+    "mortal:orbit_bfs": 214800,
+    "mortal:zero": 7292
+  },
+  "by_method_raw": {
+    "holdout:likely_immortal": 478272,
+    "holdout:stagnant": 197440,
+    "immortal:all_invertible": 20091968,
+    "immortal:arcs": 2076608,
+    "immortal:colines": 154144,
+    "immortal:lines": 1028448,
+    "immortal:mod": 2811168,
+    "mortal:orbit_bfs": 13268512,
+    "mortal:zero": 388128
+  },
+  "seconds": 1479.4
+}
+exit=0

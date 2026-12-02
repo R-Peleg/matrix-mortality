@@ -1,0 +1,37 @@
+[K=3] re-running 10632 holdouts
+  ... 2000/10632
+  ... 4000/10632
+  ... 6000/10632
+  ... 8000/10632
+  ... 10000/10632
+{
+  "k": 3,
+  "bound": 2,
+  "representatives": 660812,
+  "raw_sets": 40494688,
+  "by_method": {
+    "holdout:likely_immortal": 6355,
+    "holdout:stagnant": 2664,
+    "immortal:all_invertible": 331678,
+    "immortal:arcs": 33101,
+    "immortal:colines": 2432,
+    "immortal:lines": 16433,
+    "immortal:mod": 44444,
+    "mortal:mitm": 1613,
+    "mortal:orbit_bfs": 214800,
+    "mortal:zero": 7292
+  },
+  "by_method_raw": {
+    "holdout:likely_immortal": 404352,
+    "holdout:stagnant": 169856,
+    "immortal:all_invertible": 20091968,
+    "immortal:arcs": 2076608,
+    "immortal:colines": 154144,
+    "immortal:lines": 1028448,
+    "immortal:mod": 2811168,
+    "mortal:mitm": 101504,
+    "mortal:orbit_bfs": 13268512,
+    "mortal:zero": 388128
+  },
+  "seconds": 505.7
+}

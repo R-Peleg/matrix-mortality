@@ -1,0 +1,131 @@
+# Matrix mortality for small 2×2 integer sets
+
+This pipeline enumerates every set of K ∈ {2, 3} integer 2×2 matrices with entries in
+[-2, 2], decides as many as possible with exact certificates, checks those certificates
+in Lean 4, and exports whatever is left as `sorry` templates for an LLM or prover.
+
+```
+pipeline/generate.py     enumerate + classify          -> out/K*_results.jsonl, out/summary.json
+pipeline/emit_lean.py    results -> Lean (--sorry templates | --prove filled proofs)
+pipeline/check_lean.py   compile generated modules one at a time under a memory cap
+pipeline/capped.sh       run any command under a hard cgroup memory cap
+Mortality/Basic.lean     Mat2, Mortal / Immortal, certificate lemmas (Lean core, no Mathlib)
+Mortality/Tactic.lean    `pick_omega`
+Mortality/Example.lean   hand-proved immortal holdout (K2_0002087)
+Scratch/K3_0587351.lean  hand-proved K = 3 holdout (parity + inequality invariant)
+```
+
+## Quick start
+
+```bash
+MEM=3G pipeline/capped.sh python3 pipeline/generate.py --k 2 3 --workers 4
+MEM=3G pipeline/capped.sh python3 pipeline/generate.py --k 3 --rerun-holdouts   # only re-search holdouts
+pipeline/capped.sh lake build Mortality
+python3 pipeline/emit_lean.py out/K3_results.jsonl --sorry --status holdout --name K3_holdouts
+python3 pipeline/emit_lean.py out/K2_results.jsonl --prove
+python3 pipeline/check_lean.py Proofs/K2_*.lean
+```
+
+> **Small machines / WSL.** Do not run `lake build Proofs`. It elaborates every generated
+> module in parallel, and on a 7 GB VM that runs out of memory. Use `check_lean.py`
+> instead: it compiles one file at a time with `lean -j2 -M…`, inside a cgroup
+> `MemoryMax`.
+
+## Math behind the classifier
+
+Mortality is unchanged by (a) negating or rescaling a single matrix, (b) conjugating
+every matrix by the same signed permutation, and (c) transposing every matrix. Only one
+representative per symmetry orbit is classified, and its `weight` records how many raw
+sets it stands for.
+
+**2×2 reduction.** A rank-1 matrix factors as `A = u wᵀ`. Invertible matrices never
+multiply to 0 on their own, and `A_j X A_i = (w_j ⬝ X u_i) · u_j w_iᵀ`. So, writing
+`G` for the invertible matrices:
+
+> mortal ⇔ 0 ∈ S, or the `G`-orbit of some image line `[u_i]` hits some kernel line `ker A_j`.
+
+Everything therefore happens on the projective line ℝℙ¹, and the classifier tries these
+stages in order:
+
+| stage | gives | Lean proof |
+|---|---|---|
+| zero matrix / BFS over the projective orbit (depth ≤ 40) | mortal word, checked exactly in Python | `⟨word, by decide⟩` |
+| no singular matrix | immortal (`P = ℤ² \ 0`) | `immortal_of_invariant` + `omega` |
+| finite forward orbit avoiding the kernels | immortal: union of lines | same |
+| finite backward orbit of the kernels | immortal: complement of lines | same |
+| invariant arcs (orbit hull, widened or snapped to fixed points) | immortal: union of cones | same, using `pick_omega` |
+| residue set mod n (rank-1 steps handled projectively) | immortal | `immortal_of_mod` + `decide` |
+| bidirectional orbit search: forward from `U`, backward from `K` under `adj(G)`, 30k nodes per side | mortal word, checked exactly in Python | `⟨word, by decide⟩` |
+| numeric semi-invariant filter (random unit vectors) | **holdout** tag only | `sorry` template |
+
+The cone lemma is the spec's "invariant cone + structural induction" argument.
+`immortal_of_proj_invariant` generalises it to sets that are invariant up to a nonzero
+scalar. That generalisation is what the mod-n certificate needs, because a rank-1
+matrix scales its image by `w ⬝ v`. The spec suggests `linarith`; this project uses
+`omega` instead. `omega` is in Lean core, decides linear integer arithmetic completely,
+and also handles the `%` constraints.
+
+## Results (entries in [-2, 2])
+
+From `out/summary.json`. "Reps" are canonical representatives; "raw" counts the
+unordered sets of distinct matrices they stand for.
+
+| | K = 2 reps | K = 3 reps | K = 3 raw |
+|---|---:|---:|---:|
+| mortal: zero matrix | 80 | 7,292 | 388,128 |
+| mortal: orbit BFS word | 877 | 214,800 | 13,268,512 |
+| mortal: bidirectional search word | 0 | 1,613 | 101,504 |
+| immortal: all invertible | 4,754 | 331,678 | 20,091,968 |
+| immortal: lines | 797 | 16,433 | 1,028,448 |
+| immortal: colines | 72 | 2,432 | 154,144 |
+| immortal: arcs (cones) | 567 | 33,101 | 2,076,608 |
+| immortal: mod n | 225 | 44,444 | 2,811,168 |
+| **holdout** (likely immortal / stagnant) | **0** | **6,355 / 2,664** | 574,208 |
+| total | 7,372 | 660,812 | 40,494,688 |
+
+K = 3: 98.6% of representatives are decided by an exact certificate. The 9,019 holdouts
+are in `Templates/K3_holdouts_*.lean`. Every holdout has one rank-1 matrix and two
+invertible ones, so the relevant orbit comes from a two-generator semigroup acting on
+ℝℙ¹. In 34% of them (3,031), one generator is elliptic of infinite projective order (an
+"irrational rotation"), and no cone certificate can exist for those.
+
+The bidirectional search settled 1,613 former holdouts as mortal, with words of length
+12 to 40. The forward BFS had missed them because its 4,000-node budget runs out at
+about 11 steps with two generators. The numeric tag is not evidence either way: 1,176 of
+those 1,613 (73%) had been tagged "likely immortal".
+
+What is left probably needs invariants that mix linear inequalities with congruences,
+which `omega` still decides. `Scratch/K3_0587351.lean` is an example. There the image
+line's orbit under a shear is `(2n+1, -1)`, `n ≥ 0`. 2-adically this orbit accumulates
+on the kernel line, so no mod-n certificate exists. The invariant
+`(x odd ∧ y even) ∨ (y = -1 ∧ x ≥ 1 ∧ x odd)` works, because it uses the order
+condition `x ≥ 1`. `Mortality/Example.lean` shows how a pair with a rotation generator
+is settled by a mod-4 argument.
+
+Lean verification (all with no `sorry`; the axioms are only `propext`, `Classical.choice`
+and `Quot.sound`):
+* K = 2: all 7,372 proofs (`Proofs/K2_*.lean`) check, in about 13 min (`out/lean_K2.log`).
+* K = 3: a random sample of 700 proofs (100 per method) checks, and so do the 12 largest
+  certificates of each method: 46-atom cone unions, mod sets of 150 residues, and
+  mortal words of length 17.
+* K = 3 bidirectional search: all 1,613 proofs (`Proofs/K3_mitm_*.lean`, words of length
+  up to 40) check, in about 3 min (`out/lean_K3_mitm.log`).
+* `Scratch/K3_0587351.lean` (hand-proved immortal holdout) checks.
+* The holdout templates compile: 5 files with 2 `sorry` theorems per object
+  (`out/lean_templates.log`).
+
+`out/K3_results.jsonl` (143 MB) is not committed to git. Regenerate it with
+`pipeline/generate.py --k 3` (about 35 min on 4 workers). The full run already includes
+the bidirectional search, so it needs no `--rerun-holdouts` pass afterwards.
+
+## Performance notes
+
+* Classification: about 25 min for K = 3 on 4 workers, using under 200 MB. Two changes
+  sped up the hot path (sets where the arc search fails) by 4×, with identical results:
+  arcs are skipped exactly when an irrational-rotation generator makes them impossible,
+  and the arc search computes each orbit point's location and each tail hull only once.
+* Lean: mortal words are checked as a chain of literal multiplications (`prod_cons_eq`).
+  A single `decide` on `prod w` grows exponentially in the kernel. Cone proofs give each
+  (matrix, piece) case the disjunct Python expects the image to land in. Lines that
+  straddle two half-cones are split on the sign of `d ⬝ v`. `pick_omega` remains only as
+  a fallback.
