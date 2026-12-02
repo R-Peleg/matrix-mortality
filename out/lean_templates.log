@@ -1,7 +1,7 @@
-                  ok     26.3s  sorry-decls=4000  Templates/K3_holdouts_000.lean
-                  ok     28.3s  sorry-decls=4000  Templates/K3_holdouts_001.lean
-                  ok     28.5s  sorry-decls=4000  Templates/K3_holdouts_002.lean
-                  ok     25.8s  sorry-decls=4000  Templates/K3_holdouts_003.lean
-                  ok      9.7s  sorry-decls=2038  Templates/K3_holdouts_004.lean
+                  ok     26.9s  sorry-decls=4000  Templates/K3_holdouts_000.lean
+                  ok     27.3s  sorry-decls=4000  Templates/K3_holdouts_001.lean
+                  ok     25.0s  sorry-decls=4000  Templates/K3_holdouts_002.lean
+                  ok     25.9s  sorry-decls=4000  Templates/K3_holdouts_003.lean
+                  ok     12.0s  sorry-decls=2038  Templates/K3_holdouts_004.lean
 
 5/5 files ok

@@ -38,7 +38,6 @@ of linear atoms  cx*x + cy*y  REL  0  with REL in {>=, >, =, !=}.
 from __future__ import annotations
 
 import math
-import random
 from collections import deque
 from functools import lru_cache
 from math import gcd
@@ -526,29 +525,6 @@ def mod_cert(mats, start: Vec, nmax=32, omax=150):
     return None
 
 
-def numeric_tag(mats, seed=0, nvec=1000, depth=40, eps=1e-3) -> tuple[str, float]:
-    """Spec's floating-point semi-invariant filter (heuristic only, never a proof).
-
-    Push random unit vectors through random words; record the smallest per-step
-    contraction |M v| / (||M|| |v|).  Near-zero means some word nearly kills a vector."""
-    rng = random.Random(seed)
-    norms = [math.sqrt(sum(x * x for x in A)) or 1.0 for A in mats]
-    worst = 1.0
-    for _ in range(nvec):
-        th = rng.uniform(0, math.pi)
-        x, y = math.cos(th), math.sin(th)
-        for _ in range(depth):
-            i = rng.randrange(len(mats))
-            A = mats[i]
-            nx, ny = A[0] * x + A[1] * y, A[2] * x + A[3] * y
-            r = math.hypot(nx, ny)
-            worst = min(worst, r / norms[i])
-            if r == 0:
-                return "stagnant", 0.0
-            x, y = nx / r, ny / r
-    return ("likely_immortal" if worst > eps else "stagnant"), worst
-
-
 def classify(mats: list[Mat], max_depth=40, max_nodes=4000, mitm_nodes=30000) -> dict:
     """Return a result record: status mortal / immortal / holdout plus witness."""
     n = len(mats)
@@ -599,6 +575,4 @@ def classify(mats: list[Mat], max_depth=40, max_nodes=4000, mitm_nodes=30000) ->
             assert prod(word, mats) == (0, 0, 0, 0), (mats, word)
             return {"status": "mortal", "method": "mitm", "word": word}
 
-    tag, worst = numeric_tag(mats)
-    return {"status": "holdout", "method": "numeric", "numeric": tag, "min_ratio": worst,
-            "orbit_nodes": len(orbit.nodes)}
+    return {"status": "holdout", "method": "unresolved", "orbit_nodes": len(orbit.nodes)}

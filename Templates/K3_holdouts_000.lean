@@ -6,7 +6,7 @@ import Mortality.Tactic
 namespace Mortality.K3_holdouts_000
 open Mortality
 
-/-! ### K3_0009309: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0009309: status `holdout` via `unresolved` -/
 namespace K3_0009309
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -15,12 +15,12 @@ def M2 : Mat2 := ⟨1, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0009309
 
-/-! ### K3_0009313: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0009313: status `holdout` via `unresolved` -/
 namespace K3_0009313
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -29,12 +29,12 @@ def M2 : Mat2 := ⟨1, 0, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0009313
 
-/-! ### K3_0009319: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0009319: status `holdout` via `unresolved` -/
 namespace K3_0009319
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -43,12 +43,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0009319
 
-/-! ### K3_0009323: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0009323: status `holdout` via `unresolved` -/
 namespace K3_0009323
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -57,12 +57,12 @@ def M2 : Mat2 := ⟨1, 0, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0009323
 
-/-! ### K3_0009384: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0009384: status `holdout` via `unresolved` -/
 namespace K3_0009384
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -71,12 +71,12 @@ def M2 : Mat2 := ⟨2, -2, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0009384
 
-/-! ### K3_0009388: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0009388: status `holdout` via `unresolved` -/
 namespace K3_0009388
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -85,12 +85,12 @@ def M2 : Mat2 := ⟨2, -2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0009388
 
-/-! ### K3_0009394: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0009394: status `holdout` via `unresolved` -/
 namespace K3_0009394
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -99,12 +99,12 @@ def M2 : Mat2 := ⟨2, -2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0009394
 
-/-! ### K3_0009398: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0009398: status `holdout` via `unresolved` -/
 namespace K3_0009398
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -113,12 +113,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0009398
 
-/-! ### K3_0009434: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0009434: status `holdout` via `unresolved` -/
 namespace K3_0009434
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -127,12 +127,12 @@ def M2 : Mat2 := ⟨2, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0009434
 
-/-! ### K3_0009444: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0009444: status `holdout` via `unresolved` -/
 namespace K3_0009444
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -141,12 +141,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0009444
 
-/-! ### K3_0009484: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0009484: status `holdout` via `unresolved` -/
 namespace K3_0009484
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -155,12 +155,12 @@ def M2 : Mat2 := ⟨2, 2, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0009484
 
-/-! ### K3_0009488: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.42e-03) -/
+/-! ### K3_0009488: status `holdout` via `unresolved` -/
 namespace K3_0009488
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -169,12 +169,12 @@ def M2 : Mat2 := ⟨2, 2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0009488
 
-/-! ### K3_0009494: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0009494: status `holdout` via `unresolved` -/
 namespace K3_0009494
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -183,12 +183,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0009494
 
-/-! ### K3_0009498: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0009498: status `holdout` via `unresolved` -/
 namespace K3_0009498
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -197,12 +197,12 @@ def M2 : Mat2 := ⟨2, 2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0009498
 
-/-! ### K3_0009664: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0009664: status `holdout` via `unresolved` -/
 namespace K3_0009664
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -211,12 +211,12 @@ def M2 : Mat2 := ⟨0, 1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0009664
 
-/-! ### K3_0009673: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0009673: status `holdout` via `unresolved` -/
 namespace K3_0009673
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -225,12 +225,12 @@ def M2 : Mat2 := ⟨1, -2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0009673
 
-/-! ### K3_0009679: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0009679: status `holdout` via `unresolved` -/
 namespace K3_0009679
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -244,7 +244,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0009679
 
-/-! ### K3_0009689: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0009689: status `holdout` via `unresolved` -/
 namespace K3_0009689
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -258,7 +258,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0009689
 
-/-! ### K3_0009694: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0009694: status `holdout` via `unresolved` -/
 namespace K3_0009694
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -272,7 +272,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0009694
 
-/-! ### K3_0009698: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0009698: status `holdout` via `unresolved` -/
 namespace K3_0009698
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -281,12 +281,12 @@ def M2 : Mat2 := ⟨1, -1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0009698
 
-/-! ### K3_0009704: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0009704: status `holdout` via `unresolved` -/
 namespace K3_0009704
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -300,7 +300,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0009704
 
-/-! ### K3_0009718: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0009718: status `holdout` via `unresolved` -/
 namespace K3_0009718
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -309,12 +309,12 @@ def M2 : Mat2 := ⟨1, 0, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0009718
 
-/-! ### K3_0009724: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.69e-04) -/
+/-! ### K3_0009724: status `holdout` via `unresolved` -/
 namespace K3_0009724
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -328,7 +328,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0009724
 
-/-! ### K3_0009729: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0009729: status `holdout` via `unresolved` -/
 namespace K3_0009729
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -342,7 +342,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0009729
 
-/-! ### K3_0009748: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0009748: status `holdout` via `unresolved` -/
 namespace K3_0009748
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -356,7 +356,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0009748
 
-/-! ### K3_0009763: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0009763: status `holdout` via `unresolved` -/
 namespace K3_0009763
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -370,7 +370,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0009763
 
-/-! ### K3_0009773: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0009773: status `holdout` via `unresolved` -/
 namespace K3_0009773
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -384,7 +384,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0009773
 
-/-! ### K3_0009783: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0009783: status `holdout` via `unresolved` -/
 namespace K3_0009783
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -398,7 +398,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0009783
 
-/-! ### K3_0009793: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.69e-04) -/
+/-! ### K3_0009793: status `holdout` via `unresolved` -/
 namespace K3_0009793
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -412,7 +412,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0009793
 
-/-! ### K3_0009803: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0009803: status `holdout` via `unresolved` -/
 namespace K3_0009803
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -426,7 +426,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0009803
 
-/-! ### K3_0009808: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0009808: status `holdout` via `unresolved` -/
 namespace K3_0009808
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -440,7 +440,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0009808
 
-/-! ### K3_0010129: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0010129: status `holdout` via `unresolved` -/
 namespace K3_0010129
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -449,12 +449,12 @@ def M2 : Mat2 := ⟨1, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0010129
 
-/-! ### K3_0010151: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0010151: status `holdout` via `unresolved` -/
 namespace K3_0010151
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -463,12 +463,12 @@ def M2 : Mat2 := ⟨1, -1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0010151
 
-/-! ### K3_0010161: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0010161: status `holdout` via `unresolved` -/
 namespace K3_0010161
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -477,12 +477,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0010161
 
-/-! ### K3_0010166: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0010166: status `holdout` via `unresolved` -/
 namespace K3_0010166
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -491,12 +491,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0010166
 
-/-! ### K3_0010203: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.63e-03) -/
+/-! ### K3_0010203: status `holdout` via `unresolved` -/
 namespace K3_0010203
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -505,12 +505,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0010203
 
-/-! ### K3_0010224: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0010224: status `holdout` via `unresolved` -/
 namespace K3_0010224
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -519,12 +519,12 @@ def M2 : Mat2 := ⟨2, -1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0010224
 
-/-! ### K3_0010225: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0010225: status `holdout` via `unresolved` -/
 namespace K3_0010225
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -533,12 +533,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0010225
 
-/-! ### K3_0010240: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0010240: status `holdout` via `unresolved` -/
 namespace K3_0010240
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -547,12 +547,12 @@ def M2 : Mat2 := ⟨2, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0010240
 
-/-! ### K3_0010251: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0010251: status `holdout` via `unresolved` -/
 namespace K3_0010251
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -561,12 +561,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0010251
 
-/-! ### K3_0010310: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0010310: status `holdout` via `unresolved` -/
 namespace K3_0010310
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -575,12 +575,12 @@ def M2 : Mat2 := ⟨1, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0010310
 
-/-! ### K3_0010326: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0010326: status `holdout` via `unresolved` -/
 namespace K3_0010326
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -589,12 +589,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0010326
 
-/-! ### K3_0010331: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0010331: status `holdout` via `unresolved` -/
 namespace K3_0010331
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -603,12 +603,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0010331
 
-/-! ### K3_0010389: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.31e-04) -/
+/-! ### K3_0010389: status `holdout` via `unresolved` -/
 namespace K3_0010389
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -622,7 +622,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0010389
 
-/-! ### K3_0010390: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0010390: status `holdout` via `unresolved` -/
 namespace K3_0010390
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -631,12 +631,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0010390
 
-/-! ### K3_0010405: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0010405: status `holdout` via `unresolved` -/
 namespace K3_0010405
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -645,12 +645,12 @@ def M2 : Mat2 := ⟨2, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0010405
 
-/-! ### K3_0010410: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0010410: status `holdout` via `unresolved` -/
 namespace K3_0010410
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -659,12 +659,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0010410
 
-/-! ### K3_0010614: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0010614: status `holdout` via `unresolved` -/
 namespace K3_0010614
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -673,12 +673,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0010614
 
-/-! ### K3_0010632: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0010632: status `holdout` via `unresolved` -/
 namespace K3_0010632
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -687,12 +687,12 @@ def M2 : Mat2 := ⟨1, 1, 0, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0010632
 
-/-! ### K3_0010637: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0010637: status `holdout` via `unresolved` -/
 namespace K3_0010637
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -701,12 +701,12 @@ def M2 : Mat2 := ⟨1, 1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0010637
 
-/-! ### K3_0010649: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0010649: status `holdout` via `unresolved` -/
 namespace K3_0010649
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -715,12 +715,12 @@ def M2 : Mat2 := ⟨1, 2, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0010649
 
-/-! ### K3_0010713: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0010713: status `holdout` via `unresolved` -/
 namespace K3_0010713
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -729,12 +729,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0010713
 
-/-! ### K3_0010733: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0010733: status `holdout` via `unresolved` -/
 namespace K3_0010733
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -743,12 +743,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0010733
 
-/-! ### K3_0010759: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0010759: status `holdout` via `unresolved` -/
 namespace K3_0010759
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -757,12 +757,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0010759
 
-/-! ### K3_0010762: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0010762: status `holdout` via `unresolved` -/
 namespace K3_0010762
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -771,12 +771,12 @@ def M2 : Mat2 := ⟨2, 1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0010762
 
-/-! ### K3_0010789: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0010789: status `holdout` via `unresolved` -/
 namespace K3_0010789
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -785,12 +785,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0010789
 
-/-! ### K3_0010863: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.23e-04) -/
+/-! ### K3_0010863: status `holdout` via `unresolved` -/
 namespace K3_0010863
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -804,7 +804,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0010863
 
-/-! ### K3_0010873: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.23e-04) -/
+/-! ### K3_0010873: status `holdout` via `unresolved` -/
 namespace K3_0010873
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -818,7 +818,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0010873
 
-/-! ### K3_0010878: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.23e-04) -/
+/-! ### K3_0010878: status `holdout` via `unresolved` -/
 namespace K3_0010878
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -832,7 +832,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0010878
 
-/-! ### K3_0010938: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.23e-04) -/
+/-! ### K3_0010938: status `holdout` via `unresolved` -/
 namespace K3_0010938
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -846,7 +846,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0010938
 
-/-! ### K3_0010948: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.23e-04) -/
+/-! ### K3_0010948: status `holdout` via `unresolved` -/
 namespace K3_0010948
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -860,7 +860,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0010948
 
-/-! ### K3_0010952: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.23e-04) -/
+/-! ### K3_0010952: status `holdout` via `unresolved` -/
 namespace K3_0010952
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -874,7 +874,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0010952
 
-/-! ### K3_0010988: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.23e-04) -/
+/-! ### K3_0010988: status `holdout` via `unresolved` -/
 namespace K3_0010988
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -888,7 +888,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0010988
 
-/-! ### K3_0010998: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.23e-04) -/
+/-! ### K3_0010998: status `holdout` via `unresolved` -/
 namespace K3_0010998
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -902,7 +902,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0010998
 
-/-! ### K3_0011013: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.23e-04) -/
+/-! ### K3_0011013: status `holdout` via `unresolved` -/
 namespace K3_0011013
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -916,7 +916,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0011013
 
-/-! ### K3_0011023: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.23e-04) -/
+/-! ### K3_0011023: status `holdout` via `unresolved` -/
 namespace K3_0011023
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -930,7 +930,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0011023
 
-/-! ### K3_0011042: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.23e-04) -/
+/-! ### K3_0011042: status `holdout` via `unresolved` -/
 namespace K3_0011042
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -944,7 +944,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0011042
 
-/-! ### K3_0011052: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.23e-04) -/
+/-! ### K3_0011052: status `holdout` via `unresolved` -/
 namespace K3_0011052
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -958,7 +958,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0011052
 
-/-! ### K3_0011388: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.06e-04) -/
+/-! ### K3_0011388: status `holdout` via `unresolved` -/
 namespace K3_0011388
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -972,7 +972,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0011388
 
-/-! ### K3_0011432: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.06e-04) -/
+/-! ### K3_0011432: status `holdout` via `unresolved` -/
 namespace K3_0011432
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -986,7 +986,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0011432
 
-/-! ### K3_0011639: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0011639: status `holdout` via `unresolved` -/
 namespace K3_0011639
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -995,12 +995,12 @@ def M2 : Mat2 := ⟨1, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0011639
 
-/-! ### K3_0011655: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0011655: status `holdout` via `unresolved` -/
 namespace K3_0011655
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1009,12 +1009,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0011655
 
-/-! ### K3_0011660: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0011660: status `holdout` via `unresolved` -/
 namespace K3_0011660
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1023,12 +1023,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0011660
 
-/-! ### K3_0011718: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.31e-04) -/
+/-! ### K3_0011718: status `holdout` via `unresolved` -/
 namespace K3_0011718
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1042,7 +1042,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0011718
 
-/-! ### K3_0011719: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0011719: status `holdout` via `unresolved` -/
 namespace K3_0011719
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1051,12 +1051,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0011719
 
-/-! ### K3_0011734: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0011734: status `holdout` via `unresolved` -/
 namespace K3_0011734
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1065,12 +1065,12 @@ def M2 : Mat2 := ⟨2, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0011734
 
-/-! ### K3_0011739: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0011739: status `holdout` via `unresolved` -/
 namespace K3_0011739
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1079,12 +1079,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0011739
 
-/-! ### K3_0011782: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.56e-03) -/
+/-! ### K3_0011782: status `holdout` via `unresolved` -/
 namespace K3_0011782
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1093,12 +1093,12 @@ def M2 : Mat2 := ⟨1, -1, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0011782
 
-/-! ### K3_0011811: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0011811: status `holdout` via `unresolved` -/
 namespace K3_0011811
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1107,12 +1107,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0011811
 
-/-! ### K3_0011817: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0011817: status `holdout` via `unresolved` -/
 namespace K3_0011817
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1121,12 +1121,12 @@ def M2 : Mat2 := ⟨1, 1, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0011817
 
-/-! ### K3_0011821: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0011821: status `holdout` via `unresolved` -/
 namespace K3_0011821
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1135,12 +1135,12 @@ def M2 : Mat2 := ⟨1, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0011821
 
-/-! ### K3_0011831: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.56e-03) -/
+/-! ### K3_0011831: status `holdout` via `unresolved` -/
 namespace K3_0011831
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1149,12 +1149,12 @@ def M2 : Mat2 := ⟨2, -2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0011831
 
-/-! ### K3_0011901: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0011901: status `holdout` via `unresolved` -/
 namespace K3_0011901
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1163,12 +1163,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0011901
 
-/-! ### K3_0012018: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.61e-04) -/
+/-! ### K3_0012018: status `holdout` via `unresolved` -/
 namespace K3_0012018
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1182,7 +1182,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0012018
 
-/-! ### K3_0012100: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0012100: status `holdout` via `unresolved` -/
 namespace K3_0012100
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1191,12 +1191,12 @@ def M2 : Mat2 := ⟨2, -1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0012100
 
-/-! ### K3_0012109: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0012109: status `holdout` via `unresolved` -/
 namespace K3_0012109
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1205,12 +1205,12 @@ def M2 : Mat2 := ⟨2, -1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0012109
 
-/-! ### K3_0012487: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0012487: status `holdout` via `unresolved` -/
 namespace K3_0012487
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1219,12 +1219,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0012487
 
-/-! ### K3_0012493: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0012493: status `holdout` via `unresolved` -/
 namespace K3_0012493
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1233,12 +1233,12 @@ def M2 : Mat2 := ⟨1, 1, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0012493
 
-/-! ### K3_0012574: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0012574: status `holdout` via `unresolved` -/
 namespace K3_0012574
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1247,12 +1247,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0012574
 
-/-! ### K3_0012656: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.17e-03) -/
+/-! ### K3_0012656: status `holdout` via `unresolved` -/
 namespace K3_0012656
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1261,12 +1261,12 @@ def M2 : Mat2 := ⟨2, -2, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0012656
 
-/-! ### K3_0012705: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0012705: status `holdout` via `unresolved` -/
 namespace K3_0012705
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1275,12 +1275,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0012705
 
-/-! ### K3_0012716: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0012716: status `holdout` via `unresolved` -/
 namespace K3_0012716
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1289,12 +1289,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0012716
 
-/-! ### K3_0012728: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.78e-04) -/
+/-! ### K3_0012728: status `holdout` via `unresolved` -/
 namespace K3_0012728
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1308,7 +1308,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0012728
 
-/-! ### K3_0012735: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.19e-04) -/
+/-! ### K3_0012735: status `holdout` via `unresolved` -/
 namespace K3_0012735
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1322,7 +1322,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0012735
 
-/-! ### K3_0012774: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0012774: status `holdout` via `unresolved` -/
 namespace K3_0012774
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1336,7 +1336,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0012774
 
-/-! ### K3_0012779: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0012779: status `holdout` via `unresolved` -/
 namespace K3_0012779
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1345,12 +1345,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0012779
 
-/-! ### K3_0012790: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.19e-04) -/
+/-! ### K3_0012790: status `holdout` via `unresolved` -/
 namespace K3_0012790
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1364,7 +1364,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0012790
 
-/-! ### K3_0012824: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0012824: status `holdout` via `unresolved` -/
 namespace K3_0012824
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1378,7 +1378,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0012824
 
-/-! ### K3_0012843: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.37e-04) -/
+/-! ### K3_0012843: status `holdout` via `unresolved` -/
 namespace K3_0012843
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1392,7 +1392,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0012843
 
-/-! ### K3_0012853: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0012853: status `holdout` via `unresolved` -/
 namespace K3_0012853
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1401,12 +1401,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0012853
 
-/-! ### K3_0012869: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.19e-04) -/
+/-! ### K3_0012869: status `holdout` via `unresolved` -/
 namespace K3_0012869
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1420,7 +1420,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0012869
 
-/-! ### K3_0012885: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0012885: status `holdout` via `unresolved` -/
 namespace K3_0012885
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1429,12 +1429,12 @@ def M2 : Mat2 := ⟨2, 0, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0012885
 
-/-! ### K3_0012889: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.42e-04) -/
+/-! ### K3_0012889: status `holdout` via `unresolved` -/
 namespace K3_0012889
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1448,7 +1448,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0012889
 
-/-! ### K3_0012897: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.48e-05) -/
+/-! ### K3_0012897: status `holdout` via `unresolved` -/
 namespace K3_0012897
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1462,7 +1462,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0012897
 
-/-! ### K3_0012939: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.19e-04) -/
+/-! ### K3_0012939: status `holdout` via `unresolved` -/
 namespace K3_0012939
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1476,7 +1476,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0012939
 
-/-! ### K3_0012943: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.38e-04) -/
+/-! ### K3_0012943: status `holdout` via `unresolved` -/
 namespace K3_0012943
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1490,7 +1490,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0012943
 
-/-! ### K3_0012949: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.19e-04) -/
+/-! ### K3_0012949: status `holdout` via `unresolved` -/
 namespace K3_0012949
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1504,7 +1504,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0012949
 
-/-! ### K3_0012981: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0012981: status `holdout` via `unresolved` -/
 namespace K3_0012981
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1513,12 +1513,12 @@ def M2 : Mat2 := ⟨1, -1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0012981
 
-/-! ### K3_0013031: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0013031: status `holdout` via `unresolved` -/
 namespace K3_0013031
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1527,12 +1527,12 @@ def M2 : Mat2 := ⟨1, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0013031
 
-/-! ### K3_0013039: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0013039: status `holdout` via `unresolved` -/
 namespace K3_0013039
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1541,12 +1541,12 @@ def M2 : Mat2 := ⟨1, 1, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0013039
 
-/-! ### K3_0013098: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.49e-04) -/
+/-! ### K3_0013098: status `holdout` via `unresolved` -/
 namespace K3_0013098
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1560,7 +1560,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0013098
 
-/-! ### K3_0013158: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0013158: status `holdout` via `unresolved` -/
 namespace K3_0013158
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1569,12 +1569,12 @@ def M2 : Mat2 := ⟨2, 1, 0, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0013158
 
-/-! ### K3_0013183: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0013183: status `holdout` via `unresolved` -/
 namespace K3_0013183
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1583,12 +1583,12 @@ def M2 : Mat2 := ⟨2, 2, 0, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0013183
 
-/-! ### K3_0013452: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0013452: status `holdout` via `unresolved` -/
 namespace K3_0013452
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1597,12 +1597,12 @@ def M2 : Mat2 := ⟨1, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0013452
 
-/-! ### K3_0013488: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0013488: status `holdout` via `unresolved` -/
 namespace K3_0013488
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1611,12 +1611,12 @@ def M2 : Mat2 := ⟨1, 1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0013488
 
-/-! ### K3_0013501: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0013501: status `holdout` via `unresolved` -/
 namespace K3_0013501
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1625,12 +1625,12 @@ def M2 : Mat2 := ⟨1, 1, 0, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0013501
 
-/-! ### K3_0013571: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0013571: status `holdout` via `unresolved` -/
 namespace K3_0013571
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1639,12 +1639,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0013571
 
-/-! ### K3_0013882: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0013882: status `holdout` via `unresolved` -/
 namespace K3_0013882
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1653,12 +1653,12 @@ def M2 : Mat2 := ⟨1, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0013882
 
-/-! ### K3_0013907: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.22e-04) -/
+/-! ### K3_0013907: status `holdout` via `unresolved` -/
 namespace K3_0013907
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1672,7 +1672,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0013907
 
-/-! ### K3_0013923: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0013923: status `holdout` via `unresolved` -/
 namespace K3_0013923
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1681,12 +1681,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0013923
 
-/-! ### K3_0013962: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.43e-04) -/
+/-! ### K3_0013962: status `holdout` via `unresolved` -/
 namespace K3_0013962
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1700,7 +1700,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0013962
 
-/-! ### K3_0013994: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.24e-03) -/
+/-! ### K3_0013994: status `holdout` via `unresolved` -/
 namespace K3_0013994
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1709,12 +1709,12 @@ def M2 : Mat2 := ⟨2, -1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0013994
 
-/-! ### K3_0013998: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0013998: status `holdout` via `unresolved` -/
 namespace K3_0013998
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1723,12 +1723,12 @@ def M2 : Mat2 := ⟨2, -1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0013998
 
-/-! ### K3_0014023: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014023: status `holdout` via `unresolved` -/
 namespace K3_0014023
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1737,12 +1737,12 @@ def M2 : Mat2 := ⟨2, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014023
 
-/-! ### K3_0014048: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014048: status `holdout` via `unresolved` -/
 namespace K3_0014048
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1751,12 +1751,12 @@ def M2 : Mat2 := ⟨2, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014048
 
-/-! ### K3_0014073: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014073: status `holdout` via `unresolved` -/
 namespace K3_0014073
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1765,12 +1765,12 @@ def M2 : Mat2 := ⟨2, 2, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014073
 
-/-! ### K3_0014212: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014212: status `holdout` via `unresolved` -/
 namespace K3_0014212
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1779,12 +1779,12 @@ def M2 : Mat2 := ⟨2, -1, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014212
 
-/-! ### K3_0014232: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014232: status `holdout` via `unresolved` -/
 namespace K3_0014232
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1793,12 +1793,12 @@ def M2 : Mat2 := ⟨2, -1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014232
 
-/-! ### K3_0014584: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014584: status `holdout` via `unresolved` -/
 namespace K3_0014584
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1807,12 +1807,12 @@ def M2 : Mat2 := ⟨1, 1, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014584
 
-/-! ### K3_0014615: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014615: status `holdout` via `unresolved` -/
 namespace K3_0014615
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1821,12 +1821,12 @@ def M2 : Mat2 := ⟨2, -2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014615
 
-/-! ### K3_0014625: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014625: status `holdout` via `unresolved` -/
 namespace K3_0014625
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1835,12 +1835,12 @@ def M2 : Mat2 := ⟨2, -1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014625
 
-/-! ### K3_0014640: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014640: status `holdout` via `unresolved` -/
 namespace K3_0014640
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1849,12 +1849,12 @@ def M2 : Mat2 := ⟨2, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014640
 
-/-! ### K3_0014645: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014645: status `holdout` via `unresolved` -/
 namespace K3_0014645
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1863,12 +1863,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014645
 
-/-! ### K3_0014649: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014649: status `holdout` via `unresolved` -/
 namespace K3_0014649
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1877,12 +1877,12 @@ def M2 : Mat2 := ⟨2, -1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014649
 
-/-! ### K3_0014665: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014665: status `holdout` via `unresolved` -/
 namespace K3_0014665
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1891,12 +1891,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014665
 
-/-! ### K3_0014675: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014675: status `holdout` via `unresolved` -/
 namespace K3_0014675
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1905,12 +1905,12 @@ def M2 : Mat2 := ⟨2, 1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014675
 
-/-! ### K3_0014679: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014679: status `holdout` via `unresolved` -/
 namespace K3_0014679
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1919,12 +1919,12 @@ def M2 : Mat2 := ⟨2, 1, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014679
 
-/-! ### K3_0014690: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014690: status `holdout` via `unresolved` -/
 namespace K3_0014690
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1933,12 +1933,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014690
 
-/-! ### K3_0014695: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014695: status `holdout` via `unresolved` -/
 namespace K3_0014695
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1947,12 +1947,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014695
 
-/-! ### K3_0014699: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014699: status `holdout` via `unresolved` -/
 namespace K3_0014699
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1961,12 +1961,12 @@ def M2 : Mat2 := ⟨2, 1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014699
 
-/-! ### K3_0014715: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014715: status `holdout` via `unresolved` -/
 namespace K3_0014715
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1975,12 +1975,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014715
 
-/-! ### K3_0014720: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014720: status `holdout` via `unresolved` -/
 namespace K3_0014720
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -1989,12 +1989,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014720
 
-/-! ### K3_0014733: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.40e-04) -/
+/-! ### K3_0014733: status `holdout` via `unresolved` -/
 namespace K3_0014733
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2008,7 +2008,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0014733
 
-/-! ### K3_0014756: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014756: status `holdout` via `unresolved` -/
 namespace K3_0014756
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2017,12 +2017,12 @@ def M2 : Mat2 := ⟨1, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014756
 
-/-! ### K3_0014775: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014775: status `holdout` via `unresolved` -/
 namespace K3_0014775
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2031,12 +2031,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014775
 
-/-! ### K3_0014777: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014777: status `holdout` via `unresolved` -/
 namespace K3_0014777
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2045,12 +2045,12 @@ def M2 : Mat2 := ⟨1, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014777
 
-/-! ### K3_0014801: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.54e-04) -/
+/-! ### K3_0014801: status `holdout` via `unresolved` -/
 namespace K3_0014801
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2064,7 +2064,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0014801
 
-/-! ### K3_0014818: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014818: status `holdout` via `unresolved` -/
 namespace K3_0014818
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2073,12 +2073,12 @@ def M2 : Mat2 := ⟨2, -2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014818
 
-/-! ### K3_0014843: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014843: status `holdout` via `unresolved` -/
 namespace K3_0014843
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2087,12 +2087,12 @@ def M2 : Mat2 := ⟨2, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014843
 
-/-! ### K3_0014868: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014868: status `holdout` via `unresolved` -/
 namespace K3_0014868
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2101,12 +2101,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014868
 
-/-! ### K3_0014887: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014887: status `holdout` via `unresolved` -/
 namespace K3_0014887
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2115,12 +2115,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014887
 
-/-! ### K3_0014893: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014893: status `holdout` via `unresolved` -/
 namespace K3_0014893
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2129,12 +2129,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014893
 
-/-! ### K3_0014898: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014898: status `holdout` via `unresolved` -/
 namespace K3_0014898
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2143,12 +2143,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014898
 
-/-! ### K3_0014918: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0014918: status `holdout` via `unresolved` -/
 namespace K3_0014918
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2157,12 +2157,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0014918
 
-/-! ### K3_0015153: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.22e-04) -/
+/-! ### K3_0015153: status `holdout` via `unresolved` -/
 namespace K3_0015153
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2176,7 +2176,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0015153
 
-/-! ### K3_0015173: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0015173: status `holdout` via `unresolved` -/
 namespace K3_0015173
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2185,12 +2185,12 @@ def M2 : Mat2 := ⟨1, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0015173
 
-/-! ### K3_0015178: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0015178: status `holdout` via `unresolved` -/
 namespace K3_0015178
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2199,12 +2199,12 @@ def M2 : Mat2 := ⟨1, 1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0015178
 
-/-! ### K3_0015700: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.19e-04) -/
+/-! ### K3_0015700: status `holdout` via `unresolved` -/
 namespace K3_0015700
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2218,7 +2218,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0015700
 
-/-! ### K3_0015720: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0015720: status `holdout` via `unresolved` -/
 namespace K3_0015720
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2227,12 +2227,12 @@ def M2 : Mat2 := ⟨1, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0015720
 
-/-! ### K3_0015724: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.70e-04) -/
+/-! ### K3_0015724: status `holdout` via `unresolved` -/
 namespace K3_0015724
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2246,7 +2246,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0015724
 
-/-! ### K3_0015729: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0015729: status `holdout` via `unresolved` -/
 namespace K3_0015729
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2260,7 +2260,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0015729
 
-/-! ### K3_0015730: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0015730: status `holdout` via `unresolved` -/
 namespace K3_0015730
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2269,12 +2269,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0015730
 
-/-! ### K3_0015762: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.19e-04) -/
+/-! ### K3_0015762: status `holdout` via `unresolved` -/
 namespace K3_0015762
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2288,7 +2288,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0015762
 
-/-! ### K3_0015766: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0015766: status `holdout` via `unresolved` -/
 namespace K3_0015766
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2297,12 +2297,12 @@ def M2 : Mat2 := ⟨2, -2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0015766
 
-/-! ### K3_0015772: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.19e-04) -/
+/-! ### K3_0015772: status `holdout` via `unresolved` -/
 namespace K3_0015772
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2316,7 +2316,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0015772
 
-/-! ### K3_0015842: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.19e-04) -/
+/-! ### K3_0015842: status `holdout` via `unresolved` -/
 namespace K3_0015842
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2330,7 +2330,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0015842
 
-/-! ### K3_0015866: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.25e-04) -/
+/-! ### K3_0015866: status `holdout` via `unresolved` -/
 namespace K3_0015866
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2344,7 +2344,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0015866
 
-/-! ### K3_0015872: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.19e-04) -/
+/-! ### K3_0015872: status `holdout` via `unresolved` -/
 namespace K3_0015872
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2358,7 +2358,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0015872
 
-/-! ### K3_0015876: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0015876: status `holdout` via `unresolved` -/
 namespace K3_0015876
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2367,12 +2367,12 @@ def M2 : Mat2 := ⟨2, 2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0015876
 
-/-! ### K3_0016024: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0016024: status `holdout` via `unresolved` -/
 namespace K3_0016024
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2381,12 +2381,12 @@ def M2 : Mat2 := ⟨1, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0016024
 
-/-! ### K3_0016219: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.90e-04) -/
+/-! ### K3_0016219: status `holdout` via `unresolved` -/
 namespace K3_0016219
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2400,7 +2400,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0016219
 
-/-! ### K3_0016250: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.90e-04) -/
+/-! ### K3_0016250: status `holdout` via `unresolved` -/
 namespace K3_0016250
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2414,7 +2414,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0016250
 
-/-! ### K3_0016283: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0016283: status `holdout` via `unresolved` -/
 namespace K3_0016283
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2423,12 +2423,12 @@ def M2 : Mat2 := ⟨2, -1, -1, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0016283
 
-/-! ### K3_0016510: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.92e-04) -/
+/-! ### K3_0016510: status `holdout` via `unresolved` -/
 namespace K3_0016510
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2442,7 +2442,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0016510
 
-/-! ### K3_0016568: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.08e-04) -/
+/-! ### K3_0016568: status `holdout` via `unresolved` -/
 namespace K3_0016568
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2456,7 +2456,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0016568
 
-/-! ### K3_0016583: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0016583: status `holdout` via `unresolved` -/
 namespace K3_0016583
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2465,12 +2465,12 @@ def M2 : Mat2 := ⟨2, -2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0016583
 
-/-! ### K3_0016585: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.25e-04) -/
+/-! ### K3_0016585: status `holdout` via `unresolved` -/
 namespace K3_0016585
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2484,7 +2484,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0016585
 
-/-! ### K3_0016610: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0016610: status `holdout` via `unresolved` -/
 namespace K3_0016610
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2493,12 +2493,12 @@ def M2 : Mat2 := ⟨2, 0, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0016610
 
-/-! ### K3_0016618: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0016618: status `holdout` via `unresolved` -/
 namespace K3_0016618
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2507,12 +2507,12 @@ def M2 : Mat2 := ⟨2, 0, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0016618
 
-/-! ### K3_0016635: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0016635: status `holdout` via `unresolved` -/
 namespace K3_0016635
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2521,12 +2521,12 @@ def M2 : Mat2 := ⟨2, 2, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0016635
 
-/-! ### K3_0016850: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0016850: status `holdout` via `unresolved` -/
 namespace K3_0016850
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2535,12 +2535,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0016850
 
-/-! ### K3_0016885: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0016885: status `holdout` via `unresolved` -/
 namespace K3_0016885
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2549,12 +2549,12 @@ def M2 : Mat2 := ⟨2, -1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0016885
 
-/-! ### K3_0016890: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0016890: status `holdout` via `unresolved` -/
 namespace K3_0016890
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2563,12 +2563,12 @@ def M2 : Mat2 := ⟨2, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0016890
 
-/-! ### K3_0016894: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.51e-05) -/
+/-! ### K3_0016894: status `holdout` via `unresolved` -/
 namespace K3_0016894
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2582,7 +2582,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0016894
 
-/-! ### K3_0016895: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0016895: status `holdout` via `unresolved` -/
 namespace K3_0016895
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2591,12 +2591,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0016895
 
-/-! ### K3_0016910: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0016910: status `holdout` via `unresolved` -/
 namespace K3_0016910
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2605,12 +2605,12 @@ def M2 : Mat2 := ⟨2, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0016910
 
-/-! ### K3_0016920: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0016920: status `holdout` via `unresolved` -/
 namespace K3_0016920
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2619,12 +2619,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0016920
 
-/-! ### K3_0016921: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0016921: status `holdout` via `unresolved` -/
 namespace K3_0016921
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2633,12 +2633,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0016921
 
-/-! ### K3_0016940: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0016940: status `holdout` via `unresolved` -/
 namespace K3_0016940
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2647,12 +2647,12 @@ def M2 : Mat2 := ⟨1, 0, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0016940
 
-/-! ### K3_0016970: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.42e-04) -/
+/-! ### K3_0016970: status `holdout` via `unresolved` -/
 namespace K3_0016970
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2666,7 +2666,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0016970
 
-/-! ### K3_0016982: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0016982: status `holdout` via `unresolved` -/
 namespace K3_0016982
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2675,12 +2675,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0016982
 
-/-! ### K3_0017008: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017008: status `holdout` via `unresolved` -/
 namespace K3_0017008
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2689,12 +2689,12 @@ def M2 : Mat2 := ⟨2, -1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017008
 
-/-! ### K3_0017014: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017014: status `holdout` via `unresolved` -/
 namespace K3_0017014
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2703,12 +2703,12 @@ def M2 : Mat2 := ⟨2, 0, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017014
 
-/-! ### K3_0017020: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017020: status `holdout` via `unresolved` -/
 namespace K3_0017020
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2717,12 +2717,12 @@ def M2 : Mat2 := ⟨2, 0, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017020
 
-/-! ### K3_0017022: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.53e-04) -/
+/-! ### K3_0017022: status `holdout` via `unresolved` -/
 namespace K3_0017022
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2736,7 +2736,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0017022
 
-/-! ### K3_0017030: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017030: status `holdout` via `unresolved` -/
 namespace K3_0017030
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2745,12 +2745,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017030
 
-/-! ### K3_0017039: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017039: status `holdout` via `unresolved` -/
 namespace K3_0017039
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2759,12 +2759,12 @@ def M2 : Mat2 := ⟨2, 1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017039
 
-/-! ### K3_0017054: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017054: status `holdout` via `unresolved` -/
 namespace K3_0017054
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2773,12 +2773,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017054
 
-/-! ### K3_0017072: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.30e-04) -/
+/-! ### K3_0017072: status `holdout` via `unresolved` -/
 namespace K3_0017072
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2792,7 +2792,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0017072
 
-/-! ### K3_0017080: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.19e-03) -/
+/-! ### K3_0017080: status `holdout` via `unresolved` -/
 namespace K3_0017080
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2801,12 +2801,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017080
 
-/-! ### K3_0017110: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017110: status `holdout` via `unresolved` -/
 namespace K3_0017110
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2815,12 +2815,12 @@ def M2 : Mat2 := ⟨1, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017110
 
-/-! ### K3_0017138: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017138: status `holdout` via `unresolved` -/
 namespace K3_0017138
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2829,12 +2829,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017138
 
-/-! ### K3_0017431: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017431: status `holdout` via `unresolved` -/
 namespace K3_0017431
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2843,12 +2843,12 @@ def M2 : Mat2 := ⟨2, -2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017431
 
-/-! ### K3_0017456: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017456: status `holdout` via `unresolved` -/
 namespace K3_0017456
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2857,12 +2857,12 @@ def M2 : Mat2 := ⟨2, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017456
 
-/-! ### K3_0017461: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017461: status `holdout` via `unresolved` -/
 namespace K3_0017461
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2871,12 +2871,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017461
 
-/-! ### K3_0017481: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017481: status `holdout` via `unresolved` -/
 namespace K3_0017481
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2885,12 +2885,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017481
 
-/-! ### K3_0017486: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017486: status `holdout` via `unresolved` -/
 namespace K3_0017486
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2899,12 +2899,12 @@ def M2 : Mat2 := ⟨2, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017486
 
-/-! ### K3_0017506: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017506: status `holdout` via `unresolved` -/
 namespace K3_0017506
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2913,12 +2913,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017506
 
-/-! ### K3_0017511: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017511: status `holdout` via `unresolved` -/
 namespace K3_0017511
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2927,12 +2927,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017511
 
-/-! ### K3_0017531: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017531: status `holdout` via `unresolved` -/
 namespace K3_0017531
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2941,12 +2941,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017531
 
-/-! ### K3_0017536: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017536: status `holdout` via `unresolved` -/
 namespace K3_0017536
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2955,12 +2955,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017536
 
-/-! ### K3_0017564: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017564: status `holdout` via `unresolved` -/
 namespace K3_0017564
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2969,12 +2969,12 @@ def M2 : Mat2 := ⟨2, -2, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017564
 
-/-! ### K3_0017565: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.42e-04) -/
+/-! ### K3_0017565: status `holdout` via `unresolved` -/
 namespace K3_0017565
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2988,7 +2988,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0017565
 
-/-! ### K3_0017589: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017589: status `holdout` via `unresolved` -/
 namespace K3_0017589
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -2997,12 +2997,12 @@ def M2 : Mat2 := ⟨2, -1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017589
 
-/-! ### K3_0017599: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017599: status `holdout` via `unresolved` -/
 namespace K3_0017599
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3011,12 +3011,12 @@ def M2 : Mat2 := ⟨2, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017599
 
-/-! ### K3_0017604: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017604: status `holdout` via `unresolved` -/
 namespace K3_0017604
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3025,12 +3025,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017604
 
-/-! ### K3_0017614: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017614: status `holdout` via `unresolved` -/
 namespace K3_0017614
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3039,12 +3039,12 @@ def M2 : Mat2 := ⟨2, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017614
 
-/-! ### K3_0017615: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.78e-04) -/
+/-! ### K3_0017615: status `holdout` via `unresolved` -/
 namespace K3_0017615
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3058,7 +3058,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0017615
 
-/-! ### K3_0017625: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017625: status `holdout` via `unresolved` -/
 namespace K3_0017625
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3067,12 +3067,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017625
 
-/-! ### K3_0017629: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017629: status `holdout` via `unresolved` -/
 namespace K3_0017629
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3081,12 +3081,12 @@ def M2 : Mat2 := ⟨2, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017629
 
-/-! ### K3_0017643: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017643: status `holdout` via `unresolved` -/
 namespace K3_0017643
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3095,12 +3095,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017643
 
-/-! ### K3_0017667: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.30e-04) -/
+/-! ### K3_0017667: status `holdout` via `unresolved` -/
 namespace K3_0017667
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3114,7 +3114,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0017667
 
-/-! ### K3_0017675: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.19e-03) -/
+/-! ### K3_0017675: status `holdout` via `unresolved` -/
 namespace K3_0017675
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3123,12 +3123,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017675
 
-/-! ### K3_0017742: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017742: status `holdout` via `unresolved` -/
 namespace K3_0017742
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3137,12 +3137,12 @@ def M2 : Mat2 := ⟨2, -1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017742
 
-/-! ### K3_0017743: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017743: status `holdout` via `unresolved` -/
 namespace K3_0017743
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3151,12 +3151,12 @@ def M2 : Mat2 := ⟨2, 0, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017743
 
-/-! ### K3_0017748: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017748: status `holdout` via `unresolved` -/
 namespace K3_0017748
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3165,12 +3165,12 @@ def M2 : Mat2 := ⟨2, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017748
 
-/-! ### K3_0017758: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017758: status `holdout` via `unresolved` -/
 namespace K3_0017758
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3179,12 +3179,12 @@ def M2 : Mat2 := ⟨2, 1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017758
 
-/-! ### K3_0017763: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0017763: status `holdout` via `unresolved` -/
 namespace K3_0017763
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3193,12 +3193,12 @@ def M2 : Mat2 := ⟨2, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0017763
 
-/-! ### K3_0018277: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.42e-04) -/
+/-! ### K3_0018277: status `holdout` via `unresolved` -/
 namespace K3_0018277
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3212,7 +3212,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0018277
 
-/-! ### K3_0018321: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.08e-04) -/
+/-! ### K3_0018321: status `holdout` via `unresolved` -/
 namespace K3_0018321
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3226,7 +3226,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0018321
 
-/-! ### K3_0018336: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0018336: status `holdout` via `unresolved` -/
 namespace K3_0018336
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3235,12 +3235,12 @@ def M2 : Mat2 := ⟨2, -2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0018336
 
-/-! ### K3_0018338: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.25e-04) -/
+/-! ### K3_0018338: status `holdout` via `unresolved` -/
 namespace K3_0018338
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3254,7 +3254,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0018338
 
-/-! ### K3_0018363: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0018363: status `holdout` via `unresolved` -/
 namespace K3_0018363
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3263,12 +3263,12 @@ def M2 : Mat2 := ⟨2, 0, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0018363
 
-/-! ### K3_0018371: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0018371: status `holdout` via `unresolved` -/
 namespace K3_0018371
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3277,12 +3277,12 @@ def M2 : Mat2 := ⟨2, 0, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0018371
 
-/-! ### K3_0018388: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0018388: status `holdout` via `unresolved` -/
 namespace K3_0018388
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3291,12 +3291,12 @@ def M2 : Mat2 := ⟨2, 2, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0018388
 
-/-! ### K3_0018686: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.24e-03) -/
+/-! ### K3_0018686: status `holdout` via `unresolved` -/
 namespace K3_0018686
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3305,12 +3305,12 @@ def M2 : Mat2 := ⟨2, -1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0018686
 
-/-! ### K3_0018708: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.01e-04) -/
+/-! ### K3_0018708: status `holdout` via `unresolved` -/
 namespace K3_0018708
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3324,7 +3324,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0018708
 
-/-! ### K3_0018744: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0018744: status `holdout` via `unresolved` -/
 namespace K3_0018744
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3333,12 +3333,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0018744
 
-/-! ### K3_0018748: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.65e-05) -/
+/-! ### K3_0018748: status `holdout` via `unresolved` -/
 namespace K3_0018748
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3352,7 +3352,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0018748
 
-/-! ### K3_0018749: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.46e-04) -/
+/-! ### K3_0018749: status `holdout` via `unresolved` -/
 namespace K3_0018749
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3366,7 +3366,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0018749
 
-/-! ### K3_0018753: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.65e-04) -/
+/-! ### K3_0018753: status `holdout` via `unresolved` -/
 namespace K3_0018753
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3380,7 +3380,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0018753
 
-/-! ### K3_0018756: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0018756: status `holdout` via `unresolved` -/
 namespace K3_0018756
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3389,12 +3389,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0018756
 
-/-! ### K3_0018774: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.46e-04) -/
+/-! ### K3_0018774: status `holdout` via `unresolved` -/
 namespace K3_0018774
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3408,7 +3408,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0018774
 
-/-! ### K3_0018798: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.24e-03) -/
+/-! ### K3_0018798: status `holdout` via `unresolved` -/
 namespace K3_0018798
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3417,12 +3417,12 @@ def M2 : Mat2 := ⟨2, -1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0018798
 
-/-! ### K3_0018801: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.13e-04) -/
+/-! ### K3_0018801: status `holdout` via `unresolved` -/
 namespace K3_0018801
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3436,7 +3436,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0018801
 
-/-! ### K3_0018807: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0018807: status `holdout` via `unresolved` -/
 namespace K3_0018807
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3445,12 +3445,12 @@ def M2 : Mat2 := ⟨2, -1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0018807
 
-/-! ### K3_0018817: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0018817: status `holdout` via `unresolved` -/
 namespace K3_0018817
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3459,12 +3459,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0018817
 
-/-! ### K3_0018821: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.13e-03) -/
+/-! ### K3_0018821: status `holdout` via `unresolved` -/
 namespace K3_0018821
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3473,12 +3473,12 @@ def M2 : Mat2 := ⟨2, -1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0018821
 
-/-! ### K3_0018851: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0018851: status `holdout` via `unresolved` -/
 namespace K3_0018851
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3487,12 +3487,12 @@ def M2 : Mat2 := ⟨2, 1, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0018851
 
-/-! ### K3_0018852: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0018852: status `holdout` via `unresolved` -/
 namespace K3_0018852
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3501,12 +3501,12 @@ def M2 : Mat2 := ⟨2, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0018852
 
-/-! ### K3_0018870: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0018870: status `holdout` via `unresolved` -/
 namespace K3_0018870
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3515,12 +3515,12 @@ def M2 : Mat2 := ⟨2, 1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0018870
 
-/-! ### K3_0019107: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0019107: status `holdout` via `unresolved` -/
 namespace K3_0019107
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3529,12 +3529,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0019107
 
-/-! ### K3_0019114: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0019114: status `holdout` via `unresolved` -/
 namespace K3_0019114
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3543,12 +3543,12 @@ def M2 : Mat2 := ⟨2, -1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0019114
 
-/-! ### K3_0019120: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.46e-03) -/
+/-! ### K3_0019120: status `holdout` via `unresolved` -/
 namespace K3_0019120
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3557,12 +3557,12 @@ def M2 : Mat2 := ⟨2, -1, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0019120
 
-/-! ### K3_0019129: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0019129: status `holdout` via `unresolved` -/
 namespace K3_0019129
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3571,12 +3571,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0019129
 
-/-! ### K3_0019132: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.24e-03) -/
+/-! ### K3_0019132: status `holdout` via `unresolved` -/
 namespace K3_0019132
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3585,12 +3585,12 @@ def M2 : Mat2 := ⟨2, -1, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0019132
 
-/-! ### K3_0019149: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0019149: status `holdout` via `unresolved` -/
 namespace K3_0019149
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3599,12 +3599,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0019149
 
-/-! ### K3_0019154: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0019154: status `holdout` via `unresolved` -/
 namespace K3_0019154
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3613,12 +3613,12 @@ def M2 : Mat2 := ⟨2, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0019154
 
-/-! ### K3_0019162: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0019162: status `holdout` via `unresolved` -/
 namespace K3_0019162
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3627,12 +3627,12 @@ def M2 : Mat2 := ⟨2, 1, -2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0019162
 
-/-! ### K3_0019168: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0019168: status `holdout` via `unresolved` -/
 namespace K3_0019168
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3641,12 +3641,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0019168
 
-/-! ### K3_0019169: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0019169: status `holdout` via `unresolved` -/
 namespace K3_0019169
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3655,12 +3655,12 @@ def M2 : Mat2 := ⟨2, 1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0019169
 
-/-! ### K3_0019170: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.52e-04) -/
+/-! ### K3_0019170: status `holdout` via `unresolved` -/
 namespace K3_0019170
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3674,7 +3674,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0019170
 
-/-! ### K3_0019174: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0019174: status `holdout` via `unresolved` -/
 namespace K3_0019174
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3683,12 +3683,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0019174
 
-/-! ### K3_0019189: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0019189: status `holdout` via `unresolved` -/
 namespace K3_0019189
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3697,12 +3697,12 @@ def M2 : Mat2 := ⟨2, 2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0019189
 
-/-! ### K3_0019204: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0019204: status `holdout` via `unresolved` -/
 namespace K3_0019204
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3711,12 +3711,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0019204
 
-/-! ### K3_0019306: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0019306: status `holdout` via `unresolved` -/
 namespace K3_0019306
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3725,12 +3725,12 @@ def M2 : Mat2 := ⟨2, -1, -1, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0019306
 
-/-! ### K3_0019492: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.78e-04) -/
+/-! ### K3_0019492: status `holdout` via `unresolved` -/
 namespace K3_0019492
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3744,7 +3744,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0019492
 
-/-! ### K3_0019520: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.78e-04) -/
+/-! ### K3_0019520: status `holdout` via `unresolved` -/
 namespace K3_0019520
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3758,7 +3758,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0019520
 
-/-! ### K3_0019548: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0019548: status `holdout` via `unresolved` -/
 namespace K3_0019548
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3767,12 +3767,12 @@ def M2 : Mat2 := ⟨2, -2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0019548
 
-/-! ### K3_0019568: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0019568: status `holdout` via `unresolved` -/
 namespace K3_0019568
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3781,12 +3781,12 @@ def M2 : Mat2 := ⟨2, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0019568
 
-/-! ### K3_0019573: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0019573: status `holdout` via `unresolved` -/
 namespace K3_0019573
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3795,12 +3795,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0019573
 
-/-! ### K3_0019589: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0019589: status `holdout` via `unresolved` -/
 namespace K3_0019589
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3809,12 +3809,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0019589
 
-/-! ### K3_0019610: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0019610: status `holdout` via `unresolved` -/
 namespace K3_0019610
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3823,12 +3823,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0019610
 
-/-! ### K3_0019629: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0019629: status `holdout` via `unresolved` -/
 namespace K3_0019629
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3837,12 +3837,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0019629
 
-/-! ### K3_0019643: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.37e-04) -/
+/-! ### K3_0019643: status `holdout` via `unresolved` -/
 namespace K3_0019643
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3856,7 +3856,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0019643
 
-/-! ### K3_0019644: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0019644: status `holdout` via `unresolved` -/
 namespace K3_0019644
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3865,12 +3865,12 @@ def M2 : Mat2 := ⟨2, -1, 0, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0019644
 
-/-! ### K3_0019649: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0019649: status `holdout` via `unresolved` -/
 namespace K3_0019649
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3879,12 +3879,12 @@ def M2 : Mat2 := ⟨2, -1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0019649
 
-/-! ### K3_0019653: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.24e-03) -/
+/-! ### K3_0019653: status `holdout` via `unresolved` -/
 namespace K3_0019653
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3893,12 +3893,12 @@ def M2 : Mat2 := ⟨2, -1, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0019653
 
-/-! ### K3_0019847: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0019847: status `holdout` via `unresolved` -/
 namespace K3_0019847
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3907,12 +3907,12 @@ def M2 : Mat2 := ⟨2, -1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0019847
 
-/-! ### K3_0019852: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0019852: status `holdout` via `unresolved` -/
 namespace K3_0019852
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3921,12 +3921,12 @@ def M2 : Mat2 := ⟨2, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0019852
 
-/-! ### K3_0019875: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.01e-03) -/
+/-! ### K3_0019875: status `holdout` via `unresolved` -/
 namespace K3_0019875
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3935,12 +3935,12 @@ def M2 : Mat2 := ⟨2, 1, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0019875
 
-/-! ### K3_0019909: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.65e-05) -/
+/-! ### K3_0019909: status `holdout` via `unresolved` -/
 namespace K3_0019909
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3954,7 +3954,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0019909
 
-/-! ### K3_0019929: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.46e-04) -/
+/-! ### K3_0019929: status `holdout` via `unresolved` -/
 namespace K3_0019929
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3968,7 +3968,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0019929
 
-/-! ### K3_0019941: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.65e-05) -/
+/-! ### K3_0019941: status `holdout` via `unresolved` -/
 namespace K3_0019941
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3982,7 +3982,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0019941
 
-/-! ### K3_0019943: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.65e-05) -/
+/-! ### K3_0019943: status `holdout` via `unresolved` -/
 namespace K3_0019943
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -3996,7 +3996,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0019943
 
-/-! ### K3_0020153: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.22e-04) -/
+/-! ### K3_0020153: status `holdout` via `unresolved` -/
 namespace K3_0020153
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -4010,7 +4010,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0020153
 
-/-! ### K3_0020222: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.52e-03) -/
+/-! ### K3_0020222: status `holdout` via `unresolved` -/
 namespace K3_0020222
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -4019,12 +4019,12 @@ def M2 : Mat2 := ⟨2, -1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0020222
 
-/-! ### K3_0020264: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0020264: status `holdout` via `unresolved` -/
 namespace K3_0020264
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -4033,12 +4033,12 @@ def M2 : Mat2 := ⟨2, -1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0020264
 
-/-! ### K3_0020278: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.22e-04) -/
+/-! ### K3_0020278: status `holdout` via `unresolved` -/
 namespace K3_0020278
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -4052,7 +4052,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0020278
 
-/-! ### K3_0020365: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.14e-03) -/
+/-! ### K3_0020365: status `holdout` via `unresolved` -/
 namespace K3_0020365
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -4061,12 +4061,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0020365
 
-/-! ### K3_0020368: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0020368: status `holdout` via `unresolved` -/
 namespace K3_0020368
 
 def M0 : Mat2 := ⟨0, 0, 0, 1⟩
@@ -4075,12 +4075,12 @@ def M2 : Mat2 := ⟨2, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0020368
 
-/-! ### K3_0022342: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0022342: status `holdout` via `unresolved` -/
 namespace K3_0022342
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4089,12 +4089,12 @@ def M2 : Mat2 := ⟨1, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0022342
 
-/-! ### K3_0022346: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0022346: status `holdout` via `unresolved` -/
 namespace K3_0022346
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4103,12 +4103,12 @@ def M2 : Mat2 := ⟨1, 0, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0022346
 
-/-! ### K3_0022351: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0022351: status `holdout` via `unresolved` -/
 namespace K3_0022351
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4117,12 +4117,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0022351
 
-/-! ### K3_0022355: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0022355: status `holdout` via `unresolved` -/
 namespace K3_0022355
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4131,12 +4131,12 @@ def M2 : Mat2 := ⟨1, 0, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0022355
 
-/-! ### K3_0022416: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0022416: status `holdout` via `unresolved` -/
 namespace K3_0022416
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4145,12 +4145,12 @@ def M2 : Mat2 := ⟨2, -2, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0022416
 
-/-! ### K3_0022420: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0022420: status `holdout` via `unresolved` -/
 namespace K3_0022420
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4159,12 +4159,12 @@ def M2 : Mat2 := ⟨2, -2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0022420
 
-/-! ### K3_0022426: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0022426: status `holdout` via `unresolved` -/
 namespace K3_0022426
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4173,12 +4173,12 @@ def M2 : Mat2 := ⟨2, -2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0022426
 
-/-! ### K3_0022430: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0022430: status `holdout` via `unresolved` -/
 namespace K3_0022430
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4187,12 +4187,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0022430
 
-/-! ### K3_0022466: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0022466: status `holdout` via `unresolved` -/
 namespace K3_0022466
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4201,12 +4201,12 @@ def M2 : Mat2 := ⟨2, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0022466
 
-/-! ### K3_0022476: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0022476: status `holdout` via `unresolved` -/
 namespace K3_0022476
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4215,12 +4215,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0022476
 
-/-! ### K3_0022516: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0022516: status `holdout` via `unresolved` -/
 namespace K3_0022516
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4229,12 +4229,12 @@ def M2 : Mat2 := ⟨2, 2, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0022516
 
-/-! ### K3_0022520: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.42e-03) -/
+/-! ### K3_0022520: status `holdout` via `unresolved` -/
 namespace K3_0022520
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4243,12 +4243,12 @@ def M2 : Mat2 := ⟨2, 2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0022520
 
-/-! ### K3_0022526: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0022526: status `holdout` via `unresolved` -/
 namespace K3_0022526
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4257,12 +4257,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0022526
 
-/-! ### K3_0022530: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0022530: status `holdout` via `unresolved` -/
 namespace K3_0022530
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4271,12 +4271,12 @@ def M2 : Mat2 := ⟨2, 2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0022530
 
-/-! ### K3_0022695: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0022695: status `holdout` via `unresolved` -/
 namespace K3_0022695
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4285,12 +4285,12 @@ def M2 : Mat2 := ⟨0, 1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0022695
 
-/-! ### K3_0022704: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0022704: status `holdout` via `unresolved` -/
 namespace K3_0022704
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4299,12 +4299,12 @@ def M2 : Mat2 := ⟨1, -2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0022704
 
-/-! ### K3_0022710: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0022710: status `holdout` via `unresolved` -/
 namespace K3_0022710
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4318,7 +4318,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0022710
 
-/-! ### K3_0022720: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0022720: status `holdout` via `unresolved` -/
 namespace K3_0022720
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4332,7 +4332,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0022720
 
-/-! ### K3_0022725: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0022725: status `holdout` via `unresolved` -/
 namespace K3_0022725
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4346,7 +4346,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0022725
 
-/-! ### K3_0022729: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0022729: status `holdout` via `unresolved` -/
 namespace K3_0022729
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4355,12 +4355,12 @@ def M2 : Mat2 := ⟨1, -1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0022729
 
-/-! ### K3_0022735: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0022735: status `holdout` via `unresolved` -/
 namespace K3_0022735
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4374,7 +4374,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0022735
 
-/-! ### K3_0022749: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0022749: status `holdout` via `unresolved` -/
 namespace K3_0022749
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4383,12 +4383,12 @@ def M2 : Mat2 := ⟨1, 0, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0022749
 
-/-! ### K3_0022755: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.69e-04) -/
+/-! ### K3_0022755: status `holdout` via `unresolved` -/
 namespace K3_0022755
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4402,7 +4402,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0022755
 
-/-! ### K3_0022760: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0022760: status `holdout` via `unresolved` -/
 namespace K3_0022760
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4416,7 +4416,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0022760
 
-/-! ### K3_0022778: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0022778: status `holdout` via `unresolved` -/
 namespace K3_0022778
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4430,7 +4430,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0022778
 
-/-! ### K3_0022793: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0022793: status `holdout` via `unresolved` -/
 namespace K3_0022793
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4444,7 +4444,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0022793
 
-/-! ### K3_0022803: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0022803: status `holdout` via `unresolved` -/
 namespace K3_0022803
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4458,7 +4458,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0022803
 
-/-! ### K3_0022813: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0022813: status `holdout` via `unresolved` -/
 namespace K3_0022813
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4472,7 +4472,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0022813
 
-/-! ### K3_0022823: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.69e-04) -/
+/-! ### K3_0022823: status `holdout` via `unresolved` -/
 namespace K3_0022823
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4486,7 +4486,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0022823
 
-/-! ### K3_0022833: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0022833: status `holdout` via `unresolved` -/
 namespace K3_0022833
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4500,7 +4500,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0022833
 
-/-! ### K3_0022838: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0022838: status `holdout` via `unresolved` -/
 namespace K3_0022838
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4514,7 +4514,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0022838
 
-/-! ### K3_0023157: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0023157: status `holdout` via `unresolved` -/
 namespace K3_0023157
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4523,12 +4523,12 @@ def M2 : Mat2 := ⟨1, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0023157
 
-/-! ### K3_0023179: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0023179: status `holdout` via `unresolved` -/
 namespace K3_0023179
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4537,12 +4537,12 @@ def M2 : Mat2 := ⟨1, -1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0023179
 
-/-! ### K3_0023188: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0023188: status `holdout` via `unresolved` -/
 namespace K3_0023188
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4551,12 +4551,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0023188
 
-/-! ### K3_0023193: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0023193: status `holdout` via `unresolved` -/
 namespace K3_0023193
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4565,12 +4565,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0023193
 
-/-! ### K3_0023230: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.63e-03) -/
+/-! ### K3_0023230: status `holdout` via `unresolved` -/
 namespace K3_0023230
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4579,12 +4579,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0023230
 
-/-! ### K3_0023251: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0023251: status `holdout` via `unresolved` -/
 namespace K3_0023251
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4593,12 +4593,12 @@ def M2 : Mat2 := ⟨2, -1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0023251
 
-/-! ### K3_0023252: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0023252: status `holdout` via `unresolved` -/
 namespace K3_0023252
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4607,12 +4607,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0023252
 
-/-! ### K3_0023267: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0023267: status `holdout` via `unresolved` -/
 namespace K3_0023267
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4621,12 +4621,12 @@ def M2 : Mat2 := ⟨2, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0023267
 
-/-! ### K3_0023278: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0023278: status `holdout` via `unresolved` -/
 namespace K3_0023278
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4635,12 +4635,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0023278
 
-/-! ### K3_0023337: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0023337: status `holdout` via `unresolved` -/
 namespace K3_0023337
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4649,12 +4649,12 @@ def M2 : Mat2 := ⟨1, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0023337
 
-/-! ### K3_0023352: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0023352: status `holdout` via `unresolved` -/
 namespace K3_0023352
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4663,12 +4663,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0023352
 
-/-! ### K3_0023357: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0023357: status `holdout` via `unresolved` -/
 namespace K3_0023357
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4677,12 +4677,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0023357
 
-/-! ### K3_0023415: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.31e-04) -/
+/-! ### K3_0023415: status `holdout` via `unresolved` -/
 namespace K3_0023415
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4696,7 +4696,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0023415
 
-/-! ### K3_0023416: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0023416: status `holdout` via `unresolved` -/
 namespace K3_0023416
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4705,12 +4705,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0023416
 
-/-! ### K3_0023431: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0023431: status `holdout` via `unresolved` -/
 namespace K3_0023431
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4719,12 +4719,12 @@ def M2 : Mat2 := ⟨2, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0023431
 
-/-! ### K3_0023436: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0023436: status `holdout` via `unresolved` -/
 namespace K3_0023436
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4733,12 +4733,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0023436
 
-/-! ### K3_0023638: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0023638: status `holdout` via `unresolved` -/
 namespace K3_0023638
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4747,12 +4747,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0023638
 
-/-! ### K3_0023656: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0023656: status `holdout` via `unresolved` -/
 namespace K3_0023656
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4761,12 +4761,12 @@ def M2 : Mat2 := ⟨1, 1, 0, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0023656
 
-/-! ### K3_0023661: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0023661: status `holdout` via `unresolved` -/
 namespace K3_0023661
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4775,12 +4775,12 @@ def M2 : Mat2 := ⟨1, 1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0023661
 
-/-! ### K3_0023673: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0023673: status `holdout` via `unresolved` -/
 namespace K3_0023673
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4789,12 +4789,12 @@ def M2 : Mat2 := ⟨1, 2, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0023673
 
-/-! ### K3_0023737: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0023737: status `holdout` via `unresolved` -/
 namespace K3_0023737
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4803,12 +4803,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0023737
 
-/-! ### K3_0023757: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0023757: status `holdout` via `unresolved` -/
 namespace K3_0023757
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4817,12 +4817,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0023757
 
-/-! ### K3_0023783: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0023783: status `holdout` via `unresolved` -/
 namespace K3_0023783
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4831,12 +4831,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0023783
 
-/-! ### K3_0023786: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0023786: status `holdout` via `unresolved` -/
 namespace K3_0023786
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4845,12 +4845,12 @@ def M2 : Mat2 := ⟨2, 1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0023786
 
-/-! ### K3_0023813: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0023813: status `holdout` via `unresolved` -/
 namespace K3_0023813
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4859,12 +4859,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0023813
 
-/-! ### K3_0023887: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.23e-04) -/
+/-! ### K3_0023887: status `holdout` via `unresolved` -/
 namespace K3_0023887
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4878,7 +4878,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0023887
 
-/-! ### K3_0023896: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.23e-04) -/
+/-! ### K3_0023896: status `holdout` via `unresolved` -/
 namespace K3_0023896
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4892,7 +4892,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0023896
 
-/-! ### K3_0023901: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.23e-04) -/
+/-! ### K3_0023901: status `holdout` via `unresolved` -/
 namespace K3_0023901
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4906,7 +4906,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0023901
 
-/-! ### K3_0023961: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.23e-04) -/
+/-! ### K3_0023961: status `holdout` via `unresolved` -/
 namespace K3_0023961
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4920,7 +4920,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0023961
 
-/-! ### K3_0023971: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.23e-04) -/
+/-! ### K3_0023971: status `holdout` via `unresolved` -/
 namespace K3_0023971
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4934,7 +4934,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0023971
 
-/-! ### K3_0023975: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.23e-04) -/
+/-! ### K3_0023975: status `holdout` via `unresolved` -/
 namespace K3_0023975
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4948,7 +4948,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0023975
 
-/-! ### K3_0024011: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.23e-04) -/
+/-! ### K3_0024011: status `holdout` via `unresolved` -/
 namespace K3_0024011
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4962,7 +4962,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0024011
 
-/-! ### K3_0024021: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.23e-04) -/
+/-! ### K3_0024021: status `holdout` via `unresolved` -/
 namespace K3_0024021
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4976,7 +4976,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0024021
 
-/-! ### K3_0024036: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.23e-04) -/
+/-! ### K3_0024036: status `holdout` via `unresolved` -/
 namespace K3_0024036
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -4990,7 +4990,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0024036
 
-/-! ### K3_0024046: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.23e-04) -/
+/-! ### K3_0024046: status `holdout` via `unresolved` -/
 namespace K3_0024046
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5004,7 +5004,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0024046
 
-/-! ### K3_0024065: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.23e-04) -/
+/-! ### K3_0024065: status `holdout` via `unresolved` -/
 namespace K3_0024065
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5018,7 +5018,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0024065
 
-/-! ### K3_0024075: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.23e-04) -/
+/-! ### K3_0024075: status `holdout` via `unresolved` -/
 namespace K3_0024075
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5032,7 +5032,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0024075
 
-/-! ### K3_0024409: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.06e-04) -/
+/-! ### K3_0024409: status `holdout` via `unresolved` -/
 namespace K3_0024409
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5046,7 +5046,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0024409
 
-/-! ### K3_0024452: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.06e-04) -/
+/-! ### K3_0024452: status `holdout` via `unresolved` -/
 namespace K3_0024452
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5060,7 +5060,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0024452
 
-/-! ### K3_0024658: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0024658: status `holdout` via `unresolved` -/
 namespace K3_0024658
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5069,12 +5069,12 @@ def M2 : Mat2 := ⟨1, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0024658
 
-/-! ### K3_0024673: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0024673: status `holdout` via `unresolved` -/
 namespace K3_0024673
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5083,12 +5083,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0024673
 
-/-! ### K3_0024678: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0024678: status `holdout` via `unresolved` -/
 namespace K3_0024678
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5097,12 +5097,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0024678
 
-/-! ### K3_0024736: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.31e-04) -/
+/-! ### K3_0024736: status `holdout` via `unresolved` -/
 namespace K3_0024736
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5116,7 +5116,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0024736
 
-/-! ### K3_0024737: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0024737: status `holdout` via `unresolved` -/
 namespace K3_0024737
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5125,12 +5125,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0024737
 
-/-! ### K3_0024752: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0024752: status `holdout` via `unresolved` -/
 namespace K3_0024752
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5139,12 +5139,12 @@ def M2 : Mat2 := ⟨2, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0024752
 
-/-! ### K3_0024757: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0024757: status `holdout` via `unresolved` -/
 namespace K3_0024757
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5153,12 +5153,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0024757
 
-/-! ### K3_0024800: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.56e-03) -/
+/-! ### K3_0024800: status `holdout` via `unresolved` -/
 namespace K3_0024800
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5167,12 +5167,12 @@ def M2 : Mat2 := ⟨1, -1, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0024800
 
-/-! ### K3_0024828: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0024828: status `holdout` via `unresolved` -/
 namespace K3_0024828
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5181,12 +5181,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0024828
 
-/-! ### K3_0024834: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0024834: status `holdout` via `unresolved` -/
 namespace K3_0024834
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5195,12 +5195,12 @@ def M2 : Mat2 := ⟨1, 1, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0024834
 
-/-! ### K3_0024838: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0024838: status `holdout` via `unresolved` -/
 namespace K3_0024838
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5209,12 +5209,12 @@ def M2 : Mat2 := ⟨1, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0024838
 
-/-! ### K3_0024848: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.56e-03) -/
+/-! ### K3_0024848: status `holdout` via `unresolved` -/
 namespace K3_0024848
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5223,12 +5223,12 @@ def M2 : Mat2 := ⟨2, -2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0024848
 
-/-! ### K3_0024918: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0024918: status `holdout` via `unresolved` -/
 namespace K3_0024918
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5237,12 +5237,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0024918
 
-/-! ### K3_0025034: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.61e-04) -/
+/-! ### K3_0025034: status `holdout` via `unresolved` -/
 namespace K3_0025034
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5256,7 +5256,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0025034
 
-/-! ### K3_0025115: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0025115: status `holdout` via `unresolved` -/
 namespace K3_0025115
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5265,12 +5265,12 @@ def M2 : Mat2 := ⟨2, -1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0025115
 
-/-! ### K3_0025124: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0025124: status `holdout` via `unresolved` -/
 namespace K3_0025124
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5279,12 +5279,12 @@ def M2 : Mat2 := ⟨2, -1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0025124
 
-/-! ### K3_0025499: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0025499: status `holdout` via `unresolved` -/
 namespace K3_0025499
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5293,12 +5293,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0025499
 
-/-! ### K3_0025505: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0025505: status `holdout` via `unresolved` -/
 namespace K3_0025505
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5307,12 +5307,12 @@ def M2 : Mat2 := ⟨1, 1, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0025505
 
-/-! ### K3_0025586: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0025586: status `holdout` via `unresolved` -/
 namespace K3_0025586
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5321,12 +5321,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0025586
 
-/-! ### K3_0025667: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.17e-03) -/
+/-! ### K3_0025667: status `holdout` via `unresolved` -/
 namespace K3_0025667
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5335,12 +5335,12 @@ def M2 : Mat2 := ⟨2, -2, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0025667
 
-/-! ### K3_0025716: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0025716: status `holdout` via `unresolved` -/
 namespace K3_0025716
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5349,12 +5349,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0025716
 
-/-! ### K3_0025727: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0025727: status `holdout` via `unresolved` -/
 namespace K3_0025727
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5363,12 +5363,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0025727
 
-/-! ### K3_0025739: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.78e-04) -/
+/-! ### K3_0025739: status `holdout` via `unresolved` -/
 namespace K3_0025739
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5382,7 +5382,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0025739
 
-/-! ### K3_0025746: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.19e-04) -/
+/-! ### K3_0025746: status `holdout` via `unresolved` -/
 namespace K3_0025746
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5396,7 +5396,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0025746
 
-/-! ### K3_0025785: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0025785: status `holdout` via `unresolved` -/
 namespace K3_0025785
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5410,7 +5410,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0025785
 
-/-! ### K3_0025789: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0025789: status `holdout` via `unresolved` -/
 namespace K3_0025789
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5419,12 +5419,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0025789
 
-/-! ### K3_0025800: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.19e-04) -/
+/-! ### K3_0025800: status `holdout` via `unresolved` -/
 namespace K3_0025800
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5438,7 +5438,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0025800
 
-/-! ### K3_0025834: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0025834: status `holdout` via `unresolved` -/
 namespace K3_0025834
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5452,7 +5452,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0025834
 
-/-! ### K3_0025853: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.37e-04) -/
+/-! ### K3_0025853: status `holdout` via `unresolved` -/
 namespace K3_0025853
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5466,7 +5466,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0025853
 
-/-! ### K3_0025863: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0025863: status `holdout` via `unresolved` -/
 namespace K3_0025863
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5475,12 +5475,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0025863
 
-/-! ### K3_0025879: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.19e-04) -/
+/-! ### K3_0025879: status `holdout` via `unresolved` -/
 namespace K3_0025879
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5494,7 +5494,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0025879
 
-/-! ### K3_0025895: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0025895: status `holdout` via `unresolved` -/
 namespace K3_0025895
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5503,12 +5503,12 @@ def M2 : Mat2 := ⟨2, 0, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0025895
 
-/-! ### K3_0025899: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.42e-04) -/
+/-! ### K3_0025899: status `holdout` via `unresolved` -/
 namespace K3_0025899
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5522,7 +5522,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0025899
 
-/-! ### K3_0025907: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.48e-05) -/
+/-! ### K3_0025907: status `holdout` via `unresolved` -/
 namespace K3_0025907
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5536,7 +5536,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0025907
 
-/-! ### K3_0025949: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.19e-04) -/
+/-! ### K3_0025949: status `holdout` via `unresolved` -/
 namespace K3_0025949
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5550,7 +5550,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0025949
 
-/-! ### K3_0025953: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.38e-04) -/
+/-! ### K3_0025953: status `holdout` via `unresolved` -/
 namespace K3_0025953
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5564,7 +5564,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0025953
 
-/-! ### K3_0025959: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.19e-04) -/
+/-! ### K3_0025959: status `holdout` via `unresolved` -/
 namespace K3_0025959
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5578,7 +5578,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0025959
 
-/-! ### K3_0025991: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0025991: status `holdout` via `unresolved` -/
 namespace K3_0025991
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5587,12 +5587,12 @@ def M2 : Mat2 := ⟨1, -1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0025991
 
-/-! ### K3_0026040: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0026040: status `holdout` via `unresolved` -/
 namespace K3_0026040
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5601,12 +5601,12 @@ def M2 : Mat2 := ⟨1, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0026040
 
-/-! ### K3_0026048: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0026048: status `holdout` via `unresolved` -/
 namespace K3_0026048
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5615,12 +5615,12 @@ def M2 : Mat2 := ⟨1, 1, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0026048
 
-/-! ### K3_0026107: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.49e-04) -/
+/-! ### K3_0026107: status `holdout` via `unresolved` -/
 namespace K3_0026107
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5634,7 +5634,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0026107
 
-/-! ### K3_0026167: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0026167: status `holdout` via `unresolved` -/
 namespace K3_0026167
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5643,12 +5643,12 @@ def M2 : Mat2 := ⟨2, 1, 0, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0026167
 
-/-! ### K3_0026192: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0026192: status `holdout` via `unresolved` -/
 namespace K3_0026192
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5657,12 +5657,12 @@ def M2 : Mat2 := ⟨2, 2, 0, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0026192
 
-/-! ### K3_0026460: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0026460: status `holdout` via `unresolved` -/
 namespace K3_0026460
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5671,12 +5671,12 @@ def M2 : Mat2 := ⟨1, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0026460
 
-/-! ### K3_0026495: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0026495: status `holdout` via `unresolved` -/
 namespace K3_0026495
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5685,12 +5685,12 @@ def M2 : Mat2 := ⟨1, 1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0026495
 
-/-! ### K3_0026508: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0026508: status `holdout` via `unresolved` -/
 namespace K3_0026508
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5699,12 +5699,12 @@ def M2 : Mat2 := ⟨1, 1, 0, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0026508
 
-/-! ### K3_0026578: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0026578: status `holdout` via `unresolved` -/
 namespace K3_0026578
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5713,12 +5713,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0026578
 
-/-! ### K3_0026888: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0026888: status `holdout` via `unresolved` -/
 namespace K3_0026888
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5727,12 +5727,12 @@ def M2 : Mat2 := ⟨1, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0026888
 
-/-! ### K3_0026913: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.22e-04) -/
+/-! ### K3_0026913: status `holdout` via `unresolved` -/
 namespace K3_0026913
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5746,7 +5746,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0026913
 
-/-! ### K3_0026928: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0026928: status `holdout` via `unresolved` -/
 namespace K3_0026928
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5755,12 +5755,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0026928
 
-/-! ### K3_0026967: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.43e-04) -/
+/-! ### K3_0026967: status `holdout` via `unresolved` -/
 namespace K3_0026967
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5774,7 +5774,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0026967
 
-/-! ### K3_0026999: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.24e-03) -/
+/-! ### K3_0026999: status `holdout` via `unresolved` -/
 namespace K3_0026999
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5783,12 +5783,12 @@ def M2 : Mat2 := ⟨2, -1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0026999
 
-/-! ### K3_0027003: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027003: status `holdout` via `unresolved` -/
 namespace K3_0027003
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5797,12 +5797,12 @@ def M2 : Mat2 := ⟨2, -1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027003
 
-/-! ### K3_0027028: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027028: status `holdout` via `unresolved` -/
 namespace K3_0027028
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5811,12 +5811,12 @@ def M2 : Mat2 := ⟨2, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027028
 
-/-! ### K3_0027053: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027053: status `holdout` via `unresolved` -/
 namespace K3_0027053
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5825,12 +5825,12 @@ def M2 : Mat2 := ⟨2, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027053
 
-/-! ### K3_0027078: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027078: status `holdout` via `unresolved` -/
 namespace K3_0027078
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5839,12 +5839,12 @@ def M2 : Mat2 := ⟨2, 2, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027078
 
-/-! ### K3_0027216: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027216: status `holdout` via `unresolved` -/
 namespace K3_0027216
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5853,12 +5853,12 @@ def M2 : Mat2 := ⟨2, -1, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027216
 
-/-! ### K3_0027236: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027236: status `holdout` via `unresolved` -/
 namespace K3_0027236
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5867,12 +5867,12 @@ def M2 : Mat2 := ⟨2, -1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027236
 
-/-! ### K3_0027586: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027586: status `holdout` via `unresolved` -/
 namespace K3_0027586
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5881,12 +5881,12 @@ def M2 : Mat2 := ⟨1, 1, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027586
 
-/-! ### K3_0027617: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027617: status `holdout` via `unresolved` -/
 namespace K3_0027617
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5895,12 +5895,12 @@ def M2 : Mat2 := ⟨2, -2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027617
 
-/-! ### K3_0027627: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027627: status `holdout` via `unresolved` -/
 namespace K3_0027627
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5909,12 +5909,12 @@ def M2 : Mat2 := ⟨2, -1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027627
 
-/-! ### K3_0027642: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027642: status `holdout` via `unresolved` -/
 namespace K3_0027642
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5923,12 +5923,12 @@ def M2 : Mat2 := ⟨2, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027642
 
-/-! ### K3_0027647: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027647: status `holdout` via `unresolved` -/
 namespace K3_0027647
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5937,12 +5937,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027647
 
-/-! ### K3_0027651: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027651: status `holdout` via `unresolved` -/
 namespace K3_0027651
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5951,12 +5951,12 @@ def M2 : Mat2 := ⟨2, -1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027651
 
-/-! ### K3_0027667: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027667: status `holdout` via `unresolved` -/
 namespace K3_0027667
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5965,12 +5965,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027667
 
-/-! ### K3_0027677: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027677: status `holdout` via `unresolved` -/
 namespace K3_0027677
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5979,12 +5979,12 @@ def M2 : Mat2 := ⟨2, 1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027677
 
-/-! ### K3_0027681: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027681: status `holdout` via `unresolved` -/
 namespace K3_0027681
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -5993,12 +5993,12 @@ def M2 : Mat2 := ⟨2, 1, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027681
 
-/-! ### K3_0027692: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027692: status `holdout` via `unresolved` -/
 namespace K3_0027692
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6007,12 +6007,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027692
 
-/-! ### K3_0027697: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027697: status `holdout` via `unresolved` -/
 namespace K3_0027697
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6021,12 +6021,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027697
 
-/-! ### K3_0027701: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027701: status `holdout` via `unresolved` -/
 namespace K3_0027701
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6035,12 +6035,12 @@ def M2 : Mat2 := ⟨2, 1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027701
 
-/-! ### K3_0027717: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027717: status `holdout` via `unresolved` -/
 namespace K3_0027717
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6049,12 +6049,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027717
 
-/-! ### K3_0027722: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027722: status `holdout` via `unresolved` -/
 namespace K3_0027722
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6063,12 +6063,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027722
 
-/-! ### K3_0027735: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.40e-04) -/
+/-! ### K3_0027735: status `holdout` via `unresolved` -/
 namespace K3_0027735
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6082,7 +6082,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0027735
 
-/-! ### K3_0027758: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027758: status `holdout` via `unresolved` -/
 namespace K3_0027758
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6091,12 +6091,12 @@ def M2 : Mat2 := ⟨1, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027758
 
-/-! ### K3_0027776: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027776: status `holdout` via `unresolved` -/
 namespace K3_0027776
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6105,12 +6105,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027776
 
-/-! ### K3_0027778: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027778: status `holdout` via `unresolved` -/
 namespace K3_0027778
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6119,12 +6119,12 @@ def M2 : Mat2 := ⟨1, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027778
 
-/-! ### K3_0027802: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.54e-04) -/
+/-! ### K3_0027802: status `holdout` via `unresolved` -/
 namespace K3_0027802
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6138,7 +6138,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0027802
 
-/-! ### K3_0027819: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027819: status `holdout` via `unresolved` -/
 namespace K3_0027819
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6147,12 +6147,12 @@ def M2 : Mat2 := ⟨2, -2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027819
 
-/-! ### K3_0027844: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027844: status `holdout` via `unresolved` -/
 namespace K3_0027844
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6161,12 +6161,12 @@ def M2 : Mat2 := ⟨2, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027844
 
-/-! ### K3_0027869: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027869: status `holdout` via `unresolved` -/
 namespace K3_0027869
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6175,12 +6175,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027869
 
-/-! ### K3_0027888: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027888: status `holdout` via `unresolved` -/
 namespace K3_0027888
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6189,12 +6189,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027888
 
-/-! ### K3_0027894: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027894: status `holdout` via `unresolved` -/
 namespace K3_0027894
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6203,12 +6203,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027894
 
-/-! ### K3_0027899: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027899: status `holdout` via `unresolved` -/
 namespace K3_0027899
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6217,12 +6217,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027899
 
-/-! ### K3_0027919: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0027919: status `holdout` via `unresolved` -/
 namespace K3_0027919
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6231,12 +6231,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0027919
 
-/-! ### K3_0028153: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.22e-04) -/
+/-! ### K3_0028153: status `holdout` via `unresolved` -/
 namespace K3_0028153
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6250,7 +6250,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0028153
 
-/-! ### K3_0028172: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0028172: status `holdout` via `unresolved` -/
 namespace K3_0028172
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6259,12 +6259,12 @@ def M2 : Mat2 := ⟨1, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0028172
 
-/-! ### K3_0028177: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0028177: status `holdout` via `unresolved` -/
 namespace K3_0028177
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6273,12 +6273,12 @@ def M2 : Mat2 := ⟨1, 1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0028177
 
-/-! ### K3_0028697: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.19e-04) -/
+/-! ### K3_0028697: status `holdout` via `unresolved` -/
 namespace K3_0028697
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6292,7 +6292,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0028697
 
-/-! ### K3_0028717: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0028717: status `holdout` via `unresolved` -/
 namespace K3_0028717
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6301,12 +6301,12 @@ def M2 : Mat2 := ⟨1, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0028717
 
-/-! ### K3_0028721: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.70e-04) -/
+/-! ### K3_0028721: status `holdout` via `unresolved` -/
 namespace K3_0028721
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6320,7 +6320,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0028721
 
-/-! ### K3_0028725: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0028725: status `holdout` via `unresolved` -/
 namespace K3_0028725
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6334,7 +6334,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0028725
 
-/-! ### K3_0028726: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0028726: status `holdout` via `unresolved` -/
 namespace K3_0028726
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6343,12 +6343,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0028726
 
-/-! ### K3_0028758: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.19e-04) -/
+/-! ### K3_0028758: status `holdout` via `unresolved` -/
 namespace K3_0028758
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6362,7 +6362,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0028758
 
-/-! ### K3_0028762: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0028762: status `holdout` via `unresolved` -/
 namespace K3_0028762
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6371,12 +6371,12 @@ def M2 : Mat2 := ⟨2, -2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0028762
 
-/-! ### K3_0028768: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.19e-04) -/
+/-! ### K3_0028768: status `holdout` via `unresolved` -/
 namespace K3_0028768
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6390,7 +6390,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0028768
 
-/-! ### K3_0028838: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.19e-04) -/
+/-! ### K3_0028838: status `holdout` via `unresolved` -/
 namespace K3_0028838
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6404,7 +6404,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0028838
 
-/-! ### K3_0028862: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.25e-04) -/
+/-! ### K3_0028862: status `holdout` via `unresolved` -/
 namespace K3_0028862
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6418,7 +6418,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0028862
 
-/-! ### K3_0028868: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.19e-04) -/
+/-! ### K3_0028868: status `holdout` via `unresolved` -/
 namespace K3_0028868
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6432,7 +6432,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0028868
 
-/-! ### K3_0028872: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0028872: status `holdout` via `unresolved` -/
 namespace K3_0028872
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6441,12 +6441,12 @@ def M2 : Mat2 := ⟨2, 2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0028872
 
-/-! ### K3_0029018: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0029018: status `holdout` via `unresolved` -/
 namespace K3_0029018
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6455,12 +6455,12 @@ def M2 : Mat2 := ⟨1, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0029018
 
-/-! ### K3_0029212: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.90e-04) -/
+/-! ### K3_0029212: status `holdout` via `unresolved` -/
 namespace K3_0029212
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6474,7 +6474,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0029212
 
-/-! ### K3_0029242: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.90e-04) -/
+/-! ### K3_0029242: status `holdout` via `unresolved` -/
 namespace K3_0029242
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6488,7 +6488,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0029242
 
-/-! ### K3_0029275: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0029275: status `holdout` via `unresolved` -/
 namespace K3_0029275
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6497,12 +6497,12 @@ def M2 : Mat2 := ⟨2, -1, -1, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0029275
 
-/-! ### K3_0029500: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.92e-04) -/
+/-! ### K3_0029500: status `holdout` via `unresolved` -/
 namespace K3_0029500
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6516,7 +6516,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0029500
 
-/-! ### K3_0029557: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.08e-04) -/
+/-! ### K3_0029557: status `holdout` via `unresolved` -/
 namespace K3_0029557
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6530,7 +6530,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0029557
 
-/-! ### K3_0029572: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0029572: status `holdout` via `unresolved` -/
 namespace K3_0029572
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6539,12 +6539,12 @@ def M2 : Mat2 := ⟨2, -2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0029572
 
-/-! ### K3_0029574: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.25e-04) -/
+/-! ### K3_0029574: status `holdout` via `unresolved` -/
 namespace K3_0029574
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6558,7 +6558,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0029574
 
-/-! ### K3_0029599: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0029599: status `holdout` via `unresolved` -/
 namespace K3_0029599
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6567,12 +6567,12 @@ def M2 : Mat2 := ⟨2, 0, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0029599
 
-/-! ### K3_0029607: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0029607: status `holdout` via `unresolved` -/
 namespace K3_0029607
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6581,12 +6581,12 @@ def M2 : Mat2 := ⟨2, 0, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0029607
 
-/-! ### K3_0029624: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0029624: status `holdout` via `unresolved` -/
 namespace K3_0029624
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6595,12 +6595,12 @@ def M2 : Mat2 := ⟨2, 2, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0029624
 
-/-! ### K3_0029836: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0029836: status `holdout` via `unresolved` -/
 namespace K3_0029836
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6609,12 +6609,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0029836
 
-/-! ### K3_0029871: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0029871: status `holdout` via `unresolved` -/
 namespace K3_0029871
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6623,12 +6623,12 @@ def M2 : Mat2 := ⟨2, -1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0029871
 
-/-! ### K3_0029876: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0029876: status `holdout` via `unresolved` -/
 namespace K3_0029876
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6637,12 +6637,12 @@ def M2 : Mat2 := ⟨2, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0029876
 
-/-! ### K3_0029880: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.51e-05) -/
+/-! ### K3_0029880: status `holdout` via `unresolved` -/
 namespace K3_0029880
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6656,7 +6656,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0029880
 
-/-! ### K3_0029881: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0029881: status `holdout` via `unresolved` -/
 namespace K3_0029881
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6665,12 +6665,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0029881
 
-/-! ### K3_0029896: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0029896: status `holdout` via `unresolved` -/
 namespace K3_0029896
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6679,12 +6679,12 @@ def M2 : Mat2 := ⟨2, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0029896
 
-/-! ### K3_0029906: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0029906: status `holdout` via `unresolved` -/
 namespace K3_0029906
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6693,12 +6693,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0029906
 
-/-! ### K3_0029907: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0029907: status `holdout` via `unresolved` -/
 namespace K3_0029907
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6707,12 +6707,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0029907
 
-/-! ### K3_0029926: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0029926: status `holdout` via `unresolved` -/
 namespace K3_0029926
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6721,12 +6721,12 @@ def M2 : Mat2 := ⟨1, 0, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0029926
 
-/-! ### K3_0029955: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.42e-04) -/
+/-! ### K3_0029955: status `holdout` via `unresolved` -/
 namespace K3_0029955
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6740,7 +6740,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0029955
 
-/-! ### K3_0029967: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0029967: status `holdout` via `unresolved` -/
 namespace K3_0029967
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6749,12 +6749,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0029967
 
-/-! ### K3_0029993: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0029993: status `holdout` via `unresolved` -/
 namespace K3_0029993
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6763,12 +6763,12 @@ def M2 : Mat2 := ⟨2, -1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0029993
 
-/-! ### K3_0029999: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0029999: status `holdout` via `unresolved` -/
 namespace K3_0029999
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6777,12 +6777,12 @@ def M2 : Mat2 := ⟨2, 0, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0029999
 
-/-! ### K3_0030005: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0030005: status `holdout` via `unresolved` -/
 namespace K3_0030005
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6791,12 +6791,12 @@ def M2 : Mat2 := ⟨2, 0, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030005
 
-/-! ### K3_0030007: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.53e-04) -/
+/-! ### K3_0030007: status `holdout` via `unresolved` -/
 namespace K3_0030007
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6810,7 +6810,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0030007
 
-/-! ### K3_0030015: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0030015: status `holdout` via `unresolved` -/
 namespace K3_0030015
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6819,12 +6819,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030015
 
-/-! ### K3_0030024: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0030024: status `holdout` via `unresolved` -/
 namespace K3_0030024
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6833,12 +6833,12 @@ def M2 : Mat2 := ⟨2, 1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030024
 
-/-! ### K3_0030039: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0030039: status `holdout` via `unresolved` -/
 namespace K3_0030039
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6847,12 +6847,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030039
 
-/-! ### K3_0030057: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.30e-04) -/
+/-! ### K3_0030057: status `holdout` via `unresolved` -/
 namespace K3_0030057
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6866,7 +6866,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0030057
 
-/-! ### K3_0030065: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.19e-03) -/
+/-! ### K3_0030065: status `holdout` via `unresolved` -/
 namespace K3_0030065
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6875,12 +6875,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030065
 
-/-! ### K3_0030094: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0030094: status `holdout` via `unresolved` -/
 namespace K3_0030094
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6889,12 +6889,12 @@ def M2 : Mat2 := ⟨1, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030094
 
-/-! ### K3_0030122: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0030122: status `holdout` via `unresolved` -/
 namespace K3_0030122
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6903,12 +6903,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030122
 
-/-! ### K3_0030413: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0030413: status `holdout` via `unresolved` -/
 namespace K3_0030413
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6917,12 +6917,12 @@ def M2 : Mat2 := ⟨2, -2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030413
 
-/-! ### K3_0030438: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0030438: status `holdout` via `unresolved` -/
 namespace K3_0030438
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6931,12 +6931,12 @@ def M2 : Mat2 := ⟨2, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030438
 
-/-! ### K3_0030443: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0030443: status `holdout` via `unresolved` -/
 namespace K3_0030443
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6945,12 +6945,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030443
 
-/-! ### K3_0030463: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0030463: status `holdout` via `unresolved` -/
 namespace K3_0030463
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6959,12 +6959,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030463
 
-/-! ### K3_0030468: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0030468: status `holdout` via `unresolved` -/
 namespace K3_0030468
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6973,12 +6973,12 @@ def M2 : Mat2 := ⟨2, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030468
 
-/-! ### K3_0030488: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0030488: status `holdout` via `unresolved` -/
 namespace K3_0030488
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -6987,12 +6987,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030488
 
-/-! ### K3_0030493: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0030493: status `holdout` via `unresolved` -/
 namespace K3_0030493
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7001,12 +7001,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030493
 
-/-! ### K3_0030513: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0030513: status `holdout` via `unresolved` -/
 namespace K3_0030513
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7015,12 +7015,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030513
 
-/-! ### K3_0030518: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0030518: status `holdout` via `unresolved` -/
 namespace K3_0030518
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7029,12 +7029,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030518
 
-/-! ### K3_0030545: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0030545: status `holdout` via `unresolved` -/
 namespace K3_0030545
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7043,12 +7043,12 @@ def M2 : Mat2 := ⟨2, -2, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030545
 
-/-! ### K3_0030546: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.42e-04) -/
+/-! ### K3_0030546: status `holdout` via `unresolved` -/
 namespace K3_0030546
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7062,7 +7062,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0030546
 
-/-! ### K3_0030570: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0030570: status `holdout` via `unresolved` -/
 namespace K3_0030570
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7071,12 +7071,12 @@ def M2 : Mat2 := ⟨2, -1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030570
 
-/-! ### K3_0030580: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0030580: status `holdout` via `unresolved` -/
 namespace K3_0030580
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7085,12 +7085,12 @@ def M2 : Mat2 := ⟨2, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030580
 
-/-! ### K3_0030585: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0030585: status `holdout` via `unresolved` -/
 namespace K3_0030585
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7099,12 +7099,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030585
 
-/-! ### K3_0030595: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0030595: status `holdout` via `unresolved` -/
 namespace K3_0030595
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7113,12 +7113,12 @@ def M2 : Mat2 := ⟨2, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030595
 
-/-! ### K3_0030596: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.78e-04) -/
+/-! ### K3_0030596: status `holdout` via `unresolved` -/
 namespace K3_0030596
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7132,7 +7132,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0030596
 
-/-! ### K3_0030606: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0030606: status `holdout` via `unresolved` -/
 namespace K3_0030606
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7141,12 +7141,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030606
 
-/-! ### K3_0030610: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0030610: status `holdout` via `unresolved` -/
 namespace K3_0030610
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7155,12 +7155,12 @@ def M2 : Mat2 := ⟨2, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030610
 
-/-! ### K3_0030624: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0030624: status `holdout` via `unresolved` -/
 namespace K3_0030624
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7169,12 +7169,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030624
 
-/-! ### K3_0030648: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.30e-04) -/
+/-! ### K3_0030648: status `holdout` via `unresolved` -/
 namespace K3_0030648
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7188,7 +7188,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0030648
 
-/-! ### K3_0030656: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.19e-03) -/
+/-! ### K3_0030656: status `holdout` via `unresolved` -/
 namespace K3_0030656
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7197,12 +7197,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030656
 
-/-! ### K3_0030722: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0030722: status `holdout` via `unresolved` -/
 namespace K3_0030722
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7211,12 +7211,12 @@ def M2 : Mat2 := ⟨2, -1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030722
 
-/-! ### K3_0030723: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0030723: status `holdout` via `unresolved` -/
 namespace K3_0030723
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7225,12 +7225,12 @@ def M2 : Mat2 := ⟨2, 0, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030723
 
-/-! ### K3_0030728: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0030728: status `holdout` via `unresolved` -/
 namespace K3_0030728
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7239,12 +7239,12 @@ def M2 : Mat2 := ⟨2, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030728
 
-/-! ### K3_0030738: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0030738: status `holdout` via `unresolved` -/
 namespace K3_0030738
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7253,12 +7253,12 @@ def M2 : Mat2 := ⟨2, 1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030738
 
-/-! ### K3_0030743: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0030743: status `holdout` via `unresolved` -/
 namespace K3_0030743
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7267,12 +7267,12 @@ def M2 : Mat2 := ⟨2, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0030743
 
-/-! ### K3_0031231: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.42e-04) -/
+/-! ### K3_0031231: status `holdout` via `unresolved` -/
 namespace K3_0031231
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7286,7 +7286,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0031231
 
-/-! ### K3_0031275: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.08e-04) -/
+/-! ### K3_0031275: status `holdout` via `unresolved` -/
 namespace K3_0031275
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7300,7 +7300,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0031275
 
-/-! ### K3_0031290: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0031290: status `holdout` via `unresolved` -/
 namespace K3_0031290
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7309,12 +7309,12 @@ def M2 : Mat2 := ⟨2, -2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0031290
 
-/-! ### K3_0031292: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.25e-04) -/
+/-! ### K3_0031292: status `holdout` via `unresolved` -/
 namespace K3_0031292
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7328,7 +7328,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0031292
 
-/-! ### K3_0031317: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0031317: status `holdout` via `unresolved` -/
 namespace K3_0031317
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7337,12 +7337,12 @@ def M2 : Mat2 := ⟨2, 0, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0031317
 
-/-! ### K3_0031325: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0031325: status `holdout` via `unresolved` -/
 namespace K3_0031325
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7351,12 +7351,12 @@ def M2 : Mat2 := ⟨2, 0, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0031325
 
-/-! ### K3_0031342: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0031342: status `holdout` via `unresolved` -/
 namespace K3_0031342
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7365,12 +7365,12 @@ def M2 : Mat2 := ⟨2, 2, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0031342
 
-/-! ### K3_0031637: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.24e-03) -/
+/-! ### K3_0031637: status `holdout` via `unresolved` -/
 namespace K3_0031637
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7379,12 +7379,12 @@ def M2 : Mat2 := ⟨2, -1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0031637
 
-/-! ### K3_0031659: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.01e-04) -/
+/-! ### K3_0031659: status `holdout` via `unresolved` -/
 namespace K3_0031659
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7398,7 +7398,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0031659
 
-/-! ### K3_0031695: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0031695: status `holdout` via `unresolved` -/
 namespace K3_0031695
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7407,12 +7407,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0031695
 
-/-! ### K3_0031699: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.65e-05) -/
+/-! ### K3_0031699: status `holdout` via `unresolved` -/
 namespace K3_0031699
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7426,7 +7426,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0031699
 
-/-! ### K3_0031700: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.46e-04) -/
+/-! ### K3_0031700: status `holdout` via `unresolved` -/
 namespace K3_0031700
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7440,7 +7440,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0031700
 
-/-! ### K3_0031704: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.65e-04) -/
+/-! ### K3_0031704: status `holdout` via `unresolved` -/
 namespace K3_0031704
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7454,7 +7454,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0031704
 
-/-! ### K3_0031707: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0031707: status `holdout` via `unresolved` -/
 namespace K3_0031707
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7463,12 +7463,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0031707
 
-/-! ### K3_0031725: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.46e-04) -/
+/-! ### K3_0031725: status `holdout` via `unresolved` -/
 namespace K3_0031725
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7482,7 +7482,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0031725
 
-/-! ### K3_0031749: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.24e-03) -/
+/-! ### K3_0031749: status `holdout` via `unresolved` -/
 namespace K3_0031749
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7491,12 +7491,12 @@ def M2 : Mat2 := ⟨2, -1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0031749
 
-/-! ### K3_0031752: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.13e-04) -/
+/-! ### K3_0031752: status `holdout` via `unresolved` -/
 namespace K3_0031752
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7510,7 +7510,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0031752
 
-/-! ### K3_0031758: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0031758: status `holdout` via `unresolved` -/
 namespace K3_0031758
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7519,12 +7519,12 @@ def M2 : Mat2 := ⟨2, -1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0031758
 
-/-! ### K3_0031768: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0031768: status `holdout` via `unresolved` -/
 namespace K3_0031768
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7533,12 +7533,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0031768
 
-/-! ### K3_0031772: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.13e-03) -/
+/-! ### K3_0031772: status `holdout` via `unresolved` -/
 namespace K3_0031772
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7547,12 +7547,12 @@ def M2 : Mat2 := ⟨2, -1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0031772
 
-/-! ### K3_0031801: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0031801: status `holdout` via `unresolved` -/
 namespace K3_0031801
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7561,12 +7561,12 @@ def M2 : Mat2 := ⟨2, 1, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0031801
 
-/-! ### K3_0031802: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0031802: status `holdout` via `unresolved` -/
 namespace K3_0031802
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7575,12 +7575,12 @@ def M2 : Mat2 := ⟨2, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0031802
 
-/-! ### K3_0031820: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0031820: status `holdout` via `unresolved` -/
 namespace K3_0031820
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7589,12 +7589,12 @@ def M2 : Mat2 := ⟨2, 1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0031820
 
-/-! ### K3_0032055: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0032055: status `holdout` via `unresolved` -/
 namespace K3_0032055
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7603,12 +7603,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0032055
 
-/-! ### K3_0032062: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0032062: status `holdout` via `unresolved` -/
 namespace K3_0032062
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7617,12 +7617,12 @@ def M2 : Mat2 := ⟨2, -1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0032062
 
-/-! ### K3_0032068: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.46e-03) -/
+/-! ### K3_0032068: status `holdout` via `unresolved` -/
 namespace K3_0032068
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7631,12 +7631,12 @@ def M2 : Mat2 := ⟨2, -1, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0032068
 
-/-! ### K3_0032077: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0032077: status `holdout` via `unresolved` -/
 namespace K3_0032077
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7645,12 +7645,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0032077
 
-/-! ### K3_0032080: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.24e-03) -/
+/-! ### K3_0032080: status `holdout` via `unresolved` -/
 namespace K3_0032080
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7659,12 +7659,12 @@ def M2 : Mat2 := ⟨2, -1, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0032080
 
-/-! ### K3_0032097: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0032097: status `holdout` via `unresolved` -/
 namespace K3_0032097
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7673,12 +7673,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0032097
 
-/-! ### K3_0032102: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0032102: status `holdout` via `unresolved` -/
 namespace K3_0032102
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7687,12 +7687,12 @@ def M2 : Mat2 := ⟨2, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0032102
 
-/-! ### K3_0032110: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0032110: status `holdout` via `unresolved` -/
 namespace K3_0032110
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7701,12 +7701,12 @@ def M2 : Mat2 := ⟨2, 1, -2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0032110
 
-/-! ### K3_0032116: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0032116: status `holdout` via `unresolved` -/
 namespace K3_0032116
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7715,12 +7715,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0032116
 
-/-! ### K3_0032117: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0032117: status `holdout` via `unresolved` -/
 namespace K3_0032117
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7729,12 +7729,12 @@ def M2 : Mat2 := ⟨2, 1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0032117
 
-/-! ### K3_0032118: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.52e-04) -/
+/-! ### K3_0032118: status `holdout` via `unresolved` -/
 namespace K3_0032118
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7748,7 +7748,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0032118
 
-/-! ### K3_0032122: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0032122: status `holdout` via `unresolved` -/
 namespace K3_0032122
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7757,12 +7757,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0032122
 
-/-! ### K3_0032137: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0032137: status `holdout` via `unresolved` -/
 namespace K3_0032137
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7771,12 +7771,12 @@ def M2 : Mat2 := ⟨2, 2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0032137
 
-/-! ### K3_0032152: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0032152: status `holdout` via `unresolved` -/
 namespace K3_0032152
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7785,12 +7785,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0032152
 
-/-! ### K3_0032254: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0032254: status `holdout` via `unresolved` -/
 namespace K3_0032254
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7799,12 +7799,12 @@ def M2 : Mat2 := ⟨2, -1, -1, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0032254
 
-/-! ### K3_0032438: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.78e-04) -/
+/-! ### K3_0032438: status `holdout` via `unresolved` -/
 namespace K3_0032438
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7818,7 +7818,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0032438
 
-/-! ### K3_0032465: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.78e-04) -/
+/-! ### K3_0032465: status `holdout` via `unresolved` -/
 namespace K3_0032465
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7832,7 +7832,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0032465
 
-/-! ### K3_0032493: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0032493: status `holdout` via `unresolved` -/
 namespace K3_0032493
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7841,12 +7841,12 @@ def M2 : Mat2 := ⟨2, -2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0032493
 
-/-! ### K3_0032513: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0032513: status `holdout` via `unresolved` -/
 namespace K3_0032513
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7855,12 +7855,12 @@ def M2 : Mat2 := ⟨2, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0032513
 
-/-! ### K3_0032518: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0032518: status `holdout` via `unresolved` -/
 namespace K3_0032518
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7869,12 +7869,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0032518
 
-/-! ### K3_0032534: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0032534: status `holdout` via `unresolved` -/
 namespace K3_0032534
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7883,12 +7883,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0032534
 
-/-! ### K3_0032555: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0032555: status `holdout` via `unresolved` -/
 namespace K3_0032555
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7897,12 +7897,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0032555
 
-/-! ### K3_0032574: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0032574: status `holdout` via `unresolved` -/
 namespace K3_0032574
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7911,12 +7911,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0032574
 
-/-! ### K3_0032588: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.37e-04) -/
+/-! ### K3_0032588: status `holdout` via `unresolved` -/
 namespace K3_0032588
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7930,7 +7930,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0032588
 
-/-! ### K3_0032589: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0032589: status `holdout` via `unresolved` -/
 namespace K3_0032589
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7939,12 +7939,12 @@ def M2 : Mat2 := ⟨2, -1, 0, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0032589
 
-/-! ### K3_0032594: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0032594: status `holdout` via `unresolved` -/
 namespace K3_0032594
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7953,12 +7953,12 @@ def M2 : Mat2 := ⟨2, -1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0032594
 
-/-! ### K3_0032598: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.24e-03) -/
+/-! ### K3_0032598: status `holdout` via `unresolved` -/
 namespace K3_0032598
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7967,12 +7967,12 @@ def M2 : Mat2 := ⟨2, -1, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0032598
 
-/-! ### K3_0032790: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0032790: status `holdout` via `unresolved` -/
 namespace K3_0032790
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7981,12 +7981,12 @@ def M2 : Mat2 := ⟨2, -1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0032790
 
-/-! ### K3_0032795: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0032795: status `holdout` via `unresolved` -/
 namespace K3_0032795
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -7995,12 +7995,12 @@ def M2 : Mat2 := ⟨2, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0032795
 
-/-! ### K3_0032817: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.01e-03) -/
+/-! ### K3_0032817: status `holdout` via `unresolved` -/
 namespace K3_0032817
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -8009,12 +8009,12 @@ def M2 : Mat2 := ⟨2, 1, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0032817
 
-/-! ### K3_0032851: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.65e-05) -/
+/-! ### K3_0032851: status `holdout` via `unresolved` -/
 namespace K3_0032851
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -8028,7 +8028,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0032851
 
-/-! ### K3_0032871: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.46e-04) -/
+/-! ### K3_0032871: status `holdout` via `unresolved` -/
 namespace K3_0032871
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -8042,7 +8042,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0032871
 
-/-! ### K3_0032883: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.65e-05) -/
+/-! ### K3_0032883: status `holdout` via `unresolved` -/
 namespace K3_0032883
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -8056,7 +8056,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0032883
 
-/-! ### K3_0032885: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.65e-05) -/
+/-! ### K3_0032885: status `holdout` via `unresolved` -/
 namespace K3_0032885
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -8070,7 +8070,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0032885
 
-/-! ### K3_0033092: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.22e-04) -/
+/-! ### K3_0033092: status `holdout` via `unresolved` -/
 namespace K3_0033092
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -8084,7 +8084,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0033092
 
-/-! ### K3_0033159: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.52e-03) -/
+/-! ### K3_0033159: status `holdout` via `unresolved` -/
 namespace K3_0033159
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -8093,12 +8093,12 @@ def M2 : Mat2 := ⟨2, -1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0033159
 
-/-! ### K3_0033200: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0033200: status `holdout` via `unresolved` -/
 namespace K3_0033200
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -8107,12 +8107,12 @@ def M2 : Mat2 := ⟨2, -1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0033200
 
-/-! ### K3_0033214: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.22e-04) -/
+/-! ### K3_0033214: status `holdout` via `unresolved` -/
 namespace K3_0033214
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -8126,7 +8126,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0033214
 
-/-! ### K3_0033298: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.14e-03) -/
+/-! ### K3_0033298: status `holdout` via `unresolved` -/
 namespace K3_0033298
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -8135,12 +8135,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0033298
 
-/-! ### K3_0033301: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0033301: status `holdout` via `unresolved` -/
 namespace K3_0033301
 
 def M0 : Mat2 := ⟨0, 0, 0, 2⟩
@@ -8149,12 +8149,12 @@ def M2 : Mat2 := ⟨2, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0033301
 
-/-! ### K3_0035957: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0035957: status `holdout` via `unresolved` -/
 namespace K3_0035957
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8163,12 +8163,12 @@ def M2 : Mat2 := ⟨0, 1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0035957
 
-/-! ### K3_0035989: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0035989: status `holdout` via `unresolved` -/
 namespace K3_0035989
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8177,12 +8177,12 @@ def M2 : Mat2 := ⟨0, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0035989
 
-/-! ### K3_0036021: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036021: status `holdout` via `unresolved` -/
 namespace K3_0036021
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8191,12 +8191,12 @@ def M2 : Mat2 := ⟨1, -2, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036021
 
-/-! ### K3_0036023: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.43e-04) -/
+/-! ### K3_0036023: status `holdout` via `unresolved` -/
 namespace K3_0036023
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8210,7 +8210,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0036023
 
-/-! ### K3_0036038: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036038: status `holdout` via `unresolved` -/
 namespace K3_0036038
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8219,12 +8219,12 @@ def M2 : Mat2 := ⟨1, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036038
 
-/-! ### K3_0036044: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036044: status `holdout` via `unresolved` -/
 namespace K3_0036044
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8233,12 +8233,12 @@ def M2 : Mat2 := ⟨1, -1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036044
 
-/-! ### K3_0036068: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036068: status `holdout` via `unresolved` -/
 namespace K3_0036068
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8247,12 +8247,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036068
 
-/-! ### K3_0036086: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036086: status `holdout` via `unresolved` -/
 namespace K3_0036086
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8261,12 +8261,12 @@ def M2 : Mat2 := ⟨1, 1, 0, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036086
 
-/-! ### K3_0036103: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036103: status `holdout` via `unresolved` -/
 namespace K3_0036103
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8275,12 +8275,12 @@ def M2 : Mat2 := ⟨1, 2, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036103
 
-/-! ### K3_0036135: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036135: status `holdout` via `unresolved` -/
 namespace K3_0036135
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8289,12 +8289,12 @@ def M2 : Mat2 := ⟨2, -2, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036135
 
-/-! ### K3_0036148: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.23e-03) -/
+/-! ### K3_0036148: status `holdout` via `unresolved` -/
 namespace K3_0036148
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8303,12 +8303,12 @@ def M2 : Mat2 := ⟨2, -1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036148
 
-/-! ### K3_0036160: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036160: status `holdout` via `unresolved` -/
 namespace K3_0036160
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8317,12 +8317,12 @@ def M2 : Mat2 := ⟨2, -1, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036160
 
-/-! ### K3_0036167: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036167: status `holdout` via `unresolved` -/
 namespace K3_0036167
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8331,12 +8331,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036167
 
-/-! ### K3_0036205: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036205: status `holdout` via `unresolved` -/
 namespace K3_0036205
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8345,12 +8345,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036205
 
-/-! ### K3_0036216: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.41e-04) -/
+/-! ### K3_0036216: status `holdout` via `unresolved` -/
 namespace K3_0036216
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8364,7 +8364,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0036216
 
-/-! ### K3_0036242: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036242: status `holdout` via `unresolved` -/
 namespace K3_0036242
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8373,12 +8373,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036242
 
-/-! ### K3_0036251: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.52e-04) -/
+/-! ### K3_0036251: status `holdout` via `unresolved` -/
 namespace K3_0036251
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8392,7 +8392,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0036251
 
-/-! ### K3_0036261: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036261: status `holdout` via `unresolved` -/
 namespace K3_0036261
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8401,12 +8401,12 @@ def M2 : Mat2 := ⟨0, 1, 1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036261
 
-/-! ### K3_0036271: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.52e-04) -/
+/-! ### K3_0036271: status `holdout` via `unresolved` -/
 namespace K3_0036271
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8420,7 +8420,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0036271
 
-/-! ### K3_0036291: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036291: status `holdout` via `unresolved` -/
 namespace K3_0036291
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8429,12 +8429,12 @@ def M2 : Mat2 := ⟨0, 2, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036291
 
-/-! ### K3_0036301: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036301: status `holdout` via `unresolved` -/
 namespace K3_0036301
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8443,12 +8443,12 @@ def M2 : Mat2 := ⟨1, -2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036301
 
-/-! ### K3_0036307: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036307: status `holdout` via `unresolved` -/
 namespace K3_0036307
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8457,12 +8457,12 @@ def M2 : Mat2 := ⟨1, -2, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036307
 
-/-! ### K3_0036311: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036311: status `holdout` via `unresolved` -/
 namespace K3_0036311
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8471,12 +8471,12 @@ def M2 : Mat2 := ⟨1, -2, 1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036311
 
-/-! ### K3_0036349: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036349: status `holdout` via `unresolved` -/
 namespace K3_0036349
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8485,12 +8485,12 @@ def M2 : Mat2 := ⟨1, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036349
 
-/-! ### K3_0036353: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036353: status `holdout` via `unresolved` -/
 namespace K3_0036353
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8499,12 +8499,12 @@ def M2 : Mat2 := ⟨1, 0, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036353
 
-/-! ### K3_0036358: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036358: status `holdout` via `unresolved` -/
 namespace K3_0036358
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8513,12 +8513,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036358
 
-/-! ### K3_0036362: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.28e-03) -/
+/-! ### K3_0036362: status `holdout` via `unresolved` -/
 namespace K3_0036362
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8527,12 +8527,12 @@ def M2 : Mat2 := ⟨1, 0, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036362
 
-/-! ### K3_0036400: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.82e-03) -/
+/-! ### K3_0036400: status `holdout` via `unresolved` -/
 namespace K3_0036400
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8541,12 +8541,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036400
 
-/-! ### K3_0036423: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.35e-04) -/
+/-! ### K3_0036423: status `holdout` via `unresolved` -/
 namespace K3_0036423
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8560,7 +8560,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0036423
 
-/-! ### K3_0036427: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036427: status `holdout` via `unresolved` -/
 namespace K3_0036427
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8569,12 +8569,12 @@ def M2 : Mat2 := ⟨2, -2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036427
 
-/-! ### K3_0036433: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.74e-03) -/
+/-! ### K3_0036433: status `holdout` via `unresolved` -/
 namespace K3_0036433
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8583,12 +8583,12 @@ def M2 : Mat2 := ⟨2, -2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036433
 
-/-! ### K3_0036437: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036437: status `holdout` via `unresolved` -/
 namespace K3_0036437
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8597,12 +8597,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036437
 
-/-! ### K3_0036482: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036482: status `holdout` via `unresolved` -/
 namespace K3_0036482
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8611,12 +8611,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036482
 
-/-! ### K3_0036497: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036497: status `holdout` via `unresolved` -/
 namespace K3_0036497
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8625,12 +8625,12 @@ def M2 : Mat2 := ⟨2, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036497
 
-/-! ### K3_0036522: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.13e-03) -/
+/-! ### K3_0036522: status `holdout` via `unresolved` -/
 namespace K3_0036522
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8639,12 +8639,12 @@ def M2 : Mat2 := ⟨2, 2, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036522
 
-/-! ### K3_0036526: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.41e-05) -/
+/-! ### K3_0036526: status `holdout` via `unresolved` -/
 namespace K3_0036526
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8658,7 +8658,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0036526
 
-/-! ### K3_0036532: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036532: status `holdout` via `unresolved` -/
 namespace K3_0036532
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8667,12 +8667,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036532
 
-/-! ### K3_0036536: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036536: status `holdout` via `unresolved` -/
 namespace K3_0036536
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8681,12 +8681,12 @@ def M2 : Mat2 := ⟨2, 2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036536
 
-/-! ### K3_0036548: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036548: status `holdout` via `unresolved` -/
 namespace K3_0036548
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8695,12 +8695,12 @@ def M2 : Mat2 := ⟨0, 1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036548
 
-/-! ### K3_0036579: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036579: status `holdout` via `unresolved` -/
 namespace K3_0036579
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8709,12 +8709,12 @@ def M2 : Mat2 := ⟨0, 2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036579
 
-/-! ### K3_0036585: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.02e-03) -/
+/-! ### K3_0036585: status `holdout` via `unresolved` -/
 namespace K3_0036585
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8723,12 +8723,12 @@ def M2 : Mat2 := ⟨0, 2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036585
 
-/-! ### K3_0036591: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036591: status `holdout` via `unresolved` -/
 namespace K3_0036591
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8737,12 +8737,12 @@ def M2 : Mat2 := ⟨1, -2, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036591
 
-/-! ### K3_0036593: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036593: status `holdout` via `unresolved` -/
 namespace K3_0036593
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8751,12 +8751,12 @@ def M2 : Mat2 := ⟨1, -2, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036593
 
-/-! ### K3_0036594: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.69e-04) -/
+/-! ### K3_0036594: status `holdout` via `unresolved` -/
 namespace K3_0036594
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8770,7 +8770,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0036594
 
-/-! ### K3_0036596: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036596: status `holdout` via `unresolved` -/
 namespace K3_0036596
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8779,12 +8779,12 @@ def M2 : Mat2 := ⟨1, -2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036596
 
-/-! ### K3_0036597: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036597: status `holdout` via `unresolved` -/
 namespace K3_0036597
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8793,12 +8793,12 @@ def M2 : Mat2 := ⟨1, -2, -1, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036597
 
-/-! ### K3_0036602: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036602: status `holdout` via `unresolved` -/
 namespace K3_0036602
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8807,12 +8807,12 @@ def M2 : Mat2 := ⟨1, -2, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036602
 
-/-! ### K3_0036603: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036603: status `holdout` via `unresolved` -/
 namespace K3_0036603
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8821,12 +8821,12 @@ def M2 : Mat2 := ⟨1, -2, 0, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036603
 
-/-! ### K3_0036606: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036606: status `holdout` via `unresolved` -/
 namespace K3_0036606
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8835,12 +8835,12 @@ def M2 : Mat2 := ⟨1, -2, 1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036606
 
-/-! ### K3_0036608: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036608: status `holdout` via `unresolved` -/
 namespace K3_0036608
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8849,12 +8849,12 @@ def M2 : Mat2 := ⟨1, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036608
 
-/-! ### K3_0036611: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.70e-04) -/
+/-! ### K3_0036611: status `holdout` via `unresolved` -/
 namespace K3_0036611
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8868,7 +8868,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0036611
 
-/-! ### K3_0036629: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036629: status `holdout` via `unresolved` -/
 namespace K3_0036629
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8877,12 +8877,12 @@ def M2 : Mat2 := ⟨1, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036629
 
-/-! ### K3_0036644: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036644: status `holdout` via `unresolved` -/
 namespace K3_0036644
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8891,12 +8891,12 @@ def M2 : Mat2 := ⟨1, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036644
 
-/-! ### K3_0036648: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036648: status `holdout` via `unresolved` -/
 namespace K3_0036648
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8905,12 +8905,12 @@ def M2 : Mat2 := ⟨1, 0, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036648
 
-/-! ### K3_0036653: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036653: status `holdout` via `unresolved` -/
 namespace K3_0036653
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8919,12 +8919,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036653
 
-/-! ### K3_0036695: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.75e-04) -/
+/-! ### K3_0036695: status `holdout` via `unresolved` -/
 namespace K3_0036695
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8938,7 +8938,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0036695
 
-/-! ### K3_0036697: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036697: status `holdout` via `unresolved` -/
 namespace K3_0036697
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8947,12 +8947,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036697
 
-/-! ### K3_0036703: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036703: status `holdout` via `unresolved` -/
 namespace K3_0036703
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8961,12 +8961,12 @@ def M2 : Mat2 := ⟨1, 2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036703
 
-/-! ### K3_0036704: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.68e-03) -/
+/-! ### K3_0036704: status `holdout` via `unresolved` -/
 namespace K3_0036704
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8975,12 +8975,12 @@ def M2 : Mat2 := ⟨1, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036704
 
-/-! ### K3_0036710: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036710: status `holdout` via `unresolved` -/
 namespace K3_0036710
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -8989,12 +8989,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036710
 
-/-! ### K3_0036716: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036716: status `holdout` via `unresolved` -/
 namespace K3_0036716
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9003,12 +9003,12 @@ def M2 : Mat2 := ⟨2, -2, -2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036716
 
-/-! ### K3_0036769: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.14e-04) -/
+/-! ### K3_0036769: status `holdout` via `unresolved` -/
 namespace K3_0036769
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9022,7 +9022,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0036769
 
-/-! ### K3_0036792: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0036792: status `holdout` via `unresolved` -/
 namespace K3_0036792
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9031,12 +9031,12 @@ def M2 : Mat2 := ⟨2, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0036792
 
-/-! ### K3_0036793: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.19e-04) -/
+/-! ### K3_0036793: status `holdout` via `unresolved` -/
 namespace K3_0036793
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9050,7 +9050,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0036793
 
-/-! ### K3_0036840: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.72e-04) -/
+/-! ### K3_0036840: status `holdout` via `unresolved` -/
 namespace K3_0036840
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9064,7 +9064,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0036840
 
-/-! ### K3_0036850: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.72e-04) -/
+/-! ### K3_0036850: status `holdout` via `unresolved` -/
 namespace K3_0036850
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9078,7 +9078,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0036850
 
-/-! ### K3_0036860: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.72e-04) -/
+/-! ### K3_0036860: status `holdout` via `unresolved` -/
 namespace K3_0036860
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9092,7 +9092,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0036860
 
-/-! ### K3_0036880: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.72e-04) -/
+/-! ### K3_0036880: status `holdout` via `unresolved` -/
 namespace K3_0036880
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9106,7 +9106,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0036880
 
-/-! ### K3_0036890: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.50e-04) -/
+/-! ### K3_0036890: status `holdout` via `unresolved` -/
 namespace K3_0036890
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9120,7 +9120,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0036890
 
-/-! ### K3_0036896: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.72e-04) -/
+/-! ### K3_0036896: status `holdout` via `unresolved` -/
 namespace K3_0036896
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9134,7 +9134,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0036896
 
-/-! ### K3_0036900: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.72e-04) -/
+/-! ### K3_0036900: status `holdout` via `unresolved` -/
 namespace K3_0036900
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9148,7 +9148,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0036900
 
-/-! ### K3_0036938: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.72e-04) -/
+/-! ### K3_0036938: status `holdout` via `unresolved` -/
 namespace K3_0036938
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9162,7 +9162,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0036938
 
-/-! ### K3_0036942: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.72e-04) -/
+/-! ### K3_0036942: status `holdout` via `unresolved` -/
 namespace K3_0036942
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9176,7 +9176,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0036942
 
-/-! ### K3_0036947: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.72e-04) -/
+/-! ### K3_0036947: status `holdout` via `unresolved` -/
 namespace K3_0036947
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9190,7 +9190,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0036947
 
-/-! ### K3_0036951: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.72e-04) -/
+/-! ### K3_0036951: status `holdout` via `unresolved` -/
 namespace K3_0036951
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9204,7 +9204,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0036951
 
-/-! ### K3_0036968: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.72e-04) -/
+/-! ### K3_0036968: status `holdout` via `unresolved` -/
 namespace K3_0036968
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9218,7 +9218,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0036968
 
-/-! ### K3_0036989: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.93e-04) -/
+/-! ### K3_0036989: status `holdout` via `unresolved` -/
 namespace K3_0036989
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9232,7 +9232,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0036989
 
-/-! ### K3_0037010: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.72e-04) -/
+/-! ### K3_0037010: status `holdout` via `unresolved` -/
 namespace K3_0037010
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9246,7 +9246,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0037010
 
-/-! ### K3_0037012: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.60e-04) -/
+/-! ### K3_0037012: status `holdout` via `unresolved` -/
 namespace K3_0037012
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9260,7 +9260,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0037012
 
-/-! ### K3_0037016: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.72e-04) -/
+/-! ### K3_0037016: status `holdout` via `unresolved` -/
 namespace K3_0037016
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9274,7 +9274,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0037016
 
-/-! ### K3_0037022: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.72e-04) -/
+/-! ### K3_0037022: status `holdout` via `unresolved` -/
 namespace K3_0037022
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9288,7 +9288,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0037022
 
-/-! ### K3_0037026: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.72e-04) -/
+/-! ### K3_0037026: status `holdout` via `unresolved` -/
 namespace K3_0037026
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9302,7 +9302,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0037026
 
-/-! ### K3_0037037: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.72e-04) -/
+/-! ### K3_0037037: status `holdout` via `unresolved` -/
 namespace K3_0037037
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9316,7 +9316,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0037037
 
-/-! ### K3_0037071: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.72e-04) -/
+/-! ### K3_0037071: status `holdout` via `unresolved` -/
 namespace K3_0037071
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9330,7 +9330,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0037071
 
-/-! ### K3_0037086: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.72e-04) -/
+/-! ### K3_0037086: status `holdout` via `unresolved` -/
 namespace K3_0037086
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9344,7 +9344,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0037086
 
-/-! ### K3_0037115: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.72e-04) -/
+/-! ### K3_0037115: status `holdout` via `unresolved` -/
 namespace K3_0037115
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9358,7 +9358,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0037115
 
-/-! ### K3_0037116: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.72e-04) -/
+/-! ### K3_0037116: status `holdout` via `unresolved` -/
 namespace K3_0037116
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9372,7 +9372,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0037116
 
-/-! ### K3_0037121: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.72e-04) -/
+/-! ### K3_0037121: status `holdout` via `unresolved` -/
 namespace K3_0037121
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9386,7 +9386,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0037121
 
-/-! ### K3_0037125: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.72e-04) -/
+/-! ### K3_0037125: status `holdout` via `unresolved` -/
 namespace K3_0037125
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9400,7 +9400,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0037125
 
-/-! ### K3_0037286: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0037286: status `holdout` via `unresolved` -/
 namespace K3_0037286
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9409,12 +9409,12 @@ def M2 : Mat2 := ⟨1, 2, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0037286
 
-/-! ### K3_0037380: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.19e-04) -/
+/-! ### K3_0037380: status `holdout` via `unresolved` -/
 namespace K3_0037380
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9428,7 +9428,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0037380
 
-/-! ### K3_0037381: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0037381: status `holdout` via `unresolved` -/
 namespace K3_0037381
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9437,12 +9437,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0037381
 
-/-! ### K3_0037464: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0037464: status `holdout` via `unresolved` -/
 namespace K3_0037464
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9451,12 +9451,12 @@ def M2 : Mat2 := ⟨0, 2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0037464
 
-/-! ### K3_0037493: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.43e-04) -/
+/-! ### K3_0037493: status `holdout` via `unresolved` -/
 namespace K3_0037493
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9470,7 +9470,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0037493
 
-/-! ### K3_0037498: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.58e-03) -/
+/-! ### K3_0037498: status `holdout` via `unresolved` -/
 namespace K3_0037498
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9479,12 +9479,12 @@ def M2 : Mat2 := ⟨1, -1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0037498
 
-/-! ### K3_0037514: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0037514: status `holdout` via `unresolved` -/
 namespace K3_0037514
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9493,12 +9493,12 @@ def M2 : Mat2 := ⟨1, -1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0037514
 
-/-! ### K3_0037538: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0037538: status `holdout` via `unresolved` -/
 namespace K3_0037538
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9507,12 +9507,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0037538
 
-/-! ### K3_0037607: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0037607: status `holdout` via `unresolved` -/
 namespace K3_0037607
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9521,12 +9521,12 @@ def M2 : Mat2 := ⟨2, -2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0037607
 
-/-! ### K3_0037632: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0037632: status `holdout` via `unresolved` -/
 namespace K3_0037632
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9535,12 +9535,12 @@ def M2 : Mat2 := ⟨2, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0037632
 
-/-! ### K3_0037637: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0037637: status `holdout` via `unresolved` -/
 namespace K3_0037637
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9549,12 +9549,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0037637
 
-/-! ### K3_0037656: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0037656: status `holdout` via `unresolved` -/
 namespace K3_0037656
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9563,12 +9563,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0037656
 
-/-! ### K3_0037681: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0037681: status `holdout` via `unresolved` -/
 namespace K3_0037681
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9577,12 +9577,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0037681
 
-/-! ### K3_0037687: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0037687: status `holdout` via `unresolved` -/
 namespace K3_0037687
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9591,12 +9591,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0037687
 
-/-! ### K3_0037718: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0037718: status `holdout` via `unresolved` -/
 namespace K3_0037718
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9605,12 +9605,12 @@ def M2 : Mat2 := ⟨0, 1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0037718
 
-/-! ### K3_0037759: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0037759: status `holdout` via `unresolved` -/
 namespace K3_0037759
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9619,12 +9619,12 @@ def M2 : Mat2 := ⟨1, -2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0037759
 
-/-! ### K3_0037762: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0037762: status `holdout` via `unresolved` -/
 namespace K3_0037762
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9633,12 +9633,12 @@ def M2 : Mat2 := ⟨1, -2, -2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0037762
 
-/-! ### K3_0037777: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0037777: status `holdout` via `unresolved` -/
 namespace K3_0037777
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9647,12 +9647,12 @@ def M2 : Mat2 := ⟨1, -2, 1, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0037777
 
-/-! ### K3_0037799: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0037799: status `holdout` via `unresolved` -/
 namespace K3_0037799
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9661,12 +9661,12 @@ def M2 : Mat2 := ⟨1, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0037799
 
-/-! ### K3_0037836: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0037836: status `holdout` via `unresolved` -/
 namespace K3_0037836
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9675,12 +9675,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0037836
 
-/-! ### K3_0037848: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0037848: status `holdout` via `unresolved` -/
 namespace K3_0037848
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9689,12 +9689,12 @@ def M2 : Mat2 := ⟨1, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0037848
 
-/-! ### K3_0037914: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0037914: status `holdout` via `unresolved` -/
 namespace K3_0037914
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9703,12 +9703,12 @@ def M2 : Mat2 := ⟨2, -1, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0037914
 
-/-! ### K3_0037917: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.43e-03) -/
+/-! ### K3_0037917: status `holdout` via `unresolved` -/
 namespace K3_0037917
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9717,12 +9717,12 @@ def M2 : Mat2 := ⟨2, -1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0037917
 
-/-! ### K3_0037928: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0037928: status `holdout` via `unresolved` -/
 namespace K3_0037928
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9731,12 +9731,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0037928
 
-/-! ### K3_0037932: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.08e-03) -/
+/-! ### K3_0037932: status `holdout` via `unresolved` -/
 namespace K3_0037932
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9745,12 +9745,12 @@ def M2 : Mat2 := ⟨2, -1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0037932
 
-/-! ### K3_0037977: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0037977: status `holdout` via `unresolved` -/
 namespace K3_0037977
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9759,12 +9759,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0037977
 
-/-! ### K3_0037991: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0037991: status `holdout` via `unresolved` -/
 namespace K3_0037991
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9773,12 +9773,12 @@ def M2 : Mat2 := ⟨2, 2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0037991
 
-/-! ### K3_0038008: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038008: status `holdout` via `unresolved` -/
 namespace K3_0038008
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9787,12 +9787,12 @@ def M2 : Mat2 := ⟨0, 1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038008
 
-/-! ### K3_0038022: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.87e-03) -/
+/-! ### K3_0038022: status `holdout` via `unresolved` -/
 namespace K3_0038022
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9801,12 +9801,12 @@ def M2 : Mat2 := ⟨0, 1, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038022
 
-/-! ### K3_0038056: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038056: status `holdout` via `unresolved` -/
 namespace K3_0038056
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9815,12 +9815,12 @@ def M2 : Mat2 := ⟨1, -2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038056
 
-/-! ### K3_0038057: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038057: status `holdout` via `unresolved` -/
 namespace K3_0038057
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9829,12 +9829,12 @@ def M2 : Mat2 := ⟨1, -2, -1, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038057
 
-/-! ### K3_0038062: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038062: status `holdout` via `unresolved` -/
 namespace K3_0038062
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9843,12 +9843,12 @@ def M2 : Mat2 := ⟨1, -2, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038062
 
-/-! ### K3_0038066: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.57e-04) -/
+/-! ### K3_0038066: status `holdout` via `unresolved` -/
 namespace K3_0038066
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9862,7 +9862,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0038066
 
-/-! ### K3_0038089: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038089: status `holdout` via `unresolved` -/
 namespace K3_0038089
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9871,12 +9871,12 @@ def M2 : Mat2 := ⟨1, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038089
 
-/-! ### K3_0038108: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038108: status `holdout` via `unresolved` -/
 namespace K3_0038108
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9885,12 +9885,12 @@ def M2 : Mat2 := ⟨1, 0, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038108
 
-/-! ### K3_0038113: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.63e-04) -/
+/-! ### K3_0038113: status `holdout` via `unresolved` -/
 namespace K3_0038113
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9904,7 +9904,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0038113
 
-/-! ### K3_0038117: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038117: status `holdout` via `unresolved` -/
 namespace K3_0038117
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9913,12 +9913,12 @@ def M2 : Mat2 := ⟨1, 0, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038117
 
-/-! ### K3_0038121: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038121: status `holdout` via `unresolved` -/
 namespace K3_0038121
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9927,12 +9927,12 @@ def M2 : Mat2 := ⟨1, 0, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038121
 
-/-! ### K3_0038146: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038146: status `holdout` via `unresolved` -/
 namespace K3_0038146
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9941,12 +9941,12 @@ def M2 : Mat2 := ⟨1, 1, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038146
 
-/-! ### K3_0038155: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038155: status `holdout` via `unresolved` -/
 namespace K3_0038155
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9955,12 +9955,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038155
 
-/-! ### K3_0038211: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038211: status `holdout` via `unresolved` -/
 namespace K3_0038211
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9969,12 +9969,12 @@ def M2 : Mat2 := ⟨2, -1, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038211
 
-/-! ### K3_0038253: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.19e-04) -/
+/-! ### K3_0038253: status `holdout` via `unresolved` -/
 namespace K3_0038253
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9988,7 +9988,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0038253
 
-/-! ### K3_0038254: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038254: status `holdout` via `unresolved` -/
 namespace K3_0038254
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -9997,12 +9997,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038254
 
-/-! ### K3_0038258: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038258: status `holdout` via `unresolved` -/
 namespace K3_0038258
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10011,12 +10011,12 @@ def M2 : Mat2 := ⟨2, 1, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038258
 
-/-! ### K3_0038260: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038260: status `holdout` via `unresolved` -/
 namespace K3_0038260
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10025,12 +10025,12 @@ def M2 : Mat2 := ⟨2, 1, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038260
 
-/-! ### K3_0038596: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038596: status `holdout` via `unresolved` -/
 namespace K3_0038596
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10039,12 +10039,12 @@ def M2 : Mat2 := ⟨0, 1, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038596
 
-/-! ### K3_0038599: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.17e-04) -/
+/-! ### K3_0038599: status `holdout` via `unresolved` -/
 namespace K3_0038599
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10058,7 +10058,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0038599
 
-/-! ### K3_0038601: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.90e-04) -/
+/-! ### K3_0038601: status `holdout` via `unresolved` -/
 namespace K3_0038601
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10072,7 +10072,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0038601
 
-/-! ### K3_0038604: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038604: status `holdout` via `unresolved` -/
 namespace K3_0038604
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10081,12 +10081,12 @@ def M2 : Mat2 := ⟨0, 2, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038604
 
-/-! ### K3_0038606: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038606: status `holdout` via `unresolved` -/
 namespace K3_0038606
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10095,12 +10095,12 @@ def M2 : Mat2 := ⟨0, 2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038606
 
-/-! ### K3_0038616: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038616: status `holdout` via `unresolved` -/
 namespace K3_0038616
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10109,12 +10109,12 @@ def M2 : Mat2 := ⟨0, 2, 1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038616
 
-/-! ### K3_0038620: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038620: status `holdout` via `unresolved` -/
 namespace K3_0038620
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10123,12 +10123,12 @@ def M2 : Mat2 := ⟨0, 2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038620
 
-/-! ### K3_0038675: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038675: status `holdout` via `unresolved` -/
 namespace K3_0038675
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10137,12 +10137,12 @@ def M2 : Mat2 := ⟨1, 0, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038675
 
-/-! ### K3_0038680: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038680: status `holdout` via `unresolved` -/
 namespace K3_0038680
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10151,12 +10151,12 @@ def M2 : Mat2 := ⟨1, 0, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038680
 
-/-! ### K3_0038699: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038699: status `holdout` via `unresolved` -/
 namespace K3_0038699
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10165,12 +10165,12 @@ def M2 : Mat2 := ⟨1, 1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038699
 
-/-! ### K3_0038705: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038705: status `holdout` via `unresolved` -/
 namespace K3_0038705
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10179,12 +10179,12 @@ def M2 : Mat2 := ⟨1, 1, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038705
 
-/-! ### K3_0038719: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038719: status `holdout` via `unresolved` -/
 namespace K3_0038719
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10193,12 +10193,12 @@ def M2 : Mat2 := ⟨1, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038719
 
-/-! ### K3_0038724: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038724: status `holdout` via `unresolved` -/
 namespace K3_0038724
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10207,12 +10207,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038724
 
-/-! ### K3_0038729: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038729: status `holdout` via `unresolved` -/
 namespace K3_0038729
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10221,12 +10221,12 @@ def M2 : Mat2 := ⟨1, 2, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038729
 
-/-! ### K3_0038734: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038734: status `holdout` via `unresolved` -/
 namespace K3_0038734
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10235,12 +10235,12 @@ def M2 : Mat2 := ⟨1, 2, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038734
 
-/-! ### K3_0038739: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038739: status `holdout` via `unresolved` -/
 namespace K3_0038739
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10249,12 +10249,12 @@ def M2 : Mat2 := ⟨1, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038739
 
-/-! ### K3_0038744: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038744: status `holdout` via `unresolved` -/
 namespace K3_0038744
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10263,12 +10263,12 @@ def M2 : Mat2 := ⟨1, 2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038744
 
-/-! ### K3_0038774: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038774: status `holdout` via `unresolved` -/
 namespace K3_0038774
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10277,12 +10277,12 @@ def M2 : Mat2 := ⟨2, -1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038774
 
-/-! ### K3_0038797: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038797: status `holdout` via `unresolved` -/
 namespace K3_0038797
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10291,12 +10291,12 @@ def M2 : Mat2 := ⟨2, -1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038797
 
-/-! ### K3_0038798: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038798: status `holdout` via `unresolved` -/
 namespace K3_0038798
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10305,12 +10305,12 @@ def M2 : Mat2 := ⟨2, 0, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038798
 
-/-! ### K3_0038822: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038822: status `holdout` via `unresolved` -/
 namespace K3_0038822
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10319,12 +10319,12 @@ def M2 : Mat2 := ⟨2, 1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038822
 
-/-! ### K3_0038824: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038824: status `holdout` via `unresolved` -/
 namespace K3_0038824
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10333,12 +10333,12 @@ def M2 : Mat2 := ⟨2, 1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038824
 
-/-! ### K3_0038827: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038827: status `holdout` via `unresolved` -/
 namespace K3_0038827
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10347,12 +10347,12 @@ def M2 : Mat2 := ⟨2, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038827
 
-/-! ### K3_0038828: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.19e-04) -/
+/-! ### K3_0038828: status `holdout` via `unresolved` -/
 namespace K3_0038828
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10366,7 +10366,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0038828
 
-/-! ### K3_0038829: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038829: status `holdout` via `unresolved` -/
 namespace K3_0038829
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10375,12 +10375,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038829
 
-/-! ### K3_0038837: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038837: status `holdout` via `unresolved` -/
 namespace K3_0038837
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10389,12 +10389,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038837
 
-/-! ### K3_0038849: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038849: status `holdout` via `unresolved` -/
 namespace K3_0038849
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10403,12 +10403,12 @@ def M2 : Mat2 := ⟨2, 2, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038849
 
-/-! ### K3_0038852: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038852: status `holdout` via `unresolved` -/
 namespace K3_0038852
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10417,12 +10417,12 @@ def M2 : Mat2 := ⟨2, 2, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038852
 
-/-! ### K3_0038854: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.98e-03) -/
+/-! ### K3_0038854: status `holdout` via `unresolved` -/
 namespace K3_0038854
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10431,12 +10431,12 @@ def M2 : Mat2 := ⟨2, 2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038854
 
-/-! ### K3_0038862: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0038862: status `holdout` via `unresolved` -/
 namespace K3_0038862
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10445,12 +10445,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0038862
 
-/-! ### K3_0040091: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.74e-04) -/
+/-! ### K3_0040091: status `holdout` via `unresolved` -/
 namespace K3_0040091
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10464,7 +10464,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0040091
 
-/-! ### K3_0040105: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0040105: status `holdout` via `unresolved` -/
 namespace K3_0040105
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10473,12 +10473,12 @@ def M2 : Mat2 := ⟨1, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0040105
 
-/-! ### K3_0040109: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0040109: status `holdout` via `unresolved` -/
 namespace K3_0040109
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10487,12 +10487,12 @@ def M2 : Mat2 := ⟨1, -2, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0040109
 
-/-! ### K3_0040132: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0040132: status `holdout` via `unresolved` -/
 namespace K3_0040132
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10501,12 +10501,12 @@ def M2 : Mat2 := ⟨1, -1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0040132
 
-/-! ### K3_0040156: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0040156: status `holdout` via `unresolved` -/
 namespace K3_0040156
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10515,12 +10515,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0040156
 
-/-! ### K3_0040161: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0040161: status `holdout` via `unresolved` -/
 namespace K3_0040161
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10529,12 +10529,12 @@ def M2 : Mat2 := ⟨1, 1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0040161
 
-/-! ### K3_0040164: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0040164: status `holdout` via `unresolved` -/
 namespace K3_0040164
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10543,12 +10543,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0040164
 
-/-! ### K3_0040186: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.06e-03) -/
+/-! ### K3_0040186: status `holdout` via `unresolved` -/
 namespace K3_0040186
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10557,12 +10557,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0040186
 
-/-! ### K3_0040191: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0040191: status `holdout` via `unresolved` -/
 namespace K3_0040191
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10571,12 +10571,12 @@ def M2 : Mat2 := ⟨1, 2, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0040191
 
-/-! ### K3_0040228: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.29e-03) -/
+/-! ### K3_0040228: status `holdout` via `unresolved` -/
 namespace K3_0040228
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10585,12 +10585,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0040228
 
-/-! ### K3_0040236: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0040236: status `holdout` via `unresolved` -/
 namespace K3_0040236
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10599,12 +10599,12 @@ def M2 : Mat2 := ⟨2, -1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0040236
 
-/-! ### K3_0040254: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0040254: status `holdout` via `unresolved` -/
 namespace K3_0040254
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10613,12 +10613,12 @@ def M2 : Mat2 := ⟨2, -1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0040254
 
-/-! ### K3_0040258: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.40e-03) -/
+/-! ### K3_0040258: status `holdout` via `unresolved` -/
 namespace K3_0040258
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10627,12 +10627,12 @@ def M2 : Mat2 := ⟨2, -1, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0040258
 
-/-! ### K3_0040287: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0040287: status `holdout` via `unresolved` -/
 namespace K3_0040287
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10641,12 +10641,12 @@ def M2 : Mat2 := ⟨2, 1, -2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0040287
 
-/-! ### K3_0040293: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0040293: status `holdout` via `unresolved` -/
 namespace K3_0040293
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10655,12 +10655,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0040293
 
-/-! ### K3_0040305: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0040305: status `holdout` via `unresolved` -/
 namespace K3_0040305
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10669,12 +10669,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0040305
 
-/-! ### K3_0040325: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0040325: status `holdout` via `unresolved` -/
 namespace K3_0040325
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10683,12 +10683,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0040325
 
-/-! ### K3_0040330: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0040330: status `holdout` via `unresolved` -/
 namespace K3_0040330
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10697,12 +10697,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0040330
 
-/-! ### K3_0040390: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.43e-04) -/
+/-! ### K3_0040390: status `holdout` via `unresolved` -/
 namespace K3_0040390
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10716,7 +10716,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0040390
 
-/-! ### K3_0040413: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0040413: status `holdout` via `unresolved` -/
 namespace K3_0040413
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10725,12 +10725,12 @@ def M2 : Mat2 := ⟨1, -1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0040413
 
-/-! ### K3_0040437: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0040437: status `holdout` via `unresolved` -/
 namespace K3_0040437
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10739,12 +10739,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0040437
 
-/-! ### K3_0040472: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0040472: status `holdout` via `unresolved` -/
 namespace K3_0040472
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10753,12 +10753,12 @@ def M2 : Mat2 := ⟨1, 2, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0040472
 
-/-! ### K3_0040535: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0040535: status `holdout` via `unresolved` -/
 namespace K3_0040535
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10767,12 +10767,12 @@ def M2 : Mat2 := ⟨2, -1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0040535
 
-/-! ### K3_0040574: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0040574: status `holdout` via `unresolved` -/
 namespace K3_0040574
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10781,12 +10781,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0040574
 
-/-! ### K3_0040580: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0040580: status `holdout` via `unresolved` -/
 namespace K3_0040580
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10795,12 +10795,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0040580
 
-/-! ### K3_0040664: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0040664: status `holdout` via `unresolved` -/
 namespace K3_0040664
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10809,12 +10809,12 @@ def M2 : Mat2 := ⟨1, -2, 1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0040664
 
-/-! ### K3_0040702: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.16e-04) -/
+/-! ### K3_0040702: status `holdout` via `unresolved` -/
 namespace K3_0040702
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10828,7 +10828,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0040702
 
-/-! ### K3_0040711: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0040711: status `holdout` via `unresolved` -/
 namespace K3_0040711
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10837,12 +10837,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0040711
 
-/-! ### K3_0040753: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0040753: status `holdout` via `unresolved` -/
 namespace K3_0040753
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10851,12 +10851,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0040753
 
-/-! ### K3_0040807: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.95e-04) -/
+/-! ### K3_0040807: status `holdout` via `unresolved` -/
 namespace K3_0040807
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10870,7 +10870,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0040807
 
-/-! ### K3_0040856: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.06e-04) -/
+/-! ### K3_0040856: status `holdout` via `unresolved` -/
 namespace K3_0040856
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10884,7 +10884,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0040856
 
-/-! ### K3_0040977: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0040977: status `holdout` via `unresolved` -/
 namespace K3_0040977
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10893,12 +10893,12 @@ def M2 : Mat2 := ⟨1, 0, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0040977
 
-/-! ### K3_0041196: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0041196: status `holdout` via `unresolved` -/
 namespace K3_0041196
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10907,12 +10907,12 @@ def M2 : Mat2 := ⟨0, 2, 1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041196
 
-/-! ### K3_0041223: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0041223: status `holdout` via `unresolved` -/
 namespace K3_0041223
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10921,12 +10921,12 @@ def M2 : Mat2 := ⟨1, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041223
 
-/-! ### K3_0041255: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0041255: status `holdout` via `unresolved` -/
 namespace K3_0041255
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10935,12 +10935,12 @@ def M2 : Mat2 := ⟨1, 0, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041255
 
-/-! ### K3_0041260: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0041260: status `holdout` via `unresolved` -/
 namespace K3_0041260
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10949,12 +10949,12 @@ def M2 : Mat2 := ⟨1, 0, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041260
 
-/-! ### K3_0041279: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0041279: status `holdout` via `unresolved` -/
 namespace K3_0041279
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10963,12 +10963,12 @@ def M2 : Mat2 := ⟨1, 1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041279
 
-/-! ### K3_0041300: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.52e-04) -/
+/-! ### K3_0041300: status `holdout` via `unresolved` -/
 namespace K3_0041300
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10982,7 +10982,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0041300
 
-/-! ### K3_0041312: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0041312: status `holdout` via `unresolved` -/
 namespace K3_0041312
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -10991,12 +10991,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041312
 
-/-! ### K3_0041354: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0041354: status `holdout` via `unresolved` -/
 namespace K3_0041354
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11005,12 +11005,12 @@ def M2 : Mat2 := ⟨2, -1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041354
 
-/-! ### K3_0041372: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0041372: status `holdout` via `unresolved` -/
 namespace K3_0041372
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11019,12 +11019,12 @@ def M2 : Mat2 := ⟨2, -1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041372
 
-/-! ### K3_0041378: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0041378: status `holdout` via `unresolved` -/
 namespace K3_0041378
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11033,12 +11033,12 @@ def M2 : Mat2 := ⟨2, 0, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041378
 
-/-! ### K3_0041402: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0041402: status `holdout` via `unresolved` -/
 namespace K3_0041402
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11047,12 +11047,12 @@ def M2 : Mat2 := ⟨2, 1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041402
 
-/-! ### K3_0041405: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0041405: status `holdout` via `unresolved` -/
 namespace K3_0041405
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11061,12 +11061,12 @@ def M2 : Mat2 := ⟨2, 1, -2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041405
 
-/-! ### K3_0041423: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0041423: status `holdout` via `unresolved` -/
 namespace K3_0041423
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11075,12 +11075,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041423
 
-/-! ### K3_0041507: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.25e-03) -/
+/-! ### K3_0041507: status `holdout` via `unresolved` -/
 namespace K3_0041507
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11089,12 +11089,12 @@ def M2 : Mat2 := ⟨1, -1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041507
 
-/-! ### K3_0041527: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0041527: status `holdout` via `unresolved` -/
 namespace K3_0041527
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11103,12 +11103,12 @@ def M2 : Mat2 := ⟨1, -1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041527
 
-/-! ### K3_0041551: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0041551: status `holdout` via `unresolved` -/
 namespace K3_0041551
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11117,12 +11117,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041551
 
-/-! ### K3_0041556: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0041556: status `holdout` via `unresolved` -/
 namespace K3_0041556
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11131,12 +11131,12 @@ def M2 : Mat2 := ⟨1, 1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041556
 
-/-! ### K3_0041581: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0041581: status `holdout` via `unresolved` -/
 namespace K3_0041581
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11145,12 +11145,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041581
 
-/-! ### K3_0041586: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0041586: status `holdout` via `unresolved` -/
 namespace K3_0041586
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11159,12 +11159,12 @@ def M2 : Mat2 := ⟨1, 2, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041586
 
-/-! ### K3_0041669: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0041669: status `holdout` via `unresolved` -/
 namespace K3_0041669
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11173,12 +11173,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041669
 
-/-! ### K3_0041698: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.49e-04) -/
+/-! ### K3_0041698: status `holdout` via `unresolved` -/
 namespace K3_0041698
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11192,7 +11192,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0041698
 
-/-! ### K3_0041774: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0041774: status `holdout` via `unresolved` -/
 namespace K3_0041774
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11201,12 +11201,12 @@ def M2 : Mat2 := ⟨1, -2, 1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041774
 
-/-! ### K3_0041821: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0041821: status `holdout` via `unresolved` -/
 namespace K3_0041821
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11215,12 +11215,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041821
 
-/-! ### K3_0041863: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0041863: status `holdout` via `unresolved` -/
 namespace K3_0041863
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11229,12 +11229,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041863
 
-/-! ### K3_0041896: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.89e-03) -/
+/-! ### K3_0041896: status `holdout` via `unresolved` -/
 namespace K3_0041896
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11243,12 +11243,12 @@ def M2 : Mat2 := ⟨2, -2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041896
 
-/-! ### K3_0041900: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0041900: status `holdout` via `unresolved` -/
 namespace K3_0041900
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11257,12 +11257,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041900
 
-/-! ### K3_0041911: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.72e-04) -/
+/-! ### K3_0041911: status `holdout` via `unresolved` -/
 namespace K3_0041911
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11276,7 +11276,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0041911
 
-/-! ### K3_0041925: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.67e-04) -/
+/-! ### K3_0041925: status `holdout` via `unresolved` -/
 namespace K3_0041925
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11290,7 +11290,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0041925
 
-/-! ### K3_0041945: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0041945: status `holdout` via `unresolved` -/
 namespace K3_0041945
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11299,12 +11299,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041945
 
-/-! ### K3_0041951: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0041951: status `holdout` via `unresolved` -/
 namespace K3_0041951
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11313,12 +11313,12 @@ def M2 : Mat2 := ⟨2, 0, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041951
 
-/-! ### K3_0041960: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0041960: status `holdout` via `unresolved` -/
 namespace K3_0041960
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11327,12 +11327,12 @@ def M2 : Mat2 := ⟨2, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041960
 
-/-! ### K3_0041970: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0041970: status `holdout` via `unresolved` -/
 namespace K3_0041970
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11341,12 +11341,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041970
 
-/-! ### K3_0041989: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.58e-04) -/
+/-! ### K3_0041989: status `holdout` via `unresolved` -/
 namespace K3_0041989
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11360,7 +11360,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0041989
 
-/-! ### K3_0041999: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.91e-03) -/
+/-! ### K3_0041999: status `holdout` via `unresolved` -/
 namespace K3_0041999
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11369,12 +11369,12 @@ def M2 : Mat2 := ⟨2, 2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0041999
 
-/-! ### K3_0042008: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.73e-04) -/
+/-! ### K3_0042008: status `holdout` via `unresolved` -/
 namespace K3_0042008
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11388,7 +11388,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0042008
 
-/-! ### K3_0042037: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.73e-04) -/
+/-! ### K3_0042037: status `holdout` via `unresolved` -/
 namespace K3_0042037
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11402,7 +11402,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0042037
 
-/-! ### K3_0042049: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.73e-04) -/
+/-! ### K3_0042049: status `holdout` via `unresolved` -/
 namespace K3_0042049
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11416,7 +11416,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0042049
 
-/-! ### K3_0042051: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.73e-04) -/
+/-! ### K3_0042051: status `holdout` via `unresolved` -/
 namespace K3_0042051
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11430,7 +11430,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0042051
 
-/-! ### K3_0042054: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.73e-04) -/
+/-! ### K3_0042054: status `holdout` via `unresolved` -/
 namespace K3_0042054
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11444,7 +11444,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0042054
 
-/-! ### K3_0042087: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.73e-04) -/
+/-! ### K3_0042087: status `holdout` via `unresolved` -/
 namespace K3_0042087
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11458,7 +11458,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0042087
 
-/-! ### K3_0042096: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.73e-04) -/
+/-! ### K3_0042096: status `holdout` via `unresolved` -/
 namespace K3_0042096
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11472,7 +11472,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0042096
 
-/-! ### K3_0042100: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.73e-04) -/
+/-! ### K3_0042100: status `holdout` via `unresolved` -/
 namespace K3_0042100
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11486,7 +11486,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0042100
 
-/-! ### K3_0042120: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.73e-04) -/
+/-! ### K3_0042120: status `holdout` via `unresolved` -/
 namespace K3_0042120
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11500,7 +11500,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0042120
 
-/-! ### K3_0042125: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.14e-04) -/
+/-! ### K3_0042125: status `holdout` via `unresolved` -/
 namespace K3_0042125
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11514,7 +11514,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0042125
 
-/-! ### K3_0042133: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.73e-04) -/
+/-! ### K3_0042133: status `holdout` via `unresolved` -/
 namespace K3_0042133
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11528,7 +11528,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0042133
 
-/-! ### K3_0042138: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.73e-04) -/
+/-! ### K3_0042138: status `holdout` via `unresolved` -/
 namespace K3_0042138
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11542,7 +11542,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0042138
 
-/-! ### K3_0042140: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.69e-04) -/
+/-! ### K3_0042140: status `holdout` via `unresolved` -/
 namespace K3_0042140
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11556,7 +11556,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0042140
 
-/-! ### K3_0042146: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.73e-04) -/
+/-! ### K3_0042146: status `holdout` via `unresolved` -/
 namespace K3_0042146
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11570,7 +11570,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0042146
 
-/-! ### K3_0042153: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.70e-04) -/
+/-! ### K3_0042153: status `holdout` via `unresolved` -/
 namespace K3_0042153
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11584,7 +11584,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0042153
 
-/-! ### K3_0042212: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.73e-04) -/
+/-! ### K3_0042212: status `holdout` via `unresolved` -/
 namespace K3_0042212
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11598,7 +11598,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0042212
 
-/-! ### K3_0042283: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.90e-04) -/
+/-! ### K3_0042283: status `holdout` via `unresolved` -/
 namespace K3_0042283
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11612,7 +11612,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0042283
 
-/-! ### K3_0042313: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0042313: status `holdout` via `unresolved` -/
 namespace K3_0042313
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11621,12 +11621,12 @@ def M2 : Mat2 := ⟨1, -2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0042313
 
-/-! ### K3_0042319: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0042319: status `holdout` via `unresolved` -/
 namespace K3_0042319
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11635,12 +11635,12 @@ def M2 : Mat2 := ⟨1, -2, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0042319
 
-/-! ### K3_0042323: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0042323: status `holdout` via `unresolved` -/
 namespace K3_0042323
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11649,12 +11649,12 @@ def M2 : Mat2 := ⟨1, -2, 1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0042323
 
-/-! ### K3_0042361: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0042361: status `holdout` via `unresolved` -/
 namespace K3_0042361
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11663,12 +11663,12 @@ def M2 : Mat2 := ⟨1, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0042361
 
-/-! ### K3_0042370: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.33e-04) -/
+/-! ### K3_0042370: status `holdout` via `unresolved` -/
 namespace K3_0042370
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11682,7 +11682,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0042370
 
-/-! ### K3_0042412: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0042412: status `holdout` via `unresolved` -/
 namespace K3_0042412
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11691,12 +11691,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0042412
 
-/-! ### K3_0042439: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0042439: status `holdout` via `unresolved` -/
 namespace K3_0042439
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11705,12 +11705,12 @@ def M2 : Mat2 := ⟨2, -2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0042439
 
-/-! ### K3_0042449: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0042449: status `holdout` via `unresolved` -/
 namespace K3_0042449
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11719,12 +11719,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0042449
 
-/-! ### K3_0042460: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.72e-04) -/
+/-! ### K3_0042460: status `holdout` via `unresolved` -/
 namespace K3_0042460
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11738,7 +11738,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0042460
 
-/-! ### K3_0042470: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0042470: status `holdout` via `unresolved` -/
 namespace K3_0042470
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11747,12 +11747,12 @@ def M2 : Mat2 := ⟨2, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0042470
 
-/-! ### K3_0042481: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0042481: status `holdout` via `unresolved` -/
 namespace K3_0042481
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11761,12 +11761,12 @@ def M2 : Mat2 := ⟨2, 0, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0042481
 
-/-! ### K3_0042494: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.37e-03) -/
+/-! ### K3_0042494: status `holdout` via `unresolved` -/
 namespace K3_0042494
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11775,12 +11775,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0042494
 
-/-! ### K3_0042509: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0042509: status `holdout` via `unresolved` -/
 namespace K3_0042509
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11789,12 +11789,12 @@ def M2 : Mat2 := ⟨2, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0042509
 
-/-! ### K3_0042534: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0042534: status `holdout` via `unresolved` -/
 namespace K3_0042534
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11803,12 +11803,12 @@ def M2 : Mat2 := ⟨2, 2, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0042534
 
-/-! ### K3_0042544: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0042544: status `holdout` via `unresolved` -/
 namespace K3_0042544
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11817,12 +11817,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0042544
 
-/-! ### K3_0042561: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0042561: status `holdout` via `unresolved` -/
 namespace K3_0042561
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11831,12 +11831,12 @@ def M2 : Mat2 := ⟨0, 2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0042561
 
-/-! ### K3_0042571: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.08e-03) -/
+/-! ### K3_0042571: status `holdout` via `unresolved` -/
 namespace K3_0042571
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11845,12 +11845,12 @@ def M2 : Mat2 := ⟨0, 2, 1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0042571
 
-/-! ### K3_0042613: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0042613: status `holdout` via `unresolved` -/
 namespace K3_0042613
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11859,12 +11859,12 @@ def M2 : Mat2 := ⟨1, -1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0042613
 
-/-! ### K3_0042630: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0042630: status `holdout` via `unresolved` -/
 namespace K3_0042630
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11873,12 +11873,12 @@ def M2 : Mat2 := ⟨1, 0, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0042630
 
-/-! ### K3_0042674: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0042674: status `holdout` via `unresolved` -/
 namespace K3_0042674
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11887,12 +11887,12 @@ def M2 : Mat2 := ⟨1, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0042674
 
-/-! ### K3_0042700: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.05e-03) -/
+/-! ### K3_0042700: status `holdout` via `unresolved` -/
 namespace K3_0042700
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11901,12 +11901,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0042700
 
-/-! ### K3_0042734: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0042734: status `holdout` via `unresolved` -/
 namespace K3_0042734
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11915,12 +11915,12 @@ def M2 : Mat2 := ⟨2, -1, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0042734
 
-/-! ### K3_0042737: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.36e-04) -/
+/-! ### K3_0042737: status `holdout` via `unresolved` -/
 namespace K3_0042737
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11934,7 +11934,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0042737
 
-/-! ### K3_0042758: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0042758: status `holdout` via `unresolved` -/
 namespace K3_0042758
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11943,12 +11943,12 @@ def M2 : Mat2 := ⟨2, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0042758
 
-/-! ### K3_0042851: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0042851: status `holdout` via `unresolved` -/
 namespace K3_0042851
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11957,12 +11957,12 @@ def M2 : Mat2 := ⟨1, -2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0042851
 
-/-! ### K3_0042854: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0042854: status `holdout` via `unresolved` -/
 namespace K3_0042854
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11971,12 +11971,12 @@ def M2 : Mat2 := ⟨1, -2, -2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0042854
 
-/-! ### K3_0042869: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0042869: status `holdout` via `unresolved` -/
 namespace K3_0042869
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11985,12 +11985,12 @@ def M2 : Mat2 := ⟨1, -2, 1, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0042869
 
-/-! ### K3_0042891: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0042891: status `holdout` via `unresolved` -/
 namespace K3_0042891
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -11999,12 +11999,12 @@ def M2 : Mat2 := ⟨1, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0042891
 
-/-! ### K3_0042928: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0042928: status `holdout` via `unresolved` -/
 namespace K3_0042928
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12013,12 +12013,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0042928
 
-/-! ### K3_0042940: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0042940: status `holdout` via `unresolved` -/
 namespace K3_0042940
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12027,12 +12027,12 @@ def M2 : Mat2 := ⟨1, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0042940
 
-/-! ### K3_0043006: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0043006: status `holdout` via `unresolved` -/
 namespace K3_0043006
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12041,12 +12041,12 @@ def M2 : Mat2 := ⟨2, -1, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0043006
 
-/-! ### K3_0043009: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.43e-03) -/
+/-! ### K3_0043009: status `holdout` via `unresolved` -/
 namespace K3_0043009
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12055,12 +12055,12 @@ def M2 : Mat2 := ⟨2, -1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0043009
 
-/-! ### K3_0043020: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0043020: status `holdout` via `unresolved` -/
 namespace K3_0043020
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12069,12 +12069,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0043020
 
-/-! ### K3_0043024: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.08e-03) -/
+/-! ### K3_0043024: status `holdout` via `unresolved` -/
 namespace K3_0043024
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12083,12 +12083,12 @@ def M2 : Mat2 := ⟨2, -1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0043024
 
-/-! ### K3_0043069: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0043069: status `holdout` via `unresolved` -/
 namespace K3_0043069
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12097,12 +12097,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0043069
 
-/-! ### K3_0043083: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0043083: status `holdout` via `unresolved` -/
 namespace K3_0043083
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12111,12 +12111,12 @@ def M2 : Mat2 := ⟨2, 2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0043083
 
-/-! ### K3_0043145: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0043145: status `holdout` via `unresolved` -/
 namespace K3_0043145
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12125,12 +12125,12 @@ def M2 : Mat2 := ⟨1, -2, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0043145
 
-/-! ### K3_0043153: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.28e-03) -/
+/-! ### K3_0043153: status `holdout` via `unresolved` -/
 namespace K3_0043153
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12139,12 +12139,12 @@ def M2 : Mat2 := ⟨1, -1, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0043153
 
-/-! ### K3_0043246: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.28e-03) -/
+/-! ### K3_0043246: status `holdout` via `unresolved` -/
 namespace K3_0043246
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12153,12 +12153,12 @@ def M2 : Mat2 := ⟨2, -2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0043246
 
-/-! ### K3_0043399: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0043399: status `holdout` via `unresolved` -/
 namespace K3_0043399
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12167,12 +12167,12 @@ def M2 : Mat2 := ⟨1, -2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0043399
 
-/-! ### K3_0043400: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0043400: status `holdout` via `unresolved` -/
 namespace K3_0043400
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12181,12 +12181,12 @@ def M2 : Mat2 := ⟨1, -2, -1, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0043400
 
-/-! ### K3_0043405: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0043405: status `holdout` via `unresolved` -/
 namespace K3_0043405
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12195,12 +12195,12 @@ def M2 : Mat2 := ⟨1, -2, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0043405
 
-/-! ### K3_0043409: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.57e-04) -/
+/-! ### K3_0043409: status `holdout` via `unresolved` -/
 namespace K3_0043409
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12214,7 +12214,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0043409
 
-/-! ### K3_0043432: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0043432: status `holdout` via `unresolved` -/
 namespace K3_0043432
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12223,12 +12223,12 @@ def M2 : Mat2 := ⟨1, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0043432
 
-/-! ### K3_0043451: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0043451: status `holdout` via `unresolved` -/
 namespace K3_0043451
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12237,12 +12237,12 @@ def M2 : Mat2 := ⟨1, 0, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0043451
 
-/-! ### K3_0043456: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.63e-04) -/
+/-! ### K3_0043456: status `holdout` via `unresolved` -/
 namespace K3_0043456
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12256,7 +12256,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0043456
 
-/-! ### K3_0043460: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0043460: status `holdout` via `unresolved` -/
 namespace K3_0043460
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12265,12 +12265,12 @@ def M2 : Mat2 := ⟨1, 0, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0043460
 
-/-! ### K3_0043464: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0043464: status `holdout` via `unresolved` -/
 namespace K3_0043464
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12279,12 +12279,12 @@ def M2 : Mat2 := ⟨1, 0, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0043464
 
-/-! ### K3_0043489: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0043489: status `holdout` via `unresolved` -/
 namespace K3_0043489
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12293,12 +12293,12 @@ def M2 : Mat2 := ⟨1, 1, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0043489
 
-/-! ### K3_0043498: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0043498: status `holdout` via `unresolved` -/
 namespace K3_0043498
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12307,12 +12307,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0043498
 
-/-! ### K3_0043554: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0043554: status `holdout` via `unresolved` -/
 namespace K3_0043554
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12321,12 +12321,12 @@ def M2 : Mat2 := ⟨2, -1, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0043554
 
-/-! ### K3_0043596: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.19e-04) -/
+/-! ### K3_0043596: status `holdout` via `unresolved` -/
 namespace K3_0043596
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12340,7 +12340,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0043596
 
-/-! ### K3_0043597: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0043597: status `holdout` via `unresolved` -/
 namespace K3_0043597
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12349,12 +12349,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0043597
 
-/-! ### K3_0043601: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0043601: status `holdout` via `unresolved` -/
 namespace K3_0043601
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12363,12 +12363,12 @@ def M2 : Mat2 := ⟨2, 1, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0043601
 
-/-! ### K3_0043603: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0043603: status `holdout` via `unresolved` -/
 namespace K3_0043603
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12377,12 +12377,12 @@ def M2 : Mat2 := ⟨2, 1, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0043603
 
-/-! ### K3_0044236: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.88e-05) -/
+/-! ### K3_0044236: status `holdout` via `unresolved` -/
 namespace K3_0044236
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12396,7 +12396,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0044236
 
-/-! ### K3_0044266: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.88e-05) -/
+/-! ### K3_0044266: status `holdout` via `unresolved` -/
 namespace K3_0044266
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12410,7 +12410,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0044266
 
-/-! ### K3_0044729: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0044729: status `holdout` via `unresolved` -/
 namespace K3_0044729
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12419,12 +12419,12 @@ def M2 : Mat2 := ⟨1, -2, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0044729
 
-/-! ### K3_0044749: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0044749: status `holdout` via `unresolved` -/
 namespace K3_0044749
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12433,12 +12433,12 @@ def M2 : Mat2 := ⟨1, -2, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0044749
 
-/-! ### K3_0044752: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.43e-04) -/
+/-! ### K3_0044752: status `holdout` via `unresolved` -/
 namespace K3_0044752
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12452,7 +12452,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0044752
 
-/-! ### K3_0044762: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.70e-05) -/
+/-! ### K3_0044762: status `holdout` via `unresolved` -/
 namespace K3_0044762
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12466,7 +12466,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0044762
 
-/-! ### K3_0044767: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0044767: status `holdout` via `unresolved` -/
 namespace K3_0044767
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12475,12 +12475,12 @@ def M2 : Mat2 := ⟨1, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0044767
 
-/-! ### K3_0044774: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.50e-04) -/
+/-! ### K3_0044774: status `holdout` via `unresolved` -/
 namespace K3_0044774
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12494,7 +12494,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0044774
 
-/-! ### K3_0044776: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0044776: status `holdout` via `unresolved` -/
 namespace K3_0044776
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12503,12 +12503,12 @@ def M2 : Mat2 := ⟨1, -1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0044776
 
-/-! ### K3_0044780: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0044780: status `holdout` via `unresolved` -/
 namespace K3_0044780
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12517,12 +12517,12 @@ def M2 : Mat2 := ⟨1, 0, -2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0044780
 
-/-! ### K3_0044799: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0044799: status `holdout` via `unresolved` -/
 namespace K3_0044799
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12531,12 +12531,12 @@ def M2 : Mat2 := ⟨1, 0, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0044799
 
-/-! ### K3_0044800: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0044800: status `holdout` via `unresolved` -/
 namespace K3_0044800
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12545,12 +12545,12 @@ def M2 : Mat2 := ⟨1, 0, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0044800
 
-/-! ### K3_0044803: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0044803: status `holdout` via `unresolved` -/
 namespace K3_0044803
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12559,12 +12559,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0044803
 
-/-! ### K3_0044805: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.28e-03) -/
+/-! ### K3_0044805: status `holdout` via `unresolved` -/
 namespace K3_0044805
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12573,12 +12573,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0044805
 
-/-! ### K3_0044811: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0044811: status `holdout` via `unresolved` -/
 namespace K3_0044811
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12587,12 +12587,12 @@ def M2 : Mat2 := ⟨1, 1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0044811
 
-/-! ### K3_0044815: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0044815: status `holdout` via `unresolved` -/
 namespace K3_0044815
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12601,12 +12601,12 @@ def M2 : Mat2 := ⟨1, 1, 0, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0044815
 
-/-! ### K3_0044821: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.55e-03) -/
+/-! ### K3_0044821: status `holdout` via `unresolved` -/
 namespace K3_0044821
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12615,12 +12615,12 @@ def M2 : Mat2 := ⟨1, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0044821
 
-/-! ### K3_0044823: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.52e-04) -/
+/-! ### K3_0044823: status `holdout` via `unresolved` -/
 namespace K3_0044823
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12634,7 +12634,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0044823
 
-/-! ### K3_0044824: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0044824: status `holdout` via `unresolved` -/
 namespace K3_0044824
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12643,12 +12643,12 @@ def M2 : Mat2 := ⟨1, 1, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0044824
 
-/-! ### K3_0044848: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0044848: status `holdout` via `unresolved` -/
 namespace K3_0044848
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12657,12 +12657,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0044848
 
-/-! ### K3_0044850: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0044850: status `holdout` via `unresolved` -/
 namespace K3_0044850
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12671,12 +12671,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0044850
 
-/-! ### K3_0046853: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0046853: status `holdout` via `unresolved` -/
 namespace K3_0046853
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12685,12 +12685,12 @@ def M2 : Mat2 := ⟨1, -1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0046853
 
-/-! ### K3_0046877: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0046877: status `holdout` via `unresolved` -/
 namespace K3_0046877
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12699,12 +12699,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0046877
 
-/-! ### K3_0046912: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0046912: status `holdout` via `unresolved` -/
 namespace K3_0046912
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12713,12 +12713,12 @@ def M2 : Mat2 := ⟨1, 2, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0046912
 
-/-! ### K3_0046946: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0046946: status `holdout` via `unresolved` -/
 namespace K3_0046946
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12727,12 +12727,12 @@ def M2 : Mat2 := ⟨2, -2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0046946
 
-/-! ### K3_0046976: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0046976: status `holdout` via `unresolved` -/
 namespace K3_0046976
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12741,12 +12741,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0046976
 
-/-! ### K3_0047015: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0047015: status `holdout` via `unresolved` -/
 namespace K3_0047015
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12755,12 +12755,12 @@ def M2 : Mat2 := ⟨2, 1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047015
 
-/-! ### K3_0047021: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0047021: status `holdout` via `unresolved` -/
 namespace K3_0047021
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12769,12 +12769,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047021
 
-/-! ### K3_0047024: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0047024: status `holdout` via `unresolved` -/
 namespace K3_0047024
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12783,12 +12783,12 @@ def M2 : Mat2 := ⟨2, 1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047024
 
-/-! ### K3_0047051: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0047051: status `holdout` via `unresolved` -/
 namespace K3_0047051
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12797,12 +12797,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047051
 
-/-! ### K3_0047088: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.43e-04) -/
+/-! ### K3_0047088: status `holdout` via `unresolved` -/
 namespace K3_0047088
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12816,7 +12816,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0047088
 
-/-! ### K3_0047138: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0047138: status `holdout` via `unresolved` -/
 namespace K3_0047138
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12825,12 +12825,12 @@ def M2 : Mat2 := ⟨1, 1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047138
 
-/-! ### K3_0047205: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.38e-04) -/
+/-! ### K3_0047205: status `holdout` via `unresolved` -/
 namespace K3_0047205
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12844,7 +12844,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0047205
 
-/-! ### K3_0047213: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0047213: status `holdout` via `unresolved` -/
 namespace K3_0047213
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12853,12 +12853,12 @@ def M2 : Mat2 := ⟨2, -1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047213
 
-/-! ### K3_0047227: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0047227: status `holdout` via `unresolved` -/
 namespace K3_0047227
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12867,12 +12867,12 @@ def M2 : Mat2 := ⟨2, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047227
 
-/-! ### K3_0047252: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0047252: status `holdout` via `unresolved` -/
 namespace K3_0047252
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12881,12 +12881,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047252
 
-/-! ### K3_0047254: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0047254: status `holdout` via `unresolved` -/
 namespace K3_0047254
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12895,12 +12895,12 @@ def M2 : Mat2 := ⟨2, 0, 1, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047254
 
-/-! ### K3_0047257: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0047257: status `holdout` via `unresolved` -/
 namespace K3_0047257
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12909,12 +12909,12 @@ def M2 : Mat2 := ⟨2, 0, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047257
 
-/-! ### K3_0047261: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.56e-04) -/
+/-! ### K3_0047261: status `holdout` via `unresolved` -/
 namespace K3_0047261
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12928,7 +12928,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0047261
 
-/-! ### K3_0047263: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0047263: status `holdout` via `unresolved` -/
 namespace K3_0047263
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12937,12 +12937,12 @@ def M2 : Mat2 := ⟨2, 1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047263
 
-/-! ### K3_0047266: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0047266: status `holdout` via `unresolved` -/
 namespace K3_0047266
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12951,12 +12951,12 @@ def M2 : Mat2 := ⟨2, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047266
 
-/-! ### K3_0047276: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0047276: status `holdout` via `unresolved` -/
 namespace K3_0047276
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12965,12 +12965,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047276
 
-/-! ### K3_0047302: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.66e-03) -/
+/-! ### K3_0047302: status `holdout` via `unresolved` -/
 namespace K3_0047302
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12979,12 +12979,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047302
 
-/-! ### K3_0047340: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0047340: status `holdout` via `unresolved` -/
 namespace K3_0047340
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -12993,12 +12993,12 @@ def M2 : Mat2 := ⟨1, -2, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047340
 
-/-! ### K3_0047343: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.43e-04) -/
+/-! ### K3_0047343: status `holdout` via `unresolved` -/
 namespace K3_0047343
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13012,7 +13012,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0047343
 
-/-! ### K3_0047353: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.70e-05) -/
+/-! ### K3_0047353: status `holdout` via `unresolved` -/
 namespace K3_0047353
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13026,7 +13026,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0047353
 
-/-! ### K3_0047365: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0047365: status `holdout` via `unresolved` -/
 namespace K3_0047365
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13035,12 +13035,12 @@ def M2 : Mat2 := ⟨1, -1, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047365
 
-/-! ### K3_0047367: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.59e-06) -/
+/-! ### K3_0047367: status `holdout` via `unresolved` -/
 namespace K3_0047367
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13054,7 +13054,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0047367
 
-/-! ### K3_0047387: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0047387: status `holdout` via `unresolved` -/
 namespace K3_0047387
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13063,12 +13063,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047387
 
-/-! ### K3_0047390: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0047390: status `holdout` via `unresolved` -/
 namespace K3_0047390
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13077,12 +13077,12 @@ def M2 : Mat2 := ⟨1, 0, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047390
 
-/-! ### K3_0047391: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0047391: status `holdout` via `unresolved` -/
 namespace K3_0047391
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13091,12 +13091,12 @@ def M2 : Mat2 := ⟨1, 0, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047391
 
-/-! ### K3_0047394: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.50e-04) -/
+/-! ### K3_0047394: status `holdout` via `unresolved` -/
 namespace K3_0047394
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13110,7 +13110,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0047394
 
-/-! ### K3_0047396: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0047396: status `holdout` via `unresolved` -/
 namespace K3_0047396
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13119,12 +13119,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047396
 
-/-! ### K3_0047402: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.54e-04) -/
+/-! ### K3_0047402: status `holdout` via `unresolved` -/
 namespace K3_0047402
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13138,7 +13138,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0047402
 
-/-! ### K3_0047406: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.91e-04) -/
+/-! ### K3_0047406: status `holdout` via `unresolved` -/
 namespace K3_0047406
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13152,7 +13152,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0047406
 
-/-! ### K3_0047412: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.55e-03) -/
+/-! ### K3_0047412: status `holdout` via `unresolved` -/
 namespace K3_0047412
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13161,12 +13161,12 @@ def M2 : Mat2 := ⟨1, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047412
 
-/-! ### K3_0047419: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0047419: status `holdout` via `unresolved` -/
 namespace K3_0047419
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13175,12 +13175,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047419
 
-/-! ### K3_0047439: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.64e-03) -/
+/-! ### K3_0047439: status `holdout` via `unresolved` -/
 namespace K3_0047439
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13189,12 +13189,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047439
 
-/-! ### K3_0047857: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0047857: status `holdout` via `unresolved` -/
 namespace K3_0047857
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13203,12 +13203,12 @@ def M2 : Mat2 := ⟨1, -1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047857
 
-/-! ### K3_0047879: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0047879: status `holdout` via `unresolved` -/
 namespace K3_0047879
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13217,12 +13217,12 @@ def M2 : Mat2 := ⟨1, 0, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047879
 
-/-! ### K3_0047938: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0047938: status `holdout` via `unresolved` -/
 namespace K3_0047938
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13231,12 +13231,12 @@ def M2 : Mat2 := ⟨1, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047938
 
-/-! ### K3_0047972: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.48e-03) -/
+/-! ### K3_0047972: status `holdout` via `unresolved` -/
 namespace K3_0047972
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13245,12 +13245,12 @@ def M2 : Mat2 := ⟨2, -1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047972
 
-/-! ### K3_0047982: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.28e-03) -/
+/-! ### K3_0047982: status `holdout` via `unresolved` -/
 namespace K3_0047982
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13259,12 +13259,12 @@ def M2 : Mat2 := ⟨2, -1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047982
 
-/-! ### K3_0047997: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0047997: status `holdout` via `unresolved` -/
 namespace K3_0047997
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13273,12 +13273,12 @@ def M2 : Mat2 := ⟨2, 0, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0047997
 
-/-! ### K3_0048021: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0048021: status `holdout` via `unresolved` -/
 namespace K3_0048021
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13287,12 +13287,12 @@ def M2 : Mat2 := ⟨2, 1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0048021
 
-/-! ### K3_0048098: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.43e-04) -/
+/-! ### K3_0048098: status `holdout` via `unresolved` -/
 namespace K3_0048098
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13306,7 +13306,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0048098
 
-/-! ### K3_0048121: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0048121: status `holdout` via `unresolved` -/
 namespace K3_0048121
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13315,12 +13315,12 @@ def M2 : Mat2 := ⟨1, -1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0048121
 
-/-! ### K3_0048145: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0048145: status `holdout` via `unresolved` -/
 namespace K3_0048145
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13329,12 +13329,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0048145
 
-/-! ### K3_0048180: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0048180: status `holdout` via `unresolved` -/
 namespace K3_0048180
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13343,12 +13343,12 @@ def M2 : Mat2 := ⟨1, 2, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0048180
 
-/-! ### K3_0048243: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0048243: status `holdout` via `unresolved` -/
 namespace K3_0048243
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13357,12 +13357,12 @@ def M2 : Mat2 := ⟨2, -1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0048243
 
-/-! ### K3_0048282: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0048282: status `holdout` via `unresolved` -/
 namespace K3_0048282
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13371,12 +13371,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0048282
 
-/-! ### K3_0048288: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0048288: status `holdout` via `unresolved` -/
 namespace K3_0048288
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13385,12 +13385,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0048288
 
-/-! ### K3_0048414: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.58e-04) -/
+/-! ### K3_0048414: status `holdout` via `unresolved` -/
 namespace K3_0048414
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13404,7 +13404,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0048414
 
-/-! ### K3_0048416: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.58e-04) -/
+/-! ### K3_0048416: status `holdout` via `unresolved` -/
 namespace K3_0048416
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13418,7 +13418,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0048416
 
-/-! ### K3_0048569: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.58e-04) -/
+/-! ### K3_0048569: status `holdout` via `unresolved` -/
 namespace K3_0048569
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13432,7 +13432,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0048569
 
-/-! ### K3_0048570: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.58e-04) -/
+/-! ### K3_0048570: status `holdout` via `unresolved` -/
 namespace K3_0048570
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13446,7 +13446,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0048570
 
-/-! ### K3_0048593: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0048593: status `holdout` via `unresolved` -/
 namespace K3_0048593
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13455,12 +13455,12 @@ def M2 : Mat2 := ⟨1, -2, 1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0048593
 
-/-! ### K3_0048631: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.16e-04) -/
+/-! ### K3_0048631: status `holdout` via `unresolved` -/
 namespace K3_0048631
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13474,7 +13474,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0048631
 
-/-! ### K3_0048640: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0048640: status `holdout` via `unresolved` -/
 namespace K3_0048640
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13483,12 +13483,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0048640
 
-/-! ### K3_0048682: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0048682: status `holdout` via `unresolved` -/
 namespace K3_0048682
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13497,12 +13497,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0048682
 
-/-! ### K3_0048736: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.95e-04) -/
+/-! ### K3_0048736: status `holdout` via `unresolved` -/
 namespace K3_0048736
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13516,7 +13516,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0048736
 
-/-! ### K3_0048785: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.06e-04) -/
+/-! ### K3_0048785: status `holdout` via `unresolved` -/
 namespace K3_0048785
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13530,7 +13530,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0048785
 
-/-! ### K3_0049124: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0049124: status `holdout` via `unresolved` -/
 namespace K3_0049124
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13539,12 +13539,12 @@ def M2 : Mat2 := ⟨1, 0, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0049124
 
-/-! ### K3_0049367: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0049367: status `holdout` via `unresolved` -/
 namespace K3_0049367
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13553,12 +13553,12 @@ def M2 : Mat2 := ⟨1, -1, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0049367
 
-/-! ### K3_0049375: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0049375: status `holdout` via `unresolved` -/
 namespace K3_0049375
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13567,12 +13567,12 @@ def M2 : Mat2 := ⟨1, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0049375
 
-/-! ### K3_0049384: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0049384: status `holdout` via `unresolved` -/
 namespace K3_0049384
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13581,12 +13581,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0049384
 
-/-! ### K3_0049389: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0049389: status `holdout` via `unresolved` -/
 namespace K3_0049389
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13595,12 +13595,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0049389
 
-/-! ### K3_0049396: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0049396: status `holdout` via `unresolved` -/
 namespace K3_0049396
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13609,12 +13609,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0049396
 
-/-! ### K3_0049401: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0049401: status `holdout` via `unresolved` -/
 namespace K3_0049401
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13623,12 +13623,12 @@ def M2 : Mat2 := ⟨1, 1, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0049401
 
-/-! ### K3_0049404: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0049404: status `holdout` via `unresolved` -/
 namespace K3_0049404
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13637,12 +13637,12 @@ def M2 : Mat2 := ⟨1, 1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0049404
 
-/-! ### K3_0049420: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0049420: status `holdout` via `unresolved` -/
 namespace K3_0049420
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13651,12 +13651,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0049420
 
-/-! ### K3_0049435: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0049435: status `holdout` via `unresolved` -/
 namespace K3_0049435
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13665,12 +13665,12 @@ def M2 : Mat2 := ⟨1, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0049435
 
-/-! ### K3_0049471: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0049471: status `holdout` via `unresolved` -/
 namespace K3_0049471
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13679,12 +13679,12 @@ def M2 : Mat2 := ⟨2, -1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0049471
 
-/-! ### K3_0049474: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.72e-04) -/
+/-! ### K3_0049474: status `holdout` via `unresolved` -/
 namespace K3_0049474
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13698,7 +13698,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0049474
 
-/-! ### K3_0049477: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0049477: status `holdout` via `unresolved` -/
 namespace K3_0049477
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13707,12 +13707,12 @@ def M2 : Mat2 := ⟨2, -1, -1, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0049477
 
-/-! ### K3_0049479: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.40e-03) -/
+/-! ### K3_0049479: status `holdout` via `unresolved` -/
 namespace K3_0049479
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13721,12 +13721,12 @@ def M2 : Mat2 := ⟨2, -1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0049479
 
-/-! ### K3_0049488: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.63e-04) -/
+/-! ### K3_0049488: status `holdout` via `unresolved` -/
 namespace K3_0049488
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13740,7 +13740,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0049488
 
-/-! ### K3_0049489: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0049489: status `holdout` via `unresolved` -/
 namespace K3_0049489
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13749,12 +13749,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0049489
 
-/-! ### K3_0049527: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0049527: status `holdout` via `unresolved` -/
 namespace K3_0049527
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13763,12 +13763,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0049527
 
-/-! ### K3_0049545: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0049545: status `holdout` via `unresolved` -/
 namespace K3_0049545
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13777,12 +13777,12 @@ def M2 : Mat2 := ⟨2, 2, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0049545
 
-/-! ### K3_0049842: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.81e-05) -/
+/-! ### K3_0049842: status `holdout` via `unresolved` -/
 namespace K3_0049842
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13796,7 +13796,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0049842
 
-/-! ### K3_0049861: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.28e-03) -/
+/-! ### K3_0049861: status `holdout` via `unresolved` -/
 namespace K3_0049861
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13805,12 +13805,12 @@ def M2 : Mat2 := ⟨1, 0, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0049861
 
-/-! ### K3_0049866: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0049866: status `holdout` via `unresolved` -/
 namespace K3_0049866
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13819,12 +13819,12 @@ def M2 : Mat2 := ⟨1, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0049866
 
-/-! ### K3_0049871: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0049871: status `holdout` via `unresolved` -/
 namespace K3_0049871
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13833,12 +13833,12 @@ def M2 : Mat2 := ⟨1, 0, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0049871
 
-/-! ### K3_0049875: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0049875: status `holdout` via `unresolved` -/
 namespace K3_0049875
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13847,12 +13847,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0049875
 
-/-! ### K3_0049879: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0049879: status `holdout` via `unresolved` -/
 namespace K3_0049879
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13861,12 +13861,12 @@ def M2 : Mat2 := ⟨1, 0, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0049879
 
-/-! ### K3_0049880: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.18e-04) -/
+/-! ### K3_0049880: status `holdout` via `unresolved` -/
 namespace K3_0049880
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13880,7 +13880,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0049880
 
-/-! ### K3_0049884: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0049884: status `holdout` via `unresolved` -/
 namespace K3_0049884
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13889,12 +13889,12 @@ def M2 : Mat2 := ⟨1, 0, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0049884
 
-/-! ### K3_0049901: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0049901: status `holdout` via `unresolved` -/
 namespace K3_0049901
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13903,12 +13903,12 @@ def M2 : Mat2 := ⟨1, 1, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0049901
 
-/-! ### K3_0049908: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0049908: status `holdout` via `unresolved` -/
 namespace K3_0049908
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13917,12 +13917,12 @@ def M2 : Mat2 := ⟨1, 1, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0049908
 
-/-! ### K3_0049935: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.81e-05) -/
+/-! ### K3_0049935: status `holdout` via `unresolved` -/
 namespace K3_0049935
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13936,7 +13936,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0049935
 
-/-! ### K3_0050013: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0050013: status `holdout` via `unresolved` -/
 namespace K3_0050013
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13945,12 +13945,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050013
 
-/-! ### K3_0050050: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0050050: status `holdout` via `unresolved` -/
 namespace K3_0050050
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13959,12 +13959,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050050
 
-/-! ### K3_0050056: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.81e-03) -/
+/-! ### K3_0050056: status `holdout` via `unresolved` -/
 namespace K3_0050056
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13973,12 +13973,12 @@ def M2 : Mat2 := ⟨1, -2, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050056
 
-/-! ### K3_0050126: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0050126: status `holdout` via `unresolved` -/
 namespace K3_0050126
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -13987,12 +13987,12 @@ def M2 : Mat2 := ⟨1, 1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050126
 
-/-! ### K3_0050132: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0050132: status `holdout` via `unresolved` -/
 namespace K3_0050132
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14001,12 +14001,12 @@ def M2 : Mat2 := ⟨1, 1, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050132
 
-/-! ### K3_0050136: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0050136: status `holdout` via `unresolved` -/
 namespace K3_0050136
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14015,12 +14015,12 @@ def M2 : Mat2 := ⟨1, 1, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050136
 
-/-! ### K3_0050141: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0050141: status `holdout` via `unresolved` -/
 namespace K3_0050141
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14029,12 +14029,12 @@ def M2 : Mat2 := ⟨1, 1, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050141
 
-/-! ### K3_0050172: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.25e-03) -/
+/-! ### K3_0050172: status `holdout` via `unresolved` -/
 namespace K3_0050172
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14043,12 +14043,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050172
 
-/-! ### K3_0050276: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0050276: status `holdout` via `unresolved` -/
 namespace K3_0050276
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14057,12 +14057,12 @@ def M2 : Mat2 := ⟨2, 2, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050276
 
-/-! ### K3_0050279: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0050279: status `holdout` via `unresolved` -/
 namespace K3_0050279
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14071,12 +14071,12 @@ def M2 : Mat2 := ⟨2, 2, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050279
 
-/-! ### K3_0050284: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0050284: status `holdout` via `unresolved` -/
 namespace K3_0050284
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14085,12 +14085,12 @@ def M2 : Mat2 := ⟨2, 2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050284
 
-/-! ### K3_0050290: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0050290: status `holdout` via `unresolved` -/
 namespace K3_0050290
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14099,12 +14099,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050290
 
-/-! ### K3_0050294: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0050294: status `holdout` via `unresolved` -/
 namespace K3_0050294
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14113,12 +14113,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050294
 
-/-! ### K3_0050317: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.02e-03) -/
+/-! ### K3_0050317: status `holdout` via `unresolved` -/
 namespace K3_0050317
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14127,12 +14127,12 @@ def M2 : Mat2 := ⟨1, -2, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050317
 
-/-! ### K3_0050325: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0050325: status `holdout` via `unresolved` -/
 namespace K3_0050325
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14141,12 +14141,12 @@ def M2 : Mat2 := ⟨1, -1, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050325
 
-/-! ### K3_0050329: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0050329: status `holdout` via `unresolved` -/
 namespace K3_0050329
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14155,12 +14155,12 @@ def M2 : Mat2 := ⟨1, -1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050329
 
-/-! ### K3_0050340: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0050340: status `holdout` via `unresolved` -/
 namespace K3_0050340
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14169,12 +14169,12 @@ def M2 : Mat2 := ⟨1, -1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050340
 
-/-! ### K3_0050341: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0050341: status `holdout` via `unresolved` -/
 namespace K3_0050341
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14183,12 +14183,12 @@ def M2 : Mat2 := ⟨1, -1, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050341
 
-/-! ### K3_0050344: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0050344: status `holdout` via `unresolved` -/
 namespace K3_0050344
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14197,12 +14197,12 @@ def M2 : Mat2 := ⟨1, 0, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050344
 
-/-! ### K3_0050349: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.83e-03) -/
+/-! ### K3_0050349: status `holdout` via `unresolved` -/
 namespace K3_0050349
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14211,12 +14211,12 @@ def M2 : Mat2 := ⟨1, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050349
 
-/-! ### K3_0050354: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.01e-03) -/
+/-! ### K3_0050354: status `holdout` via `unresolved` -/
 namespace K3_0050354
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14225,12 +14225,12 @@ def M2 : Mat2 := ⟨1, 0, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050354
 
-/-! ### K3_0050367: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0050367: status `holdout` via `unresolved` -/
 namespace K3_0050367
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14239,12 +14239,12 @@ def M2 : Mat2 := ⟨1, 0, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050367
 
-/-! ### K3_0050369: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0050369: status `holdout` via `unresolved` -/
 namespace K3_0050369
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14253,12 +14253,12 @@ def M2 : Mat2 := ⟨1, 1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050369
 
-/-! ### K3_0050370: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0050370: status `holdout` via `unresolved` -/
 namespace K3_0050370
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14267,12 +14267,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050370
 
-/-! ### K3_0050371: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0050371: status `holdout` via `unresolved` -/
 namespace K3_0050371
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14281,12 +14281,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050371
 
-/-! ### K3_0050372: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0050372: status `holdout` via `unresolved` -/
 namespace K3_0050372
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14295,12 +14295,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050372
 
-/-! ### K3_0050390: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.52e-04) -/
+/-! ### K3_0050390: status `holdout` via `unresolved` -/
 namespace K3_0050390
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14314,7 +14314,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0050390
 
-/-! ### K3_0050399: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0050399: status `holdout` via `unresolved` -/
 namespace K3_0050399
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14323,12 +14323,12 @@ def M2 : Mat2 := ⟨1, 2, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050399
 
-/-! ### K3_0050418: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0050418: status `holdout` via `unresolved` -/
 namespace K3_0050418
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14337,12 +14337,12 @@ def M2 : Mat2 := ⟨2, -2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050418
 
-/-! ### K3_0050437: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0050437: status `holdout` via `unresolved` -/
 namespace K3_0050437
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14351,12 +14351,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050437
 
-/-! ### K3_0050449: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0050449: status `holdout` via `unresolved` -/
 namespace K3_0050449
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14365,12 +14365,12 @@ def M2 : Mat2 := ⟨2, -1, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050449
 
-/-! ### K3_0050501: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.02e-03) -/
+/-! ### K3_0050501: status `holdout` via `unresolved` -/
 namespace K3_0050501
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14379,12 +14379,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050501
 
-/-! ### K3_0050507: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0050507: status `holdout` via `unresolved` -/
 namespace K3_0050507
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14393,12 +14393,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050507
 
-/-! ### K3_0050511: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0050511: status `holdout` via `unresolved` -/
 namespace K3_0050511
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14407,12 +14407,12 @@ def M2 : Mat2 := ⟨2, 1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050511
 
-/-! ### K3_0050538: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0050538: status `holdout` via `unresolved` -/
 namespace K3_0050538
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14421,12 +14421,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0050538
 
-/-! ### K3_0050544: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.44e-04) -/
+/-! ### K3_0050544: status `holdout` via `unresolved` -/
 namespace K3_0050544
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14440,7 +14440,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0050544
 
-/-! ### K3_0050585: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.44e-04) -/
+/-! ### K3_0050585: status `holdout` via `unresolved` -/
 namespace K3_0050585
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14454,7 +14454,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0050585
 
-/-! ### K3_0050590: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.44e-04) -/
+/-! ### K3_0050590: status `holdout` via `unresolved` -/
 namespace K3_0050590
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14468,7 +14468,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0050590
 
-/-! ### K3_0050591: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.44e-04) -/
+/-! ### K3_0050591: status `holdout` via `unresolved` -/
 namespace K3_0050591
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14482,7 +14482,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0050591
 
-/-! ### K3_0050596: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.44e-04) -/
+/-! ### K3_0050596: status `holdout` via `unresolved` -/
 namespace K3_0050596
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14496,7 +14496,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0050596
 
-/-! ### K3_0050600: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.44e-04) -/
+/-! ### K3_0050600: status `holdout` via `unresolved` -/
 namespace K3_0050600
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14510,7 +14510,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0050600
 
-/-! ### K3_0050605: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.44e-04) -/
+/-! ### K3_0050605: status `holdout` via `unresolved` -/
 namespace K3_0050605
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14524,7 +14524,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0050605
 
-/-! ### K3_0050669: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.44e-04) -/
+/-! ### K3_0050669: status `holdout` via `unresolved` -/
 namespace K3_0050669
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14538,7 +14538,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0050669
 
-/-! ### K3_0050679: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.44e-04) -/
+/-! ### K3_0050679: status `holdout` via `unresolved` -/
 namespace K3_0050679
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14552,7 +14552,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0050679
 
-/-! ### K3_0050692: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.44e-04) -/
+/-! ### K3_0050692: status `holdout` via `unresolved` -/
 namespace K3_0050692
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14566,7 +14566,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0050692
 
-/-! ### K3_0050695: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.44e-04) -/
+/-! ### K3_0050695: status `holdout` via `unresolved` -/
 namespace K3_0050695
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14580,7 +14580,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0050695
 
-/-! ### K3_0050705: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.44e-04) -/
+/-! ### K3_0050705: status `holdout` via `unresolved` -/
 namespace K3_0050705
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14594,7 +14594,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0050705
 
-/-! ### K3_0050709: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.44e-04) -/
+/-! ### K3_0050709: status `holdout` via `unresolved` -/
 namespace K3_0050709
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14608,7 +14608,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0050709
 
-/-! ### K3_0050734: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.44e-04) -/
+/-! ### K3_0050734: status `holdout` via `unresolved` -/
 namespace K3_0050734
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14622,7 +14622,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0050734
 
-/-! ### K3_0050744: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.44e-04) -/
+/-! ### K3_0050744: status `holdout` via `unresolved` -/
 namespace K3_0050744
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14636,7 +14636,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0050744
 
-/-! ### K3_0050754: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.44e-04) -/
+/-! ### K3_0050754: status `holdout` via `unresolved` -/
 namespace K3_0050754
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14650,7 +14650,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0050754
 
-/-! ### K3_0050764: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.32e-04) -/
+/-! ### K3_0050764: status `holdout` via `unresolved` -/
 namespace K3_0050764
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14664,7 +14664,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0050764
 
-/-! ### K3_0050768: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.44e-04) -/
+/-! ### K3_0050768: status `holdout` via `unresolved` -/
 namespace K3_0050768
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14678,7 +14678,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0050768
 
-/-! ### K3_0050774: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.44e-04) -/
+/-! ### K3_0050774: status `holdout` via `unresolved` -/
 namespace K3_0050774
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14692,7 +14692,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0050774
 
-/-! ### K3_0051067: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.79e-03) -/
+/-! ### K3_0051067: status `holdout` via `unresolved` -/
 namespace K3_0051067
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14701,12 +14701,12 @@ def M2 : Mat2 := ⟨1, 0, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051067
 
-/-! ### K3_0051072: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.30e-05) -/
+/-! ### K3_0051072: status `holdout` via `unresolved` -/
 namespace K3_0051072
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14720,7 +14720,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0051072
 
-/-! ### K3_0051077: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0051077: status `holdout` via `unresolved` -/
 namespace K3_0051077
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14729,12 +14729,12 @@ def M2 : Mat2 := ⟨1, 0, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051077
 
-/-! ### K3_0051081: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.83e-03) -/
+/-! ### K3_0051081: status `holdout` via `unresolved` -/
 namespace K3_0051081
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14743,12 +14743,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051081
 
-/-! ### K3_0051085: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0051085: status `holdout` via `unresolved` -/
 namespace K3_0051085
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14757,12 +14757,12 @@ def M2 : Mat2 := ⟨1, 0, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051085
 
-/-! ### K3_0051086: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0051086: status `holdout` via `unresolved` -/
 namespace K3_0051086
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14771,12 +14771,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051086
 
-/-! ### K3_0051090: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.85e-03) -/
+/-! ### K3_0051090: status `holdout` via `unresolved` -/
 namespace K3_0051090
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14785,12 +14785,12 @@ def M2 : Mat2 := ⟨1, 0, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051090
 
-/-! ### K3_0051092: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0051092: status `holdout` via `unresolved` -/
 namespace K3_0051092
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14799,12 +14799,12 @@ def M2 : Mat2 := ⟨1, 1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051092
 
-/-! ### K3_0051117: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0051117: status `holdout` via `unresolved` -/
 namespace K3_0051117
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14813,12 +14813,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051117
 
-/-! ### K3_0051122: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0051122: status `holdout` via `unresolved` -/
 namespace K3_0051122
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14827,12 +14827,12 @@ def M2 : Mat2 := ⟨1, 2, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051122
 
-/-! ### K3_0051127: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0051127: status `holdout` via `unresolved` -/
 namespace K3_0051127
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14841,12 +14841,12 @@ def M2 : Mat2 := ⟨1, 2, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051127
 
-/-! ### K3_0051132: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0051132: status `holdout` via `unresolved` -/
 namespace K3_0051132
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14855,12 +14855,12 @@ def M2 : Mat2 := ⟨1, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051132
 
-/-! ### K3_0051137: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0051137: status `holdout` via `unresolved` -/
 namespace K3_0051137
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14869,12 +14869,12 @@ def M2 : Mat2 := ⟨1, 2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051137
 
-/-! ### K3_0051166: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.48e-03) -/
+/-! ### K3_0051166: status `holdout` via `unresolved` -/
 namespace K3_0051166
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14883,12 +14883,12 @@ def M2 : Mat2 := ⟨2, -1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051166
 
-/-! ### K3_0051171: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.72e-04) -/
+/-! ### K3_0051171: status `holdout` via `unresolved` -/
 namespace K3_0051171
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14902,7 +14902,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0051171
 
-/-! ### K3_0051176: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.97e-04) -/
+/-! ### K3_0051176: status `holdout` via `unresolved` -/
 namespace K3_0051176
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14916,7 +14916,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0051176
 
-/-! ### K3_0051177: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.95e-04) -/
+/-! ### K3_0051177: status `holdout` via `unresolved` -/
 namespace K3_0051177
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14930,7 +14930,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0051177
 
-/-! ### K3_0051185: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0051185: status `holdout` via `unresolved` -/
 namespace K3_0051185
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14939,12 +14939,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051185
 
-/-! ### K3_0051189: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.68e-04) -/
+/-! ### K3_0051189: status `holdout` via `unresolved` -/
 namespace K3_0051189
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14958,7 +14958,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0051189
 
-/-! ### K3_0051217: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0051217: status `holdout` via `unresolved` -/
 namespace K3_0051217
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14967,12 +14967,12 @@ def M2 : Mat2 := ⟨2, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051217
 
-/-! ### K3_0051222: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0051222: status `holdout` via `unresolved` -/
 namespace K3_0051222
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14981,12 +14981,12 @@ def M2 : Mat2 := ⟨2, 1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051222
 
-/-! ### K3_0051223: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.66e-03) -/
+/-! ### K3_0051223: status `holdout` via `unresolved` -/
 namespace K3_0051223
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -14995,12 +14995,12 @@ def M2 : Mat2 := ⟨2, 1, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051223
 
-/-! ### K3_0051224: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0051224: status `holdout` via `unresolved` -/
 namespace K3_0051224
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15009,12 +15009,12 @@ def M2 : Mat2 := ⟨2, 1, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051224
 
-/-! ### K3_0051231: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0051231: status `holdout` via `unresolved` -/
 namespace K3_0051231
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15023,12 +15023,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051231
 
-/-! ### K3_0051298: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0051298: status `holdout` via `unresolved` -/
 namespace K3_0051298
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15037,12 +15037,12 @@ def M2 : Mat2 := ⟨1, -1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051298
 
-/-! ### K3_0051322: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0051322: status `holdout` via `unresolved` -/
 namespace K3_0051322
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15051,12 +15051,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051322
 
-/-! ### K3_0051324: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0051324: status `holdout` via `unresolved` -/
 namespace K3_0051324
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15065,12 +15065,12 @@ def M2 : Mat2 := ⟨1, 0, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051324
 
-/-! ### K3_0051327: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0051327: status `holdout` via `unresolved` -/
 namespace K3_0051327
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15079,12 +15079,12 @@ def M2 : Mat2 := ⟨1, 1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051327
 
-/-! ### K3_0051347: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0051347: status `holdout` via `unresolved` -/
 namespace K3_0051347
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15093,12 +15093,12 @@ def M2 : Mat2 := ⟨1, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051347
 
-/-! ### K3_0051349: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0051349: status `holdout` via `unresolved` -/
 namespace K3_0051349
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15107,12 +15107,12 @@ def M2 : Mat2 := ⟨1, 1, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051349
 
-/-! ### K3_0051352: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0051352: status `holdout` via `unresolved` -/
 namespace K3_0051352
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15121,12 +15121,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051352
 
-/-! ### K3_0051353: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0051353: status `holdout` via `unresolved` -/
 namespace K3_0051353
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15135,12 +15135,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051353
 
-/-! ### K3_0051360: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0051360: status `holdout` via `unresolved` -/
 namespace K3_0051360
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15149,12 +15149,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051360
 
-/-! ### K3_0051373: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.61e-03) -/
+/-! ### K3_0051373: status `holdout` via `unresolved` -/
 namespace K3_0051373
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15163,12 +15163,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051373
 
-/-! ### K3_0051491: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.23e-03) -/
+/-! ### K3_0051491: status `holdout` via `unresolved` -/
 namespace K3_0051491
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15177,12 +15177,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051491
 
-/-! ### K3_0051754: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.20e-03) -/
+/-! ### K3_0051754: status `holdout` via `unresolved` -/
 namespace K3_0051754
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15191,12 +15191,12 @@ def M2 : Mat2 := ⟨1, -1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051754
 
-/-! ### K3_0051773: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-05) -/
+/-! ### K3_0051773: status `holdout` via `unresolved` -/
 namespace K3_0051773
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15210,7 +15210,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0051773
 
-/-! ### K3_0051774: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.06e-03) -/
+/-! ### K3_0051774: status `holdout` via `unresolved` -/
 namespace K3_0051774
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15219,12 +15219,12 @@ def M2 : Mat2 := ⟨1, -1, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051774
 
-/-! ### K3_0051776: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0051776: status `holdout` via `unresolved` -/
 namespace K3_0051776
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15233,12 +15233,12 @@ def M2 : Mat2 := ⟨1, -1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051776
 
-/-! ### K3_0051781: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0051781: status `holdout` via `unresolved` -/
 namespace K3_0051781
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15247,12 +15247,12 @@ def M2 : Mat2 := ⟨1, 0, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051781
 
-/-! ### K3_0051791: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0051791: status `holdout` via `unresolved` -/
 namespace K3_0051791
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15261,12 +15261,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051791
 
-/-! ### K3_0051796: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0051796: status `holdout` via `unresolved` -/
 namespace K3_0051796
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15275,12 +15275,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051796
 
-/-! ### K3_0051802: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-05) -/
+/-! ### K3_0051802: status `holdout` via `unresolved` -/
 namespace K3_0051802
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15294,7 +15294,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0051802
 
-/-! ### K3_0051803: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0051803: status `holdout` via `unresolved` -/
 namespace K3_0051803
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15303,12 +15303,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0051803
 
-/-! ### K3_0051817: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-05) -/
+/-! ### K3_0051817: status `holdout` via `unresolved` -/
 namespace K3_0051817
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15322,7 +15322,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0051817
 
-/-! ### K3_0051823: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.52e-04) -/
+/-! ### K3_0051823: status `holdout` via `unresolved` -/
 namespace K3_0051823
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15336,7 +15336,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0051823
 
-/-! ### K3_0051876: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-05) -/
+/-! ### K3_0051876: status `holdout` via `unresolved` -/
 namespace K3_0051876
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15350,7 +15350,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0051876
 
-/-! ### K3_0051881: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-05) -/
+/-! ### K3_0051881: status `holdout` via `unresolved` -/
 namespace K3_0051881
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15364,7 +15364,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0051881
 
-/-! ### K3_0051906: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-05) -/
+/-! ### K3_0051906: status `holdout` via `unresolved` -/
 namespace K3_0051906
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15378,7 +15378,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0051906
 
-/-! ### K3_0051925: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-05) -/
+/-! ### K3_0051925: status `holdout` via `unresolved` -/
 namespace K3_0051925
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15392,7 +15392,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0051925
 
-/-! ### K3_0051930: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-05) -/
+/-! ### K3_0051930: status `holdout` via `unresolved` -/
 namespace K3_0051930
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15406,7 +15406,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0051930
 
-/-! ### K3_0051955: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-05) -/
+/-! ### K3_0051955: status `holdout` via `unresolved` -/
 namespace K3_0051955
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15420,7 +15420,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0051955
 
-/-! ### K3_0051970: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-05) -/
+/-! ### K3_0051970: status `holdout` via `unresolved` -/
 namespace K3_0051970
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15434,7 +15434,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0051970
 
-/-! ### K3_0052453: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.43e-04) -/
+/-! ### K3_0052453: status `holdout` via `unresolved` -/
 namespace K3_0052453
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15448,7 +15448,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0052453
 
-/-! ### K3_0052463: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052463: status `holdout` via `unresolved` -/
 namespace K3_0052463
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15457,12 +15457,12 @@ def M2 : Mat2 := ⟨1, -1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052463
 
-/-! ### K3_0052474: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052474: status `holdout` via `unresolved` -/
 namespace K3_0052474
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15471,12 +15471,12 @@ def M2 : Mat2 := ⟨1, -1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052474
 
-/-! ### K3_0052475: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052475: status `holdout` via `unresolved` -/
 namespace K3_0052475
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15485,12 +15485,12 @@ def M2 : Mat2 := ⟨1, -1, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052475
 
-/-! ### K3_0052477: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.04e-03) -/
+/-! ### K3_0052477: status `holdout` via `unresolved` -/
 namespace K3_0052477
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15499,12 +15499,12 @@ def M2 : Mat2 := ⟨1, -1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052477
 
-/-! ### K3_0052479: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052479: status `holdout` via `unresolved` -/
 namespace K3_0052479
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15513,12 +15513,12 @@ def M2 : Mat2 := ⟨1, 0, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052479
 
-/-! ### K3_0052484: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052484: status `holdout` via `unresolved` -/
 namespace K3_0052484
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15527,12 +15527,12 @@ def M2 : Mat2 := ⟨1, 0, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052484
 
-/-! ### K3_0052493: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052493: status `holdout` via `unresolved` -/
 namespace K3_0052493
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15541,12 +15541,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052493
 
-/-! ### K3_0052500: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052500: status `holdout` via `unresolved` -/
 namespace K3_0052500
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15555,12 +15555,12 @@ def M2 : Mat2 := ⟨1, 0, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052500
 
-/-! ### K3_0052503: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052503: status `holdout` via `unresolved` -/
 namespace K3_0052503
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15569,12 +15569,12 @@ def M2 : Mat2 := ⟨1, 1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052503
 
-/-! ### K3_0052504: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052504: status `holdout` via `unresolved` -/
 namespace K3_0052504
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15583,12 +15583,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052504
 
-/-! ### K3_0052506: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052506: status `holdout` via `unresolved` -/
 namespace K3_0052506
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15597,12 +15597,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052506
 
-/-! ### K3_0052512: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052512: status `holdout` via `unresolved` -/
 namespace K3_0052512
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15611,12 +15611,12 @@ def M2 : Mat2 := ⟨1, 1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052512
 
-/-! ### K3_0052523: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052523: status `holdout` via `unresolved` -/
 namespace K3_0052523
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15625,12 +15625,12 @@ def M2 : Mat2 := ⟨1, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052523
 
-/-! ### K3_0052524: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.52e-04) -/
+/-! ### K3_0052524: status `holdout` via `unresolved` -/
 namespace K3_0052524
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15644,7 +15644,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0052524
 
-/-! ### K3_0052525: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052525: status `holdout` via `unresolved` -/
 namespace K3_0052525
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15653,12 +15653,12 @@ def M2 : Mat2 := ⟨1, 1, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052525
 
-/-! ### K3_0052528: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052528: status `holdout` via `unresolved` -/
 namespace K3_0052528
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15667,12 +15667,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052528
 
-/-! ### K3_0052533: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052533: status `holdout` via `unresolved` -/
 namespace K3_0052533
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15681,12 +15681,12 @@ def M2 : Mat2 := ⟨1, 2, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052533
 
-/-! ### K3_0052548: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052548: status `holdout` via `unresolved` -/
 namespace K3_0052548
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15695,12 +15695,12 @@ def M2 : Mat2 := ⟨1, 2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052548
 
-/-! ### K3_0052567: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052567: status `holdout` via `unresolved` -/
 namespace K3_0052567
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15709,12 +15709,12 @@ def M2 : Mat2 := ⟨2, -2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052567
 
-/-! ### K3_0052588: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.95e-04) -/
+/-! ### K3_0052588: status `holdout` via `unresolved` -/
 namespace K3_0052588
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15728,7 +15728,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0052588
 
-/-! ### K3_0052592: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052592: status `holdout` via `unresolved` -/
 namespace K3_0052592
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15737,12 +15737,12 @@ def M2 : Mat2 := ⟨2, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052592
 
-/-! ### K3_0052600: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.74e-04) -/
+/-! ### K3_0052600: status `holdout` via `unresolved` -/
 namespace K3_0052600
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15756,7 +15756,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0052600
 
-/-! ### K3_0052602: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052602: status `holdout` via `unresolved` -/
 namespace K3_0052602
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15765,12 +15765,12 @@ def M2 : Mat2 := ⟨2, 0, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052602
 
-/-! ### K3_0052616: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052616: status `holdout` via `unresolved` -/
 namespace K3_0052616
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15779,12 +15779,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052616
 
-/-! ### K3_0052621: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052621: status `holdout` via `unresolved` -/
 namespace K3_0052621
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15793,12 +15793,12 @@ def M2 : Mat2 := ⟨2, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052621
 
-/-! ### K3_0052626: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052626: status `holdout` via `unresolved` -/
 namespace K3_0052626
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15807,12 +15807,12 @@ def M2 : Mat2 := ⟨2, 1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052626
 
-/-! ### K3_0052629: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052629: status `holdout` via `unresolved` -/
 namespace K3_0052629
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15821,12 +15821,12 @@ def M2 : Mat2 := ⟨2, 1, -2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052629
 
-/-! ### K3_0052631: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.06e-03) -/
+/-! ### K3_0052631: status `holdout` via `unresolved` -/
 namespace K3_0052631
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15835,12 +15835,12 @@ def M2 : Mat2 := ⟨2, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052631
 
-/-! ### K3_0052637: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.48e-04) -/
+/-! ### K3_0052637: status `holdout` via `unresolved` -/
 namespace K3_0052637
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15854,7 +15854,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0052637
 
-/-! ### K3_0052639: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052639: status `holdout` via `unresolved` -/
 namespace K3_0052639
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15863,12 +15863,12 @@ def M2 : Mat2 := ⟨2, 1, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052639
 
-/-! ### K3_0052641: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052641: status `holdout` via `unresolved` -/
 namespace K3_0052641
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15877,12 +15877,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052641
 
-/-! ### K3_0052647: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.22e-04) -/
+/-! ### K3_0052647: status `holdout` via `unresolved` -/
 namespace K3_0052647
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15896,7 +15896,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0052647
 
-/-! ### K3_0052656: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052656: status `holdout` via `unresolved` -/
 namespace K3_0052656
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15905,12 +15905,12 @@ def M2 : Mat2 := ⟨2, 2, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052656
 
-/-! ### K3_0052666: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052666: status `holdout` via `unresolved` -/
 namespace K3_0052666
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15919,12 +15919,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052666
 
-/-! ### K3_0052692: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052692: status `holdout` via `unresolved` -/
 namespace K3_0052692
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15933,12 +15933,12 @@ def M2 : Mat2 := ⟨1, -1, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052692
 
-/-! ### K3_0052707: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052707: status `holdout` via `unresolved` -/
 namespace K3_0052707
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15947,12 +15947,12 @@ def M2 : Mat2 := ⟨1, -1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052707
 
-/-! ### K3_0052708: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052708: status `holdout` via `unresolved` -/
 namespace K3_0052708
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15961,12 +15961,12 @@ def M2 : Mat2 := ⟨1, -1, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052708
 
-/-! ### K3_0052711: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052711: status `holdout` via `unresolved` -/
 namespace K3_0052711
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15975,12 +15975,12 @@ def M2 : Mat2 := ⟨1, 0, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052711
 
-/-! ### K3_0052716: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052716: status `holdout` via `unresolved` -/
 namespace K3_0052716
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -15989,12 +15989,12 @@ def M2 : Mat2 := ⟨1, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052716
 
-/-! ### K3_0052729: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.01e-03) -/
+/-! ### K3_0052729: status `holdout` via `unresolved` -/
 namespace K3_0052729
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16003,12 +16003,12 @@ def M2 : Mat2 := ⟨1, 0, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052729
 
-/-! ### K3_0052734: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052734: status `holdout` via `unresolved` -/
 namespace K3_0052734
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16017,12 +16017,12 @@ def M2 : Mat2 := ⟨1, 0, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052734
 
-/-! ### K3_0052736: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052736: status `holdout` via `unresolved` -/
 namespace K3_0052736
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16031,12 +16031,12 @@ def M2 : Mat2 := ⟨1, 1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052736
 
-/-! ### K3_0052737: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052737: status `holdout` via `unresolved` -/
 namespace K3_0052737
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16045,12 +16045,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052737
 
-/-! ### K3_0052738: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052738: status `holdout` via `unresolved` -/
 namespace K3_0052738
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16059,12 +16059,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052738
 
-/-! ### K3_0052739: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052739: status `holdout` via `unresolved` -/
 namespace K3_0052739
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16073,12 +16073,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052739
 
-/-! ### K3_0052746: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052746: status `holdout` via `unresolved` -/
 namespace K3_0052746
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16087,12 +16087,12 @@ def M2 : Mat2 := ⟨1, 1, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052746
 
-/-! ### K3_0052756: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052756: status `holdout` via `unresolved` -/
 namespace K3_0052756
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16101,12 +16101,12 @@ def M2 : Mat2 := ⟨1, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052756
 
-/-! ### K3_0052757: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.52e-04) -/
+/-! ### K3_0052757: status `holdout` via `unresolved` -/
 namespace K3_0052757
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16120,7 +16120,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0052757
 
-/-! ### K3_0052761: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052761: status `holdout` via `unresolved` -/
 namespace K3_0052761
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16129,12 +16129,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052761
 
-/-! ### K3_0052766: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052766: status `holdout` via `unresolved` -/
 namespace K3_0052766
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16143,12 +16143,12 @@ def M2 : Mat2 := ⟨1, 2, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052766
 
-/-! ### K3_0052785: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052785: status `holdout` via `unresolved` -/
 namespace K3_0052785
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16157,12 +16157,12 @@ def M2 : Mat2 := ⟨2, -2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052785
 
-/-! ### K3_0052800: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052800: status `holdout` via `unresolved` -/
 namespace K3_0052800
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16171,12 +16171,12 @@ def M2 : Mat2 := ⟨2, -2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052800
 
-/-! ### K3_0052830: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052830: status `holdout` via `unresolved` -/
 namespace K3_0052830
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16185,12 +16185,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052830
 
-/-! ### K3_0052849: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052849: status `holdout` via `unresolved` -/
 namespace K3_0052849
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16199,12 +16199,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052849
 
-/-! ### K3_0052868: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.36e-04) -/
+/-! ### K3_0052868: status `holdout` via `unresolved` -/
 namespace K3_0052868
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16218,7 +16218,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0052868
 
-/-! ### K3_0052869: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052869: status `holdout` via `unresolved` -/
 namespace K3_0052869
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16227,12 +16227,12 @@ def M2 : Mat2 := ⟨2, 1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052869
 
-/-! ### K3_0052874: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052874: status `holdout` via `unresolved` -/
 namespace K3_0052874
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16241,12 +16241,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052874
 
-/-! ### K3_0052894: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052894: status `holdout` via `unresolved` -/
 namespace K3_0052894
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16255,12 +16255,12 @@ def M2 : Mat2 := ⟨2, 2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052894
 
-/-! ### K3_0052899: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0052899: status `holdout` via `unresolved` -/
 namespace K3_0052899
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16269,12 +16269,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0052899
 
-/-! ### K3_0053404: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0053404: status `holdout` via `unresolved` -/
 namespace K3_0053404
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16283,12 +16283,12 @@ def M2 : Mat2 := ⟨1, 0, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053404
 
-/-! ### K3_0053408: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0053408: status `holdout` via `unresolved` -/
 namespace K3_0053408
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16297,12 +16297,12 @@ def M2 : Mat2 := ⟨1, 0, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053408
 
-/-! ### K3_0053409: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.85e-03) -/
+/-! ### K3_0053409: status `holdout` via `unresolved` -/
 namespace K3_0053409
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16311,12 +16311,12 @@ def M2 : Mat2 := ⟨1, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053409
 
-/-! ### K3_0053413: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0053413: status `holdout` via `unresolved` -/
 namespace K3_0053413
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16325,12 +16325,12 @@ def M2 : Mat2 := ⟨1, 0, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053413
 
-/-! ### K3_0053414: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0053414: status `holdout` via `unresolved` -/
 namespace K3_0053414
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16339,12 +16339,12 @@ def M2 : Mat2 := ⟨1, 0, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053414
 
-/-! ### K3_0053417: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.83e-03) -/
+/-! ### K3_0053417: status `holdout` via `unresolved` -/
 namespace K3_0053417
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16353,12 +16353,12 @@ def M2 : Mat2 := ⟨1, 0, 0, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053417
 
-/-! ### K3_0053418: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.50e-04) -/
+/-! ### K3_0053418: status `holdout` via `unresolved` -/
 namespace K3_0053418
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16372,7 +16372,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0053418
 
-/-! ### K3_0053422: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0053422: status `holdout` via `unresolved` -/
 namespace K3_0053422
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16381,12 +16381,12 @@ def M2 : Mat2 := ⟨1, 0, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053422
 
-/-! ### K3_0053423: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.30e-05) -/
+/-! ### K3_0053423: status `holdout` via `unresolved` -/
 namespace K3_0053423
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16400,7 +16400,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0053423
 
-/-! ### K3_0053427: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.53e-04) -/
+/-! ### K3_0053427: status `holdout` via `unresolved` -/
 namespace K3_0053427
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16414,7 +16414,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0053427
 
-/-! ### K3_0053503: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-05) -/
+/-! ### K3_0053503: status `holdout` via `unresolved` -/
 namespace K3_0053503
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16428,7 +16428,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0053503
 
-/-! ### K3_0053513: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-05) -/
+/-! ### K3_0053513: status `holdout` via `unresolved` -/
 namespace K3_0053513
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16442,7 +16442,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0053513
 
-/-! ### K3_0053514: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.95e-04) -/
+/-! ### K3_0053514: status `holdout` via `unresolved` -/
 namespace K3_0053514
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16456,7 +16456,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0053514
 
-/-! ### K3_0053515: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0053515: status `holdout` via `unresolved` -/
 namespace K3_0053515
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16465,12 +16465,12 @@ def M2 : Mat2 := ⟨2, -1, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053515
 
-/-! ### K3_0053522: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-05) -/
+/-! ### K3_0053522: status `holdout` via `unresolved` -/
 namespace K3_0053522
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16484,7 +16484,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0053522
 
-/-! ### K3_0053549: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-05) -/
+/-! ### K3_0053549: status `holdout` via `unresolved` -/
 namespace K3_0053549
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16498,7 +16498,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0053549
 
-/-! ### K3_0053559: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-05) -/
+/-! ### K3_0053559: status `holdout` via `unresolved` -/
 namespace K3_0053559
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16512,7 +16512,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0053559
 
-/-! ### K3_0053560: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.62e-03) -/
+/-! ### K3_0053560: status `holdout` via `unresolved` -/
 namespace K3_0053560
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16521,12 +16521,12 @@ def M2 : Mat2 := ⟨2, 1, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053560
 
-/-! ### K3_0053561: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0053561: status `holdout` via `unresolved` -/
 namespace K3_0053561
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16535,12 +16535,12 @@ def M2 : Mat2 := ⟨2, 1, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053561
 
-/-! ### K3_0053568: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-05) -/
+/-! ### K3_0053568: status `holdout` via `unresolved` -/
 namespace K3_0053568
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16554,7 +16554,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0053568
 
-/-! ### K3_0053660: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0053660: status `holdout` via `unresolved` -/
 namespace K3_0053660
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16563,12 +16563,12 @@ def M2 : Mat2 := ⟨1, 1, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053660
 
-/-! ### K3_0053700: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0053700: status `holdout` via `unresolved` -/
 namespace K3_0053700
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16577,12 +16577,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053700
 
-/-! ### K3_0053730: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0053730: status `holdout` via `unresolved` -/
 namespace K3_0053730
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16591,12 +16591,12 @@ def M2 : Mat2 := ⟨2, -1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053730
 
-/-! ### K3_0053733: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.72e-04) -/
+/-! ### K3_0053733: status `holdout` via `unresolved` -/
 namespace K3_0053733
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16610,7 +16610,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0053733
 
-/-! ### K3_0053738: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.40e-03) -/
+/-! ### K3_0053738: status `holdout` via `unresolved` -/
 namespace K3_0053738
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16619,12 +16619,12 @@ def M2 : Mat2 := ⟨2, -1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053738
 
-/-! ### K3_0053748: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.52e-04) -/
+/-! ### K3_0053748: status `holdout` via `unresolved` -/
 namespace K3_0053748
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16638,7 +16638,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0053748
 
-/-! ### K3_0053804: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0053804: status `holdout` via `unresolved` -/
 namespace K3_0053804
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16647,12 +16647,12 @@ def M2 : Mat2 := ⟨2, 2, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053804
 
-/-! ### K3_0053857: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0053857: status `holdout` via `unresolved` -/
 namespace K3_0053857
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16661,12 +16661,12 @@ def M2 : Mat2 := ⟨1, 0, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053857
 
-/-! ### K3_0053861: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0053861: status `holdout` via `unresolved` -/
 namespace K3_0053861
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16675,12 +16675,12 @@ def M2 : Mat2 := ⟨1, 0, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053861
 
-/-! ### K3_0053862: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0053862: status `holdout` via `unresolved` -/
 namespace K3_0053862
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16689,12 +16689,12 @@ def M2 : Mat2 := ⟨1, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053862
 
-/-! ### K3_0053866: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0053866: status `holdout` via `unresolved` -/
 namespace K3_0053866
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16703,12 +16703,12 @@ def M2 : Mat2 := ⟨1, 0, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053866
 
-/-! ### K3_0053867: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.18e-04) -/
+/-! ### K3_0053867: status `holdout` via `unresolved` -/
 namespace K3_0053867
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16722,7 +16722,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0053867
 
-/-! ### K3_0053870: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.28e-03) -/
+/-! ### K3_0053870: status `holdout` via `unresolved` -/
 namespace K3_0053870
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16731,12 +16731,12 @@ def M2 : Mat2 := ⟨1, 0, 0, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053870
 
-/-! ### K3_0053871: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.28e-03) -/
+/-! ### K3_0053871: status `holdout` via `unresolved` -/
 namespace K3_0053871
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16745,12 +16745,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053871
 
-/-! ### K3_0053875: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0053875: status `holdout` via `unresolved` -/
 namespace K3_0053875
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16759,12 +16759,12 @@ def M2 : Mat2 := ⟨1, 0, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053875
 
-/-! ### K3_0053876: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0053876: status `holdout` via `unresolved` -/
 namespace K3_0053876
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16773,12 +16773,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053876
 
-/-! ### K3_0053880: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0053880: status `holdout` via `unresolved` -/
 namespace K3_0053880
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16787,12 +16787,12 @@ def M2 : Mat2 := ⟨1, 0, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053880
 
-/-! ### K3_0053885: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0053885: status `holdout` via `unresolved` -/
 namespace K3_0053885
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16801,12 +16801,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053885
 
-/-! ### K3_0053897: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0053897: status `holdout` via `unresolved` -/
 namespace K3_0053897
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16815,12 +16815,12 @@ def M2 : Mat2 := ⟨1, 1, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053897
 
-/-! ### K3_0053901: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.55e-03) -/
+/-! ### K3_0053901: status `holdout` via `unresolved` -/
 namespace K3_0053901
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16829,12 +16829,12 @@ def M2 : Mat2 := ⟨1, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053901
 
-/-! ### K3_0053936: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.60e-04) -/
+/-! ### K3_0053936: status `holdout` via `unresolved` -/
 namespace K3_0053936
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16848,7 +16848,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0053936
 
-/-! ### K3_0053940: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0053940: status `holdout` via `unresolved` -/
 namespace K3_0053940
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16857,12 +16857,12 @@ def M2 : Mat2 := ⟨2, -2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053940
 
-/-! ### K3_0053946: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0053946: status `holdout` via `unresolved` -/
 namespace K3_0053946
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16871,12 +16871,12 @@ def M2 : Mat2 := ⟨2, -2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053946
 
-/-! ### K3_0053950: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0053950: status `holdout` via `unresolved` -/
 namespace K3_0053950
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16885,12 +16885,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053950
 
-/-! ### K3_0053956: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.48e-03) -/
+/-! ### K3_0053956: status `holdout` via `unresolved` -/
 namespace K3_0053956
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16899,12 +16899,12 @@ def M2 : Mat2 := ⟨2, -1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053956
 
-/-! ### K3_0053960: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0053960: status `holdout` via `unresolved` -/
 namespace K3_0053960
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16913,12 +16913,12 @@ def M2 : Mat2 := ⟨2, -1, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053960
 
-/-! ### K3_0053962: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.68e-04) -/
+/-! ### K3_0053962: status `holdout` via `unresolved` -/
 namespace K3_0053962
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16932,7 +16932,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0053962
 
-/-! ### K3_0053963: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0053963: status `holdout` via `unresolved` -/
 namespace K3_0053963
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16941,12 +16941,12 @@ def M2 : Mat2 := ⟨2, -1, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053963
 
-/-! ### K3_0053966: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.40e-03) -/
+/-! ### K3_0053966: status `holdout` via `unresolved` -/
 namespace K3_0053966
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16955,12 +16955,12 @@ def M2 : Mat2 := ⟨2, -1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053966
 
-/-! ### K3_0053976: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0053976: status `holdout` via `unresolved` -/
 namespace K3_0053976
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16969,12 +16969,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053976
 
-/-! ### K3_0053980: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0053980: status `holdout` via `unresolved` -/
 namespace K3_0053980
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16983,12 +16983,12 @@ def M2 : Mat2 := ⟨2, -1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0053980
 
-/-! ### K3_0054005: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054005: status `holdout` via `unresolved` -/
 namespace K3_0054005
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -16997,12 +16997,12 @@ def M2 : Mat2 := ⟨2, 1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054005
 
-/-! ### K3_0054015: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054015: status `holdout` via `unresolved` -/
 namespace K3_0054015
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17011,12 +17011,12 @@ def M2 : Mat2 := ⟨2, 1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054015
 
-/-! ### K3_0054025: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054025: status `holdout` via `unresolved` -/
 namespace K3_0054025
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17025,12 +17025,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054025
 
-/-! ### K3_0054029: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.76e-04) -/
+/-! ### K3_0054029: status `holdout` via `unresolved` -/
 namespace K3_0054029
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17044,7 +17044,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0054029
 
-/-! ### K3_0054035: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.03e-03) -/
+/-! ### K3_0054035: status `holdout` via `unresolved` -/
 namespace K3_0054035
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17053,12 +17053,12 @@ def M2 : Mat2 := ⟨2, 2, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054035
 
-/-! ### K3_0054039: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.35e-04) -/
+/-! ### K3_0054039: status `holdout` via `unresolved` -/
 namespace K3_0054039
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17072,7 +17072,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0054039
 
-/-! ### K3_0054045: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054045: status `holdout` via `unresolved` -/
 namespace K3_0054045
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17081,12 +17081,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054045
 
-/-! ### K3_0054049: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.04e-03) -/
+/-! ### K3_0054049: status `holdout` via `unresolved` -/
 namespace K3_0054049
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17095,12 +17095,12 @@ def M2 : Mat2 := ⟨2, 2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054049
 
-/-! ### K3_0054050: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054050: status `holdout` via `unresolved` -/
 namespace K3_0054050
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17109,12 +17109,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054050
 
-/-! ### K3_0054059: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.43e-04) -/
+/-! ### K3_0054059: status `holdout` via `unresolved` -/
 namespace K3_0054059
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17128,7 +17128,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0054059
 
-/-! ### K3_0054060: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.62e-04) -/
+/-! ### K3_0054060: status `holdout` via `unresolved` -/
 namespace K3_0054060
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17142,7 +17142,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0054060
 
-/-! ### K3_0054061: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054061: status `holdout` via `unresolved` -/
 namespace K3_0054061
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17151,12 +17151,12 @@ def M2 : Mat2 := ⟨1, -1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054061
 
-/-! ### K3_0054065: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.42e-05) -/
+/-! ### K3_0054065: status `holdout` via `unresolved` -/
 namespace K3_0054065
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17170,7 +17170,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0054065
 
-/-! ### K3_0054069: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054069: status `holdout` via `unresolved` -/
 namespace K3_0054069
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17179,12 +17179,12 @@ def M2 : Mat2 := ⟨1, -1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054069
 
-/-! ### K3_0054070: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.62e-04) -/
+/-! ### K3_0054070: status `holdout` via `unresolved` -/
 namespace K3_0054070
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17198,7 +17198,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0054070
 
-/-! ### K3_0054073: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.42e-05) -/
+/-! ### K3_0054073: status `holdout` via `unresolved` -/
 namespace K3_0054073
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17212,7 +17212,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0054073
 
-/-! ### K3_0054080: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.62e-04) -/
+/-! ### K3_0054080: status `holdout` via `unresolved` -/
 namespace K3_0054080
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17226,7 +17226,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0054080
 
-/-! ### K3_0054081: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.70e-03) -/
+/-! ### K3_0054081: status `holdout` via `unresolved` -/
 namespace K3_0054081
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17235,12 +17235,12 @@ def M2 : Mat2 := ⟨1, -1, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054081
 
-/-! ### K3_0054083: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054083: status `holdout` via `unresolved` -/
 namespace K3_0054083
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17249,12 +17249,12 @@ def M2 : Mat2 := ⟨1, -1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054083
 
-/-! ### K3_0054084: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054084: status `holdout` via `unresolved` -/
 namespace K3_0054084
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17263,12 +17263,12 @@ def M2 : Mat2 := ⟨1, 0, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054084
 
-/-! ### K3_0054088: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054088: status `holdout` via `unresolved` -/
 namespace K3_0054088
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17277,12 +17277,12 @@ def M2 : Mat2 := ⟨1, 0, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054088
 
-/-! ### K3_0054089: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.52e-04) -/
+/-! ### K3_0054089: status `holdout` via `unresolved` -/
 namespace K3_0054089
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17296,7 +17296,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0054089
 
-/-! ### K3_0054093: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054093: status `holdout` via `unresolved` -/
 namespace K3_0054093
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17305,12 +17305,12 @@ def M2 : Mat2 := ⟨1, 0, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054093
 
-/-! ### K3_0054094: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.48e-03) -/
+/-! ### K3_0054094: status `holdout` via `unresolved` -/
 namespace K3_0054094
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17319,12 +17319,12 @@ def M2 : Mat2 := ⟨1, 0, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054094
 
-/-! ### K3_0054097: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.50e-04) -/
+/-! ### K3_0054097: status `holdout` via `unresolved` -/
 namespace K3_0054097
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17338,7 +17338,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0054097
 
-/-! ### K3_0054098: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.83e-03) -/
+/-! ### K3_0054098: status `holdout` via `unresolved` -/
 namespace K3_0054098
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17347,12 +17347,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054098
 
-/-! ### K3_0054102: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054102: status `holdout` via `unresolved` -/
 namespace K3_0054102
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17361,12 +17361,12 @@ def M2 : Mat2 := ⟨1, 0, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054102
 
-/-! ### K3_0054103: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054103: status `holdout` via `unresolved` -/
 namespace K3_0054103
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17375,12 +17375,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054103
 
-/-! ### K3_0054107: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.85e-03) -/
+/-! ### K3_0054107: status `holdout` via `unresolved` -/
 namespace K3_0054107
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17389,12 +17389,12 @@ def M2 : Mat2 := ⟨1, 0, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054107
 
-/-! ### K3_0054109: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.62e-04) -/
+/-! ### K3_0054109: status `holdout` via `unresolved` -/
 namespace K3_0054109
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17408,7 +17408,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0054109
 
-/-! ### K3_0054110: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054110: status `holdout` via `unresolved` -/
 namespace K3_0054110
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17417,12 +17417,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054110
 
-/-! ### K3_0054118: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.82e-03) -/
+/-! ### K3_0054118: status `holdout` via `unresolved` -/
 namespace K3_0054118
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17431,12 +17431,12 @@ def M2 : Mat2 := ⟨1, 1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054118
 
-/-! ### K3_0054122: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.89e-03) -/
+/-! ### K3_0054122: status `holdout` via `unresolved` -/
 namespace K3_0054122
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17445,12 +17445,12 @@ def M2 : Mat2 := ⟨1, 1, 0, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054122
 
-/-! ### K3_0054124: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.62e-04) -/
+/-! ### K3_0054124: status `holdout` via `unresolved` -/
 namespace K3_0054124
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17464,7 +17464,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0054124
 
-/-! ### K3_0054130: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.70e-04) -/
+/-! ### K3_0054130: status `holdout` via `unresolved` -/
 namespace K3_0054130
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17478,7 +17478,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0054130
 
-/-! ### K3_0054158: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.42e-05) -/
+/-! ### K3_0054158: status `holdout` via `unresolved` -/
 namespace K3_0054158
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17492,7 +17492,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0054158
 
-/-! ### K3_0054168: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.62e-04) -/
+/-! ### K3_0054168: status `holdout` via `unresolved` -/
 namespace K3_0054168
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17506,7 +17506,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0054168
 
-/-! ### K3_0054277: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.62e-04) -/
+/-! ### K3_0054277: status `holdout` via `unresolved` -/
 namespace K3_0054277
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17520,7 +17520,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0054277
 
-/-! ### K3_0054508: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.63e-03) -/
+/-! ### K3_0054508: status `holdout` via `unresolved` -/
 namespace K3_0054508
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17529,12 +17529,12 @@ def M2 : Mat2 := ⟨1, -2, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054508
 
-/-! ### K3_0054516: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.12e-03) -/
+/-! ### K3_0054516: status `holdout` via `unresolved` -/
 namespace K3_0054516
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17543,12 +17543,12 @@ def M2 : Mat2 := ⟨1, -1, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054516
 
-/-! ### K3_0054535: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.40e-04) -/
+/-! ### K3_0054535: status `holdout` via `unresolved` -/
 namespace K3_0054535
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17562,7 +17562,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0054535
 
-/-! ### K3_0054539: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.28e-03) -/
+/-! ### K3_0054539: status `holdout` via `unresolved` -/
 namespace K3_0054539
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17571,12 +17571,12 @@ def M2 : Mat2 := ⟨1, 0, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054539
 
-/-! ### K3_0054540: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054540: status `holdout` via `unresolved` -/
 namespace K3_0054540
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17585,12 +17585,12 @@ def M2 : Mat2 := ⟨1, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054540
 
-/-! ### K3_0054544: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.18e-04) -/
+/-! ### K3_0054544: status `holdout` via `unresolved` -/
 namespace K3_0054544
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17604,7 +17604,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0054544
 
-/-! ### K3_0054545: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054545: status `holdout` via `unresolved` -/
 namespace K3_0054545
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17613,12 +17613,12 @@ def M2 : Mat2 := ⟨1, 0, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054545
 
-/-! ### K3_0054548: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054548: status `holdout` via `unresolved` -/
 namespace K3_0054548
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17627,12 +17627,12 @@ def M2 : Mat2 := ⟨1, 0, 0, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054548
 
-/-! ### K3_0054549: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054549: status `holdout` via `unresolved` -/
 namespace K3_0054549
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17641,12 +17641,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054549
 
-/-! ### K3_0054553: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054553: status `holdout` via `unresolved` -/
 namespace K3_0054553
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17655,12 +17655,12 @@ def M2 : Mat2 := ⟨1, 0, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054553
 
-/-! ### K3_0054554: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054554: status `holdout` via `unresolved` -/
 namespace K3_0054554
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17669,12 +17669,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054554
 
-/-! ### K3_0054558: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.66e-04) -/
+/-! ### K3_0054558: status `holdout` via `unresolved` -/
 namespace K3_0054558
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17688,7 +17688,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0054558
 
-/-! ### K3_0054574: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.79e-04) -/
+/-! ### K3_0054574: status `holdout` via `unresolved` -/
 namespace K3_0054574
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17702,7 +17702,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0054574
 
-/-! ### K3_0054575: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054575: status `holdout` via `unresolved` -/
 namespace K3_0054575
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17711,12 +17711,12 @@ def M2 : Mat2 := ⟨1, 1, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054575
 
-/-! ### K3_0054582: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054582: status `holdout` via `unresolved` -/
 namespace K3_0054582
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17725,12 +17725,12 @@ def M2 : Mat2 := ⟨1, 1, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054582
 
-/-! ### K3_0054609: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.12e-03) -/
+/-! ### K3_0054609: status `holdout` via `unresolved` -/
 namespace K3_0054609
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17739,12 +17739,12 @@ def M2 : Mat2 := ⟨2, -2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054609
 
-/-! ### K3_0054724: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054724: status `holdout` via `unresolved` -/
 namespace K3_0054724
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17753,12 +17753,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054724
 
-/-! ### K3_0054739: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.31e-03) -/
+/-! ### K3_0054739: status `holdout` via `unresolved` -/
 namespace K3_0054739
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17767,12 +17767,12 @@ def M2 : Mat2 := ⟨1, -1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054739
 
-/-! ### K3_0054806: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.31e-03) -/
+/-! ### K3_0054806: status `holdout` via `unresolved` -/
 namespace K3_0054806
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17781,12 +17781,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054806
 
-/-! ### K3_0054828: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.31e-03) -/
+/-! ### K3_0054828: status `holdout` via `unresolved` -/
 namespace K3_0054828
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17795,12 +17795,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054828
 
-/-! ### K3_0054832: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.02e-04) -/
+/-! ### K3_0054832: status `holdout` via `unresolved` -/
 namespace K3_0054832
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17814,7 +17814,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0054832
 
-/-! ### K3_0054903: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.05e-04) -/
+/-! ### K3_0054903: status `holdout` via `unresolved` -/
 namespace K3_0054903
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17828,7 +17828,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0054903
 
-/-! ### K3_0054905: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.31e-03) -/
+/-! ### K3_0054905: status `holdout` via `unresolved` -/
 namespace K3_0054905
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17837,12 +17837,12 @@ def M2 : Mat2 := ⟨2, 1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054905
 
-/-! ### K3_0054908: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.03e-04) -/
+/-! ### K3_0054908: status `holdout` via `unresolved` -/
 namespace K3_0054908
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17856,7 +17856,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0054908
 
-/-! ### K3_0054921: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.31e-03) -/
+/-! ### K3_0054921: status `holdout` via `unresolved` -/
 namespace K3_0054921
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17865,12 +17865,12 @@ def M2 : Mat2 := ⟨2, 1, 1, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054921
 
-/-! ### K3_0054955: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054955: status `holdout` via `unresolved` -/
 namespace K3_0054955
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17879,12 +17879,12 @@ def M2 : Mat2 := ⟨1, -1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054955
 
-/-! ### K3_0054959: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.63e-04) -/
+/-! ### K3_0054959: status `holdout` via `unresolved` -/
 namespace K3_0054959
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17898,7 +17898,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0054959
 
-/-! ### K3_0054963: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054963: status `holdout` via `unresolved` -/
 namespace K3_0054963
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17907,12 +17907,12 @@ def M2 : Mat2 := ⟨1, -1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054963
 
-/-! ### K3_0054967: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054967: status `holdout` via `unresolved` -/
 namespace K3_0054967
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17921,12 +17921,12 @@ def M2 : Mat2 := ⟨1, -1, 0, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054967
 
-/-! ### K3_0054975: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054975: status `holdout` via `unresolved` -/
 namespace K3_0054975
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17935,12 +17935,12 @@ def M2 : Mat2 := ⟨1, -1, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054975
 
-/-! ### K3_0054978: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054978: status `holdout` via `unresolved` -/
 namespace K3_0054978
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17949,12 +17949,12 @@ def M2 : Mat2 := ⟨1, 0, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054978
 
-/-! ### K3_0054982: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.50e-04) -/
+/-! ### K3_0054982: status `holdout` via `unresolved` -/
 namespace K3_0054982
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17968,7 +17968,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0054982
 
-/-! ### K3_0054983: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.17e-04) -/
+/-! ### K3_0054983: status `holdout` via `unresolved` -/
 namespace K3_0054983
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17982,7 +17982,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0054983
 
-/-! ### K3_0054987: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054987: status `holdout` via `unresolved` -/
 namespace K3_0054987
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -17991,12 +17991,12 @@ def M2 : Mat2 := ⟨1, 0, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054987
 
-/-! ### K3_0054988: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054988: status `holdout` via `unresolved` -/
 namespace K3_0054988
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18005,12 +18005,12 @@ def M2 : Mat2 := ⟨1, 0, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054988
 
-/-! ### K3_0054991: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054991: status `holdout` via `unresolved` -/
 namespace K3_0054991
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18019,12 +18019,12 @@ def M2 : Mat2 := ⟨1, 0, 0, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054991
 
-/-! ### K3_0054992: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054992: status `holdout` via `unresolved` -/
 namespace K3_0054992
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18033,12 +18033,12 @@ def M2 : Mat2 := ⟨1, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054992
 
-/-! ### K3_0054996: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0054996: status `holdout` via `unresolved` -/
 namespace K3_0054996
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18047,12 +18047,12 @@ def M2 : Mat2 := ⟨1, 0, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054996
 
-/-! ### K3_0054997: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.92e-03) -/
+/-! ### K3_0054997: status `holdout` via `unresolved` -/
 namespace K3_0054997
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18061,12 +18061,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0054997
 
-/-! ### K3_0055001: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055001: status `holdout` via `unresolved` -/
 namespace K3_0055001
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18075,12 +18075,12 @@ def M2 : Mat2 := ⟨1, 0, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055001
 
-/-! ### K3_0055003: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.85e-05) -/
+/-! ### K3_0055003: status `holdout` via `unresolved` -/
 namespace K3_0055003
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18094,7 +18094,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0055003
 
-/-! ### K3_0055004: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055004: status `holdout` via `unresolved` -/
 namespace K3_0055004
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18103,12 +18103,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055004
 
-/-! ### K3_0055006: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.83e-04) -/
+/-! ### K3_0055006: status `holdout` via `unresolved` -/
 namespace K3_0055006
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18122,7 +18122,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0055006
 
-/-! ### K3_0055012: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055012: status `holdout` via `unresolved` -/
 namespace K3_0055012
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18131,12 +18131,12 @@ def M2 : Mat2 := ⟨1, 1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055012
 
-/-! ### K3_0055013: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.63e-04) -/
+/-! ### K3_0055013: status `holdout` via `unresolved` -/
 namespace K3_0055013
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18150,7 +18150,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0055013
 
-/-! ### K3_0055016: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055016: status `holdout` via `unresolved` -/
 namespace K3_0055016
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18159,12 +18159,12 @@ def M2 : Mat2 := ⟨1, 1, 0, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055016
 
-/-! ### K3_0055018: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.63e-04) -/
+/-! ### K3_0055018: status `holdout` via `unresolved` -/
 namespace K3_0055018
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18178,7 +18178,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0055018
 
-/-! ### K3_0055022: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.55e-03) -/
+/-! ### K3_0055022: status `holdout` via `unresolved` -/
 namespace K3_0055022
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18187,12 +18187,12 @@ def M2 : Mat2 := ⟨1, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055022
 
-/-! ### K3_0055023: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.63e-04) -/
+/-! ### K3_0055023: status `holdout` via `unresolved` -/
 namespace K3_0055023
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18206,7 +18206,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0055023
 
-/-! ### K3_0055024: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.52e-04) -/
+/-! ### K3_0055024: status `holdout` via `unresolved` -/
 namespace K3_0055024
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18220,7 +18220,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0055024
 
-/-! ### K3_0055052: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.63e-04) -/
+/-! ### K3_0055052: status `holdout` via `unresolved` -/
 namespace K3_0055052
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18234,7 +18234,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0055052
 
-/-! ### K3_0055161: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.63e-04) -/
+/-! ### K3_0055161: status `holdout` via `unresolved` -/
 namespace K3_0055161
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18248,7 +18248,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0055161
 
-/-! ### K3_0055171: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.63e-04) -/
+/-! ### K3_0055171: status `holdout` via `unresolved` -/
 namespace K3_0055171
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18262,7 +18262,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0055171
 
-/-! ### K3_0055178: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055178: status `holdout` via `unresolved` -/
 namespace K3_0055178
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18271,12 +18271,12 @@ def M2 : Mat2 := ⟨1, -1, -2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055178
 
-/-! ### K3_0055196: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055196: status `holdout` via `unresolved` -/
 namespace K3_0055196
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18285,12 +18285,12 @@ def M2 : Mat2 := ⟨1, -1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055196
 
-/-! ### K3_0055210: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055210: status `holdout` via `unresolved` -/
 namespace K3_0055210
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18299,12 +18299,12 @@ def M2 : Mat2 := ⟨1, 0, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055210
 
-/-! ### K3_0055219: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055219: status `holdout` via `unresolved` -/
 namespace K3_0055219
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18313,12 +18313,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055219
 
-/-! ### K3_0055253: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.22e-04) -/
+/-! ### K3_0055253: status `holdout` via `unresolved` -/
 namespace K3_0055253
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18332,7 +18332,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0055253
 
-/-! ### K3_0055287: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.41e-03) -/
+/-! ### K3_0055287: status `holdout` via `unresolved` -/
 namespace K3_0055287
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18341,12 +18341,12 @@ def M2 : Mat2 := ⟨2, -2, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055287
 
-/-! ### K3_0055306: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055306: status `holdout` via `unresolved` -/
 namespace K3_0055306
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18355,12 +18355,12 @@ def M2 : Mat2 := ⟨2, -1, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055306
 
-/-! ### K3_0055307: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055307: status `holdout` via `unresolved` -/
 namespace K3_0055307
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18369,12 +18369,12 @@ def M2 : Mat2 := ⟨2, -1, -1, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055307
 
-/-! ### K3_0055329: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.41e-03) -/
+/-! ### K3_0055329: status `holdout` via `unresolved` -/
 namespace K3_0055329
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18383,12 +18383,12 @@ def M2 : Mat2 := ⟨2, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055329
 
-/-! ### K3_0055330: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.98e-03) -/
+/-! ### K3_0055330: status `holdout` via `unresolved` -/
 namespace K3_0055330
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18397,12 +18397,12 @@ def M2 : Mat2 := ⟨2, 0, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055330
 
-/-! ### K3_0055348: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055348: status `holdout` via `unresolved` -/
 namespace K3_0055348
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18411,12 +18411,12 @@ def M2 : Mat2 := ⟨2, 1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055348
 
-/-! ### K3_0055350: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055350: status `holdout` via `unresolved` -/
 namespace K3_0055350
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18425,12 +18425,12 @@ def M2 : Mat2 := ⟨2, 1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055350
 
-/-! ### K3_0055394: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055394: status `holdout` via `unresolved` -/
 namespace K3_0055394
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18439,12 +18439,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055394
 
-/-! ### K3_0055405: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055405: status `holdout` via `unresolved` -/
 namespace K3_0055405
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18453,12 +18453,12 @@ def M2 : Mat2 := ⟨1, -1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055405
 
-/-! ### K3_0055418: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055418: status `holdout` via `unresolved` -/
 namespace K3_0055418
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18467,12 +18467,12 @@ def M2 : Mat2 := ⟨1, -1, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055418
 
-/-! ### K3_0055431: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055431: status `holdout` via `unresolved` -/
 namespace K3_0055431
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18481,12 +18481,12 @@ def M2 : Mat2 := ⟨1, 0, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055431
 
-/-! ### K3_0055440: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.77e-04) -/
+/-! ### K3_0055440: status `holdout` via `unresolved` -/
 namespace K3_0055440
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18500,7 +18500,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0055440
 
-/-! ### K3_0055455: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055455: status `holdout` via `unresolved` -/
 namespace K3_0055455
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18509,12 +18509,12 @@ def M2 : Mat2 := ⟨1, 1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055455
 
-/-! ### K3_0055467: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.52e-04) -/
+/-! ### K3_0055467: status `holdout` via `unresolved` -/
 namespace K3_0055467
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18528,7 +18528,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0055467
 
-/-! ### K3_0055470: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055470: status `holdout` via `unresolved` -/
 namespace K3_0055470
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18537,12 +18537,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055470
 
-/-! ### K3_0055474: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055474: status `holdout` via `unresolved` -/
 namespace K3_0055474
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18551,12 +18551,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055474
 
-/-! ### K3_0055480: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055480: status `holdout` via `unresolved` -/
 namespace K3_0055480
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18565,12 +18565,12 @@ def M2 : Mat2 := ⟨1, 2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055480
 
-/-! ### K3_0055524: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055524: status `holdout` via `unresolved` -/
 namespace K3_0055524
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18579,12 +18579,12 @@ def M2 : Mat2 := ⟨2, -1, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055524
 
-/-! ### K3_0055529: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055529: status `holdout` via `unresolved` -/
 namespace K3_0055529
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18593,12 +18593,12 @@ def M2 : Mat2 := ⟨2, -1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055529
 
-/-! ### K3_0055533: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055533: status `holdout` via `unresolved` -/
 namespace K3_0055533
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18607,12 +18607,12 @@ def M2 : Mat2 := ⟨2, -1, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055533
 
-/-! ### K3_0055540: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055540: status `holdout` via `unresolved` -/
 namespace K3_0055540
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18621,12 +18621,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055540
 
-/-! ### K3_0055548: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055548: status `holdout` via `unresolved` -/
 namespace K3_0055548
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18635,12 +18635,12 @@ def M2 : Mat2 := ⟨2, 0, -2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055548
 
-/-! ### K3_0055569: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.03e-03) -/
+/-! ### K3_0055569: status `holdout` via `unresolved` -/
 namespace K3_0055569
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18649,12 +18649,12 @@ def M2 : Mat2 := ⟨2, 1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055569
 
-/-! ### K3_0055579: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055579: status `holdout` via `unresolved` -/
 namespace K3_0055579
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18663,12 +18663,12 @@ def M2 : Mat2 := ⟨2, 1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055579
 
-/-! ### K3_0055586: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.84e-05) -/
+/-! ### K3_0055586: status `holdout` via `unresolved` -/
 namespace K3_0055586
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18682,7 +18682,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0055586
 
-/-! ### K3_0055589: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055589: status `holdout` via `unresolved` -/
 namespace K3_0055589
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18691,12 +18691,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055589
 
-/-! ### K3_0055590: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.85e-05) -/
+/-! ### K3_0055590: status `holdout` via `unresolved` -/
 namespace K3_0055590
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18710,7 +18710,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0055590
 
-/-! ### K3_0055612: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055612: status `holdout` via `unresolved` -/
 namespace K3_0055612
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18719,12 +18719,12 @@ def M2 : Mat2 := ⟨2, 2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055612
 
-/-! ### K3_0055636: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055636: status `holdout` via `unresolved` -/
 namespace K3_0055636
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18733,12 +18733,12 @@ def M2 : Mat2 := ⟨1, -1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055636
 
-/-! ### K3_0055640: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055640: status `holdout` via `unresolved` -/
 namespace K3_0055640
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18747,12 +18747,12 @@ def M2 : Mat2 := ⟨1, 0, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055640
 
-/-! ### K3_0055659: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055659: status `holdout` via `unresolved` -/
 namespace K3_0055659
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18761,12 +18761,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055659
 
-/-! ### K3_0055663: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055663: status `holdout` via `unresolved` -/
 namespace K3_0055663
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18775,12 +18775,12 @@ def M2 : Mat2 := ⟨1, 0, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055663
 
-/-! ### K3_0055665: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055665: status `holdout` via `unresolved` -/
 namespace K3_0055665
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18789,12 +18789,12 @@ def M2 : Mat2 := ⟨1, 1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055665
 
-/-! ### K3_0055675: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055675: status `holdout` via `unresolved` -/
 namespace K3_0055675
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18803,12 +18803,12 @@ def M2 : Mat2 := ⟨1, 1, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055675
 
-/-! ### K3_0055685: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055685: status `holdout` via `unresolved` -/
 namespace K3_0055685
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18817,12 +18817,12 @@ def M2 : Mat2 := ⟨1, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055685
 
-/-! ### K3_0055689: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055689: status `holdout` via `unresolved` -/
 namespace K3_0055689
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18831,12 +18831,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055689
 
-/-! ### K3_0055693: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055693: status `holdout` via `unresolved` -/
 namespace K3_0055693
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18845,12 +18845,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055693
 
-/-! ### K3_0055699: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055699: status `holdout` via `unresolved` -/
 namespace K3_0055699
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18859,12 +18859,12 @@ def M2 : Mat2 := ⟨1, 2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055699
 
-/-! ### K3_0055709: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055709: status `holdout` via `unresolved` -/
 namespace K3_0055709
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18873,12 +18873,12 @@ def M2 : Mat2 := ⟨1, 2, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055709
 
-/-! ### K3_0055713: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055713: status `holdout` via `unresolved` -/
 namespace K3_0055713
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18887,12 +18887,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055713
 
-/-! ### K3_0055794: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.36e-04) -/
+/-! ### K3_0055794: status `holdout` via `unresolved` -/
 namespace K3_0055794
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18906,7 +18906,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0055794
 
-/-! ### K3_0055819: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055819: status `holdout` via `unresolved` -/
 namespace K3_0055819
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18915,12 +18915,12 @@ def M2 : Mat2 := ⟨2, 2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055819
 
-/-! ### K3_0055854: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055854: status `holdout` via `unresolved` -/
 namespace K3_0055854
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18929,12 +18929,12 @@ def M2 : Mat2 := ⟨1, -1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055854
 
-/-! ### K3_0055906: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055906: status `holdout` via `unresolved` -/
 namespace K3_0055906
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18943,12 +18943,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055906
 
-/-! ### K3_0055910: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055910: status `holdout` via `unresolved` -/
 namespace K3_0055910
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18957,12 +18957,12 @@ def M2 : Mat2 := ⟨1, 2, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055910
 
-/-! ### K3_0055926: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055926: status `holdout` via `unresolved` -/
 namespace K3_0055926
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18971,12 +18971,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055926
 
-/-! ### K3_0055944: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0055944: status `holdout` via `unresolved` -/
 namespace K3_0055944
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -18985,12 +18985,12 @@ def M2 : Mat2 := ⟨2, -2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0055944
 
-/-! ### K3_0055965: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.47e-04) -/
+/-! ### K3_0055965: status `holdout` via `unresolved` -/
 namespace K3_0055965
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19004,7 +19004,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0055965
 
-/-! ### K3_0056005: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0056005: status `holdout` via `unresolved` -/
 namespace K3_0056005
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19013,12 +19013,12 @@ def M2 : Mat2 := ⟨2, 1, -2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0056005
 
-/-! ### K3_0056012: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0056012: status `holdout` via `unresolved` -/
 namespace K3_0056012
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19027,12 +19027,12 @@ def M2 : Mat2 := ⟨2, 1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0056012
 
-/-! ### K3_0056278: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0056278: status `holdout` via `unresolved` -/
 namespace K3_0056278
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19041,12 +19041,12 @@ def M2 : Mat2 := ⟨1, -1, 0, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0056278
 
-/-! ### K3_0056318: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0056318: status `holdout` via `unresolved` -/
 namespace K3_0056318
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19055,12 +19055,12 @@ def M2 : Mat2 := ⟨1, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0056318
 
-/-! ### K3_0056427: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0056427: status `holdout` via `unresolved` -/
 namespace K3_0056427
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19069,12 +19069,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0056427
 
-/-! ### K3_0056509: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.29e-04) -/
+/-! ### K3_0056509: status `holdout` via `unresolved` -/
 namespace K3_0056509
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19088,7 +19088,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0056509
 
-/-! ### K3_0056524: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0056524: status `holdout` via `unresolved` -/
 namespace K3_0056524
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19097,12 +19097,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0056524
 
-/-! ### K3_0056554: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.85e-03) -/
+/-! ### K3_0056554: status `holdout` via `unresolved` -/
 namespace K3_0056554
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19111,12 +19111,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0056554
 
-/-! ### K3_0056556: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0056556: status `holdout` via `unresolved` -/
 namespace K3_0056556
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19125,12 +19125,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0056556
 
-/-! ### K3_0056558: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0056558: status `holdout` via `unresolved` -/
 namespace K3_0056558
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19139,12 +19139,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0056558
 
-/-! ### K3_0056564: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0056564: status `holdout` via `unresolved` -/
 namespace K3_0056564
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19153,12 +19153,12 @@ def M2 : Mat2 := ⟨1, 2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0056564
 
-/-! ### K3_0056576: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0056576: status `holdout` via `unresolved` -/
 namespace K3_0056576
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19167,12 +19167,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0056576
 
-/-! ### K3_0056588: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0056588: status `holdout` via `unresolved` -/
 namespace K3_0056588
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19181,12 +19181,12 @@ def M2 : Mat2 := ⟨2, -2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0056588
 
-/-! ### K3_0056612: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0056612: status `holdout` via `unresolved` -/
 namespace K3_0056612
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19195,12 +19195,12 @@ def M2 : Mat2 := ⟨2, -1, -1, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0056612
 
-/-! ### K3_0056617: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.44e-04) -/
+/-! ### K3_0056617: status `holdout` via `unresolved` -/
 namespace K3_0056617
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19214,7 +19214,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0056617
 
-/-! ### K3_0056697: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0056697: status `holdout` via `unresolved` -/
 namespace K3_0056697
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19223,12 +19223,12 @@ def M2 : Mat2 := ⟨2, 2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0056697
 
-/-! ### K3_0056745: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.21e-04) -/
+/-! ### K3_0056745: status `holdout` via `unresolved` -/
 namespace K3_0056745
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19242,7 +19242,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0056745
 
-/-! ### K3_0057143: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0057143: status `holdout` via `unresolved` -/
 namespace K3_0057143
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19251,12 +19251,12 @@ def M2 : Mat2 := ⟨1, 0, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0057143
 
-/-! ### K3_0057148: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0057148: status `holdout` via `unresolved` -/
 namespace K3_0057148
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19265,12 +19265,12 @@ def M2 : Mat2 := ⟨1, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0057148
 
-/-! ### K3_0057214: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0057214: status `holdout` via `unresolved` -/
 namespace K3_0057214
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19279,12 +19279,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0057214
 
-/-! ### K3_0057252: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.40e-03) -/
+/-! ### K3_0057252: status `holdout` via `unresolved` -/
 namespace K3_0057252
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19293,12 +19293,12 @@ def M2 : Mat2 := ⟨2, -1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0057252
 
-/-! ### K3_0057261: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.28e-03) -/
+/-! ### K3_0057261: status `holdout` via `unresolved` -/
 namespace K3_0057261
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19307,12 +19307,12 @@ def M2 : Mat2 := ⟨2, -1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0057261
 
-/-! ### K3_0057272: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0057272: status `holdout` via `unresolved` -/
 namespace K3_0057272
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19321,12 +19321,12 @@ def M2 : Mat2 := ⟨2, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0057272
 
-/-! ### K3_0057296: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0057296: status `holdout` via `unresolved` -/
 namespace K3_0057296
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19335,12 +19335,12 @@ def M2 : Mat2 := ⟨2, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0057296
 
-/-! ### K3_0057300: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0057300: status `holdout` via `unresolved` -/
 namespace K3_0057300
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19349,12 +19349,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0057300
 
-/-! ### K3_0057312: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0057312: status `holdout` via `unresolved` -/
 namespace K3_0057312
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19363,12 +19363,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0057312
 
-/-! ### K3_0057332: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0057332: status `holdout` via `unresolved` -/
 namespace K3_0057332
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19377,12 +19377,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0057332
 
-/-! ### K3_0057361: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.71e-06) -/
+/-! ### K3_0057361: status `holdout` via `unresolved` -/
 namespace K3_0057361
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19396,7 +19396,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0057361
 
-/-! ### K3_0057374: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.71e-06) -/
+/-! ### K3_0057374: status `holdout` via `unresolved` -/
 namespace K3_0057374
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19410,7 +19410,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0057374
 
-/-! ### K3_0057404: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.71e-06) -/
+/-! ### K3_0057404: status `holdout` via `unresolved` -/
 namespace K3_0057404
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19424,7 +19424,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0057404
 
-/-! ### K3_0057408: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.71e-06) -/
+/-! ### K3_0057408: status `holdout` via `unresolved` -/
 namespace K3_0057408
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19438,7 +19438,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0057408
 
-/-! ### K3_0057438: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.71e-06) -/
+/-! ### K3_0057438: status `holdout` via `unresolved` -/
 namespace K3_0057438
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19452,7 +19452,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0057438
 
-/-! ### K3_0057447: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.71e-06) -/
+/-! ### K3_0057447: status `holdout` via `unresolved` -/
 namespace K3_0057447
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19466,7 +19466,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0057447
 
-/-! ### K3_0057473: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.71e-06) -/
+/-! ### K3_0057473: status `holdout` via `unresolved` -/
 namespace K3_0057473
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19480,7 +19480,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0057473
 
-/-! ### K3_0057479: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.71e-06) -/
+/-! ### K3_0057479: status `holdout` via `unresolved` -/
 namespace K3_0057479
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19494,7 +19494,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0057479
 
-/-! ### K3_0057484: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.71e-06) -/
+/-! ### K3_0057484: status `holdout` via `unresolved` -/
 namespace K3_0057484
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19508,7 +19508,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0057484
 
-/-! ### K3_0057494: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.71e-06) -/
+/-! ### K3_0057494: status `holdout` via `unresolved` -/
 namespace K3_0057494
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19522,7 +19522,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0057494
 
-/-! ### K3_0057503: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.71e-06) -/
+/-! ### K3_0057503: status `holdout` via `unresolved` -/
 namespace K3_0057503
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19536,7 +19536,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0057503
 
-/-! ### K3_0057518: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.71e-06) -/
+/-! ### K3_0057518: status `holdout` via `unresolved` -/
 namespace K3_0057518
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19550,7 +19550,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0057518
 
-/-! ### K3_0057533: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.71e-06) -/
+/-! ### K3_0057533: status `holdout` via `unresolved` -/
 namespace K3_0057533
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19564,7 +19564,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0057533
 
-/-! ### K3_0057544: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.71e-06) -/
+/-! ### K3_0057544: status `holdout` via `unresolved` -/
 namespace K3_0057544
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19578,7 +19578,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0057544
 
-/-! ### K3_0057563: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0057563: status `holdout` via `unresolved` -/
 namespace K3_0057563
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19587,12 +19587,12 @@ def M2 : Mat2 := ⟨1, -1, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0057563
 
-/-! ### K3_0057571: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0057571: status `holdout` via `unresolved` -/
 namespace K3_0057571
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19601,12 +19601,12 @@ def M2 : Mat2 := ⟨1, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0057571
 
-/-! ### K3_0057585: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0057585: status `holdout` via `unresolved` -/
 namespace K3_0057585
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19615,12 +19615,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0057585
 
-/-! ### K3_0057595: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0057595: status `holdout` via `unresolved` -/
 namespace K3_0057595
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19629,12 +19629,12 @@ def M2 : Mat2 := ⟨1, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0057595
 
-/-! ### K3_0057612: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.52e-04) -/
+/-! ### K3_0057612: status `holdout` via `unresolved` -/
 namespace K3_0057612
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19648,7 +19648,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0057612
 
-/-! ### K3_0057619: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0057619: status `holdout` via `unresolved` -/
 namespace K3_0057619
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19657,12 +19657,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0057619
 
-/-! ### K3_0057758: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0057758: status `holdout` via `unresolved` -/
 namespace K3_0057758
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19671,12 +19671,12 @@ def M2 : Mat2 := ⟨2, 2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0057758
 
-/-! ### K3_0057977: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0057977: status `holdout` via `unresolved` -/
 namespace K3_0057977
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19685,12 +19685,12 @@ def M2 : Mat2 := ⟨1, -1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0057977
 
-/-! ### K3_0057982: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0057982: status `holdout` via `unresolved` -/
 namespace K3_0057982
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19699,12 +19699,12 @@ def M2 : Mat2 := ⟨1, 0, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0057982
 
-/-! ### K3_0058006: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058006: status `holdout` via `unresolved` -/
 namespace K3_0058006
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19713,12 +19713,12 @@ def M2 : Mat2 := ⟨1, 1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058006
 
-/-! ### K3_0058070: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058070: status `holdout` via `unresolved` -/
 namespace K3_0058070
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19727,12 +19727,12 @@ def M2 : Mat2 := ⟨2, -2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058070
 
-/-! ### K3_0058095: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058095: status `holdout` via `unresolved` -/
 namespace K3_0058095
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19741,12 +19741,12 @@ def M2 : Mat2 := ⟨2, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058095
 
-/-! ### K3_0058119: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058119: status `holdout` via `unresolved` -/
 namespace K3_0058119
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19755,12 +19755,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058119
 
-/-! ### K3_0058129: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058129: status `holdout` via `unresolved` -/
 namespace K3_0058129
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19769,12 +19769,12 @@ def M2 : Mat2 := ⟨2, 1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058129
 
-/-! ### K3_0058144: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058144: status `holdout` via `unresolved` -/
 namespace K3_0058144
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19783,12 +19783,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058144
 
-/-! ### K3_0058169: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058169: status `holdout` via `unresolved` -/
 namespace K3_0058169
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19797,12 +19797,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058169
 
-/-! ### K3_0058189: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058189: status `holdout` via `unresolved` -/
 namespace K3_0058189
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19811,12 +19811,12 @@ def M2 : Mat2 := ⟨1, 0, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058189
 
-/-! ### K3_0058214: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058214: status `holdout` via `unresolved` -/
 namespace K3_0058214
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19825,12 +19825,12 @@ def M2 : Mat2 := ⟨1, 1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058214
 
-/-! ### K3_0058238: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058238: status `holdout` via `unresolved` -/
 namespace K3_0058238
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19839,12 +19839,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058238
 
-/-! ### K3_0058242: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.46e-04) -/
+/-! ### K3_0058242: status `holdout` via `unresolved` -/
 namespace K3_0058242
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19858,7 +19858,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0058242
 
-/-! ### K3_0058298: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.40e-03) -/
+/-! ### K3_0058298: status `holdout` via `unresolved` -/
 namespace K3_0058298
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19867,12 +19867,12 @@ def M2 : Mat2 := ⟨2, -1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058298
 
-/-! ### K3_0058303: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058303: status `holdout` via `unresolved` -/
 namespace K3_0058303
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19881,12 +19881,12 @@ def M2 : Mat2 := ⟨2, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058303
 
-/-! ### K3_0058328: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.77e-03) -/
+/-! ### K3_0058328: status `holdout` via `unresolved` -/
 namespace K3_0058328
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19895,12 +19895,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058328
 
-/-! ### K3_0058346: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058346: status `holdout` via `unresolved` -/
 namespace K3_0058346
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19909,12 +19909,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058346
 
-/-! ### K3_0058378: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058378: status `holdout` via `unresolved` -/
 namespace K3_0058378
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19923,12 +19923,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058378
 
-/-! ### K3_0058397: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058397: status `holdout` via `unresolved` -/
 namespace K3_0058397
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19937,12 +19937,12 @@ def M2 : Mat2 := ⟨1, 0, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058397
 
-/-! ### K3_0058402: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058402: status `holdout` via `unresolved` -/
 namespace K3_0058402
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19951,12 +19951,12 @@ def M2 : Mat2 := ⟨1, 0, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058402
 
-/-! ### K3_0058421: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058421: status `holdout` via `unresolved` -/
 namespace K3_0058421
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19965,12 +19965,12 @@ def M2 : Mat2 := ⟨1, 1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058421
 
-/-! ### K3_0058427: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058427: status `holdout` via `unresolved` -/
 namespace K3_0058427
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19979,12 +19979,12 @@ def M2 : Mat2 := ⟨1, 1, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058427
 
-/-! ### K3_0058431: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058431: status `holdout` via `unresolved` -/
 namespace K3_0058431
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -19993,12 +19993,12 @@ def M2 : Mat2 := ⟨1, 1, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058431
 
-/-! ### K3_0058446: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058446: status `holdout` via `unresolved` -/
 namespace K3_0058446
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20007,12 +20007,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058446
 
-/-! ### K3_0058451: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058451: status `holdout` via `unresolved` -/
 namespace K3_0058451
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20021,12 +20021,12 @@ def M2 : Mat2 := ⟨1, 2, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058451
 
-/-! ### K3_0058456: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058456: status `holdout` via `unresolved` -/
 namespace K3_0058456
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20035,12 +20035,12 @@ def M2 : Mat2 := ⟨1, 2, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058456
 
-/-! ### K3_0058514: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058514: status `holdout` via `unresolved` -/
 namespace K3_0058514
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20049,12 +20049,12 @@ def M2 : Mat2 := ⟨2, -1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058514
 
-/-! ### K3_0058520: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058520: status `holdout` via `unresolved` -/
 namespace K3_0058520
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20063,12 +20063,12 @@ def M2 : Mat2 := ⟨2, 0, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058520
 
-/-! ### K3_0058525: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058525: status `holdout` via `unresolved` -/
 namespace K3_0058525
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20077,12 +20077,12 @@ def M2 : Mat2 := ⟨2, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058525
 
-/-! ### K3_0058544: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058544: status `holdout` via `unresolved` -/
 namespace K3_0058544
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20091,12 +20091,12 @@ def M2 : Mat2 := ⟨2, 1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058544
 
-/-! ### K3_0058546: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058546: status `holdout` via `unresolved` -/
 namespace K3_0058546
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20105,12 +20105,12 @@ def M2 : Mat2 := ⟨2, 1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058546
 
-/-! ### K3_0058549: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058549: status `holdout` via `unresolved` -/
 namespace K3_0058549
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20119,12 +20119,12 @@ def M2 : Mat2 := ⟨2, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058549
 
-/-! ### K3_0058550: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.19e-04) -/
+/-! ### K3_0058550: status `holdout` via `unresolved` -/
 namespace K3_0058550
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20138,7 +20138,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0058550
 
-/-! ### K3_0058551: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058551: status `holdout` via `unresolved` -/
 namespace K3_0058551
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20147,12 +20147,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058551
 
-/-! ### K3_0058554: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.56e-04) -/
+/-! ### K3_0058554: status `holdout` via `unresolved` -/
 namespace K3_0058554
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20166,7 +20166,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0058554
 
-/-! ### K3_0058571: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058571: status `holdout` via `unresolved` -/
 namespace K3_0058571
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20175,12 +20175,12 @@ def M2 : Mat2 := ⟨2, 2, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058571
 
-/-! ### K3_0058574: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058574: status `holdout` via `unresolved` -/
 namespace K3_0058574
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20189,12 +20189,12 @@ def M2 : Mat2 := ⟨2, 2, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058574
 
-/-! ### K3_0058576: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.98e-03) -/
+/-! ### K3_0058576: status `holdout` via `unresolved` -/
 namespace K3_0058576
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20203,12 +20203,12 @@ def M2 : Mat2 := ⟨2, 2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058576
 
-/-! ### K3_0058579: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0058579: status `holdout` via `unresolved` -/
 namespace K3_0058579
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20217,12 +20217,12 @@ def M2 : Mat2 := ⟨2, 2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0058579
 
-/-! ### K3_0059206: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0059206: status `holdout` via `unresolved` -/
 namespace K3_0059206
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20231,12 +20231,12 @@ def M2 : Mat2 := ⟨1, -1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0059206
 
-/-! ### K3_0059329: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0059329: status `holdout` via `unresolved` -/
 namespace K3_0059329
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20245,12 +20245,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0059329
 
-/-! ### K3_0059610: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.38e-05) -/
+/-! ### K3_0059610: status `holdout` via `unresolved` -/
 namespace K3_0059610
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20264,7 +20264,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0059610
 
-/-! ### K3_0059616: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.20e-04) -/
+/-! ### K3_0059616: status `holdout` via `unresolved` -/
 namespace K3_0059616
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20278,7 +20278,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0059616
 
-/-! ### K3_0059617: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.20e-04) -/
+/-! ### K3_0059617: status `holdout` via `unresolved` -/
 namespace K3_0059617
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20292,7 +20292,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0059617
 
-/-! ### K3_0059626: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.20e-04) -/
+/-! ### K3_0059626: status `holdout` via `unresolved` -/
 namespace K3_0059626
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20306,7 +20306,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0059626
 
-/-! ### K3_0059632: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.20e-04) -/
+/-! ### K3_0059632: status `holdout` via `unresolved` -/
 namespace K3_0059632
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20320,7 +20320,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0059632
 
-/-! ### K3_0059642: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.20e-04) -/
+/-! ### K3_0059642: status `holdout` via `unresolved` -/
 namespace K3_0059642
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20334,7 +20334,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0059642
 
-/-! ### K3_0059647: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.20e-04) -/
+/-! ### K3_0059647: status `holdout` via `unresolved` -/
 namespace K3_0059647
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20348,7 +20348,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0059647
 
-/-! ### K3_0059651: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.20e-04) -/
+/-! ### K3_0059651: status `holdout` via `unresolved` -/
 namespace K3_0059651
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20362,7 +20362,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0059651
 
-/-! ### K3_0059662: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.20e-04) -/
+/-! ### K3_0059662: status `holdout` via `unresolved` -/
 namespace K3_0059662
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20376,7 +20376,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0059662
 
-/-! ### K3_0059666: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.20e-04) -/
+/-! ### K3_0059666: status `holdout` via `unresolved` -/
 namespace K3_0059666
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20390,7 +20390,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0059666
 
-/-! ### K3_0059672: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.20e-04) -/
+/-! ### K3_0059672: status `holdout` via `unresolved` -/
 namespace K3_0059672
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20404,7 +20404,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0059672
 
-/-! ### K3_0059677: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.20e-04) -/
+/-! ### K3_0059677: status `holdout` via `unresolved` -/
 namespace K3_0059677
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20418,7 +20418,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0059677
 
-/-! ### K3_0059701: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.20e-04) -/
+/-! ### K3_0059701: status `holdout` via `unresolved` -/
 namespace K3_0059701
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20432,7 +20432,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0059701
 
-/-! ### K3_0059714: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.20e-04) -/
+/-! ### K3_0059714: status `holdout` via `unresolved` -/
 namespace K3_0059714
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20446,7 +20446,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0059714
 
-/-! ### K3_0059719: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.20e-04) -/
+/-! ### K3_0059719: status `holdout` via `unresolved` -/
 namespace K3_0059719
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20460,7 +20460,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0059719
 
-/-! ### K3_0059762: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.20e-04) -/
+/-! ### K3_0059762: status `holdout` via `unresolved` -/
 namespace K3_0059762
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20474,7 +20474,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0059762
 
-/-! ### K3_0059766: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.20e-04) -/
+/-! ### K3_0059766: status `holdout` via `unresolved` -/
 namespace K3_0059766
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20488,7 +20488,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0059766
 
-/-! ### K3_0059767: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.20e-04) -/
+/-! ### K3_0059767: status `holdout` via `unresolved` -/
 namespace K3_0059767
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20502,7 +20502,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0059767
 
-/-! ### K3_0059768: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.17e-04) -/
+/-! ### K3_0059768: status `holdout` via `unresolved` -/
 namespace K3_0059768
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20516,7 +20516,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0059768
 
-/-! ### K3_0059771: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.20e-04) -/
+/-! ### K3_0059771: status `holdout` via `unresolved` -/
 namespace K3_0059771
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20530,7 +20530,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0059771
 
-/-! ### K3_0059816: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0059816: status `holdout` via `unresolved` -/
 namespace K3_0059816
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20539,12 +20539,12 @@ def M2 : Mat2 := ⟨1, 0, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0059816
 
-/-! ### K3_0059822: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0059822: status `holdout` via `unresolved` -/
 namespace K3_0059822
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20553,12 +20553,12 @@ def M2 : Mat2 := ⟨1, 0, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0059822
 
-/-! ### K3_0059825: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0059825: status `holdout` via `unresolved` -/
 namespace K3_0059825
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20567,12 +20567,12 @@ def M2 : Mat2 := ⟨1, 0, 0, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0059825
 
-/-! ### K3_0059831: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0059831: status `holdout` via `unresolved` -/
 namespace K3_0059831
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20581,12 +20581,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0059831
 
-/-! ### K3_0059835: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0059835: status `holdout` via `unresolved` -/
 namespace K3_0059835
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20595,12 +20595,12 @@ def M2 : Mat2 := ⟨1, 0, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0059835
 
-/-! ### K3_0059847: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0059847: status `holdout` via `unresolved` -/
 namespace K3_0059847
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20609,12 +20609,12 @@ def M2 : Mat2 := ⟨1, 1, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0059847
 
-/-! ### K3_0059861: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.85e-03) -/
+/-! ### K3_0059861: status `holdout` via `unresolved` -/
 namespace K3_0059861
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20623,12 +20623,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0059861
 
-/-! ### K3_0059865: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.17e-05) -/
+/-! ### K3_0059865: status `holdout` via `unresolved` -/
 namespace K3_0059865
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20642,7 +20642,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0059865
 
-/-! ### K3_0059871: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0059871: status `holdout` via `unresolved` -/
 namespace K3_0059871
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20651,12 +20651,12 @@ def M2 : Mat2 := ⟨1, 2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0059871
 
-/-! ### K3_0059885: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0059885: status `holdout` via `unresolved` -/
 namespace K3_0059885
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20665,12 +20665,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0059885
 
-/-! ### K3_0059896: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0059896: status `holdout` via `unresolved` -/
 namespace K3_0059896
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20679,12 +20679,12 @@ def M2 : Mat2 := ⟨2, -2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0059896
 
-/-! ### K3_0059940: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0059940: status `holdout` via `unresolved` -/
 namespace K3_0059940
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20693,12 +20693,12 @@ def M2 : Mat2 := ⟨2, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0059940
 
-/-! ### K3_0059962: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0059962: status `holdout` via `unresolved` -/
 namespace K3_0059962
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20707,12 +20707,12 @@ def M2 : Mat2 := ⟨2, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0059962
 
-/-! ### K3_0059991: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0059991: status `holdout` via `unresolved` -/
 namespace K3_0059991
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20721,12 +20721,12 @@ def M2 : Mat2 := ⟨2, 2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0059991
 
-/-! ### K3_0060204: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.82e-03) -/
+/-! ### K3_0060204: status `holdout` via `unresolved` -/
 namespace K3_0060204
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20735,12 +20735,12 @@ def M2 : Mat2 := ⟨1, 0, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060204
 
-/-! ### K3_0060208: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.81e-04) -/
+/-! ### K3_0060208: status `holdout` via `unresolved` -/
 namespace K3_0060208
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20754,7 +20754,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0060208
 
-/-! ### K3_0060217: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.82e-03) -/
+/-! ### K3_0060217: status `holdout` via `unresolved` -/
 namespace K3_0060217
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20763,12 +20763,12 @@ def M2 : Mat2 := ⟨1, 0, 0, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060217
 
-/-! ### K3_0060223: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.82e-03) -/
+/-! ### K3_0060223: status `holdout` via `unresolved` -/
 namespace K3_0060223
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20777,12 +20777,12 @@ def M2 : Mat2 := ⟨1, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060223
 
-/-! ### K3_0060251: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.82e-03) -/
+/-! ### K3_0060251: status `holdout` via `unresolved` -/
 namespace K3_0060251
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20791,12 +20791,12 @@ def M2 : Mat2 := ⟨1, 1, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060251
 
-/-! ### K3_0060257: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.82e-03) -/
+/-! ### K3_0060257: status `holdout` via `unresolved` -/
 namespace K3_0060257
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20805,12 +20805,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060257
 
-/-! ### K3_0060333: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.32e-04) -/
+/-! ### K3_0060333: status `holdout` via `unresolved` -/
 namespace K3_0060333
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20824,7 +20824,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0060333
 
-/-! ### K3_0060336: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.20e-03) -/
+/-! ### K3_0060336: status `holdout` via `unresolved` -/
 namespace K3_0060336
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20833,12 +20833,12 @@ def M2 : Mat2 := ⟨2, 0, -1, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060336
 
-/-! ### K3_0060426: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.85e-04) -/
+/-! ### K3_0060426: status `holdout` via `unresolved` -/
 namespace K3_0060426
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20852,7 +20852,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0060426
 
-/-! ### K3_0060427: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0060427: status `holdout` via `unresolved` -/
 namespace K3_0060427
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20861,12 +20861,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060427
 
-/-! ### K3_0060436: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0060436: status `holdout` via `unresolved` -/
 namespace K3_0060436
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20875,12 +20875,12 @@ def M2 : Mat2 := ⟨1, 1, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060436
 
-/-! ### K3_0060441: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0060441: status `holdout` via `unresolved` -/
 namespace K3_0060441
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20889,12 +20889,12 @@ def M2 : Mat2 := ⟨1, 1, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060441
 
-/-! ### K3_0060445: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.55e-03) -/
+/-! ### K3_0060445: status `holdout` via `unresolved` -/
 namespace K3_0060445
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20903,12 +20903,12 @@ def M2 : Mat2 := ⟨1, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060445
 
-/-! ### K3_0060446: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0060446: status `holdout` via `unresolved` -/
 namespace K3_0060446
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20917,12 +20917,12 @@ def M2 : Mat2 := ⟨1, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060446
 
-/-! ### K3_0060447: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.52e-04) -/
+/-! ### K3_0060447: status `holdout` via `unresolved` -/
 namespace K3_0060447
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20936,7 +20936,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0060447
 
-/-! ### K3_0060450: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0060450: status `holdout` via `unresolved` -/
 namespace K3_0060450
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20945,12 +20945,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060450
 
-/-! ### K3_0060452: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0060452: status `holdout` via `unresolved` -/
 namespace K3_0060452
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20959,12 +20959,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060452
 
-/-! ### K3_0060454: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0060454: status `holdout` via `unresolved` -/
 namespace K3_0060454
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20973,12 +20973,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060454
 
-/-! ### K3_0060456: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0060456: status `holdout` via `unresolved` -/
 namespace K3_0060456
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -20987,12 +20987,12 @@ def M2 : Mat2 := ⟨1, 2, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060456
 
-/-! ### K3_0060457: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0060457: status `holdout` via `unresolved` -/
 namespace K3_0060457
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21001,12 +21001,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060457
 
-/-! ### K3_0060459: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0060459: status `holdout` via `unresolved` -/
 namespace K3_0060459
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21015,12 +21015,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060459
 
-/-! ### K3_0060460: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0060460: status `holdout` via `unresolved` -/
 namespace K3_0060460
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21029,12 +21029,12 @@ def M2 : Mat2 := ⟨1, 2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060460
 
-/-! ### K3_0060461: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0060461: status `holdout` via `unresolved` -/
 namespace K3_0060461
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21043,12 +21043,12 @@ def M2 : Mat2 := ⟨1, 2, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060461
 
-/-! ### K3_0060465: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0060465: status `holdout` via `unresolved` -/
 namespace K3_0060465
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21057,12 +21057,12 @@ def M2 : Mat2 := ⟨1, 2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060465
 
-/-! ### K3_0060466: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0060466: status `holdout` via `unresolved` -/
 namespace K3_0060466
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21071,12 +21071,12 @@ def M2 : Mat2 := ⟨1, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060466
 
-/-! ### K3_0060471: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0060471: status `holdout` via `unresolved` -/
 namespace K3_0060471
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21085,12 +21085,12 @@ def M2 : Mat2 := ⟨1, 2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060471
 
-/-! ### K3_0060472: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0060472: status `holdout` via `unresolved` -/
 namespace K3_0060472
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21099,12 +21099,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060472
 
-/-! ### K3_0060505: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.72e-04) -/
+/-! ### K3_0060505: status `holdout` via `unresolved` -/
 namespace K3_0060505
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21118,7 +21118,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0060505
 
-/-! ### K3_0060515: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0060515: status `holdout` via `unresolved` -/
 namespace K3_0060515
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21127,12 +21127,12 @@ def M2 : Mat2 := ⟨2, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060515
 
-/-! ### K3_0060520: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0060520: status `holdout` via `unresolved` -/
 namespace K3_0060520
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21141,12 +21141,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060520
 
-/-! ### K3_0060584: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0060584: status `holdout` via `unresolved` -/
 namespace K3_0060584
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21155,12 +21155,12 @@ def M2 : Mat2 := ⟨2, 2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060584
 
-/-! ### K3_0060594: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0060594: status `holdout` via `unresolved` -/
 namespace K3_0060594
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21169,12 +21169,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060594
 
-/-! ### K3_0060640: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.14e-04) -/
+/-! ### K3_0060640: status `holdout` via `unresolved` -/
 namespace K3_0060640
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21188,7 +21188,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0060640
 
-/-! ### K3_0060680: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0060680: status `holdout` via `unresolved` -/
 namespace K3_0060680
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21197,12 +21197,12 @@ def M2 : Mat2 := ⟨2, -2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060680
 
-/-! ### K3_0060685: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0060685: status `holdout` via `unresolved` -/
 namespace K3_0060685
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21211,12 +21211,12 @@ def M2 : Mat2 := ⟨2, -2, 0, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060685
 
-/-! ### K3_0060690: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0060690: status `holdout` via `unresolved` -/
 namespace K3_0060690
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21225,12 +21225,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060690
 
-/-! ### K3_0060704: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0060704: status `holdout` via `unresolved` -/
 namespace K3_0060704
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21239,12 +21239,12 @@ def M2 : Mat2 := ⟨2, -1, -1, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060704
 
-/-! ### K3_0060762: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0060762: status `holdout` via `unresolved` -/
 namespace K3_0060762
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21253,12 +21253,12 @@ def M2 : Mat2 := ⟨2, 1, 1, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060762
 
-/-! ### K3_0060764: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0060764: status `holdout` via `unresolved` -/
 namespace K3_0060764
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21267,12 +21267,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060764
 
-/-! ### K3_0060768: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0060768: status `holdout` via `unresolved` -/
 namespace K3_0060768
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21281,12 +21281,12 @@ def M2 : Mat2 := ⟨2, 1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060768
 
-/-! ### K3_0060788: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0060788: status `holdout` via `unresolved` -/
 namespace K3_0060788
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21295,12 +21295,12 @@ def M2 : Mat2 := ⟨2, 2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0060788
 
-/-! ### K3_0061006: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061006: status `holdout` via `unresolved` -/
 namespace K3_0061006
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21309,12 +21309,12 @@ def M2 : Mat2 := ⟨1, 1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061006
 
-/-! ### K3_0061060: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.60e-04) -/
+/-! ### K3_0061060: status `holdout` via `unresolved` -/
 namespace K3_0061060
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21328,7 +21328,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0061060
 
-/-! ### K3_0061070: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061070: status `holdout` via `unresolved` -/
 namespace K3_0061070
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21337,12 +21337,12 @@ def M2 : Mat2 := ⟨2, -2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061070
 
-/-! ### K3_0061074: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061074: status `holdout` via `unresolved` -/
 namespace K3_0061074
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21351,12 +21351,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061074
 
-/-! ### K3_0061085: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.72e-04) -/
+/-! ### K3_0061085: status `holdout` via `unresolved` -/
 namespace K3_0061085
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21370,7 +21370,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0061085
 
-/-! ### K3_0061099: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061099: status `holdout` via `unresolved` -/
 namespace K3_0061099
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21379,12 +21379,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061099
 
-/-! ### K3_0061162: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.95e-05) -/
+/-! ### K3_0061162: status `holdout` via `unresolved` -/
 namespace K3_0061162
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21398,7 +21398,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0061162
 
-/-! ### K3_0061172: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061172: status `holdout` via `unresolved` -/
 namespace K3_0061172
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21407,12 +21407,12 @@ def M2 : Mat2 := ⟨2, 2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061172
 
-/-! ### K3_0061198: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061198: status `holdout` via `unresolved` -/
 namespace K3_0061198
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21421,12 +21421,12 @@ def M2 : Mat2 := ⟨1, 1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061198
 
-/-! ### K3_0061199: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061199: status `holdout` via `unresolved` -/
 namespace K3_0061199
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21435,12 +21435,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061199
 
-/-! ### K3_0061201: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.40e-03) -/
+/-! ### K3_0061201: status `holdout` via `unresolved` -/
 namespace K3_0061201
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21449,12 +21449,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061201
 
-/-! ### K3_0061211: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061211: status `holdout` via `unresolved` -/
 namespace K3_0061211
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21463,12 +21463,12 @@ def M2 : Mat2 := ⟨1, 1, 0, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061211
 
-/-! ### K3_0061219: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.52e-04) -/
+/-! ### K3_0061219: status `holdout` via `unresolved` -/
 namespace K3_0061219
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21482,7 +21482,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0061219
 
-/-! ### K3_0061222: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061222: status `holdout` via `unresolved` -/
 namespace K3_0061222
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21491,12 +21491,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061222
 
-/-! ### K3_0061226: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061226: status `holdout` via `unresolved` -/
 namespace K3_0061226
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21505,12 +21505,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061226
 
-/-! ### K3_0061229: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061229: status `holdout` via `unresolved` -/
 namespace K3_0061229
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21519,12 +21519,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061229
 
-/-! ### K3_0061231: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061231: status `holdout` via `unresolved` -/
 namespace K3_0061231
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21533,12 +21533,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061231
 
-/-! ### K3_0061244: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061244: status `holdout` via `unresolved` -/
 namespace K3_0061244
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21547,12 +21547,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061244
 
-/-! ### K3_0061246: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.48e-03) -/
+/-! ### K3_0061246: status `holdout` via `unresolved` -/
 namespace K3_0061246
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21561,12 +21561,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061246
 
-/-! ### K3_0061247: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061247: status `holdout` via `unresolved` -/
 namespace K3_0061247
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21575,12 +21575,12 @@ def M2 : Mat2 := ⟨2, -2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061247
 
-/-! ### K3_0061266: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061266: status `holdout` via `unresolved` -/
 namespace K3_0061266
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21589,12 +21589,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061266
 
-/-! ### K3_0061291: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061291: status `holdout` via `unresolved` -/
 namespace K3_0061291
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21603,12 +21603,12 @@ def M2 : Mat2 := ⟨2, -1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061291
 
-/-! ### K3_0061337: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061337: status `holdout` via `unresolved` -/
 namespace K3_0061337
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21617,12 +21617,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061337
 
-/-! ### K3_0061414: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061414: status `holdout` via `unresolved` -/
 namespace K3_0061414
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21631,12 +21631,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061414
 
-/-! ### K3_0061415: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061415: status `holdout` via `unresolved` -/
 namespace K3_0061415
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21645,12 +21645,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061415
 
-/-! ### K3_0061416: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061416: status `holdout` via `unresolved` -/
 namespace K3_0061416
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21659,12 +21659,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061416
 
-/-! ### K3_0061418: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061418: status `holdout` via `unresolved` -/
 namespace K3_0061418
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21673,12 +21673,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061418
 
-/-! ### K3_0061421: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.44e-04) -/
+/-! ### K3_0061421: status `holdout` via `unresolved` -/
 namespace K3_0061421
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21692,7 +21692,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0061421
 
-/-! ### K3_0061423: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061423: status `holdout` via `unresolved` -/
 namespace K3_0061423
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21701,12 +21701,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061423
 
-/-! ### K3_0061424: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061424: status `holdout` via `unresolved` -/
 namespace K3_0061424
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21715,12 +21715,12 @@ def M2 : Mat2 := ⟨1, 2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061424
 
-/-! ### K3_0061425: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061425: status `holdout` via `unresolved` -/
 namespace K3_0061425
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21729,12 +21729,12 @@ def M2 : Mat2 := ⟨1, 2, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061425
 
-/-! ### K3_0061429: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061429: status `holdout` via `unresolved` -/
 namespace K3_0061429
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21743,12 +21743,12 @@ def M2 : Mat2 := ⟨1, 2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061429
 
-/-! ### K3_0061430: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061430: status `holdout` via `unresolved` -/
 namespace K3_0061430
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21757,12 +21757,12 @@ def M2 : Mat2 := ⟨1, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061430
 
-/-! ### K3_0061435: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.14e-03) -/
+/-! ### K3_0061435: status `holdout` via `unresolved` -/
 namespace K3_0061435
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21771,12 +21771,12 @@ def M2 : Mat2 := ⟨1, 2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061435
 
-/-! ### K3_0061436: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061436: status `holdout` via `unresolved` -/
 namespace K3_0061436
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21785,12 +21785,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061436
 
-/-! ### K3_0061449: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.05e-03) -/
+/-! ### K3_0061449: status `holdout` via `unresolved` -/
 namespace K3_0061449
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21799,12 +21799,12 @@ def M2 : Mat2 := ⟨2, -2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061449
 
-/-! ### K3_0061465: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061465: status `holdout` via `unresolved` -/
 namespace K3_0061465
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21813,12 +21813,12 @@ def M2 : Mat2 := ⟨2, -1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061465
 
-/-! ### K3_0061468: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061468: status `holdout` via `unresolved` -/
 namespace K3_0061468
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21827,12 +21827,12 @@ def M2 : Mat2 := ⟨2, -1, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061468
 
-/-! ### K3_0061477: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061477: status `holdout` via `unresolved` -/
 namespace K3_0061477
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21841,12 +21841,12 @@ def M2 : Mat2 := ⟨2, -1, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061477
 
-/-! ### K3_0061487: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.40e-03) -/
+/-! ### K3_0061487: status `holdout` via `unresolved` -/
 namespace K3_0061487
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21855,12 +21855,12 @@ def M2 : Mat2 := ⟨2, -1, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061487
 
-/-! ### K3_0061516: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.53e-04) -/
+/-! ### K3_0061516: status `holdout` via `unresolved` -/
 namespace K3_0061516
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21874,7 +21874,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0061516
 
-/-! ### K3_0061523: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.28e-03) -/
+/-! ### K3_0061523: status `holdout` via `unresolved` -/
 namespace K3_0061523
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21883,12 +21883,12 @@ def M2 : Mat2 := ⟨2, 1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061523
 
-/-! ### K3_0061524: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.53e-04) -/
+/-! ### K3_0061524: status `holdout` via `unresolved` -/
 namespace K3_0061524
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21902,7 +21902,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0061524
 
-/-! ### K3_0061526: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.20e-04) -/
+/-! ### K3_0061526: status `holdout` via `unresolved` -/
 namespace K3_0061526
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21916,7 +21916,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0061526
 
-/-! ### K3_0061528: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061528: status `holdout` via `unresolved` -/
 namespace K3_0061528
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21925,12 +21925,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061528
 
-/-! ### K3_0061533: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061533: status `holdout` via `unresolved` -/
 namespace K3_0061533
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21939,12 +21939,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061533
 
-/-! ### K3_0061534: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.08e-03) -/
+/-! ### K3_0061534: status `holdout` via `unresolved` -/
 namespace K3_0061534
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21953,12 +21953,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061534
 
-/-! ### K3_0061594: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061594: status `holdout` via `unresolved` -/
 namespace K3_0061594
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21967,12 +21967,12 @@ def M2 : Mat2 := ⟨1, 1, 0, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061594
 
-/-! ### K3_0061599: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.14e-04) -/
+/-! ### K3_0061599: status `holdout` via `unresolved` -/
 namespace K3_0061599
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21986,7 +21986,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0061599
 
-/-! ### K3_0061600: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.55e-03) -/
+/-! ### K3_0061600: status `holdout` via `unresolved` -/
 namespace K3_0061600
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -21995,12 +21995,12 @@ def M2 : Mat2 := ⟨1, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061600
 
-/-! ### K3_0061723: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061723: status `holdout` via `unresolved` -/
 namespace K3_0061723
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22009,12 +22009,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061723
 
-/-! ### K3_0061724: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061724: status `holdout` via `unresolved` -/
 namespace K3_0061724
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22023,12 +22023,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061724
 
-/-! ### K3_0061727: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061727: status `holdout` via `unresolved` -/
 namespace K3_0061727
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22037,12 +22037,12 @@ def M2 : Mat2 := ⟨2, 1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061727
 
-/-! ### K3_0061747: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.75e-04) -/
+/-! ### K3_0061747: status `holdout` via `unresolved` -/
 namespace K3_0061747
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22056,7 +22056,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0061747
 
-/-! ### K3_0061985: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0061985: status `holdout` via `unresolved` -/
 namespace K3_0061985
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22065,12 +22065,12 @@ def M2 : Mat2 := ⟨1, 2, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0061985
 
-/-! ### K3_0062166: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062166: status `holdout` via `unresolved` -/
 namespace K3_0062166
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22079,12 +22079,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062166
 
-/-! ### K3_0062167: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062167: status `holdout` via `unresolved` -/
 namespace K3_0062167
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22093,12 +22093,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062167
 
-/-! ### K3_0062168: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.41e-04) -/
+/-! ### K3_0062168: status `holdout` via `unresolved` -/
 namespace K3_0062168
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22112,7 +22112,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0062168
 
-/-! ### K3_0062170: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062170: status `holdout` via `unresolved` -/
 namespace K3_0062170
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22121,12 +22121,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062170
 
-/-! ### K3_0062173: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062173: status `holdout` via `unresolved` -/
 namespace K3_0062173
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22135,12 +22135,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062173
 
-/-! ### K3_0062183: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062183: status `holdout` via `unresolved` -/
 namespace K3_0062183
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22149,12 +22149,12 @@ def M2 : Mat2 := ⟨1, 2, 1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062183
 
-/-! ### K3_0062188: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.18e-03) -/
+/-! ### K3_0062188: status `holdout` via `unresolved` -/
 namespace K3_0062188
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22163,12 +22163,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062188
 
-/-! ### K3_0062217: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062217: status `holdout` via `unresolved` -/
 namespace K3_0062217
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22177,12 +22177,12 @@ def M2 : Mat2 := ⟨2, -1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062217
 
-/-! ### K3_0062227: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.95e-04) -/
+/-! ### K3_0062227: status `holdout` via `unresolved` -/
 namespace K3_0062227
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22196,7 +22196,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0062227
 
-/-! ### K3_0062235: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062235: status `holdout` via `unresolved` -/
 namespace K3_0062235
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22205,12 +22205,12 @@ def M2 : Mat2 := ⟨2, -1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062235
 
-/-! ### K3_0062239: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.40e-03) -/
+/-! ### K3_0062239: status `holdout` via `unresolved` -/
 namespace K3_0062239
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22219,12 +22219,12 @@ def M2 : Mat2 := ⟨2, -1, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062239
 
-/-! ### K3_0062276: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062276: status `holdout` via `unresolved` -/
 namespace K3_0062276
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22233,12 +22233,12 @@ def M2 : Mat2 := ⟨2, 1, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062276
 
-/-! ### K3_0062286: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.70e-03) -/
+/-! ### K3_0062286: status `holdout` via `unresolved` -/
 namespace K3_0062286
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22247,12 +22247,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062286
 
-/-! ### K3_0062329: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062329: status `holdout` via `unresolved` -/
 namespace K3_0062329
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22261,12 +22261,12 @@ def M2 : Mat2 := ⟨1, 1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062329
 
-/-! ### K3_0062330: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062330: status `holdout` via `unresolved` -/
 namespace K3_0062330
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22275,12 +22275,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062330
 
-/-! ### K3_0062332: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.59e-04) -/
+/-! ### K3_0062332: status `holdout` via `unresolved` -/
 namespace K3_0062332
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22294,7 +22294,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0062332
 
-/-! ### K3_0062344: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062344: status `holdout` via `unresolved` -/
 namespace K3_0062344
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22303,12 +22303,12 @@ def M2 : Mat2 := ⟨1, 1, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062344
 
-/-! ### K3_0062348: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.28e-03) -/
+/-! ### K3_0062348: status `holdout` via `unresolved` -/
 namespace K3_0062348
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22317,12 +22317,12 @@ def M2 : Mat2 := ⟨1, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062348
 
-/-! ### K3_0062349: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062349: status `holdout` via `unresolved` -/
 namespace K3_0062349
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22331,12 +22331,12 @@ def M2 : Mat2 := ⟨1, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062349
 
-/-! ### K3_0062350: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.52e-04) -/
+/-! ### K3_0062350: status `holdout` via `unresolved` -/
 namespace K3_0062350
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22350,7 +22350,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0062350
 
-/-! ### K3_0062353: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.48e-04) -/
+/-! ### K3_0062353: status `holdout` via `unresolved` -/
 namespace K3_0062353
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22364,7 +22364,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0062353
 
-/-! ### K3_0062354: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062354: status `holdout` via `unresolved` -/
 namespace K3_0062354
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22373,12 +22373,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062354
 
-/-! ### K3_0062357: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062357: status `holdout` via `unresolved` -/
 namespace K3_0062357
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22387,12 +22387,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062357
 
-/-! ### K3_0062360: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.48e-03) -/
+/-! ### K3_0062360: status `holdout` via `unresolved` -/
 namespace K3_0062360
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22401,12 +22401,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062360
 
-/-! ### K3_0062368: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062368: status `holdout` via `unresolved` -/
 namespace K3_0062368
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22415,12 +22415,12 @@ def M2 : Mat2 := ⟨1, 2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062368
 
-/-! ### K3_0062369: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062369: status `holdout` via `unresolved` -/
 namespace K3_0062369
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22429,12 +22429,12 @@ def M2 : Mat2 := ⟨1, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062369
 
-/-! ### K3_0062373: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062373: status `holdout` via `unresolved` -/
 namespace K3_0062373
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22443,12 +22443,12 @@ def M2 : Mat2 := ⟨1, 2, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062373
 
-/-! ### K3_0062375: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062375: status `holdout` via `unresolved` -/
 namespace K3_0062375
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22457,12 +22457,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062375
 
-/-! ### K3_0062387: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062387: status `holdout` via `unresolved` -/
 namespace K3_0062387
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22471,12 +22471,12 @@ def M2 : Mat2 := ⟨2, -2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062387
 
-/-! ### K3_0062407: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062407: status `holdout` via `unresolved` -/
 namespace K3_0062407
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22485,12 +22485,12 @@ def M2 : Mat2 := ⟨2, -1, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062407
 
-/-! ### K3_0062408: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.72e-04) -/
+/-! ### K3_0062408: status `holdout` via `unresolved` -/
 namespace K3_0062408
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22504,7 +22504,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0062408
 
-/-! ### K3_0062457: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062457: status `holdout` via `unresolved` -/
 namespace K3_0062457
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22513,12 +22513,12 @@ def M2 : Mat2 := ⟨2, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062457
 
-/-! ### K3_0062482: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062482: status `holdout` via `unresolved` -/
 namespace K3_0062482
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22527,12 +22527,12 @@ def M2 : Mat2 := ⟨2, 2, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062482
 
-/-! ### K3_0062497: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062497: status `holdout` via `unresolved` -/
 namespace K3_0062497
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22541,12 +22541,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062497
 
-/-! ### K3_0062884: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062884: status `holdout` via `unresolved` -/
 namespace K3_0062884
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22555,12 +22555,12 @@ def M2 : Mat2 := ⟨1, 1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062884
 
-/-! ### K3_0062885: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062885: status `holdout` via `unresolved` -/
 namespace K3_0062885
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22569,12 +22569,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062885
 
-/-! ### K3_0062887: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062887: status `holdout` via `unresolved` -/
 namespace K3_0062887
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22583,12 +22583,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062887
 
-/-! ### K3_0062905: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.52e-04) -/
+/-! ### K3_0062905: status `holdout` via `unresolved` -/
 namespace K3_0062905
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22602,7 +22602,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0062905
 
-/-! ### K3_0062908: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062908: status `holdout` via `unresolved` -/
 namespace K3_0062908
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22611,12 +22611,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062908
 
-/-! ### K3_0062909: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062909: status `holdout` via `unresolved` -/
 namespace K3_0062909
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22625,12 +22625,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062909
 
-/-! ### K3_0062910: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062910: status `holdout` via `unresolved` -/
 namespace K3_0062910
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22639,12 +22639,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062910
 
-/-! ### K3_0062912: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062912: status `holdout` via `unresolved` -/
 namespace K3_0062912
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22653,12 +22653,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062912
 
-/-! ### K3_0062914: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062914: status `holdout` via `unresolved` -/
 namespace K3_0062914
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22667,12 +22667,12 @@ def M2 : Mat2 := ⟨1, 2, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062914
 
-/-! ### K3_0062915: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062915: status `holdout` via `unresolved` -/
 namespace K3_0062915
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22681,12 +22681,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062915
 
-/-! ### K3_0062917: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0062917: status `holdout` via `unresolved` -/
 namespace K3_0062917
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22695,12 +22695,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062917
 
-/-! ### K3_0062925: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.52e-04) -/
+/-! ### K3_0062925: status `holdout` via `unresolved` -/
 namespace K3_0062925
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22714,7 +22714,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0062925
 
-/-! ### K3_0062930: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.91e-03) -/
+/-! ### K3_0062930: status `holdout` via `unresolved` -/
 namespace K3_0062930
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22723,12 +22723,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0062930
 
-/-! ### K3_0063028: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063028: status `holdout` via `unresolved` -/
 namespace K3_0063028
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22737,12 +22737,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063028
 
-/-! ### K3_0063048: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063048: status `holdout` via `unresolved` -/
 namespace K3_0063048
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22751,12 +22751,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063048
 
-/-! ### K3_0063067: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063067: status `holdout` via `unresolved` -/
 namespace K3_0063067
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22765,12 +22765,12 @@ def M2 : Mat2 := ⟨1, 1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063067
 
-/-! ### K3_0063077: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063077: status `holdout` via `unresolved` -/
 namespace K3_0063077
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22779,12 +22779,12 @@ def M2 : Mat2 := ⟨1, 1, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063077
 
-/-! ### K3_0063091: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.17e-03) -/
+/-! ### K3_0063091: status `holdout` via `unresolved` -/
 namespace K3_0063091
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22793,12 +22793,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063091
 
-/-! ### K3_0063093: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063093: status `holdout` via `unresolved` -/
 namespace K3_0063093
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22807,12 +22807,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063093
 
-/-! ### K3_0063095: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063095: status `holdout` via `unresolved` -/
 namespace K3_0063095
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22821,12 +22821,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063095
 
-/-! ### K3_0063098: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.50e-03) -/
+/-! ### K3_0063098: status `holdout` via `unresolved` -/
 namespace K3_0063098
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22835,12 +22835,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063098
 
-/-! ### K3_0063100: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.30e-03) -/
+/-! ### K3_0063100: status `holdout` via `unresolved` -/
 namespace K3_0063100
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22849,12 +22849,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063100
 
-/-! ### K3_0063108: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063108: status `holdout` via `unresolved` -/
 namespace K3_0063108
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22863,12 +22863,12 @@ def M2 : Mat2 := ⟨1, 2, 1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063108
 
-/-! ### K3_0063112: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063112: status `holdout` via `unresolved` -/
 namespace K3_0063112
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22877,12 +22877,12 @@ def M2 : Mat2 := ⟨1, 2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063112
 
-/-! ### K3_0063113: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.59e-05) -/
+/-! ### K3_0063113: status `holdout` via `unresolved` -/
 namespace K3_0063113
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22896,7 +22896,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0063113
 
-/-! ### K3_0063115: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.07e-03) -/
+/-! ### K3_0063115: status `holdout` via `unresolved` -/
 namespace K3_0063115
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22905,12 +22905,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063115
 
-/-! ### K3_0063131: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063131: status `holdout` via `unresolved` -/
 namespace K3_0063131
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22919,12 +22919,12 @@ def M2 : Mat2 := ⟨2, -2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063131
 
-/-! ### K3_0063142: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063142: status `holdout` via `unresolved` -/
 namespace K3_0063142
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22933,12 +22933,12 @@ def M2 : Mat2 := ⟨2, -1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063142
 
-/-! ### K3_0063146: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.72e-04) -/
+/-! ### K3_0063146: status `holdout` via `unresolved` -/
 namespace K3_0063146
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22952,7 +22952,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0063146
 
-/-! ### K3_0063152: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.95e-04) -/
+/-! ### K3_0063152: status `holdout` via `unresolved` -/
 namespace K3_0063152
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22966,7 +22966,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0063152
 
-/-! ### K3_0063160: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063160: status `holdout` via `unresolved` -/
 namespace K3_0063160
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22975,12 +22975,12 @@ def M2 : Mat2 := ⟨2, -1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063160
 
-/-! ### K3_0063164: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.40e-03) -/
+/-! ### K3_0063164: status `holdout` via `unresolved` -/
 namespace K3_0063164
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -22989,12 +22989,12 @@ def M2 : Mat2 := ⟨2, -1, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063164
 
-/-! ### K3_0063193: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063193: status `holdout` via `unresolved` -/
 namespace K3_0063193
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23003,12 +23003,12 @@ def M2 : Mat2 := ⟨2, 1, -2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063193
 
-/-! ### K3_0063201: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063201: status `holdout` via `unresolved` -/
 namespace K3_0063201
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23017,12 +23017,12 @@ def M2 : Mat2 := ⟨2, 1, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063201
 
-/-! ### K3_0063203: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.75e-05) -/
+/-! ### K3_0063203: status `holdout` via `unresolved` -/
 namespace K3_0063203
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23036,7 +23036,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0063203
 
-/-! ### K3_0063211: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063211: status `holdout` via `unresolved` -/
 namespace K3_0063211
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23045,12 +23045,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063211
 
-/-! ### K3_0063220: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063220: status `holdout` via `unresolved` -/
 namespace K3_0063220
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23059,12 +23059,12 @@ def M2 : Mat2 := ⟨2, 2, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063220
 
-/-! ### K3_0063225: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063225: status `holdout` via `unresolved` -/
 namespace K3_0063225
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23073,12 +23073,12 @@ def M2 : Mat2 := ⟨2, 2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063225
 
-/-! ### K3_0063324: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.30e-03) -/
+/-! ### K3_0063324: status `holdout` via `unresolved` -/
 namespace K3_0063324
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23087,12 +23087,12 @@ def M2 : Mat2 := ⟨2, -1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063324
 
-/-! ### K3_0063372: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.30e-03) -/
+/-! ### K3_0063372: status `holdout` via `unresolved` -/
 namespace K3_0063372
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23101,12 +23101,12 @@ def M2 : Mat2 := ⟨2, 1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063372
 
-/-! ### K3_0063805: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063805: status `holdout` via `unresolved` -/
 namespace K3_0063805
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23115,12 +23115,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063805
 
-/-! ### K3_0063806: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063806: status `holdout` via `unresolved` -/
 namespace K3_0063806
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23129,12 +23129,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063806
 
-/-! ### K3_0063809: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063809: status `holdout` via `unresolved` -/
 namespace K3_0063809
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23143,12 +23143,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063809
 
-/-! ### K3_0063811: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063811: status `holdout` via `unresolved` -/
 namespace K3_0063811
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23157,12 +23157,12 @@ def M2 : Mat2 := ⟨1, 2, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063811
 
-/-! ### K3_0063812: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063812: status `holdout` via `unresolved` -/
 namespace K3_0063812
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23171,12 +23171,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063812
 
-/-! ### K3_0063814: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.08e-03) -/
+/-! ### K3_0063814: status `holdout` via `unresolved` -/
 namespace K3_0063814
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23185,12 +23185,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063814
 
-/-! ### K3_0063826: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063826: status `holdout` via `unresolved` -/
 namespace K3_0063826
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23199,12 +23199,12 @@ def M2 : Mat2 := ⟨1, 2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063826
 
-/-! ### K3_0063827: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.10e-03) -/
+/-! ### K3_0063827: status `holdout` via `unresolved` -/
 namespace K3_0063827
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23213,12 +23213,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063827
 
-/-! ### K3_0063856: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.35e-04) -/
+/-! ### K3_0063856: status `holdout` via `unresolved` -/
 namespace K3_0063856
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23232,7 +23232,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0063856
 
-/-! ### K3_0063866: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.53e-04) -/
+/-! ### K3_0063866: status `holdout` via `unresolved` -/
 namespace K3_0063866
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23246,7 +23246,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0063866
 
-/-! ### K3_0063868: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.75e-03) -/
+/-! ### K3_0063868: status `holdout` via `unresolved` -/
 namespace K3_0063868
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23255,12 +23255,12 @@ def M2 : Mat2 := ⟨2, -1, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063868
 
-/-! ### K3_0063878: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.40e-03) -/
+/-! ### K3_0063878: status `holdout` via `unresolved` -/
 namespace K3_0063878
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23269,12 +23269,12 @@ def M2 : Mat2 := ⟨2, -1, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063878
 
-/-! ### K3_0063907: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063907: status `holdout` via `unresolved` -/
 namespace K3_0063907
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23283,12 +23283,12 @@ def M2 : Mat2 := ⟨2, 1, -2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063907
 
-/-! ### K3_0063913: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063913: status `holdout` via `unresolved` -/
 namespace K3_0063913
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23297,12 +23297,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063913
 
-/-! ### K3_0063915: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063915: status `holdout` via `unresolved` -/
 namespace K3_0063915
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23311,12 +23311,12 @@ def M2 : Mat2 := ⟨2, 1, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063915
 
-/-! ### K3_0063925: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063925: status `holdout` via `unresolved` -/
 namespace K3_0063925
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23325,12 +23325,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063925
 
-/-! ### K3_0063960: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063960: status `holdout` via `unresolved` -/
 namespace K3_0063960
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23339,12 +23339,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063960
 
-/-! ### K3_0063962: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063962: status `holdout` via `unresolved` -/
 namespace K3_0063962
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23353,12 +23353,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063962
 
-/-! ### K3_0063980: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.52e-04) -/
+/-! ### K3_0063980: status `holdout` via `unresolved` -/
 namespace K3_0063980
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23372,7 +23372,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0063980
 
-/-! ### K3_0063983: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063983: status `holdout` via `unresolved` -/
 namespace K3_0063983
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23381,12 +23381,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063983
 
-/-! ### K3_0063985: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063985: status `holdout` via `unresolved` -/
 namespace K3_0063985
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23395,12 +23395,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063985
 
-/-! ### K3_0063987: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.01e-03) -/
+/-! ### K3_0063987: status `holdout` via `unresolved` -/
 namespace K3_0063987
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23409,12 +23409,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063987
 
-/-! ### K3_0063990: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063990: status `holdout` via `unresolved` -/
 namespace K3_0063990
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23423,12 +23423,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063990
 
-/-! ### K3_0063992: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0063992: status `holdout` via `unresolved` -/
 namespace K3_0063992
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23437,12 +23437,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0063992
 
-/-! ### K3_0063997: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.82e-04) -/
+/-! ### K3_0063997: status `holdout` via `unresolved` -/
 namespace K3_0063997
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23456,7 +23456,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0063997
 
-/-! ### K3_0064000: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064000: status `holdout` via `unresolved` -/
 namespace K3_0064000
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23465,12 +23465,12 @@ def M2 : Mat2 := ⟨1, 2, 1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064000
 
-/-! ### K3_0064005: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.20e-04) -/
+/-! ### K3_0064005: status `holdout` via `unresolved` -/
 namespace K3_0064005
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23484,7 +23484,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0064005
 
-/-! ### K3_0064007: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064007: status `holdout` via `unresolved` -/
 namespace K3_0064007
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23493,12 +23493,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064007
 
-/-! ### K3_0064008: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064008: status `holdout` via `unresolved` -/
 namespace K3_0064008
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23507,12 +23507,12 @@ def M2 : Mat2 := ⟨2, -2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064008
 
-/-! ### K3_0064018: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.32e-04) -/
+/-! ### K3_0064018: status `holdout` via `unresolved` -/
 namespace K3_0064018
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23526,7 +23526,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0064018
 
-/-! ### K3_0064082: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064082: status `holdout` via `unresolved` -/
 namespace K3_0064082
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23535,12 +23535,12 @@ def M2 : Mat2 := ⟨2, 1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064082
 
-/-! ### K3_0064087: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064087: status `holdout` via `unresolved` -/
 namespace K3_0064087
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23549,12 +23549,12 @@ def M2 : Mat2 := ⟨2, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064087
 
-/-! ### K3_0064092: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064092: status `holdout` via `unresolved` -/
 namespace K3_0064092
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23563,12 +23563,12 @@ def M2 : Mat2 := ⟨2, 1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064092
 
-/-! ### K3_0064123: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.41e-03) -/
+/-! ### K3_0064123: status `holdout` via `unresolved` -/
 namespace K3_0064123
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23577,12 +23577,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064123
 
-/-! ### K3_0064140: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064140: status `holdout` via `unresolved` -/
 namespace K3_0064140
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23591,12 +23591,12 @@ def M2 : Mat2 := ⟨1, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064140
 
-/-! ### K3_0064194: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064194: status `holdout` via `unresolved` -/
 namespace K3_0064194
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23605,12 +23605,12 @@ def M2 : Mat2 := ⟨2, -2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064194
 
-/-! ### K3_0064204: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064204: status `holdout` via `unresolved` -/
 namespace K3_0064204
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23619,12 +23619,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064204
 
-/-! ### K3_0064214: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064214: status `holdout` via `unresolved` -/
 namespace K3_0064214
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23633,12 +23633,12 @@ def M2 : Mat2 := ⟨2, -1, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064214
 
-/-! ### K3_0064218: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064218: status `holdout` via `unresolved` -/
 namespace K3_0064218
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23647,12 +23647,12 @@ def M2 : Mat2 := ⟨2, -1, -1, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064218
 
-/-! ### K3_0064223: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.41e-03) -/
+/-! ### K3_0064223: status `holdout` via `unresolved` -/
 namespace K3_0064223
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23661,12 +23661,12 @@ def M2 : Mat2 := ⟨2, -1, 0, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064223
 
-/-! ### K3_0064259: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064259: status `holdout` via `unresolved` -/
 namespace K3_0064259
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23675,12 +23675,12 @@ def M2 : Mat2 := ⟨2, 1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064259
 
-/-! ### K3_0064263: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.19e-04) -/
+/-! ### K3_0064263: status `holdout` via `unresolved` -/
 namespace K3_0064263
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23694,7 +23694,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0064263
 
-/-! ### K3_0064264: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064264: status `holdout` via `unresolved` -/
 namespace K3_0064264
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23703,12 +23703,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064264
 
-/-! ### K3_0064289: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.98e-03) -/
+/-! ### K3_0064289: status `holdout` via `unresolved` -/
 namespace K3_0064289
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23717,12 +23717,12 @@ def M2 : Mat2 := ⟨2, 2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064289
 
-/-! ### K3_0064301: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064301: status `holdout` via `unresolved` -/
 namespace K3_0064301
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23731,12 +23731,12 @@ def M2 : Mat2 := ⟨2, 2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064301
 
-/-! ### K3_0064491: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064491: status `holdout` via `unresolved` -/
 namespace K3_0064491
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23745,12 +23745,12 @@ def M2 : Mat2 := ⟨1, 1, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064491
 
-/-! ### K3_0064496: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064496: status `holdout` via `unresolved` -/
 namespace K3_0064496
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23759,12 +23759,12 @@ def M2 : Mat2 := ⟨1, 1, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064496
 
-/-! ### K3_0064539: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064539: status `holdout` via `unresolved` -/
 namespace K3_0064539
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23773,12 +23773,12 @@ def M2 : Mat2 := ⟨2, -2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064539
 
-/-! ### K3_0064549: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064549: status `holdout` via `unresolved` -/
 namespace K3_0064549
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23787,12 +23787,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064549
 
-/-! ### K3_0064609: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.19e-04) -/
+/-! ### K3_0064609: status `holdout` via `unresolved` -/
 namespace K3_0064609
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23806,7 +23806,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0064609
 
-/-! ### K3_0064610: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064610: status `holdout` via `unresolved` -/
 namespace K3_0064610
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23815,12 +23815,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064610
 
-/-! ### K3_0064632: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064632: status `holdout` via `unresolved` -/
 namespace K3_0064632
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23829,12 +23829,12 @@ def M2 : Mat2 := ⟨2, 2, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064632
 
-/-! ### K3_0064636: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.10e-03) -/
+/-! ### K3_0064636: status `holdout` via `unresolved` -/
 namespace K3_0064636
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23843,12 +23843,12 @@ def M2 : Mat2 := ⟨2, 2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064636
 
-/-! ### K3_0064637: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064637: status `holdout` via `unresolved` -/
 namespace K3_0064637
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23857,12 +23857,12 @@ def M2 : Mat2 := ⟨2, 2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064637
 
-/-! ### K3_0064642: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064642: status `holdout` via `unresolved` -/
 namespace K3_0064642
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23871,12 +23871,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064642
 
-/-! ### K3_0064647: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064647: status `holdout` via `unresolved` -/
 namespace K3_0064647
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23885,12 +23885,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064647
 
-/-! ### K3_0064648: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064648: status `holdout` via `unresolved` -/
 namespace K3_0064648
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23899,12 +23899,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064648
 
-/-! ### K3_0064653: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064653: status `holdout` via `unresolved` -/
 namespace K3_0064653
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23913,12 +23913,12 @@ def M2 : Mat2 := ⟨1, 1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064653
 
-/-! ### K3_0064654: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064654: status `holdout` via `unresolved` -/
 namespace K3_0064654
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23927,12 +23927,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064654
 
-/-! ### K3_0064656: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064656: status `holdout` via `unresolved` -/
 namespace K3_0064656
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23941,12 +23941,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064656
 
-/-! ### K3_0064668: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064668: status `holdout` via `unresolved` -/
 namespace K3_0064668
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23955,12 +23955,12 @@ def M2 : Mat2 := ⟨1, 1, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064668
 
-/-! ### K3_0064677: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064677: status `holdout` via `unresolved` -/
 namespace K3_0064677
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23969,12 +23969,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064677
 
-/-! ### K3_0064678: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064678: status `holdout` via `unresolved` -/
 namespace K3_0064678
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23983,12 +23983,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064678
 
-/-! ### K3_0064679: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064679: status `holdout` via `unresolved` -/
 namespace K3_0064679
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -23997,12 +23997,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064679
 
-/-! ### K3_0064681: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.41e-03) -/
+/-! ### K3_0064681: status `holdout` via `unresolved` -/
 namespace K3_0064681
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24011,12 +24011,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064681
 
-/-! ### K3_0064684: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064684: status `holdout` via `unresolved` -/
 namespace K3_0064684
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24025,12 +24025,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064684
 
-/-! ### K3_0064687: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064687: status `holdout` via `unresolved` -/
 namespace K3_0064687
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24039,12 +24039,12 @@ def M2 : Mat2 := ⟨1, 2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064687
 
-/-! ### K3_0064692: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064692: status `holdout` via `unresolved` -/
 namespace K3_0064692
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24053,12 +24053,12 @@ def M2 : Mat2 := ⟨1, 2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064692
 
-/-! ### K3_0064693: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064693: status `holdout` via `unresolved` -/
 namespace K3_0064693
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24067,12 +24067,12 @@ def M2 : Mat2 := ⟨1, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064693
 
-/-! ### K3_0064699: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.89e-04) -/
+/-! ### K3_0064699: status `holdout` via `unresolved` -/
 namespace K3_0064699
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24086,7 +24086,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0064699
 
-/-! ### K3_0064821: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064821: status `holdout` via `unresolved` -/
 namespace K3_0064821
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24095,12 +24095,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064821
 
-/-! ### K3_0064999: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0064999: status `holdout` via `unresolved` -/
 namespace K3_0064999
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24109,12 +24109,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0064999
 
-/-! ### K3_0065000: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065000: status `holdout` via `unresolved` -/
 namespace K3_0065000
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24123,12 +24123,12 @@ def M2 : Mat2 := ⟨1, 1, -2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065000
 
-/-! ### K3_0065007: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065007: status `holdout` via `unresolved` -/
 namespace K3_0065007
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24137,12 +24137,12 @@ def M2 : Mat2 := ⟨1, 1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065007
 
-/-! ### K3_0065012: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065012: status `holdout` via `unresolved` -/
 namespace K3_0065012
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24151,12 +24151,12 @@ def M2 : Mat2 := ⟨1, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065012
 
-/-! ### K3_0065016: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.14e-04) -/
+/-! ### K3_0065016: status `holdout` via `unresolved` -/
 namespace K3_0065016
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24170,7 +24170,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0065016
 
-/-! ### K3_0065017: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.55e-03) -/
+/-! ### K3_0065017: status `holdout` via `unresolved` -/
 namespace K3_0065017
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24179,12 +24179,12 @@ def M2 : Mat2 := ⟨1, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065017
 
-/-! ### K3_0065019: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.52e-04) -/
+/-! ### K3_0065019: status `holdout` via `unresolved` -/
 namespace K3_0065019
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24198,7 +24198,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0065019
 
-/-! ### K3_0065022: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0065022: status `holdout` via `unresolved` -/
 namespace K3_0065022
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24207,12 +24207,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065022
 
-/-! ### K3_0065031: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065031: status `holdout` via `unresolved` -/
 namespace K3_0065031
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24221,12 +24221,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065031
 
-/-! ### K3_0065032: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065032: status `holdout` via `unresolved` -/
 namespace K3_0065032
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24235,12 +24235,12 @@ def M2 : Mat2 := ⟨1, 2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065032
 
-/-! ### K3_0065042: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065042: status `holdout` via `unresolved` -/
 namespace K3_0065042
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24249,12 +24249,12 @@ def M2 : Mat2 := ⟨1, 2, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065042
 
-/-! ### K3_0065049: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065049: status `holdout` via `unresolved` -/
 namespace K3_0065049
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24263,12 +24263,12 @@ def M2 : Mat2 := ⟨2, -2, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065049
 
-/-! ### K3_0065050: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065050: status `holdout` via `unresolved` -/
 namespace K3_0065050
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24277,12 +24277,12 @@ def M2 : Mat2 := ⟨2, -2, -2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065050
 
-/-! ### K3_0065054: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065054: status `holdout` via `unresolved` -/
 namespace K3_0065054
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24291,12 +24291,12 @@ def M2 : Mat2 := ⟨2, -2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065054
 
-/-! ### K3_0065061: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065061: status `holdout` via `unresolved` -/
 namespace K3_0065061
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24305,12 +24305,12 @@ def M2 : Mat2 := ⟨2, -2, 0, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065061
 
-/-! ### K3_0065073: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065073: status `holdout` via `unresolved` -/
 namespace K3_0065073
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24319,12 +24319,12 @@ def M2 : Mat2 := ⟨2, -1, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065073
 
-/-! ### K3_0065074: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065074: status `holdout` via `unresolved` -/
 namespace K3_0065074
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24333,12 +24333,12 @@ def M2 : Mat2 := ⟨2, -1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065074
 
-/-! ### K3_0065079: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065079: status `holdout` via `unresolved` -/
 namespace K3_0065079
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24347,12 +24347,12 @@ def M2 : Mat2 := ⟨2, -1, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065079
 
-/-! ### K3_0065080: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065080: status `holdout` via `unresolved` -/
 namespace K3_0065080
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24361,12 +24361,12 @@ def M2 : Mat2 := ⟨2, -1, -1, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065080
 
-/-! ### K3_0065081: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065081: status `holdout` via `unresolved` -/
 namespace K3_0065081
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24375,12 +24375,12 @@ def M2 : Mat2 := ⟨2, -1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065081
 
-/-! ### K3_0065165: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065165: status `holdout` via `unresolved` -/
 namespace K3_0065165
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24389,12 +24389,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065165
 
-/-! ### K3_0065177: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065177: status `holdout` via `unresolved` -/
 namespace K3_0065177
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24403,12 +24403,12 @@ def M2 : Mat2 := ⟨1, 1, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065177
 
-/-! ### K3_0065187: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065187: status `holdout` via `unresolved` -/
 namespace K3_0065187
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24417,12 +24417,12 @@ def M2 : Mat2 := ⟨1, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065187
 
-/-! ### K3_0065191: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065191: status `holdout` via `unresolved` -/
 namespace K3_0065191
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24431,12 +24431,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065191
 
-/-! ### K3_0065195: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065195: status `holdout` via `unresolved` -/
 namespace K3_0065195
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24445,12 +24445,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065195
 
-/-! ### K3_0065201: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065201: status `holdout` via `unresolved` -/
 namespace K3_0065201
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24459,12 +24459,12 @@ def M2 : Mat2 := ⟨1, 2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065201
 
-/-! ### K3_0065215: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065215: status `holdout` via `unresolved` -/
 namespace K3_0065215
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24473,12 +24473,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065215
 
-/-! ### K3_0065270: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065270: status `holdout` via `unresolved` -/
 namespace K3_0065270
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24487,12 +24487,12 @@ def M2 : Mat2 := ⟨2, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065270
 
-/-! ### K3_0065292: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065292: status `holdout` via `unresolved` -/
 namespace K3_0065292
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24501,12 +24501,12 @@ def M2 : Mat2 := ⟨2, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065292
 
-/-! ### K3_0065321: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065321: status `holdout` via `unresolved` -/
 namespace K3_0065321
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24515,12 +24515,12 @@ def M2 : Mat2 := ⟨2, 2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065321
 
-/-! ### K3_0065339: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065339: status `holdout` via `unresolved` -/
 namespace K3_0065339
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24529,12 +24529,12 @@ def M2 : Mat2 := ⟨1, 1, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065339
 
-/-! ### K3_0065343: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.10e-03) -/
+/-! ### K3_0065343: status `holdout` via `unresolved` -/
 namespace K3_0065343
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24543,12 +24543,12 @@ def M2 : Mat2 := ⟨1, 1, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065343
 
-/-! ### K3_0065348: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065348: status `holdout` via `unresolved` -/
 namespace K3_0065348
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24557,12 +24557,12 @@ def M2 : Mat2 := ⟨1, 1, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065348
 
-/-! ### K3_0065352: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.60e-04) -/
+/-! ### K3_0065352: status `holdout` via `unresolved` -/
 namespace K3_0065352
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24576,7 +24576,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0065352
 
-/-! ### K3_0065379: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.71e-04) -/
+/-! ### K3_0065379: status `holdout` via `unresolved` -/
 namespace K3_0065379
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24590,7 +24590,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0065379
 
-/-! ### K3_0065409: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065409: status `holdout` via `unresolved` -/
 namespace K3_0065409
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24599,12 +24599,12 @@ def M2 : Mat2 := ⟨2, -1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065409
 
-/-! ### K3_0065429: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.40e-03) -/
+/-! ### K3_0065429: status `holdout` via `unresolved` -/
 namespace K3_0065429
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24613,12 +24613,12 @@ def M2 : Mat2 := ⟨2, -1, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065429
 
-/-! ### K3_0065481: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065481: status `holdout` via `unresolved` -/
 namespace K3_0065481
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24627,12 +24627,12 @@ def M2 : Mat2 := ⟨2, 2, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065481
 
-/-! ### K3_0065484: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065484: status `holdout` via `unresolved` -/
 namespace K3_0065484
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24641,12 +24641,12 @@ def M2 : Mat2 := ⟨2, 2, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065484
 
-/-! ### K3_0065489: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.10e-03) -/
+/-! ### K3_0065489: status `holdout` via `unresolved` -/
 namespace K3_0065489
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24655,12 +24655,12 @@ def M2 : Mat2 := ⟨2, 2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065489
 
-/-! ### K3_0065499: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065499: status `holdout` via `unresolved` -/
 namespace K3_0065499
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24669,12 +24669,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065499
 
-/-! ### K3_0065510: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065510: status `holdout` via `unresolved` -/
 namespace K3_0065510
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24683,12 +24683,12 @@ def M2 : Mat2 := ⟨1, 1, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065510
 
-/-! ### K3_0065515: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065515: status `holdout` via `unresolved` -/
 namespace K3_0065515
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24697,12 +24697,12 @@ def M2 : Mat2 := ⟨1, 1, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065515
 
-/-! ### K3_0065520: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065520: status `holdout` via `unresolved` -/
 namespace K3_0065520
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24711,12 +24711,12 @@ def M2 : Mat2 := ⟨1, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065520
 
-/-! ### K3_0065524: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065524: status `holdout` via `unresolved` -/
 namespace K3_0065524
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24725,12 +24725,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065524
 
-/-! ### K3_0065530: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065530: status `holdout` via `unresolved` -/
 namespace K3_0065530
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24739,12 +24739,12 @@ def M2 : Mat2 := ⟨1, 2, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065530
 
-/-! ### K3_0065534: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065534: status `holdout` via `unresolved` -/
 namespace K3_0065534
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24753,12 +24753,12 @@ def M2 : Mat2 := ⟨1, 2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065534
 
-/-! ### K3_0065574: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 8.28e-04) -/
+/-! ### K3_0065574: status `holdout` via `unresolved` -/
 namespace K3_0065574
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24772,7 +24772,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0065574
 
-/-! ### K3_0065604: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065604: status `holdout` via `unresolved` -/
 namespace K3_0065604
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24781,12 +24781,12 @@ def M2 : Mat2 := ⟨2, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065604
 
-/-! ### K3_0065605: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.98e-03) -/
+/-! ### K3_0065605: status `holdout` via `unresolved` -/
 namespace K3_0065605
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24795,12 +24795,12 @@ def M2 : Mat2 := ⟨2, 0, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065605
 
-/-! ### K3_0065613: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065613: status `holdout` via `unresolved` -/
 namespace K3_0065613
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24809,12 +24809,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065613
 
-/-! ### K3_0065643: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065643: status `holdout` via `unresolved` -/
 namespace K3_0065643
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24823,12 +24823,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065643
 
-/-! ### K3_0065658: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065658: status `holdout` via `unresolved` -/
 namespace K3_0065658
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24837,12 +24837,12 @@ def M2 : Mat2 := ⟨2, 2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065658
 
-/-! ### K3_0065668: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065668: status `holdout` via `unresolved` -/
 namespace K3_0065668
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24851,12 +24851,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065668
 
-/-! ### K3_0065726: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065726: status `holdout` via `unresolved` -/
 namespace K3_0065726
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24865,12 +24865,12 @@ def M2 : Mat2 := ⟨2, -2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065726
 
-/-! ### K3_0065727: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065727: status `holdout` via `unresolved` -/
 namespace K3_0065727
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24879,12 +24879,12 @@ def M2 : Mat2 := ⟨2, -2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065727
 
-/-! ### K3_0065732: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065732: status `holdout` via `unresolved` -/
 namespace K3_0065732
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24893,12 +24893,12 @@ def M2 : Mat2 := ⟨2, -2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065732
 
-/-! ### K3_0065752: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.40e-03) -/
+/-! ### K3_0065752: status `holdout` via `unresolved` -/
 namespace K3_0065752
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24907,12 +24907,12 @@ def M2 : Mat2 := ⟨2, -1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065752
 
-/-! ### K3_0065757: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065757: status `holdout` via `unresolved` -/
 namespace K3_0065757
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24921,12 +24921,12 @@ def M2 : Mat2 := ⟨2, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065757
 
-/-! ### K3_0065762: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065762: status `holdout` via `unresolved` -/
 namespace K3_0065762
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24935,12 +24935,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065762
 
-/-! ### K3_0065800: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0065800: status `holdout` via `unresolved` -/
 namespace K3_0065800
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24949,12 +24949,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0065800
 
-/-! ### K3_0066013: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0066013: status `holdout` via `unresolved` -/
 namespace K3_0066013
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24963,12 +24963,12 @@ def M2 : Mat2 := ⟨1, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0066013
 
-/-! ### K3_0066079: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.14e-04) -/
+/-! ### K3_0066079: status `holdout` via `unresolved` -/
 namespace K3_0066079
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24982,7 +24982,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0066079
 
-/-! ### K3_0066082: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.73e-03) -/
+/-! ### K3_0066082: status `holdout` via `unresolved` -/
 namespace K3_0066082
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -24991,12 +24991,12 @@ def M2 : Mat2 := ⟨2, -1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0066082
 
-/-! ### K3_0066092: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0066092: status `holdout` via `unresolved` -/
 namespace K3_0066092
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25005,12 +25005,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0066092
 
-/-! ### K3_0066096: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0066096: status `holdout` via `unresolved` -/
 namespace K3_0066096
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25019,12 +25019,12 @@ def M2 : Mat2 := ⟨2, -1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0066096
 
-/-! ### K3_0066138: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0066138: status `holdout` via `unresolved` -/
 namespace K3_0066138
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25033,12 +25033,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0066138
 
-/-! ### K3_0066152: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0066152: status `holdout` via `unresolved` -/
 namespace K3_0066152
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25047,12 +25047,12 @@ def M2 : Mat2 := ⟨2, 2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0066152
 
-/-! ### K3_0066509: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0066509: status `holdout` via `unresolved` -/
 namespace K3_0066509
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25061,12 +25061,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0066509
 
-/-! ### K3_0066513: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.04e-03) -/
+/-! ### K3_0066513: status `holdout` via `unresolved` -/
 namespace K3_0066513
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25075,12 +25075,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0066513
 
-/-! ### K3_0066533: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0066533: status `holdout` via `unresolved` -/
 namespace K3_0066533
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25089,12 +25089,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0066533
 
-/-! ### K3_0066543: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0066543: status `holdout` via `unresolved` -/
 namespace K3_0066543
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25103,12 +25103,12 @@ def M2 : Mat2 := ⟨2, -2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0066543
 
-/-! ### K3_0066552: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0066552: status `holdout` via `unresolved` -/
 namespace K3_0066552
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25117,12 +25117,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0066552
 
-/-! ### K3_0066578: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.15e-04) -/
+/-! ### K3_0066578: status `holdout` via `unresolved` -/
 namespace K3_0066578
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25136,7 +25136,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0066578
 
-/-! ### K3_0066579: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0066579: status `holdout` via `unresolved` -/
 namespace K3_0066579
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25145,12 +25145,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0066579
 
-/-! ### K3_0066589: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0066589: status `holdout` via `unresolved` -/
 namespace K3_0066589
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25159,12 +25159,12 @@ def M2 : Mat2 := ⟨2, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0066589
 
-/-! ### K3_0066599: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.18e-03) -/
+/-! ### K3_0066599: status `holdout` via `unresolved` -/
 namespace K3_0066599
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25173,12 +25173,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0066599
 
-/-! ### K3_0066601: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0066601: status `holdout` via `unresolved` -/
 namespace K3_0066601
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25187,12 +25187,12 @@ def M2 : Mat2 := ⟨2, 0, 1, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0066601
 
-/-! ### K3_0066617: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0066617: status `holdout` via `unresolved` -/
 namespace K3_0066617
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25201,12 +25201,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0066617
 
-/-! ### K3_0066649: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.95e-03) -/
+/-! ### K3_0066649: status `holdout` via `unresolved` -/
 namespace K3_0066649
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25215,12 +25215,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0066649
 
-/-! ### K3_0066660: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.42e-06) -/
+/-! ### K3_0066660: status `holdout` via `unresolved` -/
 namespace K3_0066660
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25234,7 +25234,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0066660
 
-/-! ### K3_0066669: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.42e-06) -/
+/-! ### K3_0066669: status `holdout` via `unresolved` -/
 namespace K3_0066669
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25248,7 +25248,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0066669
 
-/-! ### K3_0066671: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.42e-06) -/
+/-! ### K3_0066671: status `holdout` via `unresolved` -/
 namespace K3_0066671
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25262,7 +25262,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0066671
 
-/-! ### K3_0066675: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.42e-06) -/
+/-! ### K3_0066675: status `holdout` via `unresolved` -/
 namespace K3_0066675
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25276,7 +25276,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0066675
 
-/-! ### K3_0066695: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.42e-06) -/
+/-! ### K3_0066695: status `holdout` via `unresolved` -/
 namespace K3_0066695
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25290,7 +25290,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0066695
 
-/-! ### K3_0066699: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.42e-06) -/
+/-! ### K3_0066699: status `holdout` via `unresolved` -/
 namespace K3_0066699
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25304,7 +25304,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0066699
 
-/-! ### K3_0066705: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.42e-06) -/
+/-! ### K3_0066705: status `holdout` via `unresolved` -/
 namespace K3_0066705
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25318,7 +25318,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0066705
 
-/-! ### K3_0066801: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.42e-06) -/
+/-! ### K3_0066801: status `holdout` via `unresolved` -/
 namespace K3_0066801
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25332,7 +25332,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0066801
 
-/-! ### K3_0067141: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067141: status `holdout` via `unresolved` -/
 namespace K3_0067141
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25341,12 +25341,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067141
 
-/-! ### K3_0067145: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067145: status `holdout` via `unresolved` -/
 namespace K3_0067145
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25355,12 +25355,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067145
 
-/-! ### K3_0067147: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067147: status `holdout` via `unresolved` -/
 namespace K3_0067147
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25369,12 +25369,12 @@ def M2 : Mat2 := ⟨1, 2, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067147
 
-/-! ### K3_0067184: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067184: status `holdout` via `unresolved` -/
 namespace K3_0067184
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25383,12 +25383,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067184
 
-/-! ### K3_0067196: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.72e-04) -/
+/-! ### K3_0067196: status `holdout` via `unresolved` -/
 namespace K3_0067196
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25402,7 +25402,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0067196
 
-/-! ### K3_0067201: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.06e-04) -/
+/-! ### K3_0067201: status `holdout` via `unresolved` -/
 namespace K3_0067201
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25416,7 +25416,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0067201
 
-/-! ### K3_0067210: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067210: status `holdout` via `unresolved` -/
 namespace K3_0067210
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25425,12 +25425,12 @@ def M2 : Mat2 := ⟨2, -1, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067210
 
-/-! ### K3_0067215: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.68e-04) -/
+/-! ### K3_0067215: status `holdout` via `unresolved` -/
 namespace K3_0067215
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25444,7 +25444,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0067215
 
-/-! ### K3_0067216: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067216: status `holdout` via `unresolved` -/
 namespace K3_0067216
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25453,12 +25453,12 @@ def M2 : Mat2 := ⟨2, 0, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067216
 
-/-! ### K3_0067221: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067221: status `holdout` via `unresolved` -/
 namespace K3_0067221
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25467,12 +25467,12 @@ def M2 : Mat2 := ⟨2, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067221
 
-/-! ### K3_0067222: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067222: status `holdout` via `unresolved` -/
 namespace K3_0067222
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25481,12 +25481,12 @@ def M2 : Mat2 := ⟨2, 0, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067222
 
-/-! ### K3_0067230: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067230: status `holdout` via `unresolved` -/
 namespace K3_0067230
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25495,12 +25495,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067230
 
-/-! ### K3_0067231: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.60e-04) -/
+/-! ### K3_0067231: status `holdout` via `unresolved` -/
 namespace K3_0067231
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25514,7 +25514,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0067231
 
-/-! ### K3_0067240: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067240: status `holdout` via `unresolved` -/
 namespace K3_0067240
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25523,12 +25523,12 @@ def M2 : Mat2 := ⟨2, 1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067240
 
-/-! ### K3_0067242: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067242: status `holdout` via `unresolved` -/
 namespace K3_0067242
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25537,12 +25537,12 @@ def M2 : Mat2 := ⟨2, 1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067242
 
-/-! ### K3_0067245: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067245: status `holdout` via `unresolved` -/
 namespace K3_0067245
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25551,12 +25551,12 @@ def M2 : Mat2 := ⟨2, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067245
 
-/-! ### K3_0067250: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067250: status `holdout` via `unresolved` -/
 namespace K3_0067250
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25565,12 +25565,12 @@ def M2 : Mat2 := ⟨2, 1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067250
 
-/-! ### K3_0067255: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067255: status `holdout` via `unresolved` -/
 namespace K3_0067255
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25579,12 +25579,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067255
 
-/-! ### K3_0067270: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067270: status `holdout` via `unresolved` -/
 namespace K3_0067270
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25593,12 +25593,12 @@ def M2 : Mat2 := ⟨2, 2, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067270
 
-/-! ### K3_0067275: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067275: status `holdout` via `unresolved` -/
 namespace K3_0067275
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25607,12 +25607,12 @@ def M2 : Mat2 := ⟨2, 2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067275
 
-/-! ### K3_0067280: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067280: status `holdout` via `unresolved` -/
 namespace K3_0067280
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25621,12 +25621,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067280
 
-/-! ### K3_0067281: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067281: status `holdout` via `unresolved` -/
 namespace K3_0067281
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25635,12 +25635,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067281
 
-/-! ### K3_0067359: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.40e-03) -/
+/-! ### K3_0067359: status `holdout` via `unresolved` -/
 namespace K3_0067359
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25649,12 +25649,12 @@ def M2 : Mat2 := ⟨2, -1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067359
 
-/-! ### K3_0067364: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0067364: status `holdout` via `unresolved` -/
 namespace K3_0067364
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25663,12 +25663,12 @@ def M2 : Mat2 := ⟨2, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067364
 
-/-! ### K3_0067372: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.40e-03) -/
+/-! ### K3_0067372: status `holdout` via `unresolved` -/
 namespace K3_0067372
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25677,12 +25677,12 @@ def M2 : Mat2 := ⟨2, -1, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067372
 
-/-! ### K3_0067425: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0067425: status `holdout` via `unresolved` -/
 namespace K3_0067425
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25691,12 +25691,12 @@ def M2 : Mat2 := ⟨2, 2, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067425
 
-/-! ### K3_0067454: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067454: status `holdout` via `unresolved` -/
 namespace K3_0067454
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25705,12 +25705,12 @@ def M2 : Mat2 := ⟨1, 1, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067454
 
-/-! ### K3_0067456: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067456: status `holdout` via `unresolved` -/
 namespace K3_0067456
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25719,12 +25719,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067456
 
-/-! ### K3_0067457: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067457: status `holdout` via `unresolved` -/
 namespace K3_0067457
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25733,12 +25733,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067457
 
-/-! ### K3_0067458: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.25e-04) -/
+/-! ### K3_0067458: status `holdout` via `unresolved` -/
 namespace K3_0067458
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25752,7 +25752,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0067458
 
-/-! ### K3_0067460: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067460: status `holdout` via `unresolved` -/
 namespace K3_0067460
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25761,12 +25761,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067460
 
-/-! ### K3_0067470: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 7.82e-04) -/
+/-! ### K3_0067470: status `holdout` via `unresolved` -/
 namespace K3_0067470
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25780,7 +25780,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0067470
 
-/-! ### K3_0067478: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067478: status `holdout` via `unresolved` -/
 namespace K3_0067478
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25789,12 +25789,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067478
 
-/-! ### K3_0067494: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067494: status `holdout` via `unresolved` -/
 namespace K3_0067494
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25803,12 +25803,12 @@ def M2 : Mat2 := ⟨2, -2, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067494
 
-/-! ### K3_0067531: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067531: status `holdout` via `unresolved` -/
 namespace K3_0067531
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25817,12 +25817,12 @@ def M2 : Mat2 := ⟨2, 0, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067531
 
-/-! ### K3_0067541: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.10e-03) -/
+/-! ### K3_0067541: status `holdout` via `unresolved` -/
 namespace K3_0067541
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25831,12 +25831,12 @@ def M2 : Mat2 := ⟨2, 0, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067541
 
-/-! ### K3_0067558: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067558: status `holdout` via `unresolved` -/
 namespace K3_0067558
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25845,12 +25845,12 @@ def M2 : Mat2 := ⟨2, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067558
 
-/-! ### K3_0067559: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.19e-04) -/
+/-! ### K3_0067559: status `holdout` via `unresolved` -/
 namespace K3_0067559
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25864,7 +25864,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0067559
 
-/-! ### K3_0067560: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067560: status `holdout` via `unresolved` -/
 namespace K3_0067560
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25873,12 +25873,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067560
 
-/-! ### K3_0067574: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067574: status `holdout` via `unresolved` -/
 namespace K3_0067574
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25887,12 +25887,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067574
 
-/-! ### K3_0067577: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067577: status `holdout` via `unresolved` -/
 namespace K3_0067577
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25901,12 +25901,12 @@ def M2 : Mat2 := ⟨2, 1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067577
 
-/-! ### K3_0067587: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067587: status `holdout` via `unresolved` -/
 namespace K3_0067587
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25915,12 +25915,12 @@ def M2 : Mat2 := ⟨2, 2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067587
 
-/-! ### K3_0067594: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.27e-03) -/
+/-! ### K3_0067594: status `holdout` via `unresolved` -/
 namespace K3_0067594
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25929,12 +25929,12 @@ def M2 : Mat2 := ⟨2, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0067594
 
-/-! ### K3_0067929: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.42e-06) -/
+/-! ### K3_0067929: status `holdout` via `unresolved` -/
 namespace K3_0067929
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25948,7 +25948,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0067929
 
-/-! ### K3_0067964: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.42e-06) -/
+/-! ### K3_0067964: status `holdout` via `unresolved` -/
 namespace K3_0067964
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25962,7 +25962,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0067964
 
-/-! ### K3_0067973: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.42e-06) -/
+/-! ### K3_0067973: status `holdout` via `unresolved` -/
 namespace K3_0067973
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25976,7 +25976,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0067973
 
-/-! ### K3_0067982: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.42e-06) -/
+/-! ### K3_0067982: status `holdout` via `unresolved` -/
 namespace K3_0067982
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -25990,7 +25990,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0067982
 
-/-! ### K3_0067987: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.42e-06) -/
+/-! ### K3_0067987: status `holdout` via `unresolved` -/
 namespace K3_0067987
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26004,7 +26004,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0067987
 
-/-! ### K3_0067988: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.42e-06) -/
+/-! ### K3_0067988: status `holdout` via `unresolved` -/
 namespace K3_0067988
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26018,7 +26018,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0067988
 
-/-! ### K3_0067993: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.42e-06) -/
+/-! ### K3_0067993: status `holdout` via `unresolved` -/
 namespace K3_0067993
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26032,7 +26032,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0067993
 
-/-! ### K3_0068002: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.42e-06) -/
+/-! ### K3_0068002: status `holdout` via `unresolved` -/
 namespace K3_0068002
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26046,7 +26046,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0068002
 
-/-! ### K3_0068012: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.42e-06) -/
+/-! ### K3_0068012: status `holdout` via `unresolved` -/
 namespace K3_0068012
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26060,7 +26060,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0068012
 
-/-! ### K3_0068017: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.42e-06) -/
+/-! ### K3_0068017: status `holdout` via `unresolved` -/
 namespace K3_0068017
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26074,7 +26074,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0068017
 
-/-! ### K3_0068022: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.42e-06) -/
+/-! ### K3_0068022: status `holdout` via `unresolved` -/
 namespace K3_0068022
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26088,7 +26088,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0068022
 
-/-! ### K3_0068042: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.42e-06) -/
+/-! ### K3_0068042: status `holdout` via `unresolved` -/
 namespace K3_0068042
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26102,7 +26102,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0068042
 
-/-! ### K3_0068064: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068064: status `holdout` via `unresolved` -/
 namespace K3_0068064
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26111,12 +26111,12 @@ def M2 : Mat2 := ⟨1, 1, 2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068064
 
-/-! ### K3_0068066: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068066: status `holdout` via `unresolved` -/
 namespace K3_0068066
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26125,12 +26125,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068066
 
-/-! ### K3_0068141: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068141: status `holdout` via `unresolved` -/
 namespace K3_0068141
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26139,12 +26139,12 @@ def M2 : Mat2 := ⟨2, 0, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068141
 
-/-! ### K3_0068146: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.75e-04) -/
+/-! ### K3_0068146: status `holdout` via `unresolved` -/
 namespace K3_0068146
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26158,7 +26158,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0068146
 
-/-! ### K3_0068153: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068153: status `holdout` via `unresolved` -/
 namespace K3_0068153
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26167,12 +26167,12 @@ def M2 : Mat2 := ⟨2, 0, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068153
 
-/-! ### K3_0068155: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068155: status `holdout` via `unresolved` -/
 namespace K3_0068155
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26181,12 +26181,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068155
 
-/-! ### K3_0068218: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068218: status `holdout` via `unresolved` -/
 namespace K3_0068218
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26195,12 +26195,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068218
 
-/-! ### K3_0068256: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068256: status `holdout` via `unresolved` -/
 namespace K3_0068256
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26209,12 +26209,12 @@ def M2 : Mat2 := ⟨2, -2, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068256
 
-/-! ### K3_0068270: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068270: status `holdout` via `unresolved` -/
 namespace K3_0068270
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26223,12 +26223,12 @@ def M2 : Mat2 := ⟨2, -1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068270
 
-/-! ### K3_0068276: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068276: status `holdout` via `unresolved` -/
 namespace K3_0068276
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26237,12 +26237,12 @@ def M2 : Mat2 := ⟨2, -1, -1, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068276
 
-/-! ### K3_0068286: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.40e-04) -/
+/-! ### K3_0068286: status `holdout` via `unresolved` -/
 namespace K3_0068286
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26256,7 +26256,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0068286
 
-/-! ### K3_0068293: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068293: status `holdout` via `unresolved` -/
 namespace K3_0068293
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26265,12 +26265,12 @@ def M2 : Mat2 := ⟨2, 0, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068293
 
-/-! ### K3_0068321: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.19e-04) -/
+/-! ### K3_0068321: status `holdout` via `unresolved` -/
 namespace K3_0068321
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26284,7 +26284,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0068321
 
-/-! ### K3_0068322: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068322: status `holdout` via `unresolved` -/
 namespace K3_0068322
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26293,12 +26293,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068322
 
-/-! ### K3_0068367: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.60e-04) -/
+/-! ### K3_0068367: status `holdout` via `unresolved` -/
 namespace K3_0068367
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26312,7 +26312,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0068367
 
-/-! ### K3_0068371: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.60e-04) -/
+/-! ### K3_0068371: status `holdout` via `unresolved` -/
 namespace K3_0068371
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26326,7 +26326,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0068371
 
-/-! ### K3_0068377: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.60e-04) -/
+/-! ### K3_0068377: status `holdout` via `unresolved` -/
 namespace K3_0068377
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26340,7 +26340,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0068377
 
-/-! ### K3_0068402: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.60e-04) -/
+/-! ### K3_0068402: status `holdout` via `unresolved` -/
 namespace K3_0068402
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26354,7 +26354,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0068402
 
-/-! ### K3_0068422: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.72e-04) -/
+/-! ### K3_0068422: status `holdout` via `unresolved` -/
 namespace K3_0068422
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26368,7 +26368,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0068422
 
-/-! ### K3_0068446: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.60e-04) -/
+/-! ### K3_0068446: status `holdout` via `unresolved` -/
 namespace K3_0068446
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26382,7 +26382,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0068446
 
-/-! ### K3_0068470: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.60e-04) -/
+/-! ### K3_0068470: status `holdout` via `unresolved` -/
 namespace K3_0068470
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26396,7 +26396,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0068470
 
-/-! ### K3_0068515: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068515: status `holdout` via `unresolved` -/
 namespace K3_0068515
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26405,12 +26405,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068515
 
-/-! ### K3_0068519: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068519: status `holdout` via `unresolved` -/
 namespace K3_0068519
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26419,12 +26419,12 @@ def M2 : Mat2 := ⟨1, 2, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068519
 
-/-! ### K3_0068524: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068524: status `holdout` via `unresolved` -/
 namespace K3_0068524
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26433,12 +26433,12 @@ def M2 : Mat2 := ⟨1, 2, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068524
 
-/-! ### K3_0068529: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068529: status `holdout` via `unresolved` -/
 namespace K3_0068529
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26447,12 +26447,12 @@ def M2 : Mat2 := ⟨1, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068529
 
-/-! ### K3_0068534: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068534: status `holdout` via `unresolved` -/
 namespace K3_0068534
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26461,12 +26461,12 @@ def M2 : Mat2 := ⟨1, 2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068534
 
-/-! ### K3_0068617: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.19e-04) -/
+/-! ### K3_0068617: status `holdout` via `unresolved` -/
 namespace K3_0068617
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26480,7 +26480,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0068617
 
-/-! ### K3_0068618: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068618: status `holdout` via `unresolved` -/
 namespace K3_0068618
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26489,12 +26489,12 @@ def M2 : Mat2 := ⟨2, 1, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068618
 
-/-! ### K3_0068621: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068621: status `holdout` via `unresolved` -/
 namespace K3_0068621
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26503,12 +26503,12 @@ def M2 : Mat2 := ⟨2, 1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068621
 
-/-! ### K3_0068623: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.52e-03) -/
+/-! ### K3_0068623: status `holdout` via `unresolved` -/
 namespace K3_0068623
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26517,12 +26517,12 @@ def M2 : Mat2 := ⟨2, 1, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068623
 
-/-! ### K3_0068631: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.46e-03) -/
+/-! ### K3_0068631: status `holdout` via `unresolved` -/
 namespace K3_0068631
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26531,12 +26531,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068631
 
-/-! ### K3_0068645: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068645: status `holdout` via `unresolved` -/
 namespace K3_0068645
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26545,12 +26545,12 @@ def M2 : Mat2 := ⟨2, 2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068645
 
-/-! ### K3_0068655: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068655: status `holdout` via `unresolved` -/
 namespace K3_0068655
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26559,12 +26559,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068655
 
-/-! ### K3_0068809: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068809: status `holdout` via `unresolved` -/
 namespace K3_0068809
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26573,12 +26573,12 @@ def M2 : Mat2 := ⟨1, 2, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068809
 
-/-! ### K3_0068814: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068814: status `holdout` via `unresolved` -/
 namespace K3_0068814
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26587,12 +26587,12 @@ def M2 : Mat2 := ⟨1, 2, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068814
 
-/-! ### K3_0068819: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068819: status `holdout` via `unresolved` -/
 namespace K3_0068819
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26601,12 +26601,12 @@ def M2 : Mat2 := ⟨1, 2, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068819
 
-/-! ### K3_0068824: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068824: status `holdout` via `unresolved` -/
 namespace K3_0068824
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26615,12 +26615,12 @@ def M2 : Mat2 := ⟨1, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068824
 
-/-! ### K3_0068829: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068829: status `holdout` via `unresolved` -/
 namespace K3_0068829
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26629,12 +26629,12 @@ def M2 : Mat2 := ⟨1, 2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068829
 
-/-! ### K3_0068833: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068833: status `holdout` via `unresolved` -/
 namespace K3_0068833
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26643,12 +26643,12 @@ def M2 : Mat2 := ⟨2, -2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068833
 
-/-! ### K3_0068942: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068942: status `holdout` via `unresolved` -/
 namespace K3_0068942
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26657,12 +26657,12 @@ def M2 : Mat2 := ⟨2, 2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068942
 
-/-! ### K3_0068952: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068952: status `holdout` via `unresolved` -/
 namespace K3_0068952
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26671,12 +26671,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068952
 
-/-! ### K3_0068959: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068959: status `holdout` via `unresolved` -/
 namespace K3_0068959
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26685,12 +26685,12 @@ def M2 : Mat2 := ⟨1, 2, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068959
 
-/-! ### K3_0068962: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068962: status `holdout` via `unresolved` -/
 namespace K3_0068962
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26699,12 +26699,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068962
 
-/-! ### K3_0068964: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068964: status `holdout` via `unresolved` -/
 namespace K3_0068964
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26713,12 +26713,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068964
 
-/-! ### K3_0068965: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068965: status `holdout` via `unresolved` -/
 namespace K3_0068965
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26727,12 +26727,12 @@ def M2 : Mat2 := ⟨1, 2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068965
 
-/-! ### K3_0068970: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068970: status `holdout` via `unresolved` -/
 namespace K3_0068970
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26741,12 +26741,12 @@ def M2 : Mat2 := ⟨1, 2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068970
 
-/-! ### K3_0068977: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068977: status `holdout` via `unresolved` -/
 namespace K3_0068977
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26755,12 +26755,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068977
 
-/-! ### K3_0068979: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 9.84e-04) -/
+/-! ### K3_0068979: status `holdout` via `unresolved` -/
 namespace K3_0068979
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26774,7 +26774,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0068979
 
-/-! ### K3_0068983: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068983: status `holdout` via `unresolved` -/
 namespace K3_0068983
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26783,12 +26783,12 @@ def M2 : Mat2 := ⟨2, -2, -2, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068983
 
-/-! ### K3_0068987: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0068987: status `holdout` via `unresolved` -/
 namespace K3_0068987
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26797,12 +26797,12 @@ def M2 : Mat2 := ⟨2, -2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0068987
 
-/-! ### K3_0069036: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.98e-03) -/
+/-! ### K3_0069036: status `holdout` via `unresolved` -/
 namespace K3_0069036
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26811,12 +26811,12 @@ def M2 : Mat2 := ⟨2, 0, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069036
 
-/-! ### K3_0069040: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0069040: status `holdout` via `unresolved` -/
 namespace K3_0069040
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26825,12 +26825,12 @@ def M2 : Mat2 := ⟨2, 0, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069040
 
-/-! ### K3_0069097: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0069097: status `holdout` via `unresolved` -/
 namespace K3_0069097
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26839,12 +26839,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069097
 
-/-! ### K3_0069105: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0069105: status `holdout` via `unresolved` -/
 namespace K3_0069105
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26853,12 +26853,12 @@ def M2 : Mat2 := ⟨1, 2, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069105
 
-/-! ### K3_0069115: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0069115: status `holdout` via `unresolved` -/
 namespace K3_0069115
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26867,12 +26867,12 @@ def M2 : Mat2 := ⟨1, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069115
 
-/-! ### K3_0069120: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0069120: status `holdout` via `unresolved` -/
 namespace K3_0069120
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26881,12 +26881,12 @@ def M2 : Mat2 := ⟨1, 2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069120
 
-/-! ### K3_0069124: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0069124: status `holdout` via `unresolved` -/
 namespace K3_0069124
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26895,12 +26895,12 @@ def M2 : Mat2 := ⟨2, -2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069124
 
-/-! ### K3_0069239: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0069239: status `holdout` via `unresolved` -/
 namespace K3_0069239
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26909,12 +26909,12 @@ def M2 : Mat2 := ⟨2, 2, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069239
 
-/-! ### K3_0069388: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.50e-04) -/
+/-! ### K3_0069388: status `holdout` via `unresolved` -/
 namespace K3_0069388
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26928,7 +26928,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0069388
 
-/-! ### K3_0069393: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.50e-04) -/
+/-! ### K3_0069393: status `holdout` via `unresolved` -/
 namespace K3_0069393
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26942,7 +26942,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0069393
 
-/-! ### K3_0069398: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.50e-04) -/
+/-! ### K3_0069398: status `holdout` via `unresolved` -/
 namespace K3_0069398
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26956,7 +26956,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0069398
 
-/-! ### K3_0069403: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.50e-04) -/
+/-! ### K3_0069403: status `holdout` via `unresolved` -/
 namespace K3_0069403
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26970,7 +26970,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0069403
 
-/-! ### K3_0069407: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.50e-04) -/
+/-! ### K3_0069407: status `holdout` via `unresolved` -/
 namespace K3_0069407
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26984,7 +26984,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0069407
 
-/-! ### K3_0069417: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.50e-04) -/
+/-! ### K3_0069417: status `holdout` via `unresolved` -/
 namespace K3_0069417
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -26998,7 +26998,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0069417
 
-/-! ### K3_0069516: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.50e-04) -/
+/-! ### K3_0069516: status `holdout` via `unresolved` -/
 namespace K3_0069516
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27012,7 +27012,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0069516
 
-/-! ### K3_0069526: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 3.50e-04) -/
+/-! ### K3_0069526: status `holdout` via `unresolved` -/
 namespace K3_0069526
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27026,7 +27026,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0069526
 
-/-! ### K3_0069674: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0069674: status `holdout` via `unresolved` -/
 namespace K3_0069674
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27035,12 +27035,12 @@ def M2 : Mat2 := ⟨1, 2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069674
 
-/-! ### K3_0069677: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0069677: status `holdout` via `unresolved` -/
 namespace K3_0069677
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27049,12 +27049,12 @@ def M2 : Mat2 := ⟨1, 2, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069677
 
-/-! ### K3_0069682: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0069682: status `holdout` via `unresolved` -/
 namespace K3_0069682
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27063,12 +27063,12 @@ def M2 : Mat2 := ⟨1, 2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069682
 
-/-! ### K3_0069689: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0069689: status `holdout` via `unresolved` -/
 namespace K3_0069689
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27077,12 +27077,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069689
 
-/-! ### K3_0069699: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0069699: status `holdout` via `unresolved` -/
 namespace K3_0069699
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27091,12 +27091,12 @@ def M2 : Mat2 := ⟨2, -2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069699
 
-/-! ### K3_0069724: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0069724: status `holdout` via `unresolved` -/
 namespace K3_0069724
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27105,12 +27105,12 @@ def M2 : Mat2 := ⟨2, -1, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069724
 
-/-! ### K3_0069729: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0069729: status `holdout` via `unresolved` -/
 namespace K3_0069729
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27119,12 +27119,12 @@ def M2 : Mat2 := ⟨2, -1, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069729
 
-/-! ### K3_0069745: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0069745: status `holdout` via `unresolved` -/
 namespace K3_0069745
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27133,12 +27133,12 @@ def M2 : Mat2 := ⟨2, 0, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069745
 
-/-! ### K3_0069766: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0069766: status `holdout` via `unresolved` -/
 namespace K3_0069766
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27147,12 +27147,12 @@ def M2 : Mat2 := ⟨2, 1, -2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069766
 
-/-! ### K3_0069784: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0069784: status `holdout` via `unresolved` -/
 namespace K3_0069784
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27161,12 +27161,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069784
 
-/-! ### K3_0069816: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0069816: status `holdout` via `unresolved` -/
 namespace K3_0069816
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27175,12 +27175,12 @@ def M2 : Mat2 := ⟨1, 2, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069816
 
-/-! ### K3_0069821: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0069821: status `holdout` via `unresolved` -/
 namespace K3_0069821
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27189,12 +27189,12 @@ def M2 : Mat2 := ⟨1, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069821
 
-/-! ### K3_0069826: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0069826: status `holdout` via `unresolved` -/
 namespace K3_0069826
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27203,12 +27203,12 @@ def M2 : Mat2 := ⟨1, 2, 2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069826
 
-/-! ### K3_0069855: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.48e-03) -/
+/-! ### K3_0069855: status `holdout` via `unresolved` -/
 namespace K3_0069855
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27217,12 +27217,12 @@ def M2 : Mat2 := ⟨2, -1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069855
 
-/-! ### K3_0069860: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.72e-04) -/
+/-! ### K3_0069860: status `holdout` via `unresolved` -/
 namespace K3_0069860
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27236,7 +27236,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0069860
 
-/-! ### K3_0069865: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.40e-03) -/
+/-! ### K3_0069865: status `holdout` via `unresolved` -/
 namespace K3_0069865
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27245,12 +27245,12 @@ def M2 : Mat2 := ⟨2, -1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069865
 
-/-! ### K3_0069866: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.95e-04) -/
+/-! ### K3_0069866: status `holdout` via `unresolved` -/
 namespace K3_0069866
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27264,7 +27264,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0069866
 
-/-! ### K3_0069867: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0069867: status `holdout` via `unresolved` -/
 namespace K3_0069867
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27273,12 +27273,12 @@ def M2 : Mat2 := ⟨2, -1, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069867
 
-/-! ### K3_0069874: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0069874: status `holdout` via `unresolved` -/
 namespace K3_0069874
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27287,12 +27287,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069874
 
-/-! ### K3_0069901: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.62e-03) -/
+/-! ### K3_0069901: status `holdout` via `unresolved` -/
 namespace K3_0069901
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27301,12 +27301,12 @@ def M2 : Mat2 := ⟨2, 1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069901
 
-/-! ### K3_0069906: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0069906: status `holdout` via `unresolved` -/
 namespace K3_0069906
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27315,12 +27315,12 @@ def M2 : Mat2 := ⟨2, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069906
 
-/-! ### K3_0069911: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0069911: status `holdout` via `unresolved` -/
 namespace K3_0069911
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27329,12 +27329,12 @@ def M2 : Mat2 := ⟨2, 1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069911
 
-/-! ### K3_0069912: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0069912: status `holdout` via `unresolved` -/
 namespace K3_0069912
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27343,12 +27343,12 @@ def M2 : Mat2 := ⟨2, 1, 0, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069912
 
-/-! ### K3_0069913: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0069913: status `holdout` via `unresolved` -/
 namespace K3_0069913
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27357,12 +27357,12 @@ def M2 : Mat2 := ⟨2, 1, 0, 1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069913
 
-/-! ### K3_0069920: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0069920: status `holdout` via `unresolved` -/
 namespace K3_0069920
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27371,12 +27371,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0069920
 
-/-! ### K3_0070093: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0070093: status `holdout` via `unresolved` -/
 namespace K3_0070093
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27385,12 +27385,12 @@ def M2 : Mat2 := ⟨1, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0070093
 
-/-! ### K3_0070107: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.60e-04) -/
+/-! ### K3_0070107: status `holdout` via `unresolved` -/
 namespace K3_0070107
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27404,7 +27404,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0070107
 
-/-! ### K3_0070111: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0070111: status `holdout` via `unresolved` -/
 namespace K3_0070111
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27413,12 +27413,12 @@ def M2 : Mat2 := ⟨2, -2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0070111
 
-/-! ### K3_0070121: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.66e-04) -/
+/-! ### K3_0070121: status `holdout` via `unresolved` -/
 namespace K3_0070121
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27432,7 +27432,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0070121
 
-/-! ### K3_0070131: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0070131: status `holdout` via `unresolved` -/
 namespace K3_0070131
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27441,12 +27441,12 @@ def M2 : Mat2 := ⟨2, -1, -2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0070131
 
-/-! ### K3_0070134: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0070134: status `holdout` via `unresolved` -/
 namespace K3_0070134
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27455,12 +27455,12 @@ def M2 : Mat2 := ⟨2, -1, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0070134
 
-/-! ### K3_0070137: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.40e-03) -/
+/-! ### K3_0070137: status `holdout` via `unresolved` -/
 namespace K3_0070137
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27469,12 +27469,12 @@ def M2 : Mat2 := ⟨2, -1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0070137
 
-/-! ### K3_0070147: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.78e-03) -/
+/-! ### K3_0070147: status `holdout` via `unresolved` -/
 namespace K3_0070147
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27483,12 +27483,12 @@ def M2 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0070147
 
-/-! ### K3_0070196: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.42e-03) -/
+/-! ### K3_0070196: status `holdout` via `unresolved` -/
 namespace K3_0070196
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27497,12 +27497,12 @@ def M2 : Mat2 := ⟨2, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0070196
 
-/-! ### K3_0070206: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0070206: status `holdout` via `unresolved` -/
 namespace K3_0070206
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27511,12 +27511,12 @@ def M2 : Mat2 := ⟨2, 2, -1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0070206
 
-/-! ### K3_0070216: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.74e-04) -/
+/-! ### K3_0070216: status `holdout` via `unresolved` -/
 namespace K3_0070216
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27530,7 +27530,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0070216
 
-/-! ### K3_0070220: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.22e-03) -/
+/-! ### K3_0070220: status `holdout` via `unresolved` -/
 namespace K3_0070220
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27539,12 +27539,12 @@ def M2 : Mat2 := ⟨2, 2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0070220
 
-/-! ### K3_0070240: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0070240: status `holdout` via `unresolved` -/
 namespace K3_0070240
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27553,12 +27553,12 @@ def M2 : Mat2 := ⟨2, -2, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0070240
 
-/-! ### K3_0070280: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0070280: status `holdout` via `unresolved` -/
 namespace K3_0070280
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27567,12 +27567,12 @@ def M2 : Mat2 := ⟨2, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0070280
 
-/-! ### K3_0070304: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0070304: status `holdout` via `unresolved` -/
 namespace K3_0070304
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27581,12 +27581,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0070304
 
-/-! ### K3_0070329: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0070329: status `holdout` via `unresolved` -/
 namespace K3_0070329
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27595,12 +27595,12 @@ def M2 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0070329
 
-/-! ### K3_0070423: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 4.95e-04) -/
+/-! ### K3_0070423: status `holdout` via `unresolved` -/
 namespace K3_0070423
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27614,7 +27614,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0070423
 
-/-! ### K3_0070472: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0070472: status `holdout` via `unresolved` -/
 namespace K3_0070472
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27623,12 +27623,12 @@ def M2 : Mat2 := ⟨2, 1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0070472
 
-/-! ### K3_0070798: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.34e-04) -/
+/-! ### K3_0070798: status `holdout` via `unresolved` -/
 namespace K3_0070798
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27642,7 +27642,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0070798
 
-/-! ### K3_0070816: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.50e-04) -/
+/-! ### K3_0070816: status `holdout` via `unresolved` -/
 namespace K3_0070816
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27656,7 +27656,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0070816
 
-/-! ### K3_0070848: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.50e-04) -/
+/-! ### K3_0070848: status `holdout` via `unresolved` -/
 namespace K3_0070848
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27670,7 +27670,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0070848
 
-/-! ### K3_0070891: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.50e-04) -/
+/-! ### K3_0070891: status `holdout` via `unresolved` -/
 namespace K3_0070891
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27684,7 +27684,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0070891
 
-/-! ### K3_0070910: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.60e-04) -/
+/-! ### K3_0070910: status `holdout` via `unresolved` -/
 namespace K3_0070910
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27698,7 +27698,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0070910
 
-/-! ### K3_0070920: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.22e-03) -/
+/-! ### K3_0070920: status `holdout` via `unresolved` -/
 namespace K3_0070920
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27707,12 +27707,12 @@ def M2 : Mat2 := ⟨2, -2, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0070920
 
-/-! ### K3_0070924: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0070924: status `holdout` via `unresolved` -/
 namespace K3_0070924
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27721,12 +27721,12 @@ def M2 : Mat2 := ⟨2, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0070924
 
-/-! ### K3_0070930: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.48e-03) -/
+/-! ### K3_0070930: status `holdout` via `unresolved` -/
 namespace K3_0070930
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27735,12 +27735,12 @@ def M2 : Mat2 := ⟨2, -1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0070930
 
-/-! ### K3_0070937: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0070937: status `holdout` via `unresolved` -/
 namespace K3_0070937
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27749,12 +27749,12 @@ def M2 : Mat2 := ⟨2, -1, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0070937
 
-/-! ### K3_0070954: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.36e-03) -/
+/-! ### K3_0070954: status `holdout` via `unresolved` -/
 namespace K3_0070954
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27763,12 +27763,12 @@ def M2 : Mat2 := ⟨2, -1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0070954
 
-/-! ### K3_0070967: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 5.89e-04) -/
+/-! ### K3_0070967: status `holdout` via `unresolved` -/
 namespace K3_0070967
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27782,7 +27782,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0070967
 
-/-! ### K3_0070969: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0070969: status `holdout` via `unresolved` -/
 namespace K3_0070969
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27791,12 +27791,12 @@ def M2 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0070969
 
-/-! ### K3_0070975: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 2.06e-04) -/
+/-! ### K3_0070975: status `holdout` via `unresolved` -/
 namespace K3_0070975
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27810,7 +27810,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0070975
 
-/-! ### K3_0070979: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0070979: status `holdout` via `unresolved` -/
 namespace K3_0070979
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27819,12 +27819,12 @@ def M2 : Mat2 := ⟨2, 1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0070979
 
-/-! ### K3_0070989: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0070989: status `holdout` via `unresolved` -/
 namespace K3_0070989
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27833,12 +27833,12 @@ def M2 : Mat2 := ⟨2, 1, 0, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0070989
 
-/-! ### K3_0071003: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0071003: status `holdout` via `unresolved` -/
 namespace K3_0071003
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27847,12 +27847,12 @@ def M2 : Mat2 := ⟨2, 1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0071003
 
-/-! ### K3_0071013: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0071013: status `holdout` via `unresolved` -/
 namespace K3_0071013
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27861,12 +27861,12 @@ def M2 : Mat2 := ⟨2, 2, -1, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0071013
 
-/-! ### K3_0071023: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 1.66e-04) -/
+/-! ### K3_0071023: status `holdout` via `unresolved` -/
 namespace K3_0071023
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27880,7 +27880,7 @@ theorem immortal : Immortal S := sorry
 
 end K3_0071023
 
-/-! ### K3_0071034: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.15e-03) -/
+/-! ### K3_0071034: status `holdout` via `unresolved` -/
 namespace K3_0071034
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27889,12 +27889,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0071034
 
-/-! ### K3_0071036: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0071036: status `holdout` via `unresolved` -/
 namespace K3_0071036
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27903,12 +27903,12 @@ def M2 : Mat2 := ⟨1, 2, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0071036
 
-/-! ### K3_0071044: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0071044: status `holdout` via `unresolved` -/
 namespace K3_0071044
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27917,12 +27917,12 @@ def M2 : Mat2 := ⟨2, -2, -1, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0071044
 
-/-! ### K3_0071087: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0071087: status `holdout` via `unresolved` -/
 namespace K3_0071087
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27931,12 +27931,12 @@ def M2 : Mat2 := ⟨2, 0, -2, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0071087
 
-/-! ### K3_0071092: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 1.98e-03) -/
+/-! ### K3_0071092: status `holdout` via `unresolved` -/
 namespace K3_0071092
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27945,12 +27945,12 @@ def M2 : Mat2 := ⟨2, 0, -1, -1⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0071092
 
-/-! ### K3_0071109: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0071109: status `holdout` via `unresolved` -/
 namespace K3_0071109
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27959,12 +27959,12 @@ def M2 : Mat2 := ⟨2, 1, -2, -2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0071109
 
-/-! ### K3_0071130: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0071130: status `holdout` via `unresolved` -/
 namespace K3_0071130
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27973,12 +27973,12 @@ def M2 : Mat2 := ⟨2, 1, 2, 0⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0071130
 
-/-! ### K3_0071132: status `holdout` via `numeric`; numeric filter: `likely_immortal` (min contraction 2.09e-03) -/
+/-! ### K3_0071132: status `holdout` via `unresolved` -/
 namespace K3_0071132
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩
@@ -27987,12 +27987,12 @@ def M2 : Mat2 := ⟨2, 1, 2, 2⟩
 def S : List Mat2 := [M0, M1, M2]
 
 -- Holdout: exactly one of these is true. Prove it and delete the other.
-theorem immortal : Immortal S := sorry
 theorem mortal : Mortal S := sorry
+theorem immortal : Immortal S := sorry
 
 end K3_0071132
 
-/-! ### K3_0071202: status `holdout` via `numeric`; numeric filter: `stagnant` (min contraction 6.49e-04) -/
+/-! ### K3_0071202: status `holdout` via `unresolved` -/
 namespace K3_0071202
 
 def M0 : Mat2 := ⟨0, 0, 1, -2⟩

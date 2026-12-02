@@ -2,11 +2,14 @@
 
 This pipeline enumerates every set of K ∈ {2, 3} integer 2×2 matrices with entries in
 [-2, 2], decides as many as possible with exact certificates, checks those certificates
-in Lean 4, and exports whatever is left as `sorry` templates for an LLM or prover.
+in Lean 4, and exports whatever is left as `sorry` templates for an LLM or prover. The
+leftover sets are also packed as a Vericoding-style benchmark
+(`benchmark/mortality_holdouts.jsonl`).
 
 ```
 pipeline/generate.py     enumerate + classify          -> out/K*_results.jsonl, out/summary.json
 pipeline/emit_lean.py    results -> Lean (--sorry templates | --prove filled proofs)
+pipeline/export_bench.py holdouts -> Vericoding-style JSONL benchmark
 pipeline/check_lean.py   compile generated modules one at a time under a memory cap
 pipeline/capped.sh       run any command under a hard cgroup memory cap
 Mortality/Basic.lean     Mat2, Mortal / Immortal, certificate lemmas (Lean core, no Mathlib)
@@ -24,6 +27,7 @@ pipeline/capped.sh lake build Mortality
 python3 pipeline/emit_lean.py out/K3_results.jsonl --sorry --status holdout --name K3_holdouts
 python3 pipeline/emit_lean.py out/K2_results.jsonl --prove
 python3 pipeline/check_lean.py Proofs/K2_*.lean
+python3 pipeline/export_bench.py out/K3_results.jsonl -o benchmark/mortality_holdouts.jsonl
 ```
 
 > **Small machines / WSL.** Do not run `lake build Proofs`. It elaborates every generated
@@ -56,7 +60,7 @@ stages in order:
 | invariant arcs (orbit hull, widened or snapped to fixed points) | immortal: union of cones | same, using `pick_omega` |
 | residue set mod n (rank-1 steps handled projectively) | immortal | `immortal_of_mod` + `decide` |
 | bidirectional orbit search: forward from `U`, backward from `K` under `adj(G)`, 30k nodes per side | mortal word, checked exactly in Python | `⟨word, by decide⟩` |
-| numeric semi-invariant filter (random unit vectors) | **holdout** tag only | `sorry` template |
+| nothing found | **holdout** | `sorry` template / benchmark task |
 
 The cone lemma is the spec's "invariant cone + structural induction" argument.
 `immortal_of_proj_invariant` generalises it to sets that are invariant up to a nonzero
@@ -80,7 +84,7 @@ unordered sets of distinct matrices they stand for.
 | immortal: colines | 72 | 2,432 | 154,144 |
 | immortal: arcs (cones) | 567 | 33,101 | 2,076,608 |
 | immortal: mod n | 225 | 44,444 | 2,811,168 |
-| **holdout** (likely immortal / stagnant) | **0** | **6,355 / 2,664** | 574,208 |
+| **holdout** | **0** | **9,019** | 574,208 |
 | total | 7,372 | 660,812 | 40,494,688 |
 
 K = 3: 98.6% of representatives are decided by an exact certificate. The 9,019 holdouts
@@ -91,8 +95,9 @@ invertible ones, so the relevant orbit comes from a two-generator semigroup acti
 
 The bidirectional search settled 1,613 former holdouts as mortal, with words of length
 12 to 40. The forward BFS had missed them because its 4,000-node budget runs out at
-about 11 steps with two generators. The numeric tag is not evidence either way: 1,176 of
-those 1,613 (73%) had been tagged "likely immortal".
+about 11 steps with two generators. The spec's floating-point filter has been removed. It
+only tagged holdouts and proved nothing, and 1,176 of these 1,613 mortal sets (73%) had
+been tagged "likely immortal".
 
 What is left probably needs invariants that mix linear inequalities with congruences,
 which `omega` still decides. `Scratch/K3_0587351.lean` is an example. There the image
@@ -117,6 +122,34 @@ and `Quot.sound`):
 `out/K3_results.jsonl` (143 MB) is not committed to git. Regenerate it with
 `pipeline/generate.py --k 3` (about 35 min on 4 workers). The full run already includes
 the bidirectional search, so it needs no `--rerun-holdouts` pass afterwards.
+
+## Holdout benchmark
+
+`benchmark/mortality_holdouts.jsonl` has one task per holdout (9,019 lines, 26 MB). Its
+fields follow the Lean task schema of the
+[Vericoding benchmark](https://github.com/Beneficial-AI-Foundation/vericoding)
+(`benchmarks/lean_tasks.jsonl`):
+
+| field | content |
+|---|---|
+| `id`, `language`, `source`, `source-id` | `MM00000`…, `lean`, `matrix_mortality_k3_bound2`, pipeline id (`K3_…`) |
+| `source-notes` | symmetry weight, the type of each matrix, what the automatic search ruled out |
+| `vc-description` | the problem in words, with the matrices |
+| `vc-preamble` | self-contained spec (Lean core): `Mat2`, `prod`, `Mortal`, `Immortal`, `M0..M2`, `S` |
+| `vc-helpers` | empty; the solver may add lemmas here |
+| `vc-definitions` | `def answer : Bool := sorry` (`true` = mortal) |
+| `vc-theorems` | `theorem answer_spec : if answer then Mortal S else Immortal S := by sorry` |
+| `vc-postamble` | `end MatrixMortality` |
+| `qa-*` | Vericoding's QA columns, set to "not applicable" (`-1`, `""`, `null`) |
+| `mm-matrices`, `mm-weight` | extra: the matrices as nested lists, raw-set multiplicity |
+
+A task's Lean file is the preamble, helpers, definitions, theorems and postamble joined by
+blank lines (`export_bench.assemble`). It compiles with exactly two `sorry`s (checked on a
+random sample of 25). `answer` must be a computable `def`, so the shortcut
+`@decide (Mortal S) (Classical.propDecidable _)` does not compile. Evaluators should also
+reject any remaining `sorry` and check `#print axioms answer_spec`.
+`benchmark/example_solution_MM08463.lean` is a solved task (`Scratch/K3_0587351`'s proof,
+with the certificate lemma copied into `vc-helpers`).
 
 ## Performance notes
 

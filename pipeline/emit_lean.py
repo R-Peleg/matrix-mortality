@@ -197,8 +197,6 @@ def emit_object(rec, prove: bool) -> str:
     k = len(mats)
     st = rec["status"]
     doc = f"status `{st}` via `{rec['method']}`"
-    if st == "holdout":
-        doc += f"; numeric filter: `{rec['numeric']}` (min contraction {rec['min_ratio']:.2e})"
     lines = [f"/-! ### {rec['id']}: {doc} -/", f"namespace {rec['id']}", ""]
     lines += [f"def M{i} : Mat2 := {mat(m)}" for i, m in enumerate(mats)]
     lines += ["def S : List Mat2 := [" + ", ".join(f"M{i}" for i in range(k)) + "]", ""]
@@ -214,9 +212,8 @@ def emit_object(rec, prove: bool) -> str:
         else:
             lines.append(f"theorem immortal : Immortal S :=\n  {mod_proof(rec)}")
     else:
-        first, second = ("immortal", "mortal") if rec["numeric"] == "likely_immortal" else ("mortal", "immortal")
         lines.append("-- Holdout: exactly one of these is true. Prove it and delete the other.")
-        for nm in (first, second):
+        for nm in ("mortal", "immortal"):
             lines.append(f"theorem {nm} : {nm.capitalize()} S := sorry")
     lines += ["", f"end {rec['id']}", ""]
     return "\n".join(lines)

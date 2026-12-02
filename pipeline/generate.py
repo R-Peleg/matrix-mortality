@@ -5,12 +5,11 @@ Stages (per canonical set):
   1. exact algebra   : zero matrix / no singular matrix (det filter)
   2. mortal filter   : BFS over the projective orbit, depth <= --max-depth;
                        a hit yields an explicit word whose product is exactly 0
-                       (later, before tagging a holdout, a bidirectional search with
+                       (later, before declaring a holdout, a bidirectional search with
                        --mitm-nodes per side looks for longer words)
   3. immortal certs  : finite orbit lines, finite backward orbit, invariant arcs
                        (cones), invariant residue sets mod n
-  4. numeric filter  : floating-point semi-invariant heuristic on what is left
-                       (tags holdouts, proves nothing)
+  4. holdout         : whatever is left (status `holdout`, method `unresolved`)
 
 Symmetry reduction: A -> -A per matrix, simultaneous conjugation by signed
 permutation matrices, and transposition all preserve mortality and the entry bound,
@@ -98,7 +97,7 @@ def run(bound: int, k: int, out: str, workers: int, opts: dict) -> dict:
                 rec = {"id": f"K{k}_{idx:07d}", "mats": [list(_CLASSES[i]) for i in combo],
                        "weight": counts[combo] * 2**k, **rec}
                 fh.write(json.dumps(rec) + "\n")
-                key = rec["status"] + ":" + (rec.get("numeric") or rec["method"])
+                key = rec["status"] + ":" + rec["method"]
                 stats[key] += 1
                 wstats[key] += rec["weight"]
                 done += 1
@@ -151,7 +150,7 @@ def rerun_holdouts(bound: int, k: int, out: str, workers: int, opts: dict) -> di
                 rec = {"id": rec["id"], "mats": rec["mats"], "weight": rec["weight"], **new[n]}
                 line = json.dumps(rec) + "\n"
             dst.write(line)
-            key = rec["status"] + ":" + (rec.get("numeric") or rec["method"])
+            key = rec["status"] + ":" + rec["method"]
             stats[key] += 1
             wstats[key] += rec["weight"]
             reps += 1

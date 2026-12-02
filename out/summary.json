@@ -30,8 +30,7 @@
     "representatives": 660812,
     "raw_sets": 40494688,
     "by_method": {
-      "holdout:likely_immortal": 6355,
-      "holdout:stagnant": 2664,
+      "holdout:unresolved": 9019,
       "immortal:all_invertible": 331678,
       "immortal:arcs": 33101,
       "immortal:colines": 2432,
@@ -42,8 +41,7 @@
       "mortal:zero": 7292
     },
     "by_method_raw": {
-      "holdout:likely_immortal": 404352,
-      "holdout:stagnant": 169856,
+      "holdout:unresolved": 574208,
       "immortal:all_invertible": 20091968,
       "immortal:arcs": 2076608,
       "immortal:colines": 154144,
