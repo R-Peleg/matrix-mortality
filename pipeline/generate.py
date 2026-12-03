@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
 """Enumerate sets of K small 2x2 integer matrices and classify their mortality.
 
+Only sets with at least one singular (rank-1) matrix are enumerated.  A set of
+invertible matrices is trivially immortal: every product has det != 0.
+
 Stages (per canonical set):
-  1. exact algebra   : no singular matrix (det filter)
-  2. mortal filter   : BFS over the projective orbit, depth <= --max-depth;
+  1. mortal filter   : BFS over the projective orbit, depth <= --max-depth;
                        a hit yields an explicit word whose product is exactly 0
                        (later, before declaring a holdout, a bidirectional search with
                        --mitm-nodes per side looks for longer words)
-  3. immortal certs  : finite orbit lines, finite backward orbit, invariant arcs
+  2. immortal certs  : finite orbit lines, finite backward orbit, invariant arcs
                        (cones), invariant residue sets mod n
-  4. holdout         : whatever is left (status `holdout`, method `unresolved`)
+  3. holdout         : whatever is left (status `holdout`, method `unresolved`)
 
 Symmetry reduction: A -> -A per matrix, simultaneous conjugation by signed
 permutation matrices, and transposition all preserve mortality and the entry bound,
@@ -17,7 +19,8 @@ so only one representative per orbit is classified.  `weight` records how many r
 sets (unordered, K distinct nonzero matrices, no pair {A, -A}) each representative
 stands for.  The zero matrix is left out: any set containing it is trivially mortal,
 and without it every sign class has exactly two members, so a weight is the orbit
-size times 2^K.
+size times 2^K.  Being singular is preserved by every symmetry, so the filter is
+applied to raw sets before canonicalisation.
 
 Usage:  python3 pipeline/generate.py --bound 2 --k 2 3 --out out
         python3 pipeline/generate.py --k 3 --rerun-holdouts   # reclassify only holdouts
@@ -41,12 +44,14 @@ from mort.symmetry import sign_classes, transform_table  # noqa: E402
 
 _CLASSES: list[tuple] = []
 _TABLE: list[list[int]] = []
+_SINGULAR: set[int] = set()  # indices of the rank-1 classes (det == 0)
 
 
 def _init(bound: int):
-    global _CLASSES, _TABLE
+    global _CLASSES, _TABLE, _SINGULAR
     _CLASSES = sign_classes(bound)
     _TABLE = transform_table(_CLASSES)
+    _SINGULAR = {i for i, (a, b, c, d) in enumerate(_CLASSES) if a * d - b * c == 0}
 
 
 def _canon(combo: tuple[int, ...]) -> tuple[int, ...]:
@@ -58,7 +63,10 @@ def _count_chunk(args) -> Counter:
     n = len(_CLASSES)
     cnt: Counter = Counter()
     for rest in itertools.combinations(range(first + 1, n), k - 1):
-        cnt[_canon((first,) + rest)] += 1
+        combo = (first,) + rest
+        if _SINGULAR.isdisjoint(combo):  # all invertible: immortal, not enumerated
+            continue
+        cnt[_canon(combo)] += 1
     return cnt
 
 
@@ -75,13 +83,14 @@ def run(bound: int, k: int, out: str, workers: int, opts: dict) -> dict:
     t0 = time.time()
     _init(bound)
     n = len(_CLASSES)
-    print(f"[K={k}] {n} sign classes of nonzero matrices with entries in [-{bound},{bound}]", flush=True)
+    print(f"[K={k}] {n} sign classes of nonzero matrices with entries in [-{bound},{bound}], "
+          f"{len(_SINGULAR)} of them rank 1", flush=True)
     counts: Counter = Counter()
     with Pool(workers, initializer=_init, initargs=(bound,)) as pool:
         for c in pool.imap_unordered(_count_chunk, [(f, k) for f in range(n)]):
             counts.update(c)
         reps = sorted(counts)
-        print(f"[K={k}] {sum(counts.values())} sets of distinct sign classes -> "
+        print(f"[K={k}] {sum(counts.values())} sets of distinct sign classes with a rank-1 matrix -> "
               f"{len(reps)} canonical representatives ({time.time() - t0:.1f}s)", flush=True)
 
         os.makedirs(out, exist_ok=True)

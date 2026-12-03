@@ -6,8 +6,8 @@ import Mortality.Tactic
 namespace Mortality.K3_mitm_008
 open Mortality
 
-/-! ### K3_0619213: status `mortal` via `mitm` -/
-namespace K3_0619213
+/-! ### K3_0314677: status `mortal` via `mitm` -/
+namespace K3_0314677
 
 def M0 : Mat2 := ⟨1, -2, 2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -47,10 +47,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M0, M0, M2, M0, M0, M0, M2, M0, M0, M2, M0, M0, M0, M0, M0, M0, M0, M0, M0, M0, M2, M0, M0, M0, M0, M0, M0, M2, M1] = ⟨80000, -80000, 80000, -80000⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K3_0619213
+end K3_0314677
 
-/-! ### K3_0622439: status `mortal` via `mitm` -/
-namespace K3_0622439
+/-! ### K3_0315128: status `mortal` via `mitm` -/
+namespace K3_0315128
 
 def M0 : Mat2 := ⟨1, -2, 2, 1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -2⟩
@@ -74,10 +74,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M0, M0, M1, M1, M1, M0, M1, M0, M0, M1, M0, M1, M2] = ⟨3375, -3375, 3375, -3375⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K3_0622439
+end K3_0315128
 
-/-! ### K3_0622476: status `mortal` via `mitm` -/
-namespace K3_0622476
+/-! ### K3_0315132: status `mortal` via `mitm` -/
+namespace K3_0315132
 
 def M0 : Mat2 := ⟨1, -2, 2, 1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -2⟩
@@ -101,10 +101,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M0, M0, M1, M1, M1, M0, M1, M0, M0, M1, M0, M1, M2] = ⟨6750, -6750, 6750, -6750⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K3_0622476
+end K3_0315132
 
-/-! ### K3_0622644: status `mortal` via `mitm` -/
-namespace K3_0622644
+/-! ### K3_0315181: status `mortal` via `mitm` -/
+namespace K3_0315181
 
 def M0 : Mat2 := ⟨1, -2, 2, 1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -134,10 +134,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M0, M0, M2, M0, M0, M2, M2, M0, M0, M2, M2, M0, M0, M2, M0, M2, M2, M0, M1] = ⟨-1250000, 1250000, -1250000, 1250000⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K3_0622644
+end K3_0315181
 
-/-! ### K3_0623804: status `mortal` via `mitm` -/
-namespace K3_0623804
+/-! ### K3_0315344: status `mortal` via `mitm` -/
+namespace K3_0315344
 
 def M0 : Mat2 := ⟨1, -2, 2, 1⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -167,10 +167,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M0, M0, M2, M0, M0, M2, M2, M0, M0, M2, M2, M0, M0, M2, M0, M2, M2, M0, M1] = ⟨-2500000, 2500000, -2500000, 2500000⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K3_0623804
+end K3_0315344
 
-/-! ### K3_0624484: status `mortal` via `mitm` -/
-namespace K3_0624484
+/-! ### K3_0315499: status `mortal` via `mitm` -/
+namespace K3_0315499
 
 def M0 : Mat2 := ⟨1, -2, 2, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -198,10 +198,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M2, M0, M0, M2, M0, M0, M0, M0, M0, M2, M0, M0, M2, M0, M0, M2, M1] = ⟨-2332800, 2332800, -2332800, 2332800⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K3_0624484
+end K3_0315499
 
-/-! ### K3_0626070: status `mortal` via `mitm` -/
-namespace K3_0626070
+/-! ### K3_0315766: status `mortal` via `mitm` -/
+namespace K3_0315766
 
 def M0 : Mat2 := ⟨1, -2, 2, 2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -229,10 +229,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M2, M0, M0, M2, M0, M0, M0, M0, M0, M2, M0, M0, M2, M0, M0, M2, M1] = ⟨-4665600, 4665600, -4665600, 4665600⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K3_0626070
+end K3_0315766
 
-/-! ### K3_0628729: status `mortal` via `mitm` -/
-namespace K3_0628729
+/-! ### K3_0316133: status `mortal` via `mitm` -/
+namespace K3_0316133
 
 def M0 : Mat2 := ⟨1, -1, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 1, 1⟩
@@ -266,10 +266,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M0, M0, M0, M0, M0, M2, M2, M0, M0, M0, M0, M2, M0, M2, M2, M0, M0, M0, M2, M2, M2, M0, M1] = ⟨98415, 98415, -98415, -98415⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K3_0628729
+end K3_0316133
 
-/-! ### K3_0629736: status `mortal` via `mitm` -/
-namespace K3_0629736
+/-! ### K3_0316282: status `mortal` via `mitm` -/
+namespace K3_0316282
 
 def M0 : Mat2 := ⟨1, -1, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, 1, 2⟩
@@ -303,10 +303,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M0, M0, M0, M0, M0, M1, M1, M0, M0, M0, M0, M1, M0, M1, M1, M0, M0, M0, M1, M1, M1, M0, M2] = ⟨196830, 196830, -196830, -196830⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K3_0629736
+end K3_0316282
 
-/-! ### K3_0632546: status `mortal` via `mitm` -/
-namespace K3_0632546
+/-! ### K3_0317652: status `mortal` via `mitm` -/
+namespace K3_0317652
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨2, -2, -1, 2⟩
@@ -331,10 +331,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M2, M2, M2, M1, M2, M2, M1, M2, M2, M1, M1, M2, M2, M0] = ⟨-279936, 279936, -279936, 279936⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K3_0632546
+end K3_0317652
 
-/-! ### K3_0632675: status `mortal` via `mitm` -/
-namespace K3_0632675
+/-! ### K3_0317781: status `mortal` via `mitm` -/
+namespace K3_0317781
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨2, -2, 1, 2⟩
@@ -359,10 +359,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1, M1, M2, M2, M1, M1, M2, M2, M1, M1, M2, M1, M1, M0] = ⟨54000, -54000, 54000, -54000⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K3_0632675
+end K3_0317781
 
-/-! ### K3_0650640: status `mortal` via `mitm` -/
-namespace K3_0650640
+/-! ### K3_0321212: status `mortal` via `mitm` -/
+namespace K3_0321212
 
 def M0 : Mat2 := ⟨2, -2, -2, 2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 2⟩
@@ -387,10 +387,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M2, M2, M2, M1, M2, M2, M1, M2, M2, M1, M1, M2, M2, M0] = ⟨-559872, 559872, -559872, 559872⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K3_0650640
+end K3_0321212
 
-/-! ### K3_0650769: status `mortal` via `mitm` -/
-namespace K3_0650769
+/-! ### K3_0321341: status `mortal` via `mitm` -/
+namespace K3_0321341
 
 def M0 : Mat2 := ⟨2, -2, -2, 2⟩
 def M1 : Mat2 := ⟨2, -2, 1, 2⟩
@@ -415,6 +415,6 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1, M1, M2, M2, M1, M1, M2, M2, M1, M1, M2, M1, M1, M0] = ⟨108000, -108000, 108000, -108000⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K3_0650769
+end K3_0321341
 
 end Mortality.K3_mitm_008

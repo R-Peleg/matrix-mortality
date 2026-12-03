@@ -1,9 +1,9 @@
 import Mortality.Basic
-/-! Holdout K3_0580059, settled by hand: immortal.
+/-! Holdout K3_0300641, settled by hand: immortal.
 Invariant = a 2-adic ball (x odd, y even) ∪ the M0-orbit {(2n+1, -1) : n ≥ 0} of the image u = (1,-1).
 The orbit accumulates 2-adically on the kernel line [(1,1)], so no pure mod-n certificate exists;
 the order condition `x ≥ 1` (positivity of n) is what excludes the kernel. -/
-namespace Mortality.K3_0580059
+namespace Mortality.K3_0300641
 
 def M0 : Mat2 := ⟨1, -2, 0, 1⟩
 def M1 : Mat2 := ⟨1, 2, -2, -2⟩
@@ -24,5 +24,5 @@ theorem immortal : Immortal S := by
 /-- Sanity: the short words around the kernel really are nonzero. -/
 example : prod [M2, M0, M1, M2] ≠ Mat2.zero := by decide
 
-end Mortality.K3_0580059
-#print axioms Mortality.K3_0580059.immortal
+end Mortality.K3_0300641
+#print axioms Mortality.K3_0300641.immortal

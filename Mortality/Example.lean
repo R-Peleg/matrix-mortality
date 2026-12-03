@@ -3,7 +3,7 @@ import Mortality.Basic
 /-!
 # Worked example: a "rotational" holdout that no cone can certify
 
-    S = { G = [[0, 1], [-2, -1]],   R = [[1, 1], [1, 1]] }        (object `K2_0002007`)
+    S = { G = [[0, 1], [-2, -1]],   R = [[1, 1], [1, 1]] }        (object `K2_0001648`)
 
 Why the naive filters fail on it:
 
