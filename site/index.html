@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matrix Mortality</title>
+  <meta name="description" content="Can a product of small integer matrices be zero? Play with sets nobody has solved, and see how computer-checked proofs settle the rest.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext x='3' y='26' font-size='26' font-family='serif'%3E0%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <nav class="wrap nav">
+      <a class="brand" href="#intro">Matrix Mortality</a>
+      <a href="#try">Try it</a>
+      <a href="#methods">How sets get decided</a>
+      <a href="#sequences">Zero words</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="intro" class="wrap intro">
+      <h1>Can you multiply your way to&nbsp;zero?</h1>
+      <p class="lead">Take a few 2×2 matrices with small integer entries. Multiply them together as often as you like, in any order, using each one as many times as you want. Can some product be the zero matrix?</p>
+      <div class="intro-grid">
+        <div>
+          <p>If some product is zero, the set is <strong>mortal</strong>. If no product ever is, however long, the set is <strong>immortal</strong>. Here is a mortal pair:</p>
+          <div id="intro-example" class="eq-block"></div>
+          <p>The question is easy to ask and famously hard to answer. For 3×3 integer matrices, no algorithm can decide it in general (Paterson, 1970). For 2×2 matrices, nobody knows whether one exists.</p>
+        </div>
+        <div class="statbox" id="intro-stats"></div>
+      </div>
+      <p><a class="btn primary" href="#try" data-try-mode="unsolved">Try an unsolved set ↓</a></p>
+    </section>
+
+    <section id="try" class="wrap">
+      <h2>Try it: reach zero</h2>
+      <div id="try-root"></div>
+    </section>
+
+    <section id="methods" class="wrap">
+      <h2>How sets get decided</h2>
+      <p class="section-lead">Each method gives a <em>certificate</em>. For a mortal set it's a zero word. For an immortal set it's a region of the plane that the matrices can never leave. Lean 4 checks every certificate. The methods run in this order, and the first one that succeeds decides the set.</p>
+      <div id="methods-root"></div>
+    </section>
+
+    <section id="sequences" class="wrap">
+      <h2>Zero words</h2>
+      <p class="section-lead">Mortal sets come with a witness: a word whose product is exactly zero. Some are surprisingly long. Look at them as a train of partial products, or as a compact DAG that computes every repeated piece only once.</p>
+      <div id="sequences-root"></div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>Every set of three nonzero 2×2 integer matrices with entries in [−2, 2], up to symmetry. The classification pipeline and the Lean proofs are in this repository. The page data is exported by <code>pipeline/export_site.py</code>.</p>
+  </footer>
+
+  <noscript><p class="wrap">This page needs JavaScript for the interactive parts.</p></noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

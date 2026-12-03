@@ -17,6 +17,8 @@ pipeline/mort/           the classifier (numpy), one module per decision method:
   classify.py              runs the methods in order
 pipeline/emit_lean.py    results -> Lean (--sorry templates | --prove filled proofs)
 pipeline/export_bench.py holdouts -> Vericoding-style JSONL benchmark
+pipeline/export_site.py  results -> site/data/*.json (curated examples + every holdout)
+site/                    static explainer site (GitHub Pages, no build step)
 pipeline/check_lean.py   compile generated modules one at a time under a memory cap
 pipeline/capped.sh       run any command under a hard cgroup memory cap
 Mortality/Basic.lean     Mat2, Mortal / Immortal, certificate lemmas (Lean core, no Mathlib)
@@ -144,6 +146,23 @@ and `Quot.sound`):
 `out/K3_results.jsonl` (141 MB) is not committed to git. Regenerate it with
 `pipeline/generate.py --k 3` (about 35 min on 4 workers). The full run already includes
 the bidirectional search, so it needs no `--rerun-holdouts` pass afterwards.
+
+## Site
+
+`site/` is a static page (plain HTML/CSS/ES modules, no build step) meant to draw people into the
+problem. It has a short explanation; a "try it" view where you drag the matrices of an unsolved
+K = 3 set into a product and try to reach zero (with solvable warm-up puzzles); one illustrated
+card per method (determinant, word search, finite orbit, avoided lines, cones, mod n,
+meet-in-the-middle, the hand proof); and mortal words shown as a train of partial products or as
+a compact DAG of powers and shared sub-products.
+
+```bash
+python3 pipeline/export_site.py out/K3_results.jsonl   # refresh site/data after a new run
+python3 -m http.server -d site 8000                    # preview at http://localhost:8000
+```
+
+`.github/workflows/pages.yml` deploys `site/` on every push to `main` that touches it. In the
+repository settings, set Pages → Source to "GitHub Actions" once.
 
 ## Holdout benchmark
 
