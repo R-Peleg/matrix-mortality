@@ -15,17 +15,25 @@ concurrency:
   group: pages
   cancel-in-progress: true
 
+# Upload and deploy run in separate jobs: a deploy step right after the upload in the same
+# job can list the run's artifacts before the new one is visible ("No artifacts named
+# github-pages were found").
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4
