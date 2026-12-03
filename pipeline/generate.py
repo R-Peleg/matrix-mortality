@@ -2,7 +2,7 @@
 """Enumerate sets of K small 2x2 integer matrices and classify their mortality.
 
 Stages (per canonical set):
-  1. exact algebra   : zero matrix / no singular matrix (det filter)
+  1. exact algebra   : no singular matrix (det filter)
   2. mortal filter   : BFS over the projective orbit, depth <= --max-depth;
                        a hit yields an explicit word whose product is exactly 0
                        (later, before declaring a holdout, a bidirectional search with
@@ -14,7 +14,10 @@ Stages (per canonical set):
 Symmetry reduction: A -> -A per matrix, simultaneous conjugation by signed
 permutation matrices, and transposition all preserve mortality and the entry bound,
 so only one representative per orbit is classified.  `weight` records how many raw
-sets (unordered, K distinct matrices, no pair {A, -A}) each representative stands for.
+sets (unordered, K distinct nonzero matrices, no pair {A, -A}) each representative
+stands for.  The zero matrix is left out: any set containing it is trivially mortal,
+and without it every sign class has exactly two members, so a weight is the orbit
+size times 2^K.
 
 Usage:  python3 pipeline/generate.py --bound 2 --k 2 3 --out out
         python3 pipeline/generate.py --k 3 --rerun-holdouts   # reclassify only holdouts
@@ -36,8 +39,9 @@ from mortlib import TRANSFORMS, classify, sign_norm  # noqa: E402
 
 
 def sign_classes(bound: int) -> list[tuple]:
+    """Nonzero matrices with entries in [-bound, bound], one per pair {A, -A}."""
     rng = range(-bound, bound + 1)
-    return sorted({sign_norm(A) for A in itertools.product(rng, repeat=4)})
+    return sorted({sign_norm(A) for A in itertools.product(rng, repeat=4) if any(A)})
 
 
 _CLASSES: list[tuple] = []
@@ -77,7 +81,7 @@ def run(bound: int, k: int, out: str, workers: int, opts: dict) -> dict:
     t0 = time.time()
     _init(bound)
     n = len(_CLASSES)
-    print(f"[K={k}] {n} sign classes of matrices with entries in [-{bound},{bound}]", flush=True)
+    print(f"[K={k}] {n} sign classes of nonzero matrices with entries in [-{bound},{bound}]", flush=True)
     counts: Counter = Counter()
     with Pool(workers, initializer=_init, initargs=(bound,)) as pool:
         for c in pool.imap_unordered(_count_chunk, [(f, k) for f in range(n)]):

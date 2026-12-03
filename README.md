@@ -1,7 +1,7 @@
 # Matrix mortality for small 2×2 integer sets
 
-This pipeline enumerates every set of K ∈ {2, 3} integer 2×2 matrices with entries in
-[-2, 2], decides as many as possible with exact certificates, checks those certificates
+This pipeline enumerates every set of K ∈ {2, 3} nonzero integer 2×2 matrices with
+entries in [-2, 2], decides as many as possible with exact certificates, checks those certificates
 in Lean 4, and exports whatever is left as `sorry` templates for an LLM or prover. The
 leftover sets are also packed as a Vericoding-style benchmark
 (`benchmark/mortality_holdouts.jsonl`).
@@ -14,8 +14,8 @@ pipeline/check_lean.py   compile generated modules one at a time under a memory 
 pipeline/capped.sh       run any command under a hard cgroup memory cap
 Mortality/Basic.lean     Mat2, Mortal / Immortal, certificate lemmas (Lean core, no Mathlib)
 Mortality/Tactic.lean    `pick_omega`
-Mortality/Example.lean   hand-proved immortal holdout (K2_0002087)
-Scratch/K3_0587351.lean  hand-proved K = 3 holdout (parity + inequality invariant)
+Mortality/Example.lean   hand-proved immortal holdout (K2_0002007)
+Scratch/K3_0580059.lean  hand-proved K = 3 holdout (parity + inequality invariant)
 ```
 
 ## Quick start
@@ -42,18 +42,31 @@ every matrix by the same signed permutation, and (c) transposing every matrix. O
 representative per symmetry orbit is classified, and its `weight` records how many raw
 sets it stands for.
 
+**Counting.** The zero matrix is left out, because any set containing it is mortal with
+the word `[0]`. Up to symmetry, those sets are just the (K−1)-sets with 0 added. That
+leaves 5⁴ − 1 = 624 matrices, or 312 classes {A, −A}. The enumerator takes K distinct
+classes, so a raw set never contains both A and −A; that loses nothing, because
+{A, −A, B} is mortal exactly when {A, B} is. The symmetries (b) and (c) form a group of
+order 8, isomorphic to (ℤ/2)³ (−I acts trivially), acting on the 312 classes. Burnside's
+lemma gives the representative counts: (48,516 + 4·2,140 + 3·420)/8 = 7,292 for K = 2,
+and (5,013,320 + 4·49,600 + 3·5,480)/8 = 653,520 for K = 3. The identity fixes every
+set. The four transpose-type elements fix 64 classes and swap the other 248 in pairs;
+the other three non-identity elements fix 24 classes and swap the remaining 288 in
+pairs. A K-set is fixed exactly when it is a union of cycles. A representative's weight is
+its orbit size times 2ᴷ, and the weights add up to C(312, K)·2ᴷ.
+
 **2×2 reduction.** A rank-1 matrix factors as `A = u wᵀ`. Invertible matrices never
 multiply to 0 on their own, and `A_j X A_i = (w_j ⬝ X u_i) · u_j w_iᵀ`. So, writing
 `G` for the invertible matrices:
 
-> mortal ⇔ 0 ∈ S, or the `G`-orbit of some image line `[u_i]` hits some kernel line `ker A_j`.
+> mortal ⇔ the `G`-orbit of some image line `[u_i]` hits some kernel line `ker A_j`.
 
 Everything therefore happens on the projective line ℝℙ¹, and the classifier tries these
 stages in order:
 
 | stage | gives | Lean proof |
 |---|---|---|
-| zero matrix / BFS over the projective orbit (depth ≤ 40) | mortal word, checked exactly in Python | `⟨word, by decide⟩` |
+| BFS over the projective orbit (depth ≤ 40) | mortal word, checked exactly in Python | `⟨word, by decide⟩` |
 | no singular matrix | immortal (`P = ℤ² \ 0`) | `immortal_of_invariant` + `omega` |
 | finite forward orbit avoiding the kernels | immortal: union of lines | same |
 | finite backward orbit of the kernels | immortal: complement of lines | same |
@@ -72,11 +85,10 @@ and also handles the `%` constraints.
 ## Results (entries in [-2, 2])
 
 From `out/summary.json`. "Reps" are canonical representatives; "raw" counts the
-unordered sets of distinct matrices they stand for.
+unordered sets of K distinct nonzero matrices, with no pair {A, −A}, that they stand for.
 
 | | K = 2 reps | K = 3 reps | K = 3 raw |
 |---|---:|---:|---:|
-| mortal: zero matrix | 80 | 7,292 | 388,128 |
 | mortal: orbit BFS word | 877 | 214,800 | 13,268,512 |
 | mortal: bidirectional search word | 0 | 1,613 | 101,504 |
 | immortal: all invertible | 4,754 | 331,678 | 20,091,968 |
@@ -85,7 +97,7 @@ unordered sets of distinct matrices they stand for.
 | immortal: arcs (cones) | 567 | 33,101 | 2,076,608 |
 | immortal: mod n | 225 | 44,444 | 2,811,168 |
 | **holdout** | **0** | **9,019** | 574,208 |
-| total | 7,372 | 660,812 | 40,494,688 |
+| total | 7,292 | 653,520 | 40,106,560 |
 
 K = 3: 98.6% of representatives are decided by an exact certificate. The 9,019 holdouts
 are in `Templates/K3_holdouts_*.lean`. Every holdout has one rank-1 matrix and two
@@ -100,7 +112,7 @@ only tagged holdouts and proved nothing, and 1,176 of these 1,613 mortal sets (7
 been tagged "likely immortal".
 
 What is left probably needs invariants that mix linear inequalities with congruences,
-which `omega` still decides. `Scratch/K3_0587351.lean` is an example. There the image
+which `omega` still decides. `Scratch/K3_0580059.lean` is an example. There the image
 line's orbit under a shear is `(2n+1, -1)`, `n ≥ 0`. 2-adically this orbit accumulates
 on the kernel line, so no mod-n certificate exists. The invariant
 `(x odd ∧ y even) ∨ (y = -1 ∧ x ≥ 1 ∧ x odd)` works, because it uses the order
@@ -109,17 +121,18 @@ is settled by a mod-4 argument.
 
 Lean verification (all with no `sorry`; the axioms are only `propext`, `Classical.choice`
 and `Quot.sound`):
-* K = 2: all 7,372 proofs (`Proofs/K2_*.lean`) check, in about 13 min (`out/lean_K2.log`).
-* K = 3: a random sample of 700 proofs (100 per method) checks, and so do the 12 largest
+* K = 2: all 7,292 proofs (`Proofs/K2_*.lean`) check, in about 8 min (`out/lean_K2.log`).
+* K = 3: a random sample of 600 proofs (100 per method, from the forward-search
+  methods) checks, and so do the 12 largest
   certificates of each method: 46-atom cone unions, mod sets of 150 residues, and
   mortal words of length 17.
 * K = 3 bidirectional search: all 1,613 proofs (`Proofs/K3_mitm_*.lean`, words of length
-  up to 40) check, in about 3 min (`out/lean_K3_mitm.log`).
-* `Scratch/K3_0587351.lean` (hand-proved immortal holdout) checks.
+  up to 40) check, in about 4 min (`out/lean_K3_mitm.log`).
+* `Scratch/K3_0580059.lean` (hand-proved immortal holdout) checks.
 * The holdout templates compile: 5 files with 2 `sorry` theorems per object
   (`out/lean_templates.log`).
 
-`out/K3_results.jsonl` (143 MB) is not committed to git. Regenerate it with
+`out/K3_results.jsonl` (141 MB) is not committed to git. Regenerate it with
 `pipeline/generate.py --k 3` (about 35 min on 4 workers). The full run already includes
 the bidirectional search, so it needs no `--rerun-holdouts` pass afterwards.
 
@@ -148,7 +161,7 @@ blank lines (`export_bench.assemble`). It compiles with exactly two `sorry`s (ch
 random sample of 25). `answer` must be a computable `def`, so the shortcut
 `@decide (Mortal S) (Classical.propDecidable _)` does not compile. Evaluators should also
 reject any remaining `sorry` and check `#print axioms answer_spec`.
-`benchmark/example_solution_MM08463.lean` is a solved task (`Scratch/K3_0587351`'s proof,
+`benchmark/example_solution_MM08463.lean` is a solved task (`Scratch/K3_0580059`'s proof,
 with the certificate lemma copied into `vc-helpers`).
 
 ## Performance notes

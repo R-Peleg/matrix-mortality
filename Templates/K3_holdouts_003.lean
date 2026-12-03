@@ -6,8 +6,8 @@ import Mortality.Tactic
 namespace Mortality.K3_holdouts_003
 open Mortality
 
-/-! ### K3_0372680: status `holdout` via `unresolved` -/
-namespace K3_0372680
+/-! ### K3_0365388: status `holdout` via `unresolved` -/
+namespace K3_0365388
 
 def M0 : Mat2 := ⟨0, 1, 1, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -18,10 +18,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0372680
+end K3_0365388
 
-/-! ### K3_0372709: status `holdout` via `unresolved` -/
-namespace K3_0372709
+/-! ### K3_0365417: status `holdout` via `unresolved` -/
+namespace K3_0365417
 
 def M0 : Mat2 := ⟨0, 1, 1, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -32,10 +32,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0372709
+end K3_0365417
 
-/-! ### K3_0372763: status `holdout` via `unresolved` -/
-namespace K3_0372763
+/-! ### K3_0365471: status `holdout` via `unresolved` -/
+namespace K3_0365471
 
 def M0 : Mat2 := ⟨0, 1, 1, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -46,10 +46,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0372763
+end K3_0365471
 
-/-! ### K3_0372768: status `holdout` via `unresolved` -/
-namespace K3_0372768
+/-! ### K3_0365476: status `holdout` via `unresolved` -/
+namespace K3_0365476
 
 def M0 : Mat2 := ⟨0, 1, 1, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -60,10 +60,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0372768
+end K3_0365476
 
-/-! ### K3_0372794: status `holdout` via `unresolved` -/
-namespace K3_0372794
+/-! ### K3_0365502: status `holdout` via `unresolved` -/
+namespace K3_0365502
 
 def M0 : Mat2 := ⟨0, 1, 1, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -74,10 +74,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0372794
+end K3_0365502
 
-/-! ### K3_0372815: status `holdout` via `unresolved` -/
-namespace K3_0372815
+/-! ### K3_0365523: status `holdout` via `unresolved` -/
+namespace K3_0365523
 
 def M0 : Mat2 := ⟨0, 1, 1, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -88,10 +88,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0372815
+end K3_0365523
 
-/-! ### K3_0373122: status `holdout` via `unresolved` -/
-namespace K3_0373122
+/-! ### K3_0365830: status `holdout` via `unresolved` -/
+namespace K3_0365830
 
 def M0 : Mat2 := ⟨0, 1, 1, 0⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -102,10 +102,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0373122
+end K3_0365830
 
-/-! ### K3_0373172: status `holdout` via `unresolved` -/
-namespace K3_0373172
+/-! ### K3_0365880: status `holdout` via `unresolved` -/
+namespace K3_0365880
 
 def M0 : Mat2 := ⟨0, 1, 1, 0⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -116,10 +116,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0373172
+end K3_0365880
 
-/-! ### K3_0373406: status `holdout` via `unresolved` -/
-namespace K3_0373406
+/-! ### K3_0366114: status `holdout` via `unresolved` -/
+namespace K3_0366114
 
 def M0 : Mat2 := ⟨0, 1, 1, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -130,10 +130,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0373406
+end K3_0366114
 
-/-! ### K3_0373477: status `holdout` via `unresolved` -/
-namespace K3_0373477
+/-! ### K3_0366185: status `holdout` via `unresolved` -/
+namespace K3_0366185
 
 def M0 : Mat2 := ⟨0, 1, 1, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -144,10 +144,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0373477
+end K3_0366185
 
-/-! ### K3_0373480: status `holdout` via `unresolved` -/
-namespace K3_0373480
+/-! ### K3_0366188: status `holdout` via `unresolved` -/
+namespace K3_0366188
 
 def M0 : Mat2 := ⟨0, 1, 1, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -158,10 +158,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0373480
+end K3_0366188
 
-/-! ### K3_0373492: status `holdout` via `unresolved` -/
-namespace K3_0373492
+/-! ### K3_0366200: status `holdout` via `unresolved` -/
+namespace K3_0366200
 
 def M0 : Mat2 := ⟨0, 1, 1, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -172,10 +172,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0373492
+end K3_0366200
 
-/-! ### K3_0375214: status `holdout` via `unresolved` -/
-namespace K3_0375214
+/-! ### K3_0367922: status `holdout` via `unresolved` -/
+namespace K3_0367922
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨0, 1, 2, -1⟩
@@ -186,10 +186,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0375214
+end K3_0367922
 
-/-! ### K3_0375473: status `holdout` via `unresolved` -/
-namespace K3_0375473
+/-! ### K3_0368181: status `holdout` via `unresolved` -/
+namespace K3_0368181
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨0, 1, 2, 0⟩
@@ -200,10 +200,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0375473
+end K3_0368181
 
-/-! ### K3_0377408: status `holdout` via `unresolved` -/
-namespace K3_0377408
+/-! ### K3_0370116: status `holdout` via `unresolved` -/
+namespace K3_0370116
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨0, 2, 1, 0⟩
@@ -214,10 +214,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0377408
+end K3_0370116
 
-/-! ### K3_0377516: status `holdout` via `unresolved` -/
-namespace K3_0377516
+/-! ### K3_0370224: status `holdout` via `unresolved` -/
+namespace K3_0370224
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨0, 2, 1, 0⟩
@@ -228,10 +228,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0377516
+end K3_0370224
 
-/-! ### K3_0378308: status `holdout` via `unresolved` -/
-namespace K3_0378308
+/-! ### K3_0371016: status `holdout` via `unresolved` -/
+namespace K3_0371016
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨0, 2, 2, -1⟩
@@ -242,10 +242,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0378308
+end K3_0371016
 
-/-! ### K3_0379492: status `holdout` via `unresolved` -/
-namespace K3_0379492
+/-! ### K3_0372200: status `holdout` via `unresolved` -/
+namespace K3_0372200
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -2, 0⟩
@@ -256,10 +256,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0379492
+end K3_0372200
 
-/-! ### K3_0379599: status `holdout` via `unresolved` -/
-namespace K3_0379599
+/-! ### K3_0372307: status `holdout` via `unresolved` -/
+namespace K3_0372307
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -2, 0⟩
@@ -270,10 +270,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0379599
+end K3_0372307
 
-/-! ### K3_0379809: status `holdout` via `unresolved` -/
-namespace K3_0379809
+/-! ### K3_0372517: status `holdout` via `unresolved` -/
+namespace K3_0372517
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -2, 1⟩
@@ -284,10 +284,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0379809
+end K3_0372517
 
-/-! ### K3_0380020: status `holdout` via `unresolved` -/
-namespace K3_0380020
+/-! ### K3_0372728: status `holdout` via `unresolved` -/
+namespace K3_0372728
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -2, 2⟩
@@ -298,10 +298,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0380020
+end K3_0372728
 
-/-! ### K3_0380538: status `holdout` via `unresolved` -/
-namespace K3_0380538
+/-! ### K3_0373246: status `holdout` via `unresolved` -/
+namespace K3_0373246
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 0⟩
@@ -312,10 +312,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0380538
+end K3_0373246
 
-/-! ### K3_0380645: status `holdout` via `unresolved` -/
-namespace K3_0380645
+/-! ### K3_0373353: status `holdout` via `unresolved` -/
+namespace K3_0373353
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 0⟩
@@ -326,10 +326,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0380645
+end K3_0373353
 
-/-! ### K3_0380741: status `holdout` via `unresolved` -/
-namespace K3_0380741
+/-! ### K3_0373449: status `holdout` via `unresolved` -/
+namespace K3_0373449
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -340,10 +340,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0380741
+end K3_0373449
 
-/-! ### K3_0380850: status `holdout` via `unresolved` -/
-namespace K3_0380850
+/-! ### K3_0373558: status `holdout` via `unresolved` -/
+namespace K3_0373558
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -354,10 +354,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0380850
+end K3_0373558
 
-/-! ### K3_0380876: status `holdout` via `unresolved` -/
-namespace K3_0380876
+/-! ### K3_0373584: status `holdout` via `unresolved` -/
+namespace K3_0373584
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -368,10 +368,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0380876
+end K3_0373584
 
-/-! ### K3_0380904: status `holdout` via `unresolved` -/
-namespace K3_0380904
+/-! ### K3_0373612: status `holdout` via `unresolved` -/
+namespace K3_0373612
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -382,10 +382,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0380904
+end K3_0373612
 
-/-! ### K3_0380924: status `holdout` via `unresolved` -/
-namespace K3_0380924
+/-! ### K3_0373632: status `holdout` via `unresolved` -/
+namespace K3_0373632
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -396,10 +396,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0380924
+end K3_0373632
 
-/-! ### K3_0380948: status `holdout` via `unresolved` -/
-namespace K3_0380948
+/-! ### K3_0373656: status `holdout` via `unresolved` -/
+namespace K3_0373656
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -410,10 +410,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0380948
+end K3_0373656
 
-/-! ### K3_0380969: status `holdout` via `unresolved` -/
-namespace K3_0380969
+/-! ### K3_0373677: status `holdout` via `unresolved` -/
+namespace K3_0373677
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -424,10 +424,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0380969
+end K3_0373677
 
-/-! ### K3_0380974: status `holdout` via `unresolved` -/
-namespace K3_0380974
+/-! ### K3_0373682: status `holdout` via `unresolved` -/
+namespace K3_0373682
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -438,10 +438,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0380974
+end K3_0373682
 
-/-! ### K3_0380978: status `holdout` via `unresolved` -/
-namespace K3_0380978
+/-! ### K3_0373686: status `holdout` via `unresolved` -/
+namespace K3_0373686
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -452,10 +452,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0380978
+end K3_0373686
 
-/-! ### K3_0381047: status `holdout` via `unresolved` -/
-namespace K3_0381047
+/-! ### K3_0373755: status `holdout` via `unresolved` -/
+namespace K3_0373755
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -466,10 +466,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0381047
+end K3_0373755
 
-/-! ### K3_0381070: status `holdout` via `unresolved` -/
-namespace K3_0381070
+/-! ### K3_0373778: status `holdout` via `unresolved` -/
+namespace K3_0373778
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -480,10 +480,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0381070
+end K3_0373778
 
-/-! ### K3_0381095: status `holdout` via `unresolved` -/
-namespace K3_0381095
+/-! ### K3_0373803: status `holdout` via `unresolved` -/
+namespace K3_0373803
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -494,10 +494,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0381095
+end K3_0373803
 
-/-! ### K3_0381559: status `holdout` via `unresolved` -/
-namespace K3_0381559
+/-! ### K3_0374267: status `holdout` via `unresolved` -/
+namespace K3_0374267
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -508,10 +508,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0381559
+end K3_0374267
 
-/-! ### K3_0381585: status `holdout` via `unresolved` -/
-namespace K3_0381585
+/-! ### K3_0374293: status `holdout` via `unresolved` -/
+namespace K3_0374293
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -522,10 +522,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0381585
+end K3_0374293
 
-/-! ### K3_0381668: status `holdout` via `unresolved` -/
-namespace K3_0381668
+/-! ### K3_0374376: status `holdout` via `unresolved` -/
+namespace K3_0374376
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -536,10 +536,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0381668
+end K3_0374376
 
-/-! ### K3_0381694: status `holdout` via `unresolved` -/
-namespace K3_0381694
+/-! ### K3_0374402: status `holdout` via `unresolved` -/
+namespace K3_0374402
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -550,10 +550,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0381694
+end K3_0374402
 
-/-! ### K3_0381761: status `holdout` via `unresolved` -/
-namespace K3_0381761
+/-! ### K3_0374469: status `holdout` via `unresolved` -/
+namespace K3_0374469
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 2⟩
@@ -564,10 +564,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0381761
+end K3_0374469
 
-/-! ### K3_0381870: status `holdout` via `unresolved` -/
-namespace K3_0381870
+/-! ### K3_0374578: status `holdout` via `unresolved` -/
+namespace K3_0374578
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 2⟩
@@ -578,10 +578,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0381870
+end K3_0374578
 
-/-! ### K3_0381922: status `holdout` via `unresolved` -/
-namespace K3_0381922
+/-! ### K3_0374630: status `holdout` via `unresolved` -/
+namespace K3_0374630
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -592,10 +592,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0381922
+end K3_0374630
 
-/-! ### K3_0381939: status `holdout` via `unresolved` -/
-namespace K3_0381939
+/-! ### K3_0374647: status `holdout` via `unresolved` -/
+namespace K3_0374647
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -606,10 +606,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0381939
+end K3_0374647
 
-/-! ### K3_0381963: status `holdout` via `unresolved` -/
-namespace K3_0381963
+/-! ### K3_0374671: status `holdout` via `unresolved` -/
+namespace K3_0374671
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -620,10 +620,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0381963
+end K3_0374671
 
-/-! ### K3_0381984: status `holdout` via `unresolved` -/
-namespace K3_0381984
+/-! ### K3_0374692: status `holdout` via `unresolved` -/
+namespace K3_0374692
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -634,10 +634,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0381984
+end K3_0374692
 
-/-! ### K3_0381989: status `holdout` via `unresolved` -/
-namespace K3_0381989
+/-! ### K3_0374697: status `holdout` via `unresolved` -/
+namespace K3_0374697
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -648,10 +648,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0381989
+end K3_0374697
 
-/-! ### K3_0382096: status `holdout` via `unresolved` -/
-namespace K3_0382096
+/-! ### K3_0374804: status `holdout` via `unresolved` -/
+namespace K3_0374804
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -662,10 +662,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0382096
+end K3_0374804
 
-/-! ### K3_0382413: status `holdout` via `unresolved` -/
-namespace K3_0382413
+/-! ### K3_0375121: status `holdout` via `unresolved` -/
+namespace K3_0375121
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 1⟩
@@ -676,10 +676,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0382413
+end K3_0375121
 
-/-! ### K3_0383313: status `holdout` via `unresolved` -/
-namespace K3_0383313
+/-! ### K3_0376021: status `holdout` via `unresolved` -/
+namespace K3_0376021
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 1⟩
@@ -690,10 +690,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0383313
+end K3_0376021
 
-/-! ### K3_0383879: status `holdout` via `unresolved` -/
-namespace K3_0383879
+/-! ### K3_0376587: status `holdout` via `unresolved` -/
+namespace K3_0376587
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, -1⟩
@@ -704,10 +704,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0383879
+end K3_0376587
 
-/-! ### K3_0383889: status `holdout` via `unresolved` -/
-namespace K3_0383889
+/-! ### K3_0376597: status `holdout` via `unresolved` -/
+namespace K3_0376597
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, -1⟩
@@ -718,10 +718,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0383889
+end K3_0376597
 
-/-! ### K3_0383913: status `holdout` via `unresolved` -/
-namespace K3_0383913
+/-! ### K3_0376621: status `holdout` via `unresolved` -/
+namespace K3_0376621
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, -1⟩
@@ -732,10 +732,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0383913
+end K3_0376621
 
-/-! ### K3_0383927: status `holdout` via `unresolved` -/
-namespace K3_0383927
+/-! ### K3_0376635: status `holdout` via `unresolved` -/
+namespace K3_0376635
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, -1⟩
@@ -746,10 +746,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0383927
+end K3_0376635
 
-/-! ### K3_0383951: status `holdout` via `unresolved` -/
-namespace K3_0383951
+/-! ### K3_0376659: status `holdout` via `unresolved` -/
+namespace K3_0376659
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, -1⟩
@@ -760,10 +760,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0383951
+end K3_0376659
 
-/-! ### K3_0383961: status `holdout` via `unresolved` -/
-namespace K3_0383961
+/-! ### K3_0376669: status `holdout` via `unresolved` -/
+namespace K3_0376669
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, -1⟩
@@ -774,10 +774,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0383961
+end K3_0376669
 
-/-! ### K3_0383965: status `holdout` via `unresolved` -/
-namespace K3_0383965
+/-! ### K3_0376673: status `holdout` via `unresolved` -/
+namespace K3_0376673
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, -1⟩
@@ -788,10 +788,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0383965
+end K3_0376673
 
-/-! ### K3_0383972: status `holdout` via `unresolved` -/
-namespace K3_0383972
+/-! ### K3_0376680: status `holdout` via `unresolved` -/
+namespace K3_0376680
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, -1⟩
@@ -802,10 +802,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0383972
+end K3_0376680
 
-/-! ### K3_0383998: status `holdout` via `unresolved` -/
-namespace K3_0383998
+/-! ### K3_0376706: status `holdout` via `unresolved` -/
+namespace K3_0376706
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, -1⟩
@@ -816,10 +816,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0383998
+end K3_0376706
 
-/-! ### K3_0384022: status `holdout` via `unresolved` -/
-namespace K3_0384022
+/-! ### K3_0376730: status `holdout` via `unresolved` -/
+namespace K3_0376730
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, -1⟩
@@ -830,10 +830,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0384022
+end K3_0376730
 
-/-! ### K3_0384063: status `holdout` via `unresolved` -/
-namespace K3_0384063
+/-! ### K3_0376771: status `holdout` via `unresolved` -/
+namespace K3_0376771
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, -1⟩
@@ -844,10 +844,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0384063
+end K3_0376771
 
-/-! ### K3_0384395: status `holdout` via `unresolved` -/
-namespace K3_0384395
+/-! ### K3_0377103: status `holdout` via `unresolved` -/
+namespace K3_0377103
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 1⟩
@@ -858,10 +858,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0384395
+end K3_0377103
 
-/-! ### K3_0384451: status `holdout` via `unresolved` -/
-namespace K3_0384451
+/-! ### K3_0377159: status `holdout` via `unresolved` -/
+namespace K3_0377159
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -872,10 +872,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0384451
+end K3_0377159
 
-/-! ### K3_0384475: status `holdout` via `unresolved` -/
-namespace K3_0384475
+/-! ### K3_0377183: status `holdout` via `unresolved` -/
+namespace K3_0377183
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -886,10 +886,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0384475
+end K3_0377183
 
-/-! ### K3_0384483: status `holdout` via `unresolved` -/
-namespace K3_0384483
+/-! ### K3_0377191: status `holdout` via `unresolved` -/
+namespace K3_0377191
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -900,10 +900,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0384483
+end K3_0377191
 
-/-! ### K3_0384496: status `holdout` via `unresolved` -/
-namespace K3_0384496
+/-! ### K3_0377204: status `holdout` via `unresolved` -/
+namespace K3_0377204
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -914,10 +914,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0384496
+end K3_0377204
 
-/-! ### K3_0384501: status `holdout` via `unresolved` -/
-namespace K3_0384501
+/-! ### K3_0377209: status `holdout` via `unresolved` -/
+namespace K3_0377209
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -928,10 +928,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0384501
+end K3_0377209
 
-/-! ### K3_0384505: status `holdout` via `unresolved` -/
-namespace K3_0384505
+/-! ### K3_0377213: status `holdout` via `unresolved` -/
+namespace K3_0377213
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -942,10 +942,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0384505
+end K3_0377213
 
-/-! ### K3_0384535: status `holdout` via `unresolved` -/
-namespace K3_0384535
+/-! ### K3_0377243: status `holdout` via `unresolved` -/
+namespace K3_0377243
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -956,10 +956,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0384535
+end K3_0377243
 
-/-! ### K3_0384558: status `holdout` via `unresolved` -/
-namespace K3_0384558
+/-! ### K3_0377266: status `holdout` via `unresolved` -/
+namespace K3_0377266
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -970,10 +970,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0384558
+end K3_0377266
 
-/-! ### K3_0384574: status `holdout` via `unresolved` -/
-namespace K3_0384574
+/-! ### K3_0377282: status `holdout` via `unresolved` -/
+namespace K3_0377282
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -984,10 +984,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0384574
+end K3_0377282
 
-/-! ### K3_0384595: status `holdout` via `unresolved` -/
-namespace K3_0384595
+/-! ### K3_0377303: status `holdout` via `unresolved` -/
+namespace K3_0377303
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -998,10 +998,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0384595
+end K3_0377303
 
-/-! ### K3_0384597: status `holdout` via `unresolved` -/
-namespace K3_0384597
+/-! ### K3_0377305: status `holdout` via `unresolved` -/
+namespace K3_0377305
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -1012,10 +1012,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0384597
+end K3_0377305
 
-/-! ### K3_0384608: status `holdout` via `unresolved` -/
-namespace K3_0384608
+/-! ### K3_0377316: status `holdout` via `unresolved` -/
+namespace K3_0377316
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -1026,10 +1026,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0384608
+end K3_0377316
 
-/-! ### K3_0384612: status `holdout` via `unresolved` -/
-namespace K3_0384612
+/-! ### K3_0377320: status `holdout` via `unresolved` -/
+namespace K3_0377320
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -1040,10 +1040,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0384612
+end K3_0377320
 
-/-! ### K3_0384616: status `holdout` via `unresolved` -/
-namespace K3_0384616
+/-! ### K3_0377324: status `holdout` via `unresolved` -/
+namespace K3_0377324
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -1054,10 +1054,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0384616
+end K3_0377324
 
-/-! ### K3_0384622: status `holdout` via `unresolved` -/
-namespace K3_0384622
+/-! ### K3_0377330: status `holdout` via `unresolved` -/
+namespace K3_0377330
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -1068,10 +1068,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0384622
+end K3_0377330
 
-/-! ### K3_0385009: status `holdout` via `unresolved` -/
-namespace K3_0385009
+/-! ### K3_0377717: status `holdout` via `unresolved` -/
+namespace K3_0377717
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -1082,10 +1082,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0385009
+end K3_0377717
 
-/-! ### K3_0385033: status `holdout` via `unresolved` -/
-namespace K3_0385033
+/-! ### K3_0377741: status `holdout` via `unresolved` -/
+namespace K3_0377741
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -1096,10 +1096,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0385033
+end K3_0377741
 
-/-! ### K3_0385059: status `holdout` via `unresolved` -/
-namespace K3_0385059
+/-! ### K3_0377767: status `holdout` via `unresolved` -/
+namespace K3_0377767
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -1110,10 +1110,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0385059
+end K3_0377767
 
-/-! ### K3_0385116: status `holdout` via `unresolved` -/
-namespace K3_0385116
+/-! ### K3_0377824: status `holdout` via `unresolved` -/
+namespace K3_0377824
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -1124,10 +1124,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0385116
+end K3_0377824
 
-/-! ### K3_0385132: status `holdout` via `unresolved` -/
-namespace K3_0385132
+/-! ### K3_0377840: status `holdout` via `unresolved` -/
+namespace K3_0377840
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -1138,10 +1138,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0385132
+end K3_0377840
 
-/-! ### K3_0385180: status `holdout` via `unresolved` -/
-namespace K3_0385180
+/-! ### K3_0377888: status `holdout` via `unresolved` -/
+namespace K3_0377888
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -1152,10 +1152,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0385180
+end K3_0377888
 
-/-! ### K3_0385325: status `holdout` via `unresolved` -/
-namespace K3_0385325
+/-! ### K3_0378033: status `holdout` via `unresolved` -/
+namespace K3_0378033
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 2⟩
@@ -1166,10 +1166,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0385325
+end K3_0378033
 
-/-! ### K3_0385762: status `holdout` via `unresolved` -/
-namespace K3_0385762
+/-! ### K3_0378470: status `holdout` via `unresolved` -/
+namespace K3_0378470
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -1180,10 +1180,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0385762
+end K3_0378470
 
-/-! ### K3_0385871: status `holdout` via `unresolved` -/
-namespace K3_0385871
+/-! ### K3_0378579: status `holdout` via `unresolved` -/
+namespace K3_0378579
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -1194,10 +1194,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0385871
+end K3_0378579
 
-/-! ### K3_0385897: status `holdout` via `unresolved` -/
-namespace K3_0385897
+/-! ### K3_0378605: status `holdout` via `unresolved` -/
+namespace K3_0378605
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -1208,10 +1208,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0385897
+end K3_0378605
 
-/-! ### K3_0386121: status `holdout` via `unresolved` -/
-namespace K3_0386121
+/-! ### K3_0378829: status `holdout` via `unresolved` -/
+namespace K3_0378829
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -1222,10 +1222,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0386121
+end K3_0378829
 
-/-! ### K3_0386191: status `holdout` via `unresolved` -/
-namespace K3_0386191
+/-! ### K3_0378899: status `holdout` via `unresolved` -/
+namespace K3_0378899
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -1236,10 +1236,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0386191
+end K3_0378899
 
-/-! ### K3_0386230: status `holdout` via `unresolved` -/
-namespace K3_0386230
+/-! ### K3_0378938: status `holdout` via `unresolved` -/
+namespace K3_0378938
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -1250,10 +1250,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0386230
+end K3_0378938
 
-/-! ### K3_0386828: status `holdout` via `unresolved` -/
-namespace K3_0386828
+/-! ### K3_0379536: status `holdout` via `unresolved` -/
+namespace K3_0379536
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -1264,10 +1264,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0386828
+end K3_0379536
 
-/-! ### K3_0386854: status `holdout` via `unresolved` -/
-namespace K3_0386854
+/-! ### K3_0379562: status `holdout` via `unresolved` -/
+namespace K3_0379562
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -1278,10 +1278,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0386854
+end K3_0379562
 
-/-! ### K3_0386911: status `holdout` via `unresolved` -/
-namespace K3_0386911
+/-! ### K3_0379619: status `holdout` via `unresolved` -/
+namespace K3_0379619
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -1292,10 +1292,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0386911
+end K3_0379619
 
-/-! ### K3_0386927: status `holdout` via `unresolved` -/
-namespace K3_0386927
+/-! ### K3_0379635: status `holdout` via `unresolved` -/
+namespace K3_0379635
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -1306,10 +1306,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0386927
+end K3_0379635
 
-/-! ### K3_0387001: status `holdout` via `unresolved` -/
-namespace K3_0387001
+/-! ### K3_0379709: status `holdout` via `unresolved` -/
+namespace K3_0379709
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -1320,10 +1320,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0387001
+end K3_0379709
 
-/-! ### K3_0387027: status `holdout` via `unresolved` -/
-namespace K3_0387027
+/-! ### K3_0379735: status `holdout` via `unresolved` -/
+namespace K3_0379735
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -1334,10 +1334,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0387027
+end K3_0379735
 
-/-! ### K3_0387049: status `holdout` via `unresolved` -/
-namespace K3_0387049
+/-! ### K3_0379757: status `holdout` via `unresolved` -/
+namespace K3_0379757
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -1348,10 +1348,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0387049
+end K3_0379757
 
-/-! ### K3_0387052: status `holdout` via `unresolved` -/
-namespace K3_0387052
+/-! ### K3_0379760: status `holdout` via `unresolved` -/
+namespace K3_0379760
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -1362,10 +1362,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0387052
+end K3_0379760
 
-/-! ### K3_0387070: status `holdout` via `unresolved` -/
-namespace K3_0387070
+/-! ### K3_0379778: status `holdout` via `unresolved` -/
+namespace K3_0379778
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -1376,10 +1376,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0387070
+end K3_0379778
 
-/-! ### K3_0387109: status `holdout` via `unresolved` -/
-namespace K3_0387109
+/-! ### K3_0379817: status `holdout` via `unresolved` -/
+namespace K3_0379817
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -1390,10 +1390,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0387109
+end K3_0379817
 
-/-! ### K3_0387135: status `holdout` via `unresolved` -/
-namespace K3_0387135
+/-! ### K3_0379843: status `holdout` via `unresolved` -/
+namespace K3_0379843
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -1404,10 +1404,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0387135
+end K3_0379843
 
-/-! ### K3_0387961: status `holdout` via `unresolved` -/
-namespace K3_0387961
+/-! ### K3_0380669: status `holdout` via `unresolved` -/
+namespace K3_0380669
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 0, -2, 1⟩
@@ -1418,10 +1418,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0387961
+end K3_0380669
 
-/-! ### K3_0388789: status `holdout` via `unresolved` -/
-namespace K3_0388789
+/-! ### K3_0381497: status `holdout` via `unresolved` -/
+namespace K3_0381497
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 0, -1, 2⟩
@@ -1432,10 +1432,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0388789
+end K3_0381497
 
-/-! ### K3_0389594: status `holdout` via `unresolved` -/
-namespace K3_0389594
+/-! ### K3_0382302: status `holdout` via `unresolved` -/
+namespace K3_0382302
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 0, 1, -2⟩
@@ -1446,10 +1446,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0389594
+end K3_0382302
 
-/-! ### K3_0390216: status `holdout` via `unresolved` -/
-namespace K3_0390216
+/-! ### K3_0382924: status `holdout` via `unresolved` -/
+namespace K3_0382924
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 0, 2, -2⟩
@@ -1460,10 +1460,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0390216
+end K3_0382924
 
-/-! ### K3_0390261: status `holdout` via `unresolved` -/
-namespace K3_0390261
+/-! ### K3_0382969: status `holdout` via `unresolved` -/
+namespace K3_0382969
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 0, 2, -1⟩
@@ -1474,10 +1474,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0390261
+end K3_0382969
 
-/-! ### K3_0390368: status `holdout` via `unresolved` -/
-namespace K3_0390368
+/-! ### K3_0383076: status `holdout` via `unresolved` -/
+namespace K3_0383076
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 0, 2, -1⟩
@@ -1488,10 +1488,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0390368
+end K3_0383076
 
-/-! ### K3_0390722: status `holdout` via `unresolved` -/
-namespace K3_0390722
+/-! ### K3_0383430: status `holdout` via `unresolved` -/
+namespace K3_0383430
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -1502,10 +1502,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0390722
+end K3_0383430
 
-/-! ### K3_0390728: status `holdout` via `unresolved` -/
-namespace K3_0390728
+/-! ### K3_0383436: status `holdout` via `unresolved` -/
+namespace K3_0383436
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -1516,10 +1516,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0390728
+end K3_0383436
 
-/-! ### K3_0390735: status `holdout` via `unresolved` -/
-namespace K3_0390735
+/-! ### K3_0383443: status `holdout` via `unresolved` -/
+namespace K3_0383443
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -1530,10 +1530,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0390735
+end K3_0383443
 
-/-! ### K3_0390740: status `holdout` via `unresolved` -/
-namespace K3_0390740
+/-! ### K3_0383448: status `holdout` via `unresolved` -/
+namespace K3_0383448
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -1544,10 +1544,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0390740
+end K3_0383448
 
-/-! ### K3_0390759: status `holdout` via `unresolved` -/
-namespace K3_0390759
+/-! ### K3_0383467: status `holdout` via `unresolved` -/
+namespace K3_0383467
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -1558,10 +1558,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0390759
+end K3_0383467
 
-/-! ### K3_0390760: status `holdout` via `unresolved` -/
-namespace K3_0390760
+/-! ### K3_0383468: status `holdout` via `unresolved` -/
+namespace K3_0383468
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -1572,10 +1572,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0390760
+end K3_0383468
 
-/-! ### K3_0390766: status `holdout` via `unresolved` -/
-namespace K3_0390766
+/-! ### K3_0383474: status `holdout` via `unresolved` -/
+namespace K3_0383474
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -1586,10 +1586,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0390766
+end K3_0383474
 
-/-! ### K3_0390770: status `holdout` via `unresolved` -/
-namespace K3_0390770
+/-! ### K3_0383478: status `holdout` via `unresolved` -/
+namespace K3_0383478
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -1600,10 +1600,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0390770
+end K3_0383478
 
-/-! ### K3_0390782: status `holdout` via `unresolved` -/
-namespace K3_0390782
+/-! ### K3_0383490: status `holdout` via `unresolved` -/
+namespace K3_0383490
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -1614,10 +1614,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0390782
+end K3_0383490
 
-/-! ### K3_0390787: status `holdout` via `unresolved` -/
-namespace K3_0390787
+/-! ### K3_0383495: status `holdout` via `unresolved` -/
+namespace K3_0383495
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -1628,10 +1628,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0390787
+end K3_0383495
 
-/-! ### K3_0390791: status `holdout` via `unresolved` -/
-namespace K3_0390791
+/-! ### K3_0383499: status `holdout` via `unresolved` -/
+namespace K3_0383499
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -1642,10 +1642,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0390791
+end K3_0383499
 
-/-! ### K3_0390797: status `holdout` via `unresolved` -/
-namespace K3_0390797
+/-! ### K3_0383505: status `holdout` via `unresolved` -/
+namespace K3_0383505
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -1656,10 +1656,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0390797
+end K3_0383505
 
-/-! ### K3_0390813: status `holdout` via `unresolved` -/
-namespace K3_0390813
+/-! ### K3_0383521: status `holdout` via `unresolved` -/
+namespace K3_0383521
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -1670,10 +1670,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0390813
+end K3_0383521
 
-/-! ### K3_0390847: status `holdout` via `unresolved` -/
-namespace K3_0390847
+/-! ### K3_0383555: status `holdout` via `unresolved` -/
+namespace K3_0383555
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -1684,10 +1684,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0390847
+end K3_0383555
 
-/-! ### K3_0390851: status `holdout` via `unresolved` -/
-namespace K3_0390851
+/-! ### K3_0383559: status `holdout` via `unresolved` -/
+namespace K3_0383559
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -1698,10 +1698,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0390851
+end K3_0383559
 
-/-! ### K3_0390855: status `holdout` via `unresolved` -/
-namespace K3_0390855
+/-! ### K3_0383563: status `holdout` via `unresolved` -/
+namespace K3_0383563
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -1712,10 +1712,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0390855
+end K3_0383563
 
-/-! ### K3_0390911: status `holdout` via `unresolved` -/
-namespace K3_0390911
+/-! ### K3_0383619: status `holdout` via `unresolved` -/
+namespace K3_0383619
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -1⟩
@@ -1726,10 +1726,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0390911
+end K3_0383619
 
-/-! ### K3_0390915: status `holdout` via `unresolved` -/
-namespace K3_0390915
+/-! ### K3_0383623: status `holdout` via `unresolved` -/
+namespace K3_0383623
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -1⟩
@@ -1740,10 +1740,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0390915
+end K3_0383623
 
-/-! ### K3_0390922: status `holdout` via `unresolved` -/
-namespace K3_0390922
+/-! ### K3_0383630: status `holdout` via `unresolved` -/
+namespace K3_0383630
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -1⟩
@@ -1754,10 +1754,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0390922
+end K3_0383630
 
-/-! ### K3_0390932: status `holdout` via `unresolved` -/
-namespace K3_0390932
+/-! ### K3_0383640: status `holdout` via `unresolved` -/
+namespace K3_0383640
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -1⟩
@@ -1768,10 +1768,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0390932
+end K3_0383640
 
-/-! ### K3_0390947: status `holdout` via `unresolved` -/
-namespace K3_0390947
+/-! ### K3_0383655: status `holdout` via `unresolved` -/
+namespace K3_0383655
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -1⟩
@@ -1782,10 +1782,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0390947
+end K3_0383655
 
-/-! ### K3_0390997: status `holdout` via `unresolved` -/
-namespace K3_0390997
+/-! ### K3_0383705: status `holdout` via `unresolved` -/
+namespace K3_0383705
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -1⟩
@@ -1796,10 +1796,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0390997
+end K3_0383705
 
-/-! ### K3_0391061: status `holdout` via `unresolved` -/
-namespace K3_0391061
+/-! ### K3_0383769: status `holdout` via `unresolved` -/
+namespace K3_0383769
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, 1⟩
@@ -1810,10 +1810,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0391061
+end K3_0383769
 
-/-! ### K3_0392077: status `holdout` via `unresolved` -/
-namespace K3_0392077
+/-! ### K3_0384785: status `holdout` via `unresolved` -/
+namespace K3_0384785
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, 0, -1⟩
@@ -1824,10 +1824,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0392077
+end K3_0384785
 
-/-! ### K3_0392866: status `holdout` via `unresolved` -/
-namespace K3_0392866
+/-! ### K3_0385574: status `holdout` via `unresolved` -/
+namespace K3_0385574
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, 1, 2⟩
@@ -1838,10 +1838,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0392866
+end K3_0385574
 
-/-! ### K3_0393808: status `holdout` via `unresolved` -/
-namespace K3_0393808
+/-! ### K3_0386516: status `holdout` via `unresolved` -/
+namespace K3_0386516
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 2, -2, -1⟩
@@ -1852,10 +1852,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0393808
+end K3_0386516
 
-/-! ### K3_0393825: status `holdout` via `unresolved` -/
-namespace K3_0393825
+/-! ### K3_0386533: status `holdout` via `unresolved` -/
+namespace K3_0386533
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 2, -2, -1⟩
@@ -1866,10 +1866,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0393825
+end K3_0386533
 
-/-! ### K3_0393840: status `holdout` via `unresolved` -/
-namespace K3_0393840
+/-! ### K3_0386548: status `holdout` via `unresolved` -/
+namespace K3_0386548
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 2, -2, -1⟩
@@ -1880,10 +1880,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0393840
+end K3_0386548
 
-/-! ### K3_0393890: status `holdout` via `unresolved` -/
-namespace K3_0393890
+/-! ### K3_0386598: status `holdout` via `unresolved` -/
+namespace K3_0386598
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 2, -2, -1⟩
@@ -1894,10 +1894,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0393890
+end K3_0386598
 
-/-! ### K3_0394294: status `holdout` via `unresolved` -/
-namespace K3_0394294
+/-! ### K3_0387002: status `holdout` via `unresolved` -/
+namespace K3_0387002
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -1908,10 +1908,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0394294
+end K3_0387002
 
-/-! ### K3_0394323: status `holdout` via `unresolved` -/
-namespace K3_0394323
+/-! ### K3_0387031: status `holdout` via `unresolved` -/
+namespace K3_0387031
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -1922,10 +1922,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0394323
+end K3_0387031
 
-/-! ### K3_0394332: status `holdout` via `unresolved` -/
-namespace K3_0394332
+/-! ### K3_0387040: status `holdout` via `unresolved` -/
+namespace K3_0387040
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -1936,10 +1936,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0394332
+end K3_0387040
 
-/-! ### K3_0394354: status `holdout` via `unresolved` -/
-namespace K3_0394354
+/-! ### K3_0387062: status `holdout` via `unresolved` -/
+namespace K3_0387062
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -1950,10 +1950,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0394354
+end K3_0387062
 
-/-! ### K3_0394426: status `holdout` via `unresolved` -/
-namespace K3_0394426
+/-! ### K3_0387134: status `holdout` via `unresolved` -/
+namespace K3_0387134
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 2, -1, -1⟩
@@ -1964,10 +1964,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0394426
+end K3_0387134
 
-/-! ### K3_0394429: status `holdout` via `unresolved` -/
-namespace K3_0394429
+/-! ### K3_0387137: status `holdout` via `unresolved` -/
+namespace K3_0387137
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 2, -1, -1⟩
@@ -1978,10 +1978,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0394429
+end K3_0387137
 
-/-! ### K3_0394436: status `holdout` via `unresolved` -/
-namespace K3_0394436
+/-! ### K3_0387144: status `holdout` via `unresolved` -/
+namespace K3_0387144
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 2, -1, -1⟩
@@ -1992,10 +1992,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0394436
+end K3_0387144
 
-/-! ### K3_0394446: status `holdout` via `unresolved` -/
-namespace K3_0394446
+/-! ### K3_0387154: status `holdout` via `unresolved` -/
+namespace K3_0387154
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 2, -1, -1⟩
@@ -2006,10 +2006,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0394446
+end K3_0387154
 
-/-! ### K3_0394461: status `holdout` via `unresolved` -/
-namespace K3_0394461
+/-! ### K3_0387169: status `holdout` via `unresolved` -/
+namespace K3_0387169
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 2, -1, -1⟩
@@ -2020,10 +2020,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0394461
+end K3_0387169
 
-/-! ### K3_0394511: status `holdout` via `unresolved` -/
-namespace K3_0394511
+/-! ### K3_0387219: status `holdout` via `unresolved` -/
+namespace K3_0387219
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 2, -1, -1⟩
@@ -2034,10 +2034,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0394511
+end K3_0387219
 
-/-! ### K3_0394926: status `holdout` via `unresolved` -/
-namespace K3_0394926
+/-! ### K3_0387634: status `holdout` via `unresolved` -/
+namespace K3_0387634
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 2, 0, -1⟩
@@ -2048,10 +2048,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0394926
+end K3_0387634
 
-/-! ### K3_0395380: status `holdout` via `unresolved` -/
-namespace K3_0395380
+/-! ### K3_0388088: status `holdout` via `unresolved` -/
+namespace K3_0388088
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 2, 1, -1⟩
@@ -2062,10 +2062,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0395380
+end K3_0388088
 
-/-! ### K3_0395775: status `holdout` via `unresolved` -/
-namespace K3_0395775
+/-! ### K3_0388483: status `holdout` via `unresolved` -/
+namespace K3_0388483
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 2, 1, 2⟩
@@ -2076,10 +2076,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0395775
+end K3_0388483
 
-/-! ### K3_0395777: status `holdout` via `unresolved` -/
-namespace K3_0395777
+/-! ### K3_0388485: status `holdout` via `unresolved` -/
+namespace K3_0388485
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 2, 1, 2⟩
@@ -2090,10 +2090,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0395777
+end K3_0388485
 
-/-! ### K3_0395945: status `holdout` via `unresolved` -/
-namespace K3_0395945
+/-! ### K3_0388653: status `holdout` via `unresolved` -/
+namespace K3_0388653
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 2, 2, -1⟩
@@ -2104,10 +2104,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0395945
+end K3_0388653
 
-/-! ### K3_0395984: status `holdout` via `unresolved` -/
-namespace K3_0395984
+/-! ### K3_0388692: status `holdout` via `unresolved` -/
+namespace K3_0388692
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨1, 2, 2, -1⟩
@@ -2118,10 +2118,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0395984
+end K3_0388692
 
-/-! ### K3_0396617: status `holdout` via `unresolved` -/
-namespace K3_0396617
+/-! ### K3_0389325: status `holdout` via `unresolved` -/
+namespace K3_0389325
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 0⟩
@@ -2132,10 +2132,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0396617
+end K3_0389325
 
-/-! ### K3_0396642: status `holdout` via `unresolved` -/
-namespace K3_0396642
+/-! ### K3_0389350: status `holdout` via `unresolved` -/
+namespace K3_0389350
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 0⟩
@@ -2146,10 +2146,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0396642
+end K3_0389350
 
-/-! ### K3_0396717: status `holdout` via `unresolved` -/
-namespace K3_0396717
+/-! ### K3_0389425: status `holdout` via `unresolved` -/
+namespace K3_0389425
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 1⟩
@@ -2160,10 +2160,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0396717
+end K3_0389425
 
-/-! ### K3_0396742: status `holdout` via `unresolved` -/
-namespace K3_0396742
+/-! ### K3_0389450: status `holdout` via `unresolved` -/
+namespace K3_0389450
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 1⟩
@@ -2174,10 +2174,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0396742
+end K3_0389450
 
-/-! ### K3_0396793: status `holdout` via `unresolved` -/
-namespace K3_0396793
+/-! ### K3_0389501: status `holdout` via `unresolved` -/
+namespace K3_0389501
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -2188,10 +2188,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0396793
+end K3_0389501
 
-/-! ### K3_0396809: status `holdout` via `unresolved` -/
-namespace K3_0396809
+/-! ### K3_0389517: status `holdout` via `unresolved` -/
+namespace K3_0389517
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -2202,10 +2202,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0396809
+end K3_0389517
 
-/-! ### K3_0396857: status `holdout` via `unresolved` -/
-namespace K3_0396857
+/-! ### K3_0389565: status `holdout` via `unresolved` -/
+namespace K3_0389565
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -2216,10 +2216,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0396857
+end K3_0389565
 
-/-! ### K3_0397095: status `holdout` via `unresolved` -/
-namespace K3_0397095
+/-! ### K3_0389803: status `holdout` via `unresolved` -/
+namespace K3_0389803
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -2230,10 +2230,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0397095
+end K3_0389803
 
-/-! ### K3_0397117: status `holdout` via `unresolved` -/
-namespace K3_0397117
+/-! ### K3_0389825: status `holdout` via `unresolved` -/
+namespace K3_0389825
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -2244,10 +2244,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0397117
+end K3_0389825
 
-/-! ### K3_0397179: status `holdout` via `unresolved` -/
-namespace K3_0397179
+/-! ### K3_0389887: status `holdout` via `unresolved` -/
+namespace K3_0389887
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -2258,10 +2258,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0397179
+end K3_0389887
 
-/-! ### K3_0397238: status `holdout` via `unresolved` -/
-namespace K3_0397238
+/-! ### K3_0389946: status `holdout` via `unresolved` -/
+namespace K3_0389946
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 2⟩
@@ -2272,10 +2272,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0397238
+end K3_0389946
 
-/-! ### K3_0397264: status `holdout` via `unresolved` -/
-namespace K3_0397264
+/-! ### K3_0389972: status `holdout` via `unresolved` -/
+namespace K3_0389972
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 2⟩
@@ -2286,10 +2286,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0397264
+end K3_0389972
 
-/-! ### K3_0397614: status `holdout` via `unresolved` -/
-namespace K3_0397614
+/-! ### K3_0390322: status `holdout` via `unresolved` -/
+namespace K3_0390322
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -2, 0, 2⟩
@@ -2300,10 +2300,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0397614
+end K3_0390322
 
-/-! ### K3_0397640: status `holdout` via `unresolved` -/
-namespace K3_0397640
+/-! ### K3_0390348: status `holdout` via `unresolved` -/
+namespace K3_0390348
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -2, 0, 2⟩
@@ -2314,10 +2314,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0397640
+end K3_0390348
 
-/-! ### K3_0397789: status `holdout` via `unresolved` -/
-namespace K3_0397789
+/-! ### K3_0390497: status `holdout` via `unresolved` -/
+namespace K3_0390497
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -2, 1, -1⟩
@@ -2328,10 +2328,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0397789
+end K3_0390497
 
-/-! ### K3_0397822: status `holdout` via `unresolved` -/
-namespace K3_0397822
+/-! ### K3_0390530: status `holdout` via `unresolved` -/
+namespace K3_0390530
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -2, 1, -1⟩
@@ -2342,10 +2342,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0397822
+end K3_0390530
 
-/-! ### K3_0397826: status `holdout` via `unresolved` -/
-namespace K3_0397826
+/-! ### K3_0390534: status `holdout` via `unresolved` -/
+namespace K3_0390534
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -2, 1, -1⟩
@@ -2356,10 +2356,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0397826
+end K3_0390534
 
-/-! ### K3_0398646: status `holdout` via `unresolved` -/
-namespace K3_0398646
+/-! ### K3_0391354: status `holdout` via `unresolved` -/
+namespace K3_0391354
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -1, -2, 1⟩
@@ -2370,10 +2370,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0398646
+end K3_0391354
 
-/-! ### K3_0398685: status `holdout` via `unresolved` -/
-namespace K3_0398685
+/-! ### K3_0391393: status `holdout` via `unresolved` -/
+namespace K3_0391393
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -1, -2, 1⟩
@@ -2384,10 +2384,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0398685
+end K3_0391393
 
-/-! ### K3_0398708: status `holdout` via `unresolved` -/
-namespace K3_0398708
+/-! ### K3_0391416: status `holdout` via `unresolved` -/
+namespace K3_0391416
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -1, -2, 1⟩
@@ -2398,10 +2398,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0398708
+end K3_0391416
 
-/-! ### K3_0398749: status `holdout` via `unresolved` -/
-namespace K3_0398749
+/-! ### K3_0391457: status `holdout` via `unresolved` -/
+namespace K3_0391457
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -1, -2, 2⟩
@@ -2412,10 +2412,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0398749
+end K3_0391457
 
-/-! ### K3_0398981: status `holdout` via `unresolved` -/
-namespace K3_0398981
+/-! ### K3_0391689: status `holdout` via `unresolved` -/
+namespace K3_0391689
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -1, -1, 1⟩
@@ -2426,10 +2426,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0398981
+end K3_0391689
 
-/-! ### K3_0399006: status `holdout` via `unresolved` -/
-namespace K3_0399006
+/-! ### K3_0391714: status `holdout` via `unresolved` -/
+namespace K3_0391714
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -1, -1, 1⟩
@@ -2440,10 +2440,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0399006
+end K3_0391714
 
-/-! ### K3_0399055: status `holdout` via `unresolved` -/
-namespace K3_0399055
+/-! ### K3_0391763: status `holdout` via `unresolved` -/
+namespace K3_0391763
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -1, -1, 2⟩
@@ -2454,10 +2454,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0399055
+end K3_0391763
 
-/-! ### K3_0399275: status `holdout` via `unresolved` -/
-namespace K3_0399275
+/-! ### K3_0391983: status `holdout` via `unresolved` -/
+namespace K3_0391983
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -1, 0, 1⟩
@@ -2468,10 +2468,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0399275
+end K3_0391983
 
-/-! ### K3_0399300: status `holdout` via `unresolved` -/
-namespace K3_0399300
+/-! ### K3_0392008: status `holdout` via `unresolved` -/
+namespace K3_0392008
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -1, 0, 1⟩
@@ -2482,10 +2482,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0399300
+end K3_0392008
 
-/-! ### K3_0399345: status `holdout` via `unresolved` -/
-namespace K3_0399345
+/-! ### K3_0392053: status `holdout` via `unresolved` -/
+namespace K3_0392053
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -1, 0, 2⟩
@@ -2496,10 +2496,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0399345
+end K3_0392053
 
-/-! ### K3_0399371: status `holdout` via `unresolved` -/
-namespace K3_0399371
+/-! ### K3_0392079: status `holdout` via `unresolved` -/
+namespace K3_0392079
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -1, 0, 2⟩
@@ -2510,10 +2510,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0399371
+end K3_0392079
 
-/-! ### K3_0399686: status `holdout` via `unresolved` -/
-namespace K3_0399686
+/-! ### K3_0392394: status `holdout` via `unresolved` -/
+namespace K3_0392394
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -1, 2, -2⟩
@@ -2524,10 +2524,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0399686
+end K3_0392394
 
-/-! ### K3_0399712: status `holdout` via `unresolved` -/
-namespace K3_0399712
+/-! ### K3_0392420: status `holdout` via `unresolved` -/
+namespace K3_0392420
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -1, 2, -2⟩
@@ -2538,10 +2538,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0399712
+end K3_0392420
 
-/-! ### K3_0399776: status `holdout` via `unresolved` -/
-namespace K3_0399776
+/-! ### K3_0392484: status `holdout` via `unresolved` -/
+namespace K3_0392484
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, -1, 2, -1⟩
@@ -2552,10 +2552,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0399776
+end K3_0392484
 
-/-! ### K3_0400059: status `holdout` via `unresolved` -/
-namespace K3_0400059
+/-! ### K3_0392767: status `holdout` via `unresolved` -/
+namespace K3_0392767
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, 0, -2, 1⟩
@@ -2566,10 +2566,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0400059
+end K3_0392767
 
-/-! ### K3_0400603: status `holdout` via `unresolved` -/
-namespace K3_0400603
+/-! ### K3_0393311: status `holdout` via `unresolved` -/
+namespace K3_0393311
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, 0, 1, -2⟩
@@ -2580,10 +2580,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0400603
+end K3_0393311
 
-/-! ### K3_0401015: status `holdout` via `unresolved` -/
-namespace K3_0401015
+/-! ### K3_0393723: status `holdout` via `unresolved` -/
+namespace K3_0393723
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, 1, -2, -1⟩
@@ -2594,10 +2594,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0401015
+end K3_0393723
 
-/-! ### K3_0401019: status `holdout` via `unresolved` -/
-namespace K3_0401019
+/-! ### K3_0393727: status `holdout` via `unresolved` -/
+namespace K3_0393727
 
 def M0 : Mat2 := ⟨0, 1, 2, -2⟩
 def M1 : Mat2 := ⟨2, 1, -2, -1⟩
@@ -2608,10 +2608,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0401019
+end K3_0393727
 
-/-! ### K3_0402050: status `holdout` via `unresolved` -/
-namespace K3_0402050
+/-! ### K3_0394758: status `holdout` via `unresolved` -/
+namespace K3_0394758
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨0, 1, 2, 0⟩
@@ -2622,10 +2622,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0402050
+end K3_0394758
 
-/-! ### K3_0402104: status `holdout` via `unresolved` -/
-namespace K3_0402104
+/-! ### K3_0394812: status `holdout` via `unresolved` -/
+namespace K3_0394812
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨0, 1, 2, 1⟩
@@ -2636,10 +2636,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0402104
+end K3_0394812
 
-/-! ### K3_0402134: status `holdout` via `unresolved` -/
-namespace K3_0402134
+/-! ### K3_0394842: status `holdout` via `unresolved` -/
+namespace K3_0394842
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨0, 1, 2, 1⟩
@@ -2650,10 +2650,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0402134
+end K3_0394842
 
-/-! ### K3_0402137: status `holdout` via `unresolved` -/
-namespace K3_0402137
+/-! ### K3_0394845: status `holdout` via `unresolved` -/
+namespace K3_0394845
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨0, 1, 2, 1⟩
@@ -2664,10 +2664,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0402137
+end K3_0394845
 
-/-! ### K3_0402144: status `holdout` via `unresolved` -/
-namespace K3_0402144
+/-! ### K3_0394852: status `holdout` via `unresolved` -/
+namespace K3_0394852
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨0, 1, 2, 1⟩
@@ -2678,10 +2678,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0402144
+end K3_0394852
 
-/-! ### K3_0402976: status `holdout` via `unresolved` -/
-namespace K3_0402976
+/-! ### K3_0395684: status `holdout` via `unresolved` -/
+namespace K3_0395684
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨0, 2, -2, 1⟩
@@ -2692,10 +2692,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0402976
+end K3_0395684
 
-/-! ### K3_0403839: status `holdout` via `unresolved` -/
-namespace K3_0403839
+/-! ### K3_0396547: status `holdout` via `unresolved` -/
+namespace K3_0396547
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨0, 2, 2, -2⟩
@@ -2706,10 +2706,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0403839
+end K3_0396547
 
-/-! ### K3_0404444: status `holdout` via `unresolved` -/
-namespace K3_0404444
+/-! ### K3_0397152: status `holdout` via `unresolved` -/
+namespace K3_0397152
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨0, 2, 2, 1⟩
@@ -2720,10 +2720,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0404444
+end K3_0397152
 
-/-! ### K3_0404447: status `holdout` via `unresolved` -/
-namespace K3_0404447
+/-! ### K3_0397155: status `holdout` via `unresolved` -/
+namespace K3_0397155
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨0, 2, 2, 1⟩
@@ -2734,10 +2734,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0404447
+end K3_0397155
 
-/-! ### K3_0404529: status `holdout` via `unresolved` -/
-namespace K3_0404529
+/-! ### K3_0397237: status `holdout` via `unresolved` -/
+namespace K3_0397237
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨0, 2, 2, 1⟩
@@ -2748,10 +2748,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0404529
+end K3_0397237
 
-/-! ### K3_0404532: status `holdout` via `unresolved` -/
-namespace K3_0404532
+/-! ### K3_0397240: status `holdout` via `unresolved` -/
+namespace K3_0397240
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨0, 2, 2, 1⟩
@@ -2762,10 +2762,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0404532
+end K3_0397240
 
-/-! ### K3_0404539: status `holdout` via `unresolved` -/
-namespace K3_0404539
+/-! ### K3_0397247: status `holdout` via `unresolved` -/
+namespace K3_0397247
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨0, 2, 2, 1⟩
@@ -2776,10 +2776,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0404539
+end K3_0397247
 
-/-! ### K3_0405080: status `holdout` via `unresolved` -/
-namespace K3_0405080
+/-! ### K3_0397788: status `holdout` via `unresolved` -/
+namespace K3_0397788
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -2, -1⟩
@@ -2790,10 +2790,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0405080
+end K3_0397788
 
-/-! ### K3_0405162: status `holdout` via `unresolved` -/
-namespace K3_0405162
+/-! ### K3_0397870: status `holdout` via `unresolved` -/
+namespace K3_0397870
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -2, -1⟩
@@ -2804,10 +2804,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0405162
+end K3_0397870
 
-/-! ### K3_0405165: status `holdout` via `unresolved` -/
-namespace K3_0405165
+/-! ### K3_0397873: status `holdout` via `unresolved` -/
+namespace K3_0397873
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -2, -1⟩
@@ -2818,10 +2818,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0405165
+end K3_0397873
 
-/-! ### K3_0405246: status `holdout` via `unresolved` -/
-namespace K3_0405246
+/-! ### K3_0397954: status `holdout` via `unresolved` -/
+namespace K3_0397954
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -2, -1⟩
@@ -2832,10 +2832,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0405246
+end K3_0397954
 
-/-! ### K3_0405426: status `holdout` via `unresolved` -/
-namespace K3_0405426
+/-! ### K3_0398134: status `holdout` via `unresolved` -/
+namespace K3_0398134
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -2, 0⟩
@@ -2846,10 +2846,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0405426
+end K3_0398134
 
-/-! ### K3_0405841: status `holdout` via `unresolved` -/
-namespace K3_0405841
+/-! ### K3_0398549: status `holdout` via `unresolved` -/
+namespace K3_0398549
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -2, 2⟩
@@ -2860,10 +2860,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0405841
+end K3_0398549
 
-/-! ### K3_0405906: status `holdout` via `unresolved` -/
-namespace K3_0405906
+/-! ### K3_0398614: status `holdout` via `unresolved` -/
+namespace K3_0398614
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, -2⟩
@@ -2874,10 +2874,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0405906
+end K3_0398614
 
-/-! ### K3_0405988: status `holdout` via `unresolved` -/
-namespace K3_0405988
+/-! ### K3_0398696: status `holdout` via `unresolved` -/
+namespace K3_0398696
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, -2⟩
@@ -2888,10 +2888,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0405988
+end K3_0398696
 
-/-! ### K3_0406584: status `holdout` via `unresolved` -/
-namespace K3_0406584
+/-! ### K3_0399292: status `holdout` via `unresolved` -/
+namespace K3_0399292
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -2902,10 +2902,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0406584
+end K3_0399292
 
-/-! ### K3_0406699: status `holdout` via `unresolved` -/
-namespace K3_0406699
+/-! ### K3_0399407: status `holdout` via `unresolved` -/
+namespace K3_0399407
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -2916,10 +2916,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0406699
+end K3_0399407
 
-/-! ### K3_0406708: status `holdout` via `unresolved` -/
-namespace K3_0406708
+/-! ### K3_0399416: status `holdout` via `unresolved` -/
+namespace K3_0399416
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -2930,10 +2930,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0406708
+end K3_0399416
 
-/-! ### K3_0406711: status `holdout` via `unresolved` -/
-namespace K3_0406711
+/-! ### K3_0399419: status `holdout` via `unresolved` -/
+namespace K3_0399419
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -2944,10 +2944,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0406711
+end K3_0399419
 
-/-! ### K3_0406714: status `holdout` via `unresolved` -/
-namespace K3_0406714
+/-! ### K3_0399422: status `holdout` via `unresolved` -/
+namespace K3_0399422
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -2958,10 +2958,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0406714
+end K3_0399422
 
-/-! ### K3_0406716: status `holdout` via `unresolved` -/
-namespace K3_0406716
+/-! ### K3_0399424: status `holdout` via `unresolved` -/
+namespace K3_0399424
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -2972,10 +2972,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0406716
+end K3_0399424
 
-/-! ### K3_0406718: status `holdout` via `unresolved` -/
-namespace K3_0406718
+/-! ### K3_0399426: status `holdout` via `unresolved` -/
+namespace K3_0399426
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -2986,10 +2986,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0406718
+end K3_0399426
 
-/-! ### K3_0406752: status `holdout` via `unresolved` -/
-namespace K3_0406752
+/-! ### K3_0399460: status `holdout` via `unresolved` -/
+namespace K3_0399460
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -3000,10 +3000,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0406752
+end K3_0399460
 
-/-! ### K3_0406757: status `holdout` via `unresolved` -/
-namespace K3_0406757
+/-! ### K3_0399465: status `holdout` via `unresolved` -/
+namespace K3_0399465
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -3014,10 +3014,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0406757
+end K3_0399465
 
-/-! ### K3_0406788: status `holdout` via `unresolved` -/
-namespace K3_0406788
+/-! ### K3_0399496: status `holdout` via `unresolved` -/
+namespace K3_0399496
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -3028,10 +3028,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0406788
+end K3_0399496
 
-/-! ### K3_0406796: status `holdout` via `unresolved` -/
-namespace K3_0406796
+/-! ### K3_0399504: status `holdout` via `unresolved` -/
+namespace K3_0399504
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -3042,10 +3042,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0406796
+end K3_0399504
 
-/-! ### K3_0407254: status `holdout` via `unresolved` -/
-namespace K3_0407254
+/-! ### K3_0399962: status `holdout` via `unresolved` -/
+namespace K3_0399962
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -3056,10 +3056,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0407254
+end K3_0399962
 
-/-! ### K3_0407386: status `holdout` via `unresolved` -/
-namespace K3_0407386
+/-! ### K3_0400094: status `holdout` via `unresolved` -/
+namespace K3_0400094
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -3070,10 +3070,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0407386
+end K3_0400094
 
-/-! ### K3_0407706: status `holdout` via `unresolved` -/
-namespace K3_0407706
+/-! ### K3_0400414: status `holdout` via `unresolved` -/
+namespace K3_0400414
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -3084,10 +3084,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0407706
+end K3_0400414
 
-/-! ### K3_0407709: status `holdout` via `unresolved` -/
-namespace K3_0407709
+/-! ### K3_0400417: status `holdout` via `unresolved` -/
+namespace K3_0400417
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -3098,10 +3098,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0407709
+end K3_0400417
 
-/-! ### K3_0407753: status `holdout` via `unresolved` -/
-namespace K3_0407753
+/-! ### K3_0400461: status `holdout` via `unresolved` -/
+namespace K3_0400461
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -3112,10 +3112,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0407753
+end K3_0400461
 
-/-! ### K3_0407791: status `holdout` via `unresolved` -/
-namespace K3_0407791
+/-! ### K3_0400499: status `holdout` via `unresolved` -/
+namespace K3_0400499
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -3126,10 +3126,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0407791
+end K3_0400499
 
-/-! ### K3_0407795: status `holdout` via `unresolved` -/
-namespace K3_0407795
+/-! ### K3_0400503: status `holdout` via `unresolved` -/
+namespace K3_0400503
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -3140,10 +3140,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0407795
+end K3_0400503
 
-/-! ### K3_0408200: status `holdout` via `unresolved` -/
-namespace K3_0408200
+/-! ### K3_0400908: status `holdout` via `unresolved` -/
+namespace K3_0400908
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -3154,10 +3154,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0408200
+end K3_0400908
 
-/-! ### K3_0408282: status `holdout` via `unresolved` -/
-namespace K3_0408282
+/-! ### K3_0400990: status `holdout` via `unresolved` -/
+namespace K3_0400990
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -3168,10 +3168,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0408282
+end K3_0400990
 
-/-! ### K3_0408292: status `holdout` via `unresolved` -/
-namespace K3_0408292
+/-! ### K3_0401000: status `holdout` via `unresolved` -/
+namespace K3_0401000
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -3182,10 +3182,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0408292
+end K3_0401000
 
-/-! ### K3_0408670: status `holdout` via `unresolved` -/
-namespace K3_0408670
+/-! ### K3_0401378: status `holdout` via `unresolved` -/
+namespace K3_0401378
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 2, -1⟩
@@ -3196,10 +3196,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0408670
+end K3_0401378
 
-/-! ### K3_0408751: status `holdout` via `unresolved` -/
-namespace K3_0408751
+/-! ### K3_0401459: status `holdout` via `unresolved` -/
+namespace K3_0401459
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 2, -1⟩
@@ -3210,10 +3210,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0408751
+end K3_0401459
 
-/-! ### K3_0409527: status `holdout` via `unresolved` -/
-namespace K3_0409527
+/-! ### K3_0402235: status `holdout` via `unresolved` -/
+namespace K3_0402235
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, -1⟩
@@ -3224,10 +3224,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0409527
+end K3_0402235
 
-/-! ### K3_0409608: status `holdout` via `unresolved` -/
-namespace K3_0409608
+/-! ### K3_0402316: status `holdout` via `unresolved` -/
+namespace K3_0402316
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, -1⟩
@@ -3238,10 +3238,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0409608
+end K3_0402316
 
-/-! ### K3_0409611: status `holdout` via `unresolved` -/
-namespace K3_0409611
+/-! ### K3_0402319: status `holdout` via `unresolved` -/
+namespace K3_0402319
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, -1⟩
@@ -3252,10 +3252,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0409611
+end K3_0402319
 
-/-! ### K3_0409618: status `holdout` via `unresolved` -/
-namespace K3_0409618
+/-! ### K3_0402326: status `holdout` via `unresolved` -/
+namespace K3_0402326
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, -1⟩
@@ -3266,10 +3266,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0409618
+end K3_0402326
 
-/-! ### K3_0409701: status `holdout` via `unresolved` -/
-namespace K3_0409701
+/-! ### K3_0402409: status `holdout` via `unresolved` -/
+namespace K3_0402409
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, -1⟩
@@ -3280,10 +3280,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0409701
+end K3_0402409
 
-/-! ### K3_0409744: status `holdout` via `unresolved` -/
-namespace K3_0409744
+/-! ### K3_0402452: status `holdout` via `unresolved` -/
+namespace K3_0402452
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 0⟩
@@ -3294,10 +3294,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0409744
+end K3_0402452
 
-/-! ### K3_0410064: status `holdout` via `unresolved` -/
-namespace K3_0410064
+/-! ### K3_0402772: status `holdout` via `unresolved` -/
+namespace K3_0402772
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -3308,10 +3308,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0410064
+end K3_0402772
 
-/-! ### K3_0410068: status `holdout` via `unresolved` -/
-namespace K3_0410068
+/-! ### K3_0402776: status `holdout` via `unresolved` -/
+namespace K3_0402776
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -3322,10 +3322,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0410068
+end K3_0402776
 
-/-! ### K3_0410156: status `holdout` via `unresolved` -/
-namespace K3_0410156
+/-! ### K3_0402864: status `holdout` via `unresolved` -/
+namespace K3_0402864
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -3336,10 +3336,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0410156
+end K3_0402864
 
-/-! ### K3_0410548: status `holdout` via `unresolved` -/
-namespace K3_0410548
+/-! ### K3_0403256: status `holdout` via `unresolved` -/
+namespace K3_0403256
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -3350,10 +3350,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0410548
+end K3_0403256
 
-/-! ### K3_0410556: status `holdout` via `unresolved` -/
-namespace K3_0410556
+/-! ### K3_0403264: status `holdout` via `unresolved` -/
+namespace K3_0403264
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -3364,10 +3364,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0410556
+end K3_0403264
 
-/-! ### K3_0410571: status `holdout` via `unresolved` -/
-namespace K3_0410571
+/-! ### K3_0403279: status `holdout` via `unresolved` -/
+namespace K3_0403279
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -3378,10 +3378,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0410571
+end K3_0403279
 
-/-! ### K3_0410608: status `holdout` via `unresolved` -/
-namespace K3_0410608
+/-! ### K3_0403316: status `holdout` via `unresolved` -/
+namespace K3_0403316
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -3392,10 +3392,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0410608
+end K3_0403316
 
-/-! ### K3_0410614: status `holdout` via `unresolved` -/
-namespace K3_0410614
+/-! ### K3_0403322: status `holdout` via `unresolved` -/
+namespace K3_0403322
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -3406,10 +3406,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0410614
+end K3_0403322
 
-/-! ### K3_0410615: status `holdout` via `unresolved` -/
-namespace K3_0410615
+/-! ### K3_0403323: status `holdout` via `unresolved` -/
+namespace K3_0403323
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -3420,10 +3420,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0410615
+end K3_0403323
 
-/-! ### K3_0410628: status `holdout` via `unresolved` -/
-namespace K3_0410628
+/-! ### K3_0403336: status `holdout` via `unresolved` -/
+namespace K3_0403336
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -3434,10 +3434,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0410628
+end K3_0403336
 
-/-! ### K3_0410632: status `holdout` via `unresolved` -/
-namespace K3_0410632
+/-! ### K3_0403340: status `holdout` via `unresolved` -/
+namespace K3_0403340
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -3448,10 +3448,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0410632
+end K3_0403340
 
-/-! ### K3_0410633: status `holdout` via `unresolved` -/
-namespace K3_0410633
+/-! ### K3_0403341: status `holdout` via `unresolved` -/
+namespace K3_0403341
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -3462,10 +3462,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0410633
+end K3_0403341
 
-/-! ### K3_0410636: status `holdout` via `unresolved` -/
-namespace K3_0410636
+/-! ### K3_0403344: status `holdout` via `unresolved` -/
+namespace K3_0403344
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -3476,10 +3476,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0410636
+end K3_0403344
 
-/-! ### K3_0410641: status `holdout` via `unresolved` -/
-namespace K3_0410641
+/-! ### K3_0403349: status `holdout` via `unresolved` -/
+namespace K3_0403349
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -3490,10 +3490,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0410641
+end K3_0403349
 
-/-! ### K3_0410643: status `holdout` via `unresolved` -/
-namespace K3_0410643
+/-! ### K3_0403351: status `holdout` via `unresolved` -/
+namespace K3_0403351
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -3504,10 +3504,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0410643
+end K3_0403351
 
-/-! ### K3_0410646: status `holdout` via `unresolved` -/
-namespace K3_0410646
+/-! ### K3_0403354: status `holdout` via `unresolved` -/
+namespace K3_0403354
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -3518,10 +3518,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0410646
+end K3_0403354
 
-/-! ### K3_0410654: status `holdout` via `unresolved` -/
-namespace K3_0410654
+/-! ### K3_0403362: status `holdout` via `unresolved` -/
+namespace K3_0403362
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -3532,10 +3532,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0410654
+end K3_0403362
 
-/-! ### K3_0410660: status `holdout` via `unresolved` -/
-namespace K3_0410660
+/-! ### K3_0403368: status `holdout` via `unresolved` -/
+namespace K3_0403368
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -3546,10 +3546,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0410660
+end K3_0403368
 
-/-! ### K3_0410663: status `holdout` via `unresolved` -/
-namespace K3_0410663
+/-! ### K3_0403371: status `holdout` via `unresolved` -/
+namespace K3_0403371
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -3560,10 +3560,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0410663
+end K3_0403371
 
-/-! ### K3_0410682: status `holdout` via `unresolved` -/
-namespace K3_0410682
+/-! ### K3_0403390: status `holdout` via `unresolved` -/
+namespace K3_0403390
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -3574,10 +3574,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0410682
+end K3_0403390
 
-/-! ### K3_0410683: status `holdout` via `unresolved` -/
-namespace K3_0410683
+/-! ### K3_0403391: status `holdout` via `unresolved` -/
+namespace K3_0403391
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -3588,10 +3588,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0410683
+end K3_0403391
 
-/-! ### K3_0410687: status `holdout` via `unresolved` -/
-namespace K3_0410687
+/-! ### K3_0403395: status `holdout` via `unresolved` -/
+namespace K3_0403395
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -3602,10 +3602,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0410687
+end K3_0403395
 
-/-! ### K3_0410695: status `holdout` via `unresolved` -/
-namespace K3_0410695
+/-! ### K3_0403403: status `holdout` via `unresolved` -/
+namespace K3_0403403
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -3616,10 +3616,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0410695
+end K3_0403403
 
-/-! ### K3_0410702: status `holdout` via `unresolved` -/
-namespace K3_0410702
+/-! ### K3_0403410: status `holdout` via `unresolved` -/
+namespace K3_0403410
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -3630,10 +3630,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0410702
+end K3_0403410
 
-/-! ### K3_0410723: status `holdout` via `unresolved` -/
-namespace K3_0410723
+/-! ### K3_0403431: status `holdout` via `unresolved` -/
+namespace K3_0403431
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -3644,10 +3644,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0410723
+end K3_0403431
 
-/-! ### K3_0410725: status `holdout` via `unresolved` -/
-namespace K3_0410725
+/-! ### K3_0403433: status `holdout` via `unresolved` -/
+namespace K3_0403433
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -3658,10 +3658,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0410725
+end K3_0403433
 
-/-! ### K3_0410866: status `holdout` via `unresolved` -/
-namespace K3_0410866
+/-! ### K3_0403574: status `holdout` via `unresolved` -/
+namespace K3_0403574
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 2⟩
@@ -3672,10 +3672,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0410866
+end K3_0403574
 
-/-! ### K3_0411164: status `holdout` via `unresolved` -/
-namespace K3_0411164
+/-! ### K3_0403872: status `holdout` via `unresolved` -/
+namespace K3_0403872
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 0, -1⟩
@@ -3686,10 +3686,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0411164
+end K3_0403872
 
-/-! ### K3_0411167: status `holdout` via `unresolved` -/
-namespace K3_0411167
+/-! ### K3_0403875: status `holdout` via `unresolved` -/
+namespace K3_0403875
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 0, -1⟩
@@ -3700,10 +3700,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0411167
+end K3_0403875
 
-/-! ### K3_0411174: status `holdout` via `unresolved` -/
-namespace K3_0411174
+/-! ### K3_0403882: status `holdout` via `unresolved` -/
+namespace K3_0403882
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 0, -1⟩
@@ -3714,10 +3714,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0411174
+end K3_0403882
 
-/-! ### K3_0411248: status `holdout` via `unresolved` -/
-namespace K3_0411248
+/-! ### K3_0403956: status `holdout` via `unresolved` -/
+namespace K3_0403956
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 0, -1⟩
@@ -3728,10 +3728,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0411248
+end K3_0403956
 
-/-! ### K3_0411293: status `holdout` via `unresolved` -/
-namespace K3_0411293
+/-! ### K3_0404001: status `holdout` via `unresolved` -/
+namespace K3_0404001
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -3742,10 +3742,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0411293
+end K3_0404001
 
-/-! ### K3_0411425: status `holdout` via `unresolved` -/
-namespace K3_0411425
+/-! ### K3_0404133: status `holdout` via `unresolved` -/
+namespace K3_0404133
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -3756,10 +3756,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0411425
+end K3_0404133
 
-/-! ### K3_0411576: status `holdout` via `unresolved` -/
-namespace K3_0411576
+/-! ### K3_0404284: status `holdout` via `unresolved` -/
+namespace K3_0404284
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 0, 2⟩
@@ -3770,10 +3770,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0411576
+end K3_0404284
 
-/-! ### K3_0411601: status `holdout` via `unresolved` -/
-namespace K3_0411601
+/-! ### K3_0404309: status `holdout` via `unresolved` -/
+namespace K3_0404309
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 0, 2⟩
@@ -3784,10 +3784,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0411601
+end K3_0404309
 
-/-! ### K3_0412415: status `holdout` via `unresolved` -/
-namespace K3_0412415
+/-! ### K3_0405123: status `holdout` via `unresolved` -/
+namespace K3_0405123
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -3798,10 +3798,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0412415
+end K3_0405123
 
-/-! ### K3_0412552: status `holdout` via `unresolved` -/
-namespace K3_0412552
+/-! ### K3_0405260: status `holdout` via `unresolved` -/
+namespace K3_0405260
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -3812,10 +3812,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0412552
+end K3_0405260
 
-/-! ### K3_0412555: status `holdout` via `unresolved` -/
-namespace K3_0412555
+/-! ### K3_0405263: status `holdout` via `unresolved` -/
+namespace K3_0405263
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -3826,10 +3826,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0412555
+end K3_0405263
 
-/-! ### K3_0412636: status `holdout` via `unresolved` -/
-namespace K3_0412636
+/-! ### K3_0405344: status `holdout` via `unresolved` -/
+namespace K3_0405344
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -3840,10 +3840,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0412636
+end K3_0405344
 
-/-! ### K3_0412813: status `holdout` via `unresolved` -/
-namespace K3_0412813
+/-! ### K3_0405521: status `holdout` via `unresolved` -/
+namespace K3_0405521
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 2, 1⟩
@@ -3854,10 +3854,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0412813
+end K3_0405521
 
-/-! ### K3_0413223: status `holdout` via `unresolved` -/
-namespace K3_0413223
+/-! ### K3_0405931: status `holdout` via `unresolved` -/
+namespace K3_0405931
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, -2, -1⟩
@@ -3868,10 +3868,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0413223
+end K3_0405931
 
-/-! ### K3_0413230: status `holdout` via `unresolved` -/
-namespace K3_0413230
+/-! ### K3_0405938: status `holdout` via `unresolved` -/
+namespace K3_0405938
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, -2, -1⟩
@@ -3882,10 +3882,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0413230
+end K3_0405938
 
-/-! ### K3_0413337: status `holdout` via `unresolved` -/
-namespace K3_0413337
+/-! ### K3_0406045: status `holdout` via `unresolved` -/
+namespace K3_0406045
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, -2, 1⟩
@@ -3896,10 +3896,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0413337
+end K3_0406045
 
-/-! ### K3_0413469: status `holdout` via `unresolved` -/
-namespace K3_0413469
+/-! ### K3_0406177: status `holdout` via `unresolved` -/
+namespace K3_0406177
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, -2, 1⟩
@@ -3910,10 +3910,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0413469
+end K3_0406177
 
-/-! ### K3_0413501: status `holdout` via `unresolved` -/
-namespace K3_0413501
+/-! ### K3_0406209: status `holdout` via `unresolved` -/
+namespace K3_0406209
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, -2, 2⟩
@@ -3924,10 +3924,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0413501
+end K3_0406209
 
-/-! ### K3_0413608: status `holdout` via `unresolved` -/
-namespace K3_0413608
+/-! ### K3_0406316: status `holdout` via `unresolved` -/
+namespace K3_0406316
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, -2, 2⟩
@@ -3938,10 +3938,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0413608
+end K3_0406316
 
-/-! ### K3_0413633: status `holdout` via `unresolved` -/
-namespace K3_0413633
+/-! ### K3_0406341: status `holdout` via `unresolved` -/
+namespace K3_0406341
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, -2, 2⟩
@@ -3952,10 +3952,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0413633
+end K3_0406341
 
-/-! ### K3_0413986: status `holdout` via `unresolved` -/
-namespace K3_0413986
+/-! ### K3_0406694: status `holdout` via `unresolved` -/
+namespace K3_0406694
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, -1, 1⟩
@@ -3966,10 +3966,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0413986
+end K3_0406694
 
-/-! ### K3_0414118: status `holdout` via `unresolved` -/
-namespace K3_0414118
+/-! ### K3_0406826: status `holdout` via `unresolved` -/
+namespace K3_0406826
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, -1, 1⟩
@@ -3980,10 +3980,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0414118
+end K3_0406826
 
-/-! ### K3_0414514: status `holdout` via `unresolved` -/
-namespace K3_0414514
+/-! ### K3_0407222: status `holdout` via `unresolved` -/
+namespace K3_0407222
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, 0, -1⟩
@@ -3994,10 +3994,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0414514
+end K3_0407222
 
-/-! ### K3_0414521: status `holdout` via `unresolved` -/
-namespace K3_0414521
+/-! ### K3_0407229: status `holdout` via `unresolved` -/
+namespace K3_0407229
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, 0, -1⟩
@@ -4008,10 +4008,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0414521
+end K3_0407229
 
-/-! ### K3_0414595: status `holdout` via `unresolved` -/
-namespace K3_0414595
+/-! ### K3_0407303: status `holdout` via `unresolved` -/
+namespace K3_0407303
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, 0, -1⟩
@@ -4022,10 +4022,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0414595
+end K3_0407303
 
-/-! ### K3_0414604: status `holdout` via `unresolved` -/
-namespace K3_0414604
+/-! ### K3_0407312: status `holdout` via `unresolved` -/
+namespace K3_0407312
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, 0, -1⟩
@@ -4036,10 +4036,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0414604
+end K3_0407312
 
-/-! ### K3_0414776: status `holdout` via `unresolved` -/
-namespace K3_0414776
+/-! ### K3_0407484: status `holdout` via `unresolved` -/
+namespace K3_0407484
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, 0, 2⟩
@@ -4050,10 +4050,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0414776
+end K3_0407484
 
-/-! ### K3_0414979: status `holdout` via `unresolved` -/
-namespace K3_0414979
+/-! ### K3_0407687: status `holdout` via `unresolved` -/
+namespace K3_0407687
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, 1, -2⟩
@@ -4064,10 +4064,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0414979
+end K3_0407687
 
-/-! ### K3_0415388: status `holdout` via `unresolved` -/
-namespace K3_0415388
+/-! ### K3_0408096: status `holdout` via `unresolved` -/
+namespace K3_0408096
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, 1, 2⟩
@@ -4078,10 +4078,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0415388
+end K3_0408096
 
-/-! ### K3_0415402: status `holdout` via `unresolved` -/
-namespace K3_0415402
+/-! ### K3_0408110: status `holdout` via `unresolved` -/
+namespace K3_0408110
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, 1, 2⟩
@@ -4092,10 +4092,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0415402
+end K3_0408110
 
-/-! ### K3_0415535: status `holdout` via `unresolved` -/
-namespace K3_0415535
+/-! ### K3_0408243: status `holdout` via `unresolved` -/
+namespace K3_0408243
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, 1, 2⟩
@@ -4106,10 +4106,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0415535
+end K3_0408243
 
-/-! ### K3_0415539: status `holdout` via `unresolved` -/
-namespace K3_0415539
+/-! ### K3_0408247: status `holdout` via `unresolved` -/
+namespace K3_0408247
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, 2, -2⟩
@@ -4120,10 +4120,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0415539
+end K3_0408247
 
-/-! ### K3_0415607: status `holdout` via `unresolved` -/
-namespace K3_0415607
+/-! ### K3_0408315: status `holdout` via `unresolved` -/
+namespace K3_0408315
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, 2, -2⟩
@@ -4134,10 +4134,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0415607
+end K3_0408315
 
-/-! ### K3_0415646: status `holdout` via `unresolved` -/
-namespace K3_0415646
+/-! ### K3_0408354: status `holdout` via `unresolved` -/
+namespace K3_0408354
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, 2, -2⟩
@@ -4148,10 +4148,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0415646
+end K3_0408354
 
-/-! ### K3_0415671: status `holdout` via `unresolved` -/
-namespace K3_0415671
+/-! ### K3_0408379: status `holdout` via `unresolved` -/
+namespace K3_0408379
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, 2, -2⟩
@@ -4162,10 +4162,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0415671
+end K3_0408379
 
-/-! ### K3_0416139: status `holdout` via `unresolved` -/
-namespace K3_0416139
+/-! ### K3_0408847: status `holdout` via `unresolved` -/
+namespace K3_0408847
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -4176,10 +4176,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0416139
+end K3_0408847
 
-/-! ### K3_0416144: status `holdout` via `unresolved` -/
-namespace K3_0416144
+/-! ### K3_0408852: status `holdout` via `unresolved` -/
+namespace K3_0408852
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -4190,10 +4190,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0416144
+end K3_0408852
 
-/-! ### K3_0416147: status `holdout` via `unresolved` -/
-namespace K3_0416147
+/-! ### K3_0408855: status `holdout` via `unresolved` -/
+namespace K3_0408855
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -4204,10 +4204,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0416147
+end K3_0408855
 
-/-! ### K3_0416165: status `holdout` via `unresolved` -/
-namespace K3_0416165
+/-! ### K3_0408873: status `holdout` via `unresolved` -/
+namespace K3_0408873
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -4218,10 +4218,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0416165
+end K3_0408873
 
-/-! ### K3_0416178: status `holdout` via `unresolved` -/
-namespace K3_0416178
+/-! ### K3_0408886: status `holdout` via `unresolved` -/
+namespace K3_0408886
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -4232,10 +4232,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0416178
+end K3_0408886
 
-/-! ### K3_0416187: status `holdout` via `unresolved` -/
-namespace K3_0416187
+/-! ### K3_0408895: status `holdout` via `unresolved` -/
+namespace K3_0408895
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -4246,10 +4246,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0416187
+end K3_0408895
 
-/-! ### K3_0416220: status `holdout` via `unresolved` -/
-namespace K3_0416220
+/-! ### K3_0408928: status `holdout` via `unresolved` -/
+namespace K3_0408928
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -4260,10 +4260,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0416220
+end K3_0408928
 
-/-! ### K3_0416224: status `holdout` via `unresolved` -/
-namespace K3_0416224
+/-! ### K3_0408932: status `holdout` via `unresolved` -/
+namespace K3_0408932
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -4274,10 +4274,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0416224
+end K3_0408932
 
-/-! ### K3_0416274: status `holdout` via `unresolved` -/
-namespace K3_0416274
+/-! ### K3_0408982: status `holdout` via `unresolved` -/
+namespace K3_0408982
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -4288,10 +4288,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0416274
+end K3_0408982
 
-/-! ### K3_0416408: status `holdout` via `unresolved` -/
-namespace K3_0416408
+/-! ### K3_0409116: status `holdout` via `unresolved` -/
+namespace K3_0409116
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -1⟩
@@ -4302,10 +4302,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0416408
+end K3_0409116
 
-/-! ### K3_0416417: status `holdout` via `unresolved` -/
-namespace K3_0416417
+/-! ### K3_0409125: status `holdout` via `unresolved` -/
+namespace K3_0409125
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -1⟩
@@ -4316,10 +4316,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0416417
+end K3_0409125
 
-/-! ### K3_0418171: status `holdout` via `unresolved` -/
-namespace K3_0418171
+/-! ### K3_0410879: status `holdout` via `unresolved` -/
+namespace K3_0410879
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 1, 1⟩
@@ -4330,10 +4330,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0418171
+end K3_0410879
 
-/-! ### K3_0418178: status `holdout` via `unresolved` -/
-namespace K3_0418178
+/-! ### K3_0410886: status `holdout` via `unresolved` -/
+namespace K3_0410886
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 1, 1⟩
@@ -4344,10 +4344,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0418178
+end K3_0410886
 
-/-! ### K3_0418179: status `holdout` via `unresolved` -/
-namespace K3_0418179
+/-! ### K3_0410887: status `holdout` via `unresolved` -/
+namespace K3_0410887
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 1, 1⟩
@@ -4358,10 +4358,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0418179
+end K3_0410887
 
-/-! ### K3_0418191: status `holdout` via `unresolved` -/
-namespace K3_0418191
+/-! ### K3_0410899: status `holdout` via `unresolved` -/
+namespace K3_0410899
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 1, 1⟩
@@ -4372,10 +4372,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0418191
+end K3_0410899
 
-/-! ### K3_0418221: status `holdout` via `unresolved` -/
-namespace K3_0418221
+/-! ### K3_0410929: status `holdout` via `unresolved` -/
+namespace K3_0410929
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 1, 1⟩
@@ -4386,10 +4386,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0418221
+end K3_0410929
 
-/-! ### K3_0418470: status `holdout` via `unresolved` -/
-namespace K3_0418470
+/-! ### K3_0411178: status `holdout` via `unresolved` -/
+namespace K3_0411178
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, -2⟩
@@ -4400,10 +4400,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0418470
+end K3_0411178
 
-/-! ### K3_0418600: status `holdout` via `unresolved` -/
-namespace K3_0418600
+/-! ### K3_0411308: status `holdout` via `unresolved` -/
+namespace K3_0411308
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, -1⟩
@@ -4414,10 +4414,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0418600
+end K3_0411308
 
-/-! ### K3_0419084: status `holdout` via `unresolved` -/
-namespace K3_0419084
+/-! ### K3_0411792: status `holdout` via `unresolved` -/
+namespace K3_0411792
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 2, -2, -1⟩
@@ -4428,10 +4428,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0419084
+end K3_0411792
 
-/-! ### K3_0419167: status `holdout` via `unresolved` -/
-namespace K3_0419167
+/-! ### K3_0411875: status `holdout` via `unresolved` -/
+namespace K3_0411875
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 2, -2, -1⟩
@@ -4442,10 +4442,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0419167
+end K3_0411875
 
-/-! ### K3_0419550: status `holdout` via `unresolved` -/
-namespace K3_0419550
+/-! ### K3_0412258: status `holdout` via `unresolved` -/
+namespace K3_0412258
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -4456,10 +4456,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0419550
+end K3_0412258
 
-/-! ### K3_0419564: status `holdout` via `unresolved` -/
-namespace K3_0419564
+/-! ### K3_0412272: status `holdout` via `unresolved` -/
+namespace K3_0412272
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -4470,10 +4470,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0419564
+end K3_0412272
 
-/-! ### K3_0419569: status `holdout` via `unresolved` -/
-namespace K3_0419569
+/-! ### K3_0412277: status `holdout` via `unresolved` -/
+namespace K3_0412277
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -4484,10 +4484,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0419569
+end K3_0412277
 
-/-! ### K3_0419570: status `holdout` via `unresolved` -/
-namespace K3_0419570
+/-! ### K3_0412278: status `holdout` via `unresolved` -/
+namespace K3_0412278
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -4498,10 +4498,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0419570
+end K3_0412278
 
-/-! ### K3_0419572: status `holdout` via `unresolved` -/
-namespace K3_0419572
+/-! ### K3_0412280: status `holdout` via `unresolved` -/
+namespace K3_0412280
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -4512,10 +4512,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0419572
+end K3_0412280
 
-/-! ### K3_0419577: status `holdout` via `unresolved` -/
-namespace K3_0419577
+/-! ### K3_0412285: status `holdout` via `unresolved` -/
+namespace K3_0412285
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -4526,10 +4526,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0419577
+end K3_0412285
 
-/-! ### K3_0419579: status `holdout` via `unresolved` -/
-namespace K3_0419579
+/-! ### K3_0412287: status `holdout` via `unresolved` -/
+namespace K3_0412287
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -4540,10 +4540,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0419579
+end K3_0412287
 
-/-! ### K3_0419605: status `holdout` via `unresolved` -/
-namespace K3_0419605
+/-! ### K3_0412313: status `holdout` via `unresolved` -/
+namespace K3_0412313
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -4554,10 +4554,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0419605
+end K3_0412313
 
-/-! ### K3_0419618: status `holdout` via `unresolved` -/
-namespace K3_0419618
+/-! ### K3_0412326: status `holdout` via `unresolved` -/
+namespace K3_0412326
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -4568,10 +4568,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0419618
+end K3_0412326
 
-/-! ### K3_0419649: status `holdout` via `unresolved` -/
-namespace K3_0419649
+/-! ### K3_0412357: status `holdout` via `unresolved` -/
+namespace K3_0412357
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -4582,10 +4582,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0419649
+end K3_0412357
 
-/-! ### K3_0419657: status `holdout` via `unresolved` -/
-namespace K3_0419657
+/-! ### K3_0412365: status `holdout` via `unresolved` -/
+namespace K3_0412365
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -4596,10 +4596,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0419657
+end K3_0412365
 
-/-! ### K3_0419702: status `holdout` via `unresolved` -/
-namespace K3_0419702
+/-! ### K3_0412410: status `holdout` via `unresolved` -/
+namespace K3_0412410
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 2, -1, -1⟩
@@ -4610,10 +4610,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0419702
+end K3_0412410
 
-/-! ### K3_0419918: status `holdout` via `unresolved` -/
-namespace K3_0419918
+/-! ### K3_0412626: status `holdout` via `unresolved` -/
+namespace K3_0412626
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 2, -1, 2⟩
@@ -4624,10 +4624,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0419918
+end K3_0412626
 
-/-! ### K3_0420602: status `holdout` via `unresolved` -/
-namespace K3_0420602
+/-! ### K3_0413310: status `holdout` via `unresolved` -/
+namespace K3_0413310
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 2, 1, -1⟩
@@ -4638,10 +4638,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0420602
+end K3_0413310
 
-/-! ### K3_0420622: status `holdout` via `unresolved` -/
-namespace K3_0420622
+/-! ### K3_0413330: status `holdout` via `unresolved` -/
+namespace K3_0413330
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 2, 1, -1⟩
@@ -4652,10 +4652,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0420622
+end K3_0413330
 
-/-! ### K3_0420707: status `holdout` via `unresolved` -/
-namespace K3_0420707
+/-! ### K3_0413415: status `holdout` via `unresolved` -/
+namespace K3_0413415
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 2, 1, 0⟩
@@ -4666,10 +4666,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0420707
+end K3_0413415
 
-/-! ### K3_0420856: status `holdout` via `unresolved` -/
-namespace K3_0420856
+/-! ### K3_0413564: status `holdout` via `unresolved` -/
+namespace K3_0413564
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 2, 1, 2⟩
@@ -4680,10 +4680,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0420856
+end K3_0413564
 
-/-! ### K3_0420864: status `holdout` via `unresolved` -/
-namespace K3_0420864
+/-! ### K3_0413572: status `holdout` via `unresolved` -/
+namespace K3_0413572
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 2, 1, 2⟩
@@ -4694,10 +4694,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0420864
+end K3_0413572
 
-/-! ### K3_0420903: status `holdout` via `unresolved` -/
-namespace K3_0420903
+/-! ### K3_0413611: status `holdout` via `unresolved` -/
+namespace K3_0413611
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 2, 1, 2⟩
@@ -4708,10 +4708,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0420903
+end K3_0413611
 
-/-! ### K3_0420911: status `holdout` via `unresolved` -/
-namespace K3_0420911
+/-! ### K3_0413619: status `holdout` via `unresolved` -/
+namespace K3_0413619
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 2, 1, 2⟩
@@ -4722,10 +4722,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0420911
+end K3_0413619
 
-/-! ### K3_0420949: status `holdout` via `unresolved` -/
-namespace K3_0420949
+/-! ### K3_0413657: status `holdout` via `unresolved` -/
+namespace K3_0413657
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 2, 1, 2⟩
@@ -4736,10 +4736,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0420949
+end K3_0413657
 
-/-! ### K3_0420953: status `holdout` via `unresolved` -/
-namespace K3_0420953
+/-! ### K3_0413661: status `holdout` via `unresolved` -/
+namespace K3_0413661
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 2, 1, 2⟩
@@ -4750,10 +4750,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0420953
+end K3_0413661
 
-/-! ### K3_0421163: status `holdout` via `unresolved` -/
-namespace K3_0421163
+/-! ### K3_0413871: status `holdout` via `unresolved` -/
+namespace K3_0413871
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 2, 2, -1⟩
@@ -4764,10 +4764,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0421163
+end K3_0413871
 
-/-! ### K3_0421374: status `holdout` via `unresolved` -/
-namespace K3_0421374
+/-! ### K3_0414082: status `holdout` via `unresolved` -/
+namespace K3_0414082
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨1, 2, 2, 1⟩
@@ -4778,10 +4778,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0421374
+end K3_0414082
 
-/-! ### K3_0421593: status `holdout` via `unresolved` -/
-namespace K3_0421593
+/-! ### K3_0414301: status `holdout` via `unresolved` -/
+namespace K3_0414301
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, -1⟩
@@ -4792,10 +4792,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0421593
+end K3_0414301
 
-/-! ### K3_0421674: status `holdout` via `unresolved` -/
-namespace K3_0421674
+/-! ### K3_0414382: status `holdout` via `unresolved` -/
+namespace K3_0414382
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, -1⟩
@@ -4806,10 +4806,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0421674
+end K3_0414382
 
-/-! ### K3_0421775: status `holdout` via `unresolved` -/
-namespace K3_0421775
+/-! ### K3_0414483: status `holdout` via `unresolved` -/
+namespace K3_0414483
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, 0⟩
@@ -4820,10 +4820,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0421775
+end K3_0414483
 
-/-! ### K3_0421875: status `holdout` via `unresolved` -/
-namespace K3_0421875
+/-! ### K3_0414583: status `holdout` via `unresolved` -/
+namespace K3_0414583
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, 1⟩
@@ -4834,10 +4834,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0421875
+end K3_0414583
 
-/-! ### K3_0421884: status `holdout` via `unresolved` -/
-namespace K3_0421884
+/-! ### K3_0414592: status `holdout` via `unresolved` -/
+namespace K3_0414592
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, 1⟩
@@ -4848,10 +4848,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0421884
+end K3_0414592
 
-/-! ### K3_0421891: status `holdout` via `unresolved` -/
-namespace K3_0421891
+/-! ### K3_0414599: status `holdout` via `unresolved` -/
+namespace K3_0414599
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -4862,10 +4862,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0421891
+end K3_0414599
 
-/-! ### K3_0421895: status `holdout` via `unresolved` -/
-namespace K3_0421895
+/-! ### K3_0414603: status `holdout` via `unresolved` -/
+namespace K3_0414603
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -4876,10 +4876,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0421895
+end K3_0414603
 
-/-! ### K3_0421896: status `holdout` via `unresolved` -/
-namespace K3_0421896
+/-! ### K3_0414604: status `holdout` via `unresolved` -/
+namespace K3_0414604
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -4890,10 +4890,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0421896
+end K3_0414604
 
-/-! ### K3_0421899: status `holdout` via `unresolved` -/
-namespace K3_0421899
+/-! ### K3_0414607: status `holdout` via `unresolved` -/
+namespace K3_0414607
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -4904,10 +4904,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0421899
+end K3_0414607
 
-/-! ### K3_0421904: status `holdout` via `unresolved` -/
-namespace K3_0421904
+/-! ### K3_0414612: status `holdout` via `unresolved` -/
+namespace K3_0414612
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -4918,10 +4918,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0421904
+end K3_0414612
 
-/-! ### K3_0421906: status `holdout` via `unresolved` -/
-namespace K3_0421906
+/-! ### K3_0414614: status `holdout` via `unresolved` -/
+namespace K3_0414614
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -4932,10 +4932,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0421906
+end K3_0414614
 
-/-! ### K3_0421909: status `holdout` via `unresolved` -/
-namespace K3_0421909
+/-! ### K3_0414617: status `holdout` via `unresolved` -/
+namespace K3_0414617
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -4946,10 +4946,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0421909
+end K3_0414617
 
-/-! ### K3_0421917: status `holdout` via `unresolved` -/
-namespace K3_0421917
+/-! ### K3_0414625: status `holdout` via `unresolved` -/
+namespace K3_0414625
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -4960,10 +4960,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0421917
+end K3_0414625
 
-/-! ### K3_0421923: status `holdout` via `unresolved` -/
-namespace K3_0421923
+/-! ### K3_0414631: status `holdout` via `unresolved` -/
+namespace K3_0414631
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -4974,10 +4974,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0421923
+end K3_0414631
 
-/-! ### K3_0421926: status `holdout` via `unresolved` -/
-namespace K3_0421926
+/-! ### K3_0414634: status `holdout` via `unresolved` -/
+namespace K3_0414634
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -4988,10 +4988,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0421926
+end K3_0414634
 
-/-! ### K3_0421945: status `holdout` via `unresolved` -/
-namespace K3_0421945
+/-! ### K3_0414653: status `holdout` via `unresolved` -/
+namespace K3_0414653
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -5002,10 +5002,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0421945
+end K3_0414653
 
-/-! ### K3_0421946: status `holdout` via `unresolved` -/
-namespace K3_0421946
+/-! ### K3_0414654: status `holdout` via `unresolved` -/
+namespace K3_0414654
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -5016,10 +5016,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0421946
+end K3_0414654
 
-/-! ### K3_0421950: status `holdout` via `unresolved` -/
-namespace K3_0421950
+/-! ### K3_0414658: status `holdout` via `unresolved` -/
+namespace K3_0414658
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -5030,10 +5030,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0421950
+end K3_0414658
 
-/-! ### K3_0421958: status `holdout` via `unresolved` -/
-namespace K3_0421958
+/-! ### K3_0414666: status `holdout` via `unresolved` -/
+namespace K3_0414666
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -5044,10 +5044,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0421958
+end K3_0414666
 
-/-! ### K3_0421965: status `holdout` via `unresolved` -/
-namespace K3_0421965
+/-! ### K3_0414673: status `holdout` via `unresolved` -/
+namespace K3_0414673
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -5058,10 +5058,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0421965
+end K3_0414673
 
-/-! ### K3_0421986: status `holdout` via `unresolved` -/
-namespace K3_0421986
+/-! ### K3_0414694: status `holdout` via `unresolved` -/
+namespace K3_0414694
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -5072,10 +5072,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0421986
+end K3_0414694
 
-/-! ### K3_0421988: status `holdout` via `unresolved` -/
-namespace K3_0421988
+/-! ### K3_0414696: status `holdout` via `unresolved` -/
+namespace K3_0414696
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -5086,10 +5086,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0421988
+end K3_0414696
 
-/-! ### K3_0422008: status `holdout` via `unresolved` -/
-namespace K3_0422008
+/-! ### K3_0414716: status `holdout` via `unresolved` -/
+namespace K3_0414716
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -1, -2⟩
@@ -5100,10 +5100,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422008
+end K3_0414716
 
-/-! ### K3_0422023: status `holdout` via `unresolved` -/
-namespace K3_0422023
+/-! ### K3_0414731: status `holdout` via `unresolved` -/
+namespace K3_0414731
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -1, -2⟩
@@ -5114,10 +5114,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422023
+end K3_0414731
 
-/-! ### K3_0422186: status `holdout` via `unresolved` -/
-namespace K3_0422186
+/-! ### K3_0414894: status `holdout` via `unresolved` -/
+namespace K3_0414894
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -5128,10 +5128,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422186
+end K3_0414894
 
-/-! ### K3_0422187: status `holdout` via `unresolved` -/
-namespace K3_0422187
+/-! ### K3_0414895: status `holdout` via `unresolved` -/
+namespace K3_0414895
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -5142,10 +5142,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422187
+end K3_0414895
 
-/-! ### K3_0422195: status `holdout` via `unresolved` -/
-namespace K3_0422195
+/-! ### K3_0414903: status `holdout` via `unresolved` -/
+namespace K3_0414903
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -5156,10 +5156,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422195
+end K3_0414903
 
-/-! ### K3_0422197: status `holdout` via `unresolved` -/
-namespace K3_0422197
+/-! ### K3_0414905: status `holdout` via `unresolved` -/
+namespace K3_0414905
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -5170,10 +5170,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422197
+end K3_0414905
 
-/-! ### K3_0422200: status `holdout` via `unresolved` -/
-namespace K3_0422200
+/-! ### K3_0414908: status `holdout` via `unresolved` -/
+namespace K3_0414908
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -5184,10 +5184,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422200
+end K3_0414908
 
-/-! ### K3_0422208: status `holdout` via `unresolved` -/
-namespace K3_0422208
+/-! ### K3_0414916: status `holdout` via `unresolved` -/
+namespace K3_0414916
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -5198,10 +5198,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422208
+end K3_0414916
 
-/-! ### K3_0422217: status `holdout` via `unresolved` -/
-namespace K3_0422217
+/-! ### K3_0414925: status `holdout` via `unresolved` -/
+namespace K3_0414925
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -5212,10 +5212,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422217
+end K3_0414925
 
-/-! ### K3_0422227: status `holdout` via `unresolved` -/
-namespace K3_0422227
+/-! ### K3_0414935: status `holdout` via `unresolved` -/
+namespace K3_0414935
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -5226,10 +5226,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422227
+end K3_0414935
 
-/-! ### K3_0422228: status `holdout` via `unresolved` -/
-namespace K3_0422228
+/-! ### K3_0414936: status `holdout` via `unresolved` -/
+namespace K3_0414936
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -5240,10 +5240,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422228
+end K3_0414936
 
-/-! ### K3_0422236: status `holdout` via `unresolved` -/
-namespace K3_0422236
+/-! ### K3_0414944: status `holdout` via `unresolved` -/
+namespace K3_0414944
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -5254,10 +5254,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422236
+end K3_0414944
 
-/-! ### K3_0422237: status `holdout` via `unresolved` -/
-namespace K3_0422237
+/-! ### K3_0414945: status `holdout` via `unresolved` -/
+namespace K3_0414945
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -5268,10 +5268,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422237
+end K3_0414945
 
-/-! ### K3_0422241: status `holdout` via `unresolved` -/
-namespace K3_0422241
+/-! ### K3_0414949: status `holdout` via `unresolved` -/
+namespace K3_0414949
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -5282,10 +5282,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422241
+end K3_0414949
 
-/-! ### K3_0422248: status `holdout` via `unresolved` -/
-namespace K3_0422248
+/-! ### K3_0414956: status `holdout` via `unresolved` -/
+namespace K3_0414956
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -5296,10 +5296,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422248
+end K3_0414956
 
-/-! ### K3_0422249: status `holdout` via `unresolved` -/
-namespace K3_0422249
+/-! ### K3_0414957: status `holdout` via `unresolved` -/
+namespace K3_0414957
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -5310,10 +5310,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422249
+end K3_0414957
 
-/-! ### K3_0422256: status `holdout` via `unresolved` -/
-namespace K3_0422256
+/-! ### K3_0414964: status `holdout` via `unresolved` -/
+namespace K3_0414964
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -5324,10 +5324,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422256
+end K3_0414964
 
-/-! ### K3_0422279: status `holdout` via `unresolved` -/
-namespace K3_0422279
+/-! ### K3_0414987: status `holdout` via `unresolved` -/
+namespace K3_0414987
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -5338,10 +5338,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422279
+end K3_0414987
 
-/-! ### K3_0422360: status `holdout` via `unresolved` -/
-namespace K3_0422360
+/-! ### K3_0415068: status `holdout` via `unresolved` -/
+namespace K3_0415068
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -1, 2⟩
@@ -5352,10 +5352,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422360
+end K3_0415068
 
-/-! ### K3_0422380: status `holdout` via `unresolved` -/
-namespace K3_0422380
+/-! ### K3_0415088: status `holdout` via `unresolved` -/
+namespace K3_0415088
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 0, -2⟩
@@ -5366,10 +5366,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422380
+end K3_0415088
 
-/-! ### K3_0422454: status `holdout` via `unresolved` -/
-namespace K3_0422454
+/-! ### K3_0415162: status `holdout` via `unresolved` -/
+namespace K3_0415162
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 0, -2⟩
@@ -5380,10 +5380,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422454
+end K3_0415162
 
-/-! ### K3_0422473: status `holdout` via `unresolved` -/
-namespace K3_0422473
+/-! ### K3_0415181: status `holdout` via `unresolved` -/
+namespace K3_0415181
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 0, -1⟩
@@ -5394,10 +5394,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422473
+end K3_0415181
 
-/-! ### K3_0422547: status `holdout` via `unresolved` -/
-namespace K3_0422547
+/-! ### K3_0415255: status `holdout` via `unresolved` -/
+namespace K3_0415255
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 0, -1⟩
@@ -5408,10 +5408,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422547
+end K3_0415255
 
-/-! ### K3_0422556: status `holdout` via `unresolved` -/
-namespace K3_0422556
+/-! ### K3_0415264: status `holdout` via `unresolved` -/
+namespace K3_0415264
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 0, -1⟩
@@ -5422,10 +5422,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422556
+end K3_0415264
 
-/-! ### K3_0422639: status `holdout` via `unresolved` -/
-namespace K3_0422639
+/-! ### K3_0415347: status `holdout` via `unresolved` -/
+namespace K3_0415347
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 0, 1⟩
@@ -5436,10 +5436,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422639
+end K3_0415347
 
-/-! ### K3_0422730: status `holdout` via `unresolved` -/
-namespace K3_0422730
+/-! ### K3_0415438: status `holdout` via `unresolved` -/
+namespace K3_0415438
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 0, 2⟩
@@ -5450,10 +5450,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422730
+end K3_0415438
 
-/-! ### K3_0422756: status `holdout` via `unresolved` -/
-namespace K3_0422756
+/-! ### K3_0415464: status `holdout` via `unresolved` -/
+namespace K3_0415464
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 1, -2⟩
@@ -5464,10 +5464,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422756
+end K3_0415464
 
-/-! ### K3_0422771: status `holdout` via `unresolved` -/
-namespace K3_0422771
+/-! ### K3_0415479: status `holdout` via `unresolved` -/
+namespace K3_0415479
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 1, -2⟩
@@ -5478,10 +5478,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422771
+end K3_0415479
 
-/-! ### K3_0422795: status `holdout` via `unresolved` -/
-namespace K3_0422795
+/-! ### K3_0415503: status `holdout` via `unresolved` -/
+namespace K3_0415503
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 1, -2⟩
@@ -5492,10 +5492,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422795
+end K3_0415503
 
-/-! ### K3_0422812: status `holdout` via `unresolved` -/
-namespace K3_0422812
+/-! ### K3_0415520: status `holdout` via `unresolved` -/
+namespace K3_0415520
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 1, -2⟩
@@ -5506,10 +5506,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422812
+end K3_0415520
 
-/-! ### K3_0422839: status `holdout` via `unresolved` -/
-namespace K3_0422839
+/-! ### K3_0415547: status `holdout` via `unresolved` -/
+namespace K3_0415547
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 1, -1⟩
@@ -5520,10 +5520,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422839
+end K3_0415547
 
-/-! ### K3_0422841: status `holdout` via `unresolved` -/
-namespace K3_0422841
+/-! ### K3_0415549: status `holdout` via `unresolved` -/
+namespace K3_0415549
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 1, -1⟩
@@ -5534,10 +5534,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422841
+end K3_0415549
 
-/-! ### K3_0422844: status `holdout` via `unresolved` -/
-namespace K3_0422844
+/-! ### K3_0415552: status `holdout` via `unresolved` -/
+namespace K3_0415552
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 1, -1⟩
@@ -5548,10 +5548,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422844
+end K3_0415552
 
-/-! ### K3_0422847: status `holdout` via `unresolved` -/
-namespace K3_0422847
+/-! ### K3_0415555: status `holdout` via `unresolved` -/
+namespace K3_0415555
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 1, -1⟩
@@ -5562,10 +5562,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422847
+end K3_0415555
 
-/-! ### K3_0422861: status `holdout` via `unresolved` -/
-namespace K3_0422861
+/-! ### K3_0415569: status `holdout` via `unresolved` -/
+namespace K3_0415569
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 1, -1⟩
@@ -5576,10 +5576,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422861
+end K3_0415569
 
-/-! ### K3_0422871: status `holdout` via `unresolved` -/
-namespace K3_0422871
+/-! ### K3_0415579: status `holdout` via `unresolved` -/
+namespace K3_0415579
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 1, -1⟩
@@ -5590,10 +5590,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422871
+end K3_0415579
 
-/-! ### K3_0422873: status `holdout` via `unresolved` -/
-namespace K3_0422873
+/-! ### K3_0415581: status `holdout` via `unresolved` -/
+namespace K3_0415581
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 1, -1⟩
@@ -5604,10 +5604,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422873
+end K3_0415581
 
-/-! ### K3_0422880: status `holdout` via `unresolved` -/
-namespace K3_0422880
+/-! ### K3_0415588: status `holdout` via `unresolved` -/
+namespace K3_0415588
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 1, -1⟩
@@ -5618,10 +5618,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422880
+end K3_0415588
 
-/-! ### K3_0422881: status `holdout` via `unresolved` -/
-namespace K3_0422881
+/-! ### K3_0415589: status `holdout` via `unresolved` -/
+namespace K3_0415589
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 1, -1⟩
@@ -5632,10 +5632,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422881
+end K3_0415589
 
-/-! ### K3_0422885: status `holdout` via `unresolved` -/
-namespace K3_0422885
+/-! ### K3_0415593: status `holdout` via `unresolved` -/
+namespace K3_0415593
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 1, -1⟩
@@ -5646,10 +5646,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422885
+end K3_0415593
 
-/-! ### K3_0422892: status `holdout` via `unresolved` -/
-namespace K3_0422892
+/-! ### K3_0415600: status `holdout` via `unresolved` -/
+namespace K3_0415600
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 1, -1⟩
@@ -5660,10 +5660,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422892
+end K3_0415600
 
-/-! ### K3_0422893: status `holdout` via `unresolved` -/
-namespace K3_0422893
+/-! ### K3_0415601: status `holdout` via `unresolved` -/
+namespace K3_0415601
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 1, -1⟩
@@ -5674,10 +5674,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422893
+end K3_0415601
 
-/-! ### K3_0422900: status `holdout` via `unresolved` -/
-namespace K3_0422900
+/-! ### K3_0415608: status `holdout` via `unresolved` -/
+namespace K3_0415608
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 1, -1⟩
@@ -5688,10 +5688,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422900
+end K3_0415608
 
-/-! ### K3_0422923: status `holdout` via `unresolved` -/
-namespace K3_0422923
+/-! ### K3_0415631: status `holdout` via `unresolved` -/
+namespace K3_0415631
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 1, -1⟩
@@ -5702,10 +5702,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0422923
+end K3_0415631
 
-/-! ### K3_0423020: status `holdout` via `unresolved` -/
-namespace K3_0423020
+/-! ### K3_0415728: status `holdout` via `unresolved` -/
+namespace K3_0415728
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 1, 2⟩
@@ -5716,10 +5716,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0423020
+end K3_0415728
 
-/-! ### K3_0423035: status `holdout` via `unresolved` -/
-namespace K3_0423035
+/-! ### K3_0415743: status `holdout` via `unresolved` -/
+namespace K3_0415743
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 1, 2⟩
@@ -5730,10 +5730,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0423035
+end K3_0415743
 
-/-! ### K3_0423255: status `holdout` via `unresolved` -/
-namespace K3_0423255
+/-! ### K3_0415963: status `holdout` via `unresolved` -/
+namespace K3_0415963
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 2, -1⟩
@@ -5744,10 +5744,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0423255
+end K3_0415963
 
-/-! ### K3_0423264: status `holdout` via `unresolved` -/
-namespace K3_0423264
+/-! ### K3_0415972: status `holdout` via `unresolved` -/
+namespace K3_0415972
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 2, -1⟩
@@ -5758,10 +5758,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0423264
+end K3_0415972
 
-/-! ### K3_0423422: status `holdout` via `unresolved` -/
-namespace K3_0423422
+/-! ### K3_0416130: status `holdout` via `unresolved` -/
+namespace K3_0416130
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 2, 1⟩
@@ -5772,10 +5772,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0423422
+end K3_0416130
 
-/-! ### K3_0423431: status `holdout` via `unresolved` -/
-namespace K3_0423431
+/-! ### K3_0416139: status `holdout` via `unresolved` -/
+namespace K3_0416139
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 2, 1⟩
@@ -5786,10 +5786,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0423431
+end K3_0416139
 
-/-! ### K3_0423702: status `holdout` via `unresolved` -/
-namespace K3_0423702
+/-! ### K3_0416410: status `holdout` via `unresolved` -/
+namespace K3_0416410
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -1, -2, 1⟩
@@ -5800,10 +5800,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0423702
+end K3_0416410
 
-/-! ### K3_0423710: status `holdout` via `unresolved` -/
-namespace K3_0423710
+/-! ### K3_0416418: status `holdout` via `unresolved` -/
+namespace K3_0416418
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -1, -2, 1⟩
@@ -5814,10 +5814,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0423710
+end K3_0416418
 
-/-! ### K3_0423746: status `holdout` via `unresolved` -/
-namespace K3_0423746
+/-! ### K3_0416454: status `holdout` via `unresolved` -/
+namespace K3_0416454
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -1, -2, 1⟩
@@ -5828,10 +5828,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0423746
+end K3_0416454
 
-/-! ### K3_0423754: status `holdout` via `unresolved` -/
-namespace K3_0423754
+/-! ### K3_0416462: status `holdout` via `unresolved` -/
+namespace K3_0416462
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -1, -2, 1⟩
@@ -5842,10 +5842,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0423754
+end K3_0416462
 
-/-! ### K3_0423797: status `holdout` via `unresolved` -/
-namespace K3_0423797
+/-! ### K3_0416505: status `holdout` via `unresolved` -/
+namespace K3_0416505
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -1, -2, 2⟩
@@ -5856,10 +5856,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0423797
+end K3_0416505
 
-/-! ### K3_0423908: status `holdout` via `unresolved` -/
-namespace K3_0423908
+/-! ### K3_0416616: status `holdout` via `unresolved` -/
+namespace K3_0416616
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -1, -1, -2⟩
@@ -5870,10 +5870,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0423908
+end K3_0416616
 
-/-! ### K3_0424050: status `holdout` via `unresolved` -/
-namespace K3_0424050
+/-! ### K3_0416758: status `holdout` via `unresolved` -/
+namespace K3_0416758
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -1, -1, 1⟩
@@ -5884,10 +5884,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0424050
+end K3_0416758
 
-/-! ### K3_0424269: status `holdout` via `unresolved` -/
-namespace K3_0424269
+/-! ### K3_0416977: status `holdout` via `unresolved` -/
+namespace K3_0416977
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -1, 0, -1⟩
@@ -5898,10 +5898,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0424269
+end K3_0416977
 
-/-! ### K3_0424385: status `holdout` via `unresolved` -/
-namespace K3_0424385
+/-! ### K3_0417093: status `holdout` via `unresolved` -/
+namespace K3_0417093
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -1, 0, 2⟩
@@ -5912,10 +5912,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0424385
+end K3_0417093
 
-/-! ### K3_0424410: status `holdout` via `unresolved` -/
-namespace K3_0424410
+/-! ### K3_0417118: status `holdout` via `unresolved` -/
+namespace K3_0417118
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -1, 0, 2⟩
@@ -5926,10 +5926,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0424410
+end K3_0417118
 
-/-! ### K3_0424819: status `holdout` via `unresolved` -/
-namespace K3_0424819
+/-! ### K3_0417527: status `holdout` via `unresolved` -/
+namespace K3_0417527
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, -1, 2, -1⟩
@@ -5940,10 +5940,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0424819
+end K3_0417527
 
-/-! ### K3_0425055: status `holdout` via `unresolved` -/
-namespace K3_0425055
+/-! ### K3_0417763: status `holdout` via `unresolved` -/
+namespace K3_0417763
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 0, -2, -1⟩
@@ -5954,10 +5954,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0425055
+end K3_0417763
 
-/-! ### K3_0425064: status `holdout` via `unresolved` -/
-namespace K3_0425064
+/-! ### K3_0417772: status `holdout` via `unresolved` -/
+namespace K3_0417772
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 0, -2, -1⟩
@@ -5968,10 +5968,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0425064
+end K3_0417772
 
-/-! ### K3_0425172: status `holdout` via `unresolved` -/
-namespace K3_0425172
+/-! ### K3_0417880: status `holdout` via `unresolved` -/
+namespace K3_0417880
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 0, -2, 2⟩
@@ -5982,10 +5982,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0425172
+end K3_0417880
 
-/-! ### K3_0425340: status `holdout` via `unresolved` -/
-namespace K3_0425340
+/-! ### K3_0418048: status `holdout` via `unresolved` -/
+namespace K3_0418048
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 0, -1, 1⟩
@@ -5996,10 +5996,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0425340
+end K3_0418048
 
-/-! ### K3_0425447: status `holdout` via `unresolved` -/
-namespace K3_0425447
+/-! ### K3_0418155: status `holdout` via `unresolved` -/
+namespace K3_0418155
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 0, 0, -2⟩
@@ -6010,10 +6010,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0425447
+end K3_0418155
 
-/-! ### K3_0425456: status `holdout` via `unresolved` -/
-namespace K3_0425456
+/-! ### K3_0418164: status `holdout` via `unresolved` -/
+namespace K3_0418164
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 0, 0, -2⟩
@@ -6024,10 +6024,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0425456
+end K3_0418164
 
-/-! ### K3_0425508: status `holdout` via `unresolved` -/
-namespace K3_0425508
+/-! ### K3_0418216: status `holdout` via `unresolved` -/
+namespace K3_0418216
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 0, 0, -1⟩
@@ -6038,10 +6038,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0425508
+end K3_0418216
 
-/-! ### K3_0425550: status `holdout` via `unresolved` -/
-namespace K3_0425550
+/-! ### K3_0418258: status `holdout` via `unresolved` -/
+namespace K3_0418258
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 0, 0, 1⟩
@@ -6052,10 +6052,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0425550
+end K3_0418258
 
-/-! ### K3_0425559: status `holdout` via `unresolved` -/
-namespace K3_0425559
+/-! ### K3_0418267: status `holdout` via `unresolved` -/
+namespace K3_0418267
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 0, 0, 1⟩
@@ -6066,10 +6066,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0425559
+end K3_0418267
 
-/-! ### K3_0425565: status `holdout` via `unresolved` -/
-namespace K3_0425565
+/-! ### K3_0418273: status `holdout` via `unresolved` -/
+namespace K3_0418273
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 0, 0, 1⟩
@@ -6080,10 +6080,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0425565
+end K3_0418273
 
-/-! ### K3_0425879: status `holdout` via `unresolved` -/
-namespace K3_0425879
+/-! ### K3_0418587: status `holdout` via `unresolved` -/
+namespace K3_0418587
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 0, 2, -1⟩
@@ -6094,10 +6094,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0425879
+end K3_0418587
 
-/-! ### K3_0425888: status `holdout` via `unresolved` -/
-namespace K3_0425888
+/-! ### K3_0418596: status `holdout` via `unresolved` -/
+namespace K3_0418596
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 0, 2, -1⟩
@@ -6108,10 +6108,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0425888
+end K3_0418596
 
-/-! ### K3_0425894: status `holdout` via `unresolved` -/
-namespace K3_0425894
+/-! ### K3_0418602: status `holdout` via `unresolved` -/
+namespace K3_0418602
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 0, 2, -1⟩
@@ -6122,10 +6122,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0425894
+end K3_0418602
 
-/-! ### K3_0425922: status `holdout` via `unresolved` -/
-namespace K3_0425922
+/-! ### K3_0418630: status `holdout` via `unresolved` -/
+namespace K3_0418630
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 0, 2, 1⟩
@@ -6136,10 +6136,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0425922
+end K3_0418630
 
-/-! ### K3_0425931: status `holdout` via `unresolved` -/
-namespace K3_0425931
+/-! ### K3_0418639: status `holdout` via `unresolved` -/
+namespace K3_0418639
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 0, 2, 1⟩
@@ -6150,10 +6150,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0425931
+end K3_0418639
 
-/-! ### K3_0425937: status `holdout` via `unresolved` -/
-namespace K3_0425937
+/-! ### K3_0418645: status `holdout` via `unresolved` -/
+namespace K3_0418645
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 0, 2, 1⟩
@@ -6164,10 +6164,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0425937
+end K3_0418645
 
-/-! ### K3_0426047: status `holdout` via `unresolved` -/
-namespace K3_0426047
+/-! ### K3_0418755: status `holdout` via `unresolved` -/
+namespace K3_0418755
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 1, -2, -1⟩
@@ -6178,10 +6178,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0426047
+end K3_0418755
 
-/-! ### K3_0426264: status `holdout` via `unresolved` -/
-namespace K3_0426264
+/-! ### K3_0418972: status `holdout` via `unresolved` -/
+namespace K3_0418972
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 1, -1, 2⟩
@@ -6192,10 +6192,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0426264
+end K3_0418972
 
-/-! ### K3_0426279: status `holdout` via `unresolved` -/
-namespace K3_0426279
+/-! ### K3_0418987: status `holdout` via `unresolved` -/
+namespace K3_0418987
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 1, -1, 2⟩
@@ -6206,10 +6206,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0426279
+end K3_0418987
 
-/-! ### K3_0426360: status `holdout` via `unresolved` -/
-namespace K3_0426360
+/-! ### K3_0419068: status `holdout` via `unresolved` -/
+namespace K3_0419068
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 1, 0, 1⟩
@@ -6220,10 +6220,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0426360
+end K3_0419068
 
-/-! ### K3_0426369: status `holdout` via `unresolved` -/
-namespace K3_0426369
+/-! ### K3_0419077: status `holdout` via `unresolved` -/
+namespace K3_0419077
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 1, 0, 1⟩
@@ -6234,10 +6234,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0426369
+end K3_0419077
 
-/-! ### K3_0426375: status `holdout` via `unresolved` -/
-namespace K3_0426375
+/-! ### K3_0419083: status `holdout` via `unresolved` -/
+namespace K3_0419083
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 1, 0, 1⟩
@@ -6248,10 +6248,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0426375
+end K3_0419083
 
-/-! ### K3_0426635: status `holdout` via `unresolved` -/
-namespace K3_0426635
+/-! ### K3_0419343: status `holdout` via `unresolved` -/
+namespace K3_0419343
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 2, -2, -1⟩
@@ -6262,10 +6262,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0426635
+end K3_0419343
 
-/-! ### K3_0426644: status `holdout` via `unresolved` -/
-namespace K3_0426644
+/-! ### K3_0419352: status `holdout` via `unresolved` -/
+namespace K3_0419352
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 2, -2, -1⟩
@@ -6276,10 +6276,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0426644
+end K3_0419352
 
-/-! ### K3_0426672: status `holdout` via `unresolved` -/
-namespace K3_0426672
+/-! ### K3_0419380: status `holdout` via `unresolved` -/
+namespace K3_0419380
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 2, -2, 1⟩
@@ -6290,10 +6290,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0426672
+end K3_0419380
 
-/-! ### K3_0426681: status `holdout` via `unresolved` -/
-namespace K3_0426681
+/-! ### K3_0419389: status `holdout` via `unresolved` -/
+namespace K3_0419389
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 2, -2, 1⟩
@@ -6304,10 +6304,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0426681
+end K3_0419389
 
-/-! ### K3_0426724: status `holdout` via `unresolved` -/
-namespace K3_0426724
+/-! ### K3_0419432: status `holdout` via `unresolved` -/
+namespace K3_0419432
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 2, -1, -1⟩
@@ -6318,10 +6318,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0426724
+end K3_0419432
 
-/-! ### K3_0426734: status `holdout` via `unresolved` -/
-namespace K3_0426734
+/-! ### K3_0419442: status `holdout` via `unresolved` -/
+namespace K3_0419442
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 2, -1, -1⟩
@@ -6332,10 +6332,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0426734
+end K3_0419442
 
-/-! ### K3_0426779: status `holdout` via `unresolved` -/
-namespace K3_0426779
+/-! ### K3_0419487: status `holdout` via `unresolved` -/
+namespace K3_0419487
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 2, 0, -1⟩
@@ -6346,10 +6346,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0426779
+end K3_0419487
 
-/-! ### K3_0426789: status `holdout` via `unresolved` -/
-namespace K3_0426789
+/-! ### K3_0419497: status `holdout` via `unresolved` -/
+namespace K3_0419497
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 2, 0, 1⟩
@@ -6360,10 +6360,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0426789
+end K3_0419497
 
-/-! ### K3_0426824: status `holdout` via `unresolved` -/
-namespace K3_0426824
+/-! ### K3_0419532: status `holdout` via `unresolved` -/
+namespace K3_0419532
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 2, 1, 1⟩
@@ -6374,10 +6374,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0426824
+end K3_0419532
 
-/-! ### K3_0426840: status `holdout` via `unresolved` -/
-namespace K3_0426840
+/-! ### K3_0419548: status `holdout` via `unresolved` -/
+namespace K3_0419548
 
 def M0 : Mat2 := ⟨0, 1, 2, -1⟩
 def M1 : Mat2 := ⟨2, 2, 2, 1⟩
@@ -6388,10 +6388,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0426840
+end K3_0419548
 
-/-! ### K3_0427092: status `holdout` via `unresolved` -/
-namespace K3_0427092
+/-! ### K3_0419800: status `holdout` via `unresolved` -/
+namespace K3_0419800
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨0, 2, -2, -1⟩
@@ -6402,10 +6402,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0427092
+end K3_0419800
 
-/-! ### K3_0427095: status `holdout` via `unresolved` -/
-namespace K3_0427095
+/-! ### K3_0419803: status `holdout` via `unresolved` -/
+namespace K3_0419803
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨0, 2, -2, -1⟩
@@ -6416,10 +6416,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0427095
+end K3_0419803
 
-/-! ### K3_0427175: status `holdout` via `unresolved` -/
-namespace K3_0427175
+/-! ### K3_0419883: status `holdout` via `unresolved` -/
+namespace K3_0419883
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨0, 2, -2, -1⟩
@@ -6430,10 +6430,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0427175
+end K3_0419883
 
-/-! ### K3_0427178: status `holdout` via `unresolved` -/
-namespace K3_0427178
+/-! ### K3_0419886: status `holdout` via `unresolved` -/
+namespace K3_0419886
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨0, 2, -2, -1⟩
@@ -6444,10 +6444,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0427178
+end K3_0419886
 
-/-! ### K3_0427185: status `holdout` via `unresolved` -/
-namespace K3_0427185
+/-! ### K3_0419893: status `holdout` via `unresolved` -/
+namespace K3_0419893
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨0, 2, -2, -1⟩
@@ -6458,10 +6458,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0427185
+end K3_0419893
 
-/-! ### K3_0427194: status `holdout` via `unresolved` -/
-namespace K3_0427194
+/-! ### K3_0419902: status `holdout` via `unresolved` -/
+namespace K3_0419902
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨0, 2, -2, -1⟩
@@ -6472,10 +6472,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0427194
+end K3_0419902
 
-/-! ### K3_0427257: status `holdout` via `unresolved` -/
-namespace K3_0427257
+/-! ### K3_0419965: status `holdout` via `unresolved` -/
+namespace K3_0419965
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨0, 2, -2, -1⟩
@@ -6486,10 +6486,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0427257
+end K3_0419965
 
-/-! ### K3_0427266: status `holdout` via `unresolved` -/
-namespace K3_0427266
+/-! ### K3_0419974: status `holdout` via `unresolved` -/
+namespace K3_0419974
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨0, 2, -2, -1⟩
@@ -6500,10 +6500,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0427266
+end K3_0419974
 
-/-! ### K3_0427604: status `holdout` via `unresolved` -/
-namespace K3_0427604
+/-! ### K3_0420312: status `holdout` via `unresolved` -/
+namespace K3_0420312
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨0, 2, 2, -2⟩
@@ -6514,10 +6514,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0427604
+end K3_0420312
 
-/-! ### K3_0427697: status `holdout` via `unresolved` -/
-namespace K3_0427697
+/-! ### K3_0420405: status `holdout` via `unresolved` -/
+namespace K3_0420405
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨0, 2, 2, -1⟩
@@ -6528,10 +6528,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0427697
+end K3_0420405
 
-/-! ### K3_0427702: status `holdout` via `unresolved` -/
-namespace K3_0427702
+/-! ### K3_0420410: status `holdout` via `unresolved` -/
+namespace K3_0420410
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨0, 2, 2, -1⟩
@@ -6542,10 +6542,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0427702
+end K3_0420410
 
-/-! ### K3_0427737: status `holdout` via `unresolved` -/
-namespace K3_0427737
+/-! ### K3_0420445: status `holdout` via `unresolved` -/
+namespace K3_0420445
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨0, 2, 2, -1⟩
@@ -6556,10 +6556,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0427737
+end K3_0420445
 
-/-! ### K3_0427802: status `holdout` via `unresolved` -/
-namespace K3_0427802
+/-! ### K3_0420510: status `holdout` via `unresolved` -/
+namespace K3_0420510
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨0, 2, 2, -1⟩
@@ -6570,10 +6570,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0427802
+end K3_0420510
 
-/-! ### K3_0427809: status `holdout` via `unresolved` -/
-namespace K3_0427809
+/-! ### K3_0420517: status `holdout` via `unresolved` -/
+namespace K3_0420517
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨0, 2, 2, -1⟩
@@ -6584,10 +6584,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0427809
+end K3_0420517
 
-/-! ### K3_0427818: status `holdout` via `unresolved` -/
-namespace K3_0427818
+/-! ### K3_0420526: status `holdout` via `unresolved` -/
+namespace K3_0420526
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨0, 2, 2, -1⟩
@@ -6598,10 +6598,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0427818
+end K3_0420526
 
-/-! ### K3_0427823: status `holdout` via `unresolved` -/
-namespace K3_0427823
+/-! ### K3_0420531: status `holdout` via `unresolved` -/
+namespace K3_0420531
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨0, 2, 2, -1⟩
@@ -6612,10 +6612,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0427823
+end K3_0420531
 
-/-! ### K3_0428228: status `holdout` via `unresolved` -/
-namespace K3_0428228
+/-! ### K3_0420936: status `holdout` via `unresolved` -/
+namespace K3_0420936
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -2, 1⟩
@@ -6626,10 +6626,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0428228
+end K3_0420936
 
-/-! ### K3_0428297: status `holdout` via `unresolved` -/
-namespace K3_0428297
+/-! ### K3_0421005: status `holdout` via `unresolved` -/
+namespace K3_0421005
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -2, 1⟩
@@ -6640,10 +6640,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0428297
+end K3_0421005
 
-/-! ### K3_0428539: status `holdout` via `unresolved` -/
-namespace K3_0428539
+/-! ### K3_0421247: status `holdout` via `unresolved` -/
+namespace K3_0421247
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, -2⟩
@@ -6654,10 +6654,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0428539
+end K3_0421247
 
-/-! ### K3_0428544: status `holdout` via `unresolved` -/
-namespace K3_0428544
+/-! ### K3_0421252: status `holdout` via `unresolved` -/
+namespace K3_0421252
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, -2⟩
@@ -6668,10 +6668,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0428544
+end K3_0421252
 
-/-! ### K3_0428555: status `holdout` via `unresolved` -/
-namespace K3_0428555
+/-! ### K3_0421263: status `holdout` via `unresolved` -/
+namespace K3_0421263
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, -2⟩
@@ -6682,10 +6682,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0428555
+end K3_0421263
 
-/-! ### K3_0428558: status `holdout` via `unresolved` -/
-namespace K3_0428558
+/-! ### K3_0421266: status `holdout` via `unresolved` -/
+namespace K3_0421266
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, -2⟩
@@ -6696,10 +6696,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0428558
+end K3_0421266
 
-/-! ### K3_0428606: status `holdout` via `unresolved` -/
-namespace K3_0428606
+/-! ### K3_0421314: status `holdout` via `unresolved` -/
+namespace K3_0421314
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, -2⟩
@@ -6710,10 +6710,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0428606
+end K3_0421314
 
-/-! ### K3_0428611: status `holdout` via `unresolved` -/
-namespace K3_0428611
+/-! ### K3_0421319: status `holdout` via `unresolved` -/
+namespace K3_0421319
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, -2⟩
@@ -6724,10 +6724,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0428611
+end K3_0421319
 
-/-! ### K3_0428616: status `holdout` via `unresolved` -/
-namespace K3_0428616
+/-! ### K3_0421324: status `holdout` via `unresolved` -/
+namespace K3_0421324
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, -2⟩
@@ -6738,10 +6738,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0428616
+end K3_0421324
 
-/-! ### K3_0428627: status `holdout` via `unresolved` -/
-namespace K3_0428627
+/-! ### K3_0421335: status `holdout` via `unresolved` -/
+namespace K3_0421335
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, -2⟩
@@ -6752,10 +6752,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0428627
+end K3_0421335
 
-/-! ### K3_0428629: status `holdout` via `unresolved` -/
-namespace K3_0428629
+/-! ### K3_0421337: status `holdout` via `unresolved` -/
+namespace K3_0421337
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, -2⟩
@@ -6766,10 +6766,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0428629
+end K3_0421337
 
-/-! ### K3_0428648: status `holdout` via `unresolved` -/
-namespace K3_0428648
+/-! ### K3_0421356: status `holdout` via `unresolved` -/
+namespace K3_0421356
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, -2⟩
@@ -6780,10 +6780,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0428648
+end K3_0421356
 
-/-! ### K3_0428704: status `holdout` via `unresolved` -/
-namespace K3_0428704
+/-! ### K3_0421412: status `holdout` via `unresolved` -/
+namespace K3_0421412
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, -2⟩
@@ -6794,10 +6794,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0428704
+end K3_0421412
 
-/-! ### K3_0428723: status `holdout` via `unresolved` -/
-namespace K3_0428723
+/-! ### K3_0421431: status `holdout` via `unresolved` -/
+namespace K3_0421431
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, -2⟩
@@ -6808,10 +6808,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0428723
+end K3_0421431
 
-/-! ### K3_0428840: status `holdout` via `unresolved` -/
-namespace K3_0428840
+/-! ### K3_0421548: status `holdout` via `unresolved` -/
+namespace K3_0421548
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -6822,10 +6822,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0428840
+end K3_0421548
 
-/-! ### K3_0428845: status `holdout` via `unresolved` -/
-namespace K3_0428845
+/-! ### K3_0421553: status `holdout` via `unresolved` -/
+namespace K3_0421553
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -6836,10 +6836,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0428845
+end K3_0421553
 
-/-! ### K3_0428909: status `holdout` via `unresolved` -/
-namespace K3_0428909
+/-! ### K3_0421617: status `holdout` via `unresolved` -/
+namespace K3_0421617
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -6850,10 +6850,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0428909
+end K3_0421617
 
-/-! ### K3_0428958: status `holdout` via `unresolved` -/
-namespace K3_0428958
+/-! ### K3_0421666: status `holdout` via `unresolved` -/
+namespace K3_0421666
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -6864,10 +6864,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0428958
+end K3_0421666
 
-/-! ### K3_0428962: status `holdout` via `unresolved` -/
-namespace K3_0428962
+/-! ### K3_0421670: status `holdout` via `unresolved` -/
+namespace K3_0421670
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -6878,10 +6878,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0428962
+end K3_0421670
 
-/-! ### K3_0428965: status `holdout` via `unresolved` -/
-namespace K3_0428965
+/-! ### K3_0421673: status `holdout` via `unresolved` -/
+namespace K3_0421673
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -6892,10 +6892,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0428965
+end K3_0421673
 
-/-! ### K3_0428977: status `holdout` via `unresolved` -/
-namespace K3_0428977
+/-! ### K3_0421685: status `holdout` via `unresolved` -/
+namespace K3_0421685
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -6906,10 +6906,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0428977
+end K3_0421685
 
-/-! ### K3_0428990: status `holdout` via `unresolved` -/
-namespace K3_0428990
+/-! ### K3_0421698: status `holdout` via `unresolved` -/
+namespace K3_0421698
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -6920,10 +6920,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0428990
+end K3_0421698
 
-/-! ### K3_0428991: status `holdout` via `unresolved` -/
-namespace K3_0428991
+/-! ### K3_0421699: status `holdout` via `unresolved` -/
+namespace K3_0421699
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -6934,10 +6934,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0428991
+end K3_0421699
 
-/-! ### K3_0428994: status `holdout` via `unresolved` -/
-namespace K3_0428994
+/-! ### K3_0421702: status `holdout` via `unresolved` -/
+namespace K3_0421702
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -6948,10 +6948,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0428994
+end K3_0421702
 
-/-! ### K3_0428999: status `holdout` via `unresolved` -/
-namespace K3_0428999
+/-! ### K3_0421707: status `holdout` via `unresolved` -/
+namespace K3_0421707
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -6962,10 +6962,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0428999
+end K3_0421707
 
-/-! ### K3_0429002: status `holdout` via `unresolved` -/
-namespace K3_0429002
+/-! ### K3_0421710: status `holdout` via `unresolved` -/
+namespace K3_0421710
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -6976,10 +6976,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0429002
+end K3_0421710
 
-/-! ### K3_0429022: status `holdout` via `unresolved` -/
-namespace K3_0429022
+/-! ### K3_0421730: status `holdout` via `unresolved` -/
+namespace K3_0421730
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -6990,10 +6990,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0429022
+end K3_0421730
 
-/-! ### K3_0429034: status `holdout` via `unresolved` -/
-namespace K3_0429034
+/-! ### K3_0421742: status `holdout` via `unresolved` -/
+namespace K3_0421742
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -7004,10 +7004,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0429034
+end K3_0421742
 
-/-! ### K3_0429037: status `holdout` via `unresolved` -/
-namespace K3_0429037
+/-! ### K3_0421745: status `holdout` via `unresolved` -/
+namespace K3_0421745
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -7018,10 +7018,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0429037
+end K3_0421745
 
-/-! ### K3_0429046: status `holdout` via `unresolved` -/
-namespace K3_0429046
+/-! ### K3_0421754: status `holdout` via `unresolved` -/
+namespace K3_0421754
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -7032,10 +7032,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0429046
+end K3_0421754
 
-/-! ### K3_0429048: status `holdout` via `unresolved` -/
-namespace K3_0429048
+/-! ### K3_0421756: status `holdout` via `unresolved` -/
+namespace K3_0421756
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -7046,10 +7046,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0429048
+end K3_0421756
 
-/-! ### K3_0429063: status `holdout` via `unresolved` -/
-namespace K3_0429063
+/-! ### K3_0421771: status `holdout` via `unresolved` -/
+namespace K3_0421771
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -7060,10 +7060,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0429063
+end K3_0421771
 
-/-! ### K3_0429067: status `holdout` via `unresolved` -/
-namespace K3_0429067
+/-! ### K3_0421775: status `holdout` via `unresolved` -/
+namespace K3_0421775
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -7074,10 +7074,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0429067
+end K3_0421775
 
-/-! ### K3_0429104: status `holdout` via `unresolved` -/
-namespace K3_0429104
+/-! ### K3_0421812: status `holdout` via `unresolved` -/
+namespace K3_0421812
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -7088,10 +7088,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0429104
+end K3_0421812
 
-/-! ### K3_0429298: status `holdout` via `unresolved` -/
-namespace K3_0429298
+/-! ### K3_0422006: status `holdout` via `unresolved` -/
+namespace K3_0422006
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 0, -2⟩
@@ -7102,10 +7102,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0429298
+end K3_0422006
 
-/-! ### K3_0429483: status `holdout` via `unresolved` -/
-namespace K3_0429483
+/-! ### K3_0422191: status `holdout` via `unresolved` -/
+namespace K3_0422191
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -7116,10 +7116,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0429483
+end K3_0422191
 
-/-! ### K3_0429526: status `holdout` via `unresolved` -/
-namespace K3_0429526
+/-! ### K3_0422234: status `holdout` via `unresolved` -/
+namespace K3_0422234
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 0, 2⟩
@@ -7130,10 +7130,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0429526
+end K3_0422234
 
-/-! ### K3_0429695: status `holdout` via `unresolved` -/
-namespace K3_0429695
+/-! ### K3_0422403: status `holdout` via `unresolved` -/
+namespace K3_0422403
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -7144,10 +7144,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0429695
+end K3_0422403
 
-/-! ### K3_0429710: status `holdout` via `unresolved` -/
-namespace K3_0429710
+/-! ### K3_0422418: status `holdout` via `unresolved` -/
+namespace K3_0422418
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -7158,10 +7158,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0429710
+end K3_0422418
 
-/-! ### K3_0429723: status `holdout` via `unresolved` -/
-namespace K3_0429723
+/-! ### K3_0422431: status `holdout` via `unresolved` -/
+namespace K3_0422431
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -7172,10 +7172,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0429723
+end K3_0422431
 
-/-! ### K3_0429724: status `holdout` via `unresolved` -/
-namespace K3_0429724
+/-! ### K3_0422432: status `holdout` via `unresolved` -/
+namespace K3_0422432
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -7186,10 +7186,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0429724
+end K3_0422432
 
-/-! ### K3_0429732: status `holdout` via `unresolved` -/
-namespace K3_0429732
+/-! ### K3_0422440: status `holdout` via `unresolved` -/
+namespace K3_0422440
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -7200,10 +7200,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0429732
+end K3_0422440
 
-/-! ### K3_0429735: status `holdout` via `unresolved` -/
-namespace K3_0429735
+/-! ### K3_0422443: status `holdout` via `unresolved` -/
+namespace K3_0422443
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -7214,10 +7214,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0429735
+end K3_0422443
 
-/-! ### K3_0429767: status `holdout` via `unresolved` -/
-namespace K3_0429767
+/-! ### K3_0422475: status `holdout` via `unresolved` -/
+namespace K3_0422475
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -7228,10 +7228,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0429767
+end K3_0422475
 
-/-! ### K3_0429773: status `holdout` via `unresolved` -/
-namespace K3_0429773
+/-! ### K3_0422481: status `holdout` via `unresolved` -/
+namespace K3_0422481
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -7242,10 +7242,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0429773
+end K3_0422481
 
-/-! ### K3_0429788: status `holdout` via `unresolved` -/
-namespace K3_0429788
+/-! ### K3_0422496: status `holdout` via `unresolved` -/
+namespace K3_0422496
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -7256,10 +7256,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0429788
+end K3_0422496
 
-/-! ### K3_0429836: status `holdout` via `unresolved` -/
-namespace K3_0429836
+/-! ### K3_0422544: status `holdout` via `unresolved` -/
+namespace K3_0422544
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -7270,10 +7270,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0429836
+end K3_0422544
 
-/-! ### K3_0429853: status `holdout` via `unresolved` -/
-namespace K3_0429853
+/-! ### K3_0422561: status `holdout` via `unresolved` -/
+namespace K3_0422561
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -7284,10 +7284,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0429853
+end K3_0422561
 
-/-! ### K3_0430066: status `holdout` via `unresolved` -/
-namespace K3_0430066
+/-! ### K3_0422774: status `holdout` via `unresolved` -/
+namespace K3_0422774
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -7298,10 +7298,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0430066
+end K3_0422774
 
-/-! ### K3_0430069: status `holdout` via `unresolved` -/
-namespace K3_0430069
+/-! ### K3_0422777: status `holdout` via `unresolved` -/
+namespace K3_0422777
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -7312,10 +7312,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0430069
+end K3_0422777
 
-/-! ### K3_0430117: status `holdout` via `unresolved` -/
-namespace K3_0430117
+/-! ### K3_0422825: status `holdout` via `unresolved` -/
+namespace K3_0422825
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -7326,10 +7326,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0430117
+end K3_0422825
 
-/-! ### K3_0430122: status `holdout` via `unresolved` -/
-namespace K3_0430122
+/-! ### K3_0422830: status `holdout` via `unresolved` -/
+namespace K3_0422830
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -7340,10 +7340,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0430122
+end K3_0422830
 
-/-! ### K3_0430129: status `holdout` via `unresolved` -/
-namespace K3_0430129
+/-! ### K3_0422837: status `holdout` via `unresolved` -/
+namespace K3_0422837
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -7354,10 +7354,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0430129
+end K3_0422837
 
-/-! ### K3_0430143: status `holdout` via `unresolved` -/
-namespace K3_0430143
+/-! ### K3_0422851: status `holdout` via `unresolved` -/
+namespace K3_0422851
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -7368,10 +7368,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0430143
+end K3_0422851
 
-/-! ### K3_0430199: status `holdout` via `unresolved` -/
-namespace K3_0430199
+/-! ### K3_0422907: status `holdout` via `unresolved` -/
+namespace K3_0422907
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -7382,10 +7382,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0430199
+end K3_0422907
 
-/-! ### K3_0430213: status `holdout` via `unresolved` -/
-namespace K3_0430213
+/-! ### K3_0422921: status `holdout` via `unresolved` -/
+namespace K3_0422921
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -7396,10 +7396,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0430213
+end K3_0422921
 
-/-! ### K3_0431017: status `holdout` via `unresolved` -/
-namespace K3_0431017
+/-! ### K3_0423725: status `holdout` via `unresolved` -/
+namespace K3_0423725
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -7410,10 +7410,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0431017
+end K3_0423725
 
-/-! ### K3_0431030: status `holdout` via `unresolved` -/
-namespace K3_0431030
+/-! ### K3_0423738: status `holdout` via `unresolved` -/
+namespace K3_0423738
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -7424,10 +7424,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0431030
+end K3_0423738
 
-/-! ### K3_0431034: status `holdout` via `unresolved` -/
-namespace K3_0431034
+/-! ### K3_0423742: status `holdout` via `unresolved` -/
+namespace K3_0423742
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -7438,10 +7438,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0431034
+end K3_0423742
 
-/-! ### K3_0431039: status `holdout` via `unresolved` -/
-namespace K3_0431039
+/-! ### K3_0423747: status `holdout` via `unresolved` -/
+namespace K3_0423747
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -7452,10 +7452,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0431039
+end K3_0423747
 
-/-! ### K3_0431042: status `holdout` via `unresolved` -/
-namespace K3_0431042
+/-! ### K3_0423750: status `holdout` via `unresolved` -/
+namespace K3_0423750
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -7466,10 +7466,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0431042
+end K3_0423750
 
-/-! ### K3_0431069: status `holdout` via `unresolved` -/
-namespace K3_0431069
+/-! ### K3_0423777: status `holdout` via `unresolved` -/
+namespace K3_0423777
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -7480,10 +7480,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0431069
+end K3_0423777
 
-/-! ### K3_0431083: status `holdout` via `unresolved` -/
-namespace K3_0431083
+/-! ### K3_0423791: status `holdout` via `unresolved` -/
+namespace K3_0423791
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -7494,10 +7494,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0431083
+end K3_0423791
 
-/-! ### K3_0431098: status `holdout` via `unresolved` -/
-namespace K3_0431098
+/-! ### K3_0423806: status `holdout` via `unresolved` -/
+namespace K3_0423806
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -7508,10 +7508,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0431098
+end K3_0423806
 
-/-! ### K3_0431107: status `holdout` via `unresolved` -/
-namespace K3_0431107
+/-! ### K3_0423815: status `holdout` via `unresolved` -/
+namespace K3_0423815
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -7522,10 +7522,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0431107
+end K3_0423815
 
-/-! ### K3_0431353: status `holdout` via `unresolved` -/
-namespace K3_0431353
+/-! ### K3_0424061: status `holdout` via `unresolved` -/
+namespace K3_0424061
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -7536,10 +7536,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0431353
+end K3_0424061
 
-/-! ### K3_0431366: status `holdout` via `unresolved` -/
-namespace K3_0431366
+/-! ### K3_0424074: status `holdout` via `unresolved` -/
+namespace K3_0424074
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -7550,10 +7550,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0431366
+end K3_0424074
 
-/-! ### K3_0431370: status `holdout` via `unresolved` -/
-namespace K3_0431370
+/-! ### K3_0424078: status `holdout` via `unresolved` -/
+namespace K3_0424078
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -7564,10 +7564,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0431370
+end K3_0424078
 
-/-! ### K3_0431375: status `holdout` via `unresolved` -/
-namespace K3_0431375
+/-! ### K3_0424083: status `holdout` via `unresolved` -/
+namespace K3_0424083
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -7578,10 +7578,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0431375
+end K3_0424083
 
-/-! ### K3_0431377: status `holdout` via `unresolved` -/
-namespace K3_0431377
+/-! ### K3_0424085: status `holdout` via `unresolved` -/
+namespace K3_0424085
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -7592,10 +7592,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0431377
+end K3_0424085
 
-/-! ### K3_0431397: status `holdout` via `unresolved` -/
-namespace K3_0431397
+/-! ### K3_0424105: status `holdout` via `unresolved` -/
+namespace K3_0424105
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -7606,10 +7606,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0431397
+end K3_0424105
 
-/-! ### K3_0431774: status `holdout` via `unresolved` -/
-namespace K3_0431774
+/-! ### K3_0424482: status `holdout` via `unresolved` -/
+namespace K3_0424482
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -7620,10 +7620,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0431774
+end K3_0424482
 
-/-! ### K3_0432740: status `holdout` via `unresolved` -/
-namespace K3_0432740
+/-! ### K3_0425448: status `holdout` via `unresolved` -/
+namespace K3_0425448
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, 0, -2, 2⟩
@@ -7634,10 +7634,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0432740
+end K3_0425448
 
-/-! ### K3_0432863: status `holdout` via `unresolved` -/
-namespace K3_0432863
+/-! ### K3_0425571: status `holdout` via `unresolved` -/
+namespace K3_0425571
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, 0, -1, -2⟩
@@ -7648,10 +7648,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0432863
+end K3_0425571
 
-/-! ### K3_0432961: status `holdout` via `unresolved` -/
-namespace K3_0432961
+/-! ### K3_0425669: status `holdout` via `unresolved` -/
+namespace K3_0425669
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, 0, -1, 2⟩
@@ -7662,10 +7662,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0432961
+end K3_0425669
 
-/-! ### K3_0433013: status `holdout` via `unresolved` -/
-namespace K3_0433013
+/-! ### K3_0425721: status `holdout` via `unresolved` -/
+namespace K3_0425721
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨1, 0, -1, 2⟩
@@ -7676,10 +7676,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0433013
+end K3_0425721
 
-/-! ### K3_0433167: status `holdout` via `unresolved` -/
-namespace K3_0433167
+/-! ### K3_0425875: status `holdout` via `unresolved` -/
+namespace K3_0425875
 
 def M0 : Mat2 := ⟨0, 1, 2, 0⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -7690,10 +7690,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0433167
+end K3_0425875
 
-/-! ### K3_0434634: status `holdout` via `unresolved` -/
-namespace K3_0434634
+/-! ### K3_0427342: status `holdout` via `unresolved` -/
+namespace K3_0427342
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -2, -2⟩
@@ -7704,10 +7704,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0434634
+end K3_0427342
 
-/-! ### K3_0435244: status `holdout` via `unresolved` -/
-namespace K3_0435244
+/-! ### K3_0427952: status `holdout` via `unresolved` -/
+namespace K3_0427952
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -2, 1⟩
@@ -7718,10 +7718,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0435244
+end K3_0427952
 
-/-! ### K3_0435361: status `holdout` via `unresolved` -/
-namespace K3_0435361
+/-! ### K3_0428069: status `holdout` via `unresolved` -/
+namespace K3_0428069
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -2, 1⟩
@@ -7732,10 +7732,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0435361
+end K3_0428069
 
-/-! ### K3_0436231: status `holdout` via `unresolved` -/
-namespace K3_0436231
+/-! ### K3_0428939: status `holdout` via `unresolved` -/
+namespace K3_0428939
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -7746,10 +7746,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0436231
+end K3_0428939
 
-/-! ### K3_0436250: status `holdout` via `unresolved` -/
-namespace K3_0436250
+/-! ### K3_0428958: status `holdout` via `unresolved` -/
+namespace K3_0428958
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -7760,10 +7760,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0436250
+end K3_0428958
 
-/-! ### K3_0436280: status `holdout` via `unresolved` -/
-namespace K3_0436280
+/-! ### K3_0428988: status `holdout` via `unresolved` -/
+namespace K3_0428988
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -7774,10 +7774,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0436280
+end K3_0428988
 
-/-! ### K3_0436290: status `holdout` via `unresolved` -/
-namespace K3_0436290
+/-! ### K3_0428998: status `holdout` via `unresolved` -/
+namespace K3_0428998
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -7788,10 +7788,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0436290
+end K3_0428998
 
-/-! ### K3_0436339: status `holdout` via `unresolved` -/
-namespace K3_0436339
+/-! ### K3_0429047: status `holdout` via `unresolved` -/
+namespace K3_0429047
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -7802,10 +7802,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0436339
+end K3_0429047
 
-/-! ### K3_0436341: status `holdout` via `unresolved` -/
-namespace K3_0436341
+/-! ### K3_0429049: status `holdout` via `unresolved` -/
+namespace K3_0429049
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -7816,10 +7816,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0436341
+end K3_0429049
 
-/-! ### K3_0436350: status `holdout` via `unresolved` -/
-namespace K3_0436350
+/-! ### K3_0429058: status `holdout` via `unresolved` -/
+namespace K3_0429058
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -7830,10 +7830,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0436350
+end K3_0429058
 
-/-! ### K3_0436353: status `holdout` via `unresolved` -/
-namespace K3_0436353
+/-! ### K3_0429061: status `holdout` via `unresolved` -/
+namespace K3_0429061
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -7844,10 +7844,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0436353
+end K3_0429061
 
-/-! ### K3_0436390: status `holdout` via `unresolved` -/
-namespace K3_0436390
+/-! ### K3_0429098: status `holdout` via `unresolved` -/
+namespace K3_0429098
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -7858,10 +7858,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0436390
+end K3_0429098
 
-/-! ### K3_0436402: status `holdout` via `unresolved` -/
-namespace K3_0436402
+/-! ### K3_0429110: status `holdout` via `unresolved` -/
+namespace K3_0429110
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -7872,10 +7872,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0436402
+end K3_0429110
 
-/-! ### K3_0437180: status `holdout` via `unresolved` -/
-namespace K3_0437180
+/-! ### K3_0429888: status `holdout` via `unresolved` -/
+namespace K3_0429888
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -7886,10 +7886,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0437180
+end K3_0429888
 
-/-! ### K3_0437275: status `holdout` via `unresolved` -/
-namespace K3_0437275
+/-! ### K3_0429983: status `holdout` via `unresolved` -/
+namespace K3_0429983
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -7900,10 +7900,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0437275
+end K3_0429983
 
-/-! ### K3_0437315: status `holdout` via `unresolved` -/
-namespace K3_0437315
+/-! ### K3_0430023: status `holdout` via `unresolved` -/
+namespace K3_0430023
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -7914,10 +7914,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0437315
+end K3_0430023
 
-/-! ### K3_0437617: status `holdout` via `unresolved` -/
-namespace K3_0437617
+/-! ### K3_0430325: status `holdout` via `unresolved` -/
+namespace K3_0430325
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 1⟩
@@ -7928,10 +7928,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0437617
+end K3_0430325
 
-/-! ### K3_0439211: status `holdout` via `unresolved` -/
-namespace K3_0439211
+/-! ### K3_0431919: status `holdout` via `unresolved` -/
+namespace K3_0431919
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, -2⟩
@@ -7942,10 +7942,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0439211
+end K3_0431919
 
-/-! ### K3_0442283: status `holdout` via `unresolved` -/
-namespace K3_0442283
+/-! ### K3_0434991: status `holdout` via `unresolved` -/
+namespace K3_0434991
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, 1⟩
@@ -7956,10 +7956,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0442283
+end K3_0434991
 
-/-! ### K3_0443269: status `holdout` via `unresolved` -/
-namespace K3_0443269
+/-! ### K3_0435977: status `holdout` via `unresolved` -/
+namespace K3_0435977
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, -1⟩
@@ -7970,10 +7970,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0443269
+end K3_0435977
 
-/-! ### K3_0443580: status `holdout` via `unresolved` -/
-namespace K3_0443580
+/-! ### K3_0436288: status `holdout` via `unresolved` -/
+namespace K3_0436288
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -1, -2⟩
@@ -7984,10 +7984,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0443580
+end K3_0436288
 
-/-! ### K3_0443595: status `holdout` via `unresolved` -/
-namespace K3_0443595
+/-! ### K3_0436303: status `holdout` via `unresolved` -/
+namespace K3_0436303
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -1, -2⟩
@@ -7998,10 +7998,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0443595
+end K3_0436303
 
-/-! ### K3_0444252: status `holdout` via `unresolved` -/
-namespace K3_0444252
+/-! ### K3_0436960: status `holdout` via `unresolved` -/
+namespace K3_0436960
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -2, 1, -2⟩
@@ -8012,10 +8012,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0444252
+end K3_0436960
 
-/-! ### K3_0444267: status `holdout` via `unresolved` -/
-namespace K3_0444267
+/-! ### K3_0436975: status `holdout` via `unresolved` -/
+namespace K3_0436975
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -2, 1, -2⟩
@@ -8026,10 +8026,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0444267
+end K3_0436975
 
-/-! ### K3_0444338: status `holdout` via `unresolved` -/
-namespace K3_0444338
+/-! ### K3_0437046: status `holdout` via `unresolved` -/
+namespace K3_0437046
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -2, 1, -1⟩
@@ -8040,10 +8040,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0444338
+end K3_0437046
 
-/-! ### K3_0444532: status `holdout` via `unresolved` -/
-namespace K3_0444532
+/-! ### K3_0437240: status `holdout` via `unresolved` -/
+namespace K3_0437240
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -2, 1, 2⟩
@@ -8054,10 +8054,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0444532
+end K3_0437240
 
-/-! ### K3_0444845: status `holdout` via `unresolved` -/
-namespace K3_0444845
+/-! ### K3_0437553: status `holdout` via `unresolved` -/
+namespace K3_0437553
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -1, -2, 1⟩
@@ -8068,10 +8068,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0444845
+end K3_0437553
 
-/-! ### K3_0444847: status `holdout` via `unresolved` -/
-namespace K3_0444847
+/-! ### K3_0437555: status `holdout` via `unresolved` -/
+namespace K3_0437555
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -1, -2, 1⟩
@@ -8082,10 +8082,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0444847
+end K3_0437555
 
-/-! ### K3_0444853: status `holdout` via `unresolved` -/
-namespace K3_0444853
+/-! ### K3_0437561: status `holdout` via `unresolved` -/
+namespace K3_0437561
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -1, -2, 1⟩
@@ -8096,10 +8096,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0444853
+end K3_0437561
 
-/-! ### K3_0444895: status `holdout` via `unresolved` -/
-namespace K3_0444895
+/-! ### K3_0437603: status `holdout` via `unresolved` -/
+namespace K3_0437603
 
 def M0 : Mat2 := ⟨0, 2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -1, -2, 1⟩
@@ -8110,10 +8110,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0444895
+end K3_0437603
 
-/-! ### K3_0446788: status `holdout` via `unresolved` -/
-namespace K3_0446788
+/-! ### K3_0439496: status `holdout` via `unresolved` -/
+namespace K3_0439496
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -2, -1⟩
@@ -8124,10 +8124,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0446788
+end K3_0439496
 
-/-! ### K3_0446825: status `holdout` via `unresolved` -/
-namespace K3_0446825
+/-! ### K3_0439533: status `holdout` via `unresolved` -/
+namespace K3_0439533
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -2, -1⟩
@@ -8138,10 +8138,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0446825
+end K3_0439533
 
-/-! ### K3_0446861: status `holdout` via `unresolved` -/
-namespace K3_0446861
+/-! ### K3_0439569: status `holdout` via `unresolved` -/
+namespace K3_0439569
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -2, -1⟩
@@ -8152,10 +8152,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0446861
+end K3_0439569
 
-/-! ### K3_0448063: status `holdout` via `unresolved` -/
-namespace K3_0448063
+/-! ### K3_0440771: status `holdout` via `unresolved` -/
+namespace K3_0440771
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -8166,10 +8166,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0448063
+end K3_0440771
 
-/-! ### K3_0448078: status `holdout` via `unresolved` -/
-namespace K3_0448078
+/-! ### K3_0440786: status `holdout` via `unresolved` -/
+namespace K3_0440786
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -8180,10 +8180,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0448078
+end K3_0440786
 
-/-! ### K3_0448102: status `holdout` via `unresolved` -/
-namespace K3_0448102
+/-! ### K3_0440810: status `holdout` via `unresolved` -/
+namespace K3_0440810
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -8194,10 +8194,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0448102
+end K3_0440810
 
-/-! ### K3_0448119: status `holdout` via `unresolved` -/
-namespace K3_0448119
+/-! ### K3_0440827: status `holdout` via `unresolved` -/
+namespace K3_0440827
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -8208,10 +8208,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0448119
+end K3_0440827
 
-/-! ### K3_0448719: status `holdout` via `unresolved` -/
-namespace K3_0448719
+/-! ### K3_0441427: status `holdout` via `unresolved` -/
+namespace K3_0441427
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -8222,10 +8222,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0448719
+end K3_0441427
 
-/-! ### K3_0448788: status `holdout` via `unresolved` -/
-namespace K3_0448788
+/-! ### K3_0441496: status `holdout` via `unresolved` -/
+namespace K3_0441496
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -8236,10 +8236,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0448788
+end K3_0441496
 
-/-! ### K3_0449080: status `holdout` via `unresolved` -/
-namespace K3_0449080
+/-! ### K3_0441788: status `holdout` via `unresolved` -/
+namespace K3_0441788
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -8250,10 +8250,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0449080
+end K3_0441788
 
-/-! ### K3_0449130: status `holdout` via `unresolved` -/
-namespace K3_0449130
+/-! ### K3_0441838: status `holdout` via `unresolved` -/
+namespace K3_0441838
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -8264,10 +8264,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0449130
+end K3_0441838
 
-/-! ### K3_0449144: status `holdout` via `unresolved` -/
-namespace K3_0449144
+/-! ### K3_0441852: status `holdout` via `unresolved` -/
+namespace K3_0441852
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -8278,10 +8278,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0449144
+end K3_0441852
 
-/-! ### K3_0449183: status `holdout` via `unresolved` -/
-namespace K3_0449183
+/-! ### K3_0441891: status `holdout` via `unresolved` -/
+namespace K3_0441891
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -8292,10 +8292,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0449183
+end K3_0441891
 
-/-! ### K3_0449214: status `holdout` via `unresolved` -/
-namespace K3_0449214
+/-! ### K3_0441922: status `holdout` via `unresolved` -/
+namespace K3_0441922
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -8306,10 +8306,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0449214
+end K3_0441922
 
-/-! ### K3_0449222: status `holdout` via `unresolved` -/
-namespace K3_0449222
+/-! ### K3_0441930: status `holdout` via `unresolved` -/
+namespace K3_0441930
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -8320,10 +8320,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0449222
+end K3_0441930
 
-/-! ### K3_0449344: status `holdout` via `unresolved` -/
-namespace K3_0449344
+/-! ### K3_0442052: status `holdout` via `unresolved` -/
+namespace K3_0442052
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 1, -1⟩
@@ -8334,10 +8334,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0449344
+end K3_0442052
 
-/-! ### K3_0450580: status `holdout` via `unresolved` -/
-namespace K3_0450580
+/-! ### K3_0443288: status `holdout` via `unresolved` -/
+namespace K3_0443288
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 1⟩
@@ -8348,10 +8348,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0450580
+end K3_0443288
 
-/-! ### K3_0450626: status `holdout` via `unresolved` -/
-namespace K3_0450626
+/-! ### K3_0443334: status `holdout` via `unresolved` -/
+namespace K3_0443334
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 1⟩
@@ -8362,10 +8362,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0450626
+end K3_0443334
 
-/-! ### K3_0450640: status `holdout` via `unresolved` -/
-namespace K3_0450640
+/-! ### K3_0443348: status `holdout` via `unresolved` -/
+namespace K3_0443348
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 1⟩
@@ -8376,10 +8376,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0450640
+end K3_0443348
 
-/-! ### K3_0450650: status `holdout` via `unresolved` -/
-namespace K3_0450650
+/-! ### K3_0443358: status `holdout` via `unresolved` -/
+namespace K3_0443358
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 1⟩
@@ -8390,10 +8390,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0450650
+end K3_0443358
 
-/-! ### K3_0450731: status `holdout` via `unresolved` -/
-namespace K3_0450731
+/-! ### K3_0443439: status `holdout` via `unresolved` -/
+namespace K3_0443439
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 1⟩
@@ -8404,10 +8404,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0450731
+end K3_0443439
 
-/-! ### K3_0450751: status `holdout` via `unresolved` -/
-namespace K3_0450751
+/-! ### K3_0443459: status `holdout` via `unresolved` -/
+namespace K3_0443459
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -8418,10 +8418,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0450751
+end K3_0443459
 
-/-! ### K3_0450785: status `holdout` via `unresolved` -/
-namespace K3_0450785
+/-! ### K3_0443493: status `holdout` via `unresolved` -/
+namespace K3_0443493
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -8432,10 +8432,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0450785
+end K3_0443493
 
-/-! ### K3_0450806: status `holdout` via `unresolved` -/
-namespace K3_0450806
+/-! ### K3_0443514: status `holdout` via `unresolved` -/
+namespace K3_0443514
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -8446,10 +8446,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0450806
+end K3_0443514
 
-/-! ### K3_0450807: status `holdout` via `unresolved` -/
-namespace K3_0450807
+/-! ### K3_0443515: status `holdout` via `unresolved` -/
+namespace K3_0443515
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -8460,10 +8460,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0450807
+end K3_0443515
 
-/-! ### K3_0450839: status `holdout` via `unresolved` -/
-namespace K3_0450839
+/-! ### K3_0443547: status `holdout` via `unresolved` -/
+namespace K3_0443547
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -8474,10 +8474,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0450839
+end K3_0443547
 
-/-! ### K3_0450847: status `holdout` via `unresolved` -/
-namespace K3_0450847
+/-! ### K3_0443555: status `holdout` via `unresolved` -/
+namespace K3_0443555
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -8488,10 +8488,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0450847
+end K3_0443555
 
-/-! ### K3_0451095: status `holdout` via `unresolved` -/
-namespace K3_0451095
+/-! ### K3_0443803: status `holdout` via `unresolved` -/
+namespace K3_0443803
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -8502,10 +8502,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0451095
+end K3_0443803
 
-/-! ### K3_0451117: status `holdout` via `unresolved` -/
-namespace K3_0451117
+/-! ### K3_0443825: status `holdout` via `unresolved` -/
+namespace K3_0443825
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -8516,10 +8516,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0451117
+end K3_0443825
 
-/-! ### K3_0451124: status `holdout` via `unresolved` -/
-namespace K3_0451124
+/-! ### K3_0443832: status `holdout` via `unresolved` -/
+namespace K3_0443832
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -8530,10 +8530,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0451124
+end K3_0443832
 
-/-! ### K3_0451133: status `holdout` via `unresolved` -/
-namespace K3_0451133
+/-! ### K3_0443841: status `holdout` via `unresolved` -/
+namespace K3_0443841
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -8544,10 +8544,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0451133
+end K3_0443841
 
-/-! ### K3_0451148: status `holdout` via `unresolved` -/
-namespace K3_0451148
+/-! ### K3_0443856: status `holdout` via `unresolved` -/
+namespace K3_0443856
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -8558,10 +8558,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0451148
+end K3_0443856
 
-/-! ### K3_0451172: status `holdout` via `unresolved` -/
-namespace K3_0451172
+/-! ### K3_0443880: status `holdout` via `unresolved` -/
+namespace K3_0443880
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -8572,10 +8572,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0451172
+end K3_0443880
 
-/-! ### K3_0451189: status `holdout` via `unresolved` -/
-namespace K3_0451189
+/-! ### K3_0443897: status `holdout` via `unresolved` -/
+namespace K3_0443897
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -8586,10 +8586,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0451189
+end K3_0443897
 
-/-! ### K3_0451196: status `holdout` via `unresolved` -/
-namespace K3_0451196
+/-! ### K3_0443904: status `holdout` via `unresolved` -/
+namespace K3_0443904
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -8600,10 +8600,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0451196
+end K3_0443904
 
-/-! ### K3_0451205: status `holdout` via `unresolved` -/
-namespace K3_0451205
+/-! ### K3_0443913: status `holdout` via `unresolved` -/
+namespace K3_0443913
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -8614,10 +8614,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0451205
+end K3_0443913
 
-/-! ### K3_0451211: status `holdout` via `unresolved` -/
-namespace K3_0451211
+/-! ### K3_0443919: status `holdout` via `unresolved` -/
+namespace K3_0443919
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -8628,10 +8628,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0451211
+end K3_0443919
 
-/-! ### K3_0451223: status `holdout` via `unresolved` -/
-namespace K3_0451223
+/-! ### K3_0443931: status `holdout` via `unresolved` -/
+namespace K3_0443931
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -8642,10 +8642,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0451223
+end K3_0443931
 
-/-! ### K3_0451361: status `holdout` via `unresolved` -/
-namespace K3_0451361
+/-! ### K3_0444069: status `holdout` via `unresolved` -/
+namespace K3_0444069
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -8656,10 +8656,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0451361
+end K3_0444069
 
-/-! ### K3_0452765: status `holdout` via `unresolved` -/
-namespace K3_0452765
+/-! ### K3_0445473: status `holdout` via `unresolved` -/
+namespace K3_0445473
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, 0, -2, 1⟩
@@ -8670,10 +8670,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0452765
+end K3_0445473
 
-/-! ### K3_0453814: status `holdout` via `unresolved` -/
-namespace K3_0453814
+/-! ### K3_0446522: status `holdout` via `unresolved` -/
+namespace K3_0446522
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -8684,10 +8684,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0453814
+end K3_0446522
 
-/-! ### K3_0453830: status `holdout` via `unresolved` -/
-namespace K3_0453830
+/-! ### K3_0446538: status `holdout` via `unresolved` -/
+namespace K3_0446538
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -8698,10 +8698,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0453830
+end K3_0446538
 
-/-! ### K3_0453911: status `holdout` via `unresolved` -/
-namespace K3_0453911
+/-! ### K3_0446619: status `holdout` via `unresolved` -/
+namespace K3_0446619
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -8712,10 +8712,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0453911
+end K3_0446619
 
-/-! ### K3_0454056: status `holdout` via `unresolved` -/
-namespace K3_0454056
+/-! ### K3_0446764: status `holdout` via `unresolved` -/
+namespace K3_0446764
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨1, 1, -2, 1⟩
@@ -8726,10 +8726,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0454056
+end K3_0446764
 
-/-! ### K3_0454815: status `holdout` via `unresolved` -/
-namespace K3_0454815
+/-! ### K3_0447523: status `holdout` via `unresolved` -/
+namespace K3_0447523
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, -2⟩
@@ -8740,10 +8740,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0454815
+end K3_0447523
 
-/-! ### K3_0454822: status `holdout` via `unresolved` -/
-namespace K3_0454822
+/-! ### K3_0447530: status `holdout` via `unresolved` -/
+namespace K3_0447530
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, -2⟩
@@ -8754,10 +8754,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0454822
+end K3_0447530
 
-/-! ### K3_0454831: status `holdout` via `unresolved` -/
-namespace K3_0454831
+/-! ### K3_0447539: status `holdout` via `unresolved` -/
+namespace K3_0447539
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, -2⟩
@@ -8768,10 +8768,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0454831
+end K3_0447539
 
-/-! ### K3_0454846: status `holdout` via `unresolved` -/
-namespace K3_0454846
+/-! ### K3_0447554: status `holdout` via `unresolved` -/
+namespace K3_0447554
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, -2⟩
@@ -8782,10 +8782,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0454846
+end K3_0447554
 
-/-! ### K3_0454870: status `holdout` via `unresolved` -/
-namespace K3_0454870
+/-! ### K3_0447578: status `holdout` via `unresolved` -/
+namespace K3_0447578
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, -2⟩
@@ -8796,10 +8796,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0454870
+end K3_0447578
 
-/-! ### K3_0454887: status `holdout` via `unresolved` -/
-namespace K3_0454887
+/-! ### K3_0447595: status `holdout` via `unresolved` -/
+namespace K3_0447595
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, -2⟩
@@ -8810,10 +8810,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0454887
+end K3_0447595
 
-/-! ### K3_0454894: status `holdout` via `unresolved` -/
-namespace K3_0454894
+/-! ### K3_0447602: status `holdout` via `unresolved` -/
+namespace K3_0447602
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, -2⟩
@@ -8824,10 +8824,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0454894
+end K3_0447602
 
-/-! ### K3_0454903: status `holdout` via `unresolved` -/
-namespace K3_0454903
+/-! ### K3_0447611: status `holdout` via `unresolved` -/
+namespace K3_0447611
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, -2⟩
@@ -8838,10 +8838,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0454903
+end K3_0447611
 
-/-! ### K3_0454909: status `holdout` via `unresolved` -/
-namespace K3_0454909
+/-! ### K3_0447617: status `holdout` via `unresolved` -/
+namespace K3_0447617
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, -2⟩
@@ -8852,10 +8852,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0454909
+end K3_0447617
 
-/-! ### K3_0455492: status `holdout` via `unresolved` -/
-namespace K3_0455492
+/-! ### K3_0448200: status `holdout` via `unresolved` -/
+namespace K3_0448200
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -8866,10 +8866,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0455492
+end K3_0448200
 
-/-! ### K3_0455539: status `holdout` via `unresolved` -/
-namespace K3_0455539
+/-! ### K3_0448247: status `holdout` via `unresolved` -/
+namespace K3_0448247
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -8880,10 +8880,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0455539
+end K3_0448247
 
-/-! ### K3_0456546: status `holdout` via `unresolved` -/
-namespace K3_0456546
+/-! ### K3_0449254: status `holdout` via `unresolved` -/
+namespace K3_0449254
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨2, -1, -2, 1⟩
@@ -8894,10 +8894,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0456546
+end K3_0449254
 
-/-! ### K3_0456563: status `holdout` via `unresolved` -/
-namespace K3_0456563
+/-! ### K3_0449271: status `holdout` via `unresolved` -/
+namespace K3_0449271
 
 def M0 : Mat2 := ⟨0, 2, -2, -1⟩
 def M1 : Mat2 := ⟨2, -1, -2, 1⟩
@@ -8908,10 +8908,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0456563
+end K3_0449271
 
-/-! ### K3_0458486: status `holdout` via `unresolved` -/
-namespace K3_0458486
+/-! ### K3_0451194: status `holdout` via `unresolved` -/
+namespace K3_0451194
 
 def M0 : Mat2 := ⟨0, 2, -2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -8922,10 +8922,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0458486
+end K3_0451194
 
-/-! ### K3_0458491: status `holdout` via `unresolved` -/
-namespace K3_0458491
+/-! ### K3_0451199: status `holdout` via `unresolved` -/
+namespace K3_0451199
 
 def M0 : Mat2 := ⟨0, 2, -2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -8936,10 +8936,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0458491
+end K3_0451199
 
-/-! ### K3_0458513: status `holdout` via `unresolved` -/
-namespace K3_0458513
+/-! ### K3_0451221: status `holdout` via `unresolved` -/
+namespace K3_0451221
 
 def M0 : Mat2 := ⟨0, 2, -2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -8950,10 +8950,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0458513
+end K3_0451221
 
-/-! ### K3_0458548: status `holdout` via `unresolved` -/
-namespace K3_0458548
+/-! ### K3_0451256: status `holdout` via `unresolved` -/
+namespace K3_0451256
 
 def M0 : Mat2 := ⟨0, 2, -2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -8964,10 +8964,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0458548
+end K3_0451256
 
-/-! ### K3_0458619: status `holdout` via `unresolved` -/
-namespace K3_0458619
+/-! ### K3_0451327: status `holdout` via `unresolved` -/
+namespace K3_0451327
 
 def M0 : Mat2 := ⟨0, 2, -2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -8978,10 +8978,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0458619
+end K3_0451327
 
-/-! ### K3_0458738: status `holdout` via `unresolved` -/
-namespace K3_0458738
+/-! ### K3_0451446: status `holdout` via `unresolved` -/
+namespace K3_0451446
 
 def M0 : Mat2 := ⟨0, 2, -2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -8992,10 +8992,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0458738
+end K3_0451446
 
-/-! ### K3_0459292: status `holdout` via `unresolved` -/
-namespace K3_0459292
+/-! ### K3_0452000: status `holdout` via `unresolved` -/
+namespace K3_0452000
 
 def M0 : Mat2 := ⟨0, 2, -2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -9006,10 +9006,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0459292
+end K3_0452000
 
-/-! ### K3_0459389: status `holdout` via `unresolved` -/
-namespace K3_0459389
+/-! ### K3_0452097: status `holdout` via `unresolved` -/
+namespace K3_0452097
 
 def M0 : Mat2 := ⟨0, 2, -2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -9020,10 +9020,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0459389
+end K3_0452097
 
-/-! ### K3_0462443: status `holdout` via `unresolved` -/
-namespace K3_0462443
+/-! ### K3_0455151: status `holdout` via `unresolved` -/
+namespace K3_0455151
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -9034,10 +9034,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0462443
+end K3_0455151
 
-/-! ### K3_0462462: status `holdout` via `unresolved` -/
-namespace K3_0462462
+/-! ### K3_0455170: status `holdout` via `unresolved` -/
+namespace K3_0455170
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -9048,10 +9048,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0462462
+end K3_0455170
 
-/-! ### K3_0462570: status `holdout` via `unresolved` -/
-namespace K3_0462570
+/-! ### K3_0455278: status `holdout` via `unresolved` -/
+namespace K3_0455278
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -9062,10 +9062,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0462570
+end K3_0455278
 
-/-! ### K3_0462596: status `holdout` via `unresolved` -/
-namespace K3_0462596
+/-! ### K3_0455304: status `holdout` via `unresolved` -/
+namespace K3_0455304
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -9076,10 +9076,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0462596
+end K3_0455304
 
-/-! ### K3_0462612: status `holdout` via `unresolved` -/
-namespace K3_0462612
+/-! ### K3_0455320: status `holdout` via `unresolved` -/
+namespace K3_0455320
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -9090,10 +9090,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0462612
+end K3_0455320
 
-/-! ### K3_0462632: status `holdout` via `unresolved` -/
-namespace K3_0462632
+/-! ### K3_0455340: status `holdout` via `unresolved` -/
+namespace K3_0455340
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -9104,10 +9104,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0462632
+end K3_0455340
 
-/-! ### K3_0462657: status `holdout` via `unresolved` -/
-namespace K3_0462657
+/-! ### K3_0455365: status `holdout` via `unresolved` -/
+namespace K3_0455365
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -9118,10 +9118,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0462657
+end K3_0455365
 
-/-! ### K3_0462660: status `holdout` via `unresolved` -/
-namespace K3_0462660
+/-! ### K3_0455368: status `holdout` via `unresolved` -/
+namespace K3_0455368
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -9132,10 +9132,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0462660
+end K3_0455368
 
-/-! ### K3_0462712: status `holdout` via `unresolved` -/
-namespace K3_0462712
+/-! ### K3_0455420: status `holdout` via `unresolved` -/
+namespace K3_0455420
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -9146,10 +9146,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0462712
+end K3_0455420
 
-/-! ### K3_0462744: status `holdout` via `unresolved` -/
-namespace K3_0462744
+/-! ### K3_0455452: status `holdout` via `unresolved` -/
+namespace K3_0455452
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -9160,10 +9160,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0462744
+end K3_0455452
 
-/-! ### K3_0462749: status `holdout` via `unresolved` -/
-namespace K3_0462749
+/-! ### K3_0455457: status `holdout` via `unresolved` -/
+namespace K3_0455457
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -9174,10 +9174,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0462749
+end K3_0455457
 
-/-! ### K3_0463199: status `holdout` via `unresolved` -/
-namespace K3_0463199
+/-! ### K3_0455907: status `holdout` via `unresolved` -/
+namespace K3_0455907
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -9188,10 +9188,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0463199
+end K3_0455907
 
-/-! ### K3_0463218: status `holdout` via `unresolved` -/
-namespace K3_0463218
+/-! ### K3_0455926: status `holdout` via `unresolved` -/
+namespace K3_0455926
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -9202,10 +9202,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0463218
+end K3_0455926
 
-/-! ### K3_0463223: status `holdout` via `unresolved` -/
-namespace K3_0463223
+/-! ### K3_0455931: status `holdout` via `unresolved` -/
+namespace K3_0455931
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -9216,10 +9216,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0463223
+end K3_0455931
 
-/-! ### K3_0463326: status `holdout` via `unresolved` -/
-namespace K3_0463326
+/-! ### K3_0456034: status `holdout` via `unresolved` -/
+namespace K3_0456034
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -9230,10 +9230,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0463326
+end K3_0456034
 
-/-! ### K3_0463383: status `holdout` via `unresolved` -/
-namespace K3_0463383
+/-! ### K3_0456091: status `holdout` via `unresolved` -/
+namespace K3_0456091
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 2⟩
@@ -9244,10 +9244,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0463383
+end K3_0456091
 
-/-! ### K3_0463531: status `holdout` via `unresolved` -/
-namespace K3_0463531
+/-! ### K3_0456239: status `holdout` via `unresolved` -/
+namespace K3_0456239
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -9258,10 +9258,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0463531
+end K3_0456239
 
-/-! ### K3_0463546: status `holdout` via `unresolved` -/
-namespace K3_0463546
+/-! ### K3_0456254: status `holdout` via `unresolved` -/
+namespace K3_0456254
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -9272,10 +9272,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0463546
+end K3_0456254
 
-/-! ### K3_0463590: status `holdout` via `unresolved` -/
-namespace K3_0463590
+/-! ### K3_0456298: status `holdout` via `unresolved` -/
+namespace K3_0456298
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -9286,10 +9286,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0463590
+end K3_0456298
 
-/-! ### K3_0463674: status `holdout` via `unresolved` -/
-namespace K3_0463674
+/-! ### K3_0456382: status `holdout` via `unresolved` -/
+namespace K3_0456382
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -9300,10 +9300,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0463674
+end K3_0456382
 
-/-! ### K3_0464591: status `holdout` via `unresolved` -/
-namespace K3_0464591
+/-! ### K3_0457299: status `holdout` via `unresolved` -/
+namespace K3_0457299
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 1⟩
@@ -9314,10 +9314,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0464591
+end K3_0457299
 
-/-! ### K3_0464660: status `holdout` via `unresolved` -/
-namespace K3_0464660
+/-! ### K3_0457368: status `holdout` via `unresolved` -/
+namespace K3_0457368
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 1⟩
@@ -9328,10 +9328,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0464660
+end K3_0457368
 
-/-! ### K3_0465134: status `holdout` via `unresolved` -/
-namespace K3_0465134
+/-! ### K3_0457842: status `holdout` via `unresolved` -/
+namespace K3_0457842
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -9342,10 +9342,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0465134
+end K3_0457842
 
-/-! ### K3_0465139: status `holdout` via `unresolved` -/
-namespace K3_0465139
+/-! ### K3_0457847: status `holdout` via `unresolved` -/
+namespace K3_0457847
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -9356,10 +9356,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0465139
+end K3_0457847
 
-/-! ### K3_0465147: status `holdout` via `unresolved` -/
-namespace K3_0465147
+/-! ### K3_0457855: status `holdout` via `unresolved` -/
+namespace K3_0457855
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -9370,10 +9370,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0465147
+end K3_0457855
 
-/-! ### K3_0465199: status `holdout` via `unresolved` -/
-namespace K3_0465199
+/-! ### K3_0457907: status `holdout` via `unresolved` -/
+namespace K3_0457907
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -9384,10 +9384,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0465199
+end K3_0457907
 
-/-! ### K3_0465200: status `holdout` via `unresolved` -/
-namespace K3_0465200
+/-! ### K3_0457908: status `holdout` via `unresolved` -/
+namespace K3_0457908
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -9398,10 +9398,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0465200
+end K3_0457908
 
-/-! ### K3_0465212: status `holdout` via `unresolved` -/
-namespace K3_0465212
+/-! ### K3_0457920: status `holdout` via `unresolved` -/
+namespace K3_0457920
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -9412,10 +9412,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0465212
+end K3_0457920
 
-/-! ### K3_0465216: status `holdout` via `unresolved` -/
-namespace K3_0465216
+/-! ### K3_0457924: status `holdout` via `unresolved` -/
+namespace K3_0457924
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -9426,10 +9426,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0465216
+end K3_0457924
 
-/-! ### K3_0465688: status `holdout` via `unresolved` -/
-namespace K3_0465688
+/-! ### K3_0458396: status `holdout` via `unresolved` -/
+namespace K3_0458396
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -9440,10 +9440,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0465688
+end K3_0458396
 
-/-! ### K3_0465792: status `holdout` via `unresolved` -/
-namespace K3_0465792
+/-! ### K3_0458500: status `holdout` via `unresolved` -/
+namespace K3_0458500
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -9454,10 +9454,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0465792
+end K3_0458500
 
-/-! ### K3_0465844: status `holdout` via `unresolved` -/
-namespace K3_0465844
+/-! ### K3_0458552: status `holdout` via `unresolved` -/
+namespace K3_0458552
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 2⟩
@@ -9468,10 +9468,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0465844
+end K3_0458552
 
-/-! ### K3_0465948: status `holdout` via `unresolved` -/
-namespace K3_0465948
+/-! ### K3_0458656: status `holdout` via `unresolved` -/
+namespace K3_0458656
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 2⟩
@@ -9482,10 +9482,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0465948
+end K3_0458656
 
-/-! ### K3_0465967: status `holdout` via `unresolved` -/
-namespace K3_0465967
+/-! ### K3_0458675: status `holdout` via `unresolved` -/
+namespace K3_0458675
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -9496,10 +9496,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0465967
+end K3_0458675
 
-/-! ### K3_0465998: status `holdout` via `unresolved` -/
-namespace K3_0465998
+/-! ### K3_0458706: status `holdout` via `unresolved` -/
+namespace K3_0458706
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -9510,10 +9510,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0465998
+end K3_0458706
 
-/-! ### K3_0465999: status `holdout` via `unresolved` -/
-namespace K3_0465999
+/-! ### K3_0458707: status `holdout` via `unresolved` -/
+namespace K3_0458707
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -9524,10 +9524,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0465999
+end K3_0458707
 
-/-! ### K3_0466020: status `holdout` via `unresolved` -/
-namespace K3_0466020
+/-! ### K3_0458728: status `holdout` via `unresolved` -/
+namespace K3_0458728
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -9538,10 +9538,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0466020
+end K3_0458728
 
-/-! ### K3_0466023: status `holdout` via `unresolved` -/
-namespace K3_0466023
+/-! ### K3_0458731: status `holdout` via `unresolved` -/
+namespace K3_0458731
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -9552,10 +9552,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0466023
+end K3_0458731
 
-/-! ### K3_0466039: status `holdout` via `unresolved` -/
-namespace K3_0466039
+/-! ### K3_0458747: status `holdout` via `unresolved` -/
+namespace K3_0458747
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -9566,10 +9566,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0466039
+end K3_0458747
 
-/-! ### K3_0466102: status `holdout` via `unresolved` -/
-namespace K3_0466102
+/-! ### K3_0458810: status `holdout` via `unresolved` -/
+namespace K3_0458810
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -9580,10 +9580,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0466102
+end K3_0458810
 
-/-! ### K3_0466576: status `holdout` via `unresolved` -/
-namespace K3_0466576
+/-! ### K3_0459284: status `holdout` via `unresolved` -/
+namespace K3_0459284
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -9594,10 +9594,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0466576
+end K3_0459284
 
-/-! ### K3_0466596: status `holdout` via `unresolved` -/
-namespace K3_0466596
+/-! ### K3_0459304: status `holdout` via `unresolved` -/
+namespace K3_0459304
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -9608,10 +9608,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0466596
+end K3_0459304
 
-/-! ### K3_0466649: status `holdout` via `unresolved` -/
-namespace K3_0466649
+/-! ### K3_0459357: status `holdout` via `unresolved` -/
+namespace K3_0459357
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -9622,10 +9622,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0466649
+end K3_0459357
 
-/-! ### K3_0466669: status `holdout` via `unresolved` -/
-namespace K3_0466669
+/-! ### K3_0459377: status `holdout` via `unresolved` -/
+namespace K3_0459377
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -9636,10 +9636,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0466669
+end K3_0459377
 
-/-! ### K3_0466759: status `holdout` via `unresolved` -/
-namespace K3_0466759
+/-! ### K3_0459467: status `holdout` via `unresolved` -/
+namespace K3_0459467
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -9650,10 +9650,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0466759
+end K3_0459467
 
-/-! ### K3_0466762: status `holdout` via `unresolved` -/
-namespace K3_0466762
+/-! ### K3_0459470: status `holdout` via `unresolved` -/
+namespace K3_0459470
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -9664,10 +9664,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0466762
+end K3_0459470
 
-/-! ### K3_0466778: status `holdout` via `unresolved` -/
-namespace K3_0466778
+/-! ### K3_0459486: status `holdout` via `unresolved` -/
+namespace K3_0459486
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -9678,10 +9678,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0466778
+end K3_0459486
 
-/-! ### K3_0466841: status `holdout` via `unresolved` -/
-namespace K3_0466841
+/-! ### K3_0459549: status `holdout` via `unresolved` -/
+namespace K3_0459549
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -9692,10 +9692,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0466841
+end K3_0459549
 
-/-! ### K3_0467643: status `holdout` via `unresolved` -/
-namespace K3_0467643
+/-! ### K3_0460351: status `holdout` via `unresolved` -/
+namespace K3_0460351
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, 0, 1, -1⟩
@@ -9706,10 +9706,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0467643
+end K3_0460351
 
-/-! ### K3_0467646: status `holdout` via `unresolved` -/
-namespace K3_0467646
+/-! ### K3_0460354: status `holdout` via `unresolved` -/
+namespace K3_0460354
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, 0, 1, -1⟩
@@ -9720,10 +9720,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0467646
+end K3_0460354
 
-/-! ### K3_0467725: status `holdout` via `unresolved` -/
-namespace K3_0467725
+/-! ### K3_0460433: status `holdout` via `unresolved` -/
+namespace K3_0460433
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, 0, 1, -1⟩
@@ -9734,10 +9734,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0467725
+end K3_0460433
 
-/-! ### K3_0468008: status `holdout` via `unresolved` -/
-namespace K3_0468008
+/-! ### K3_0460716: status `holdout` via `unresolved` -/
+namespace K3_0460716
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, 0, 2, -2⟩
@@ -9748,10 +9748,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0468008
+end K3_0460716
 
-/-! ### K3_0468108: status `holdout` via `unresolved` -/
-namespace K3_0468108
+/-! ### K3_0460816: status `holdout` via `unresolved` -/
+namespace K3_0460816
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, 0, 2, -2⟩
@@ -9762,10 +9762,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0468108
+end K3_0460816
 
-/-! ### K3_0468168: status `holdout` via `unresolved` -/
-namespace K3_0468168
+/-! ### K3_0460876: status `holdout` via `unresolved` -/
+namespace K3_0460876
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, 0, 2, -1⟩
@@ -9776,10 +9776,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0468168
+end K3_0460876
 
-/-! ### K3_0468231: status `holdout` via `unresolved` -/
-namespace K3_0468231
+/-! ### K3_0460939: status `holdout` via `unresolved` -/
+namespace K3_0460939
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, 0, 2, -1⟩
@@ -9790,10 +9790,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0468231
+end K3_0460939
 
-/-! ### K3_0468567: status `holdout` via `unresolved` -/
-namespace K3_0468567
+/-! ### K3_0461275: status `holdout` via `unresolved` -/
+namespace K3_0461275
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, 1, -1⟩
@@ -9804,10 +9804,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0468567
+end K3_0461275
 
-/-! ### K3_0468778: status `holdout` via `unresolved` -/
-namespace K3_0468778
+/-! ### K3_0461486: status `holdout` via `unresolved` -/
+namespace K3_0461486
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, -2⟩
@@ -9818,10 +9818,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0468778
+end K3_0461486
 
-/-! ### K3_0468874: status `holdout` via `unresolved` -/
-namespace K3_0468874
+/-! ### K3_0461582: status `holdout` via `unresolved` -/
+namespace K3_0461582
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, -2⟩
@@ -9832,10 +9832,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0468874
+end K3_0461582
 
-/-! ### K3_0468985: status `holdout` via `unresolved` -/
-namespace K3_0468985
+/-! ### K3_0461693: status `holdout` via `unresolved` -/
+namespace K3_0461693
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, -1⟩
@@ -9846,10 +9846,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0468985
+end K3_0461693
 
-/-! ### K3_0469124: status `holdout` via `unresolved` -/
-namespace K3_0469124
+/-! ### K3_0461832: status `holdout` via `unresolved` -/
+namespace K3_0461832
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -9860,10 +9860,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0469124
+end K3_0461832
 
-/-! ### K3_0469128: status `holdout` via `unresolved` -/
-namespace K3_0469128
+/-! ### K3_0461836: status `holdout` via `unresolved` -/
+namespace K3_0461836
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -9874,10 +9874,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0469128
+end K3_0461836
 
-/-! ### K3_0469213: status `holdout` via `unresolved` -/
-namespace K3_0469213
+/-! ### K3_0461921: status `holdout` via `unresolved` -/
+namespace K3_0461921
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -9888,10 +9888,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0469213
+end K3_0461921
 
-/-! ### K3_0469760: status `holdout` via `unresolved` -/
-namespace K3_0469760
+/-! ### K3_0462468: status `holdout` via `unresolved` -/
+namespace K3_0462468
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -9902,10 +9902,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0469760
+end K3_0462468
 
-/-! ### K3_0469761: status `holdout` via `unresolved` -/
-namespace K3_0469761
+/-! ### K3_0462469: status `holdout` via `unresolved` -/
+namespace K3_0462469
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -9916,10 +9916,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0469761
+end K3_0462469
 
-/-! ### K3_0469773: status `holdout` via `unresolved` -/
-namespace K3_0469773
+/-! ### K3_0462481: status `holdout` via `unresolved` -/
+namespace K3_0462481
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -9930,10 +9930,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0469773
+end K3_0462481
 
-/-! ### K3_0469777: status `holdout` via `unresolved` -/
-namespace K3_0469777
+/-! ### K3_0462485: status `holdout` via `unresolved` -/
+namespace K3_0462485
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -9944,10 +9944,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0469777
+end K3_0462485
 
-/-! ### K3_0470006: status `holdout` via `unresolved` -/
-namespace K3_0470006
+/-! ### K3_0462714: status `holdout` via `unresolved` -/
+namespace K3_0462714
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -9958,10 +9958,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0470006
+end K3_0462714
 
-/-! ### K3_0470026: status `holdout` via `unresolved` -/
-namespace K3_0470026
+/-! ### K3_0462734: status `holdout` via `unresolved` -/
+namespace K3_0462734
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -9972,10 +9972,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0470026
+end K3_0462734
 
-/-! ### K3_0470144: status `holdout` via `unresolved` -/
-namespace K3_0470144
+/-! ### K3_0462852: status `holdout` via `unresolved` -/
+namespace K3_0462852
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 2⟩
@@ -9986,10 +9986,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0470144
+end K3_0462852
 
-/-! ### K3_0470401: status `holdout` via `unresolved` -/
-namespace K3_0470401
+/-! ### K3_0463109: status `holdout` via `unresolved` -/
+namespace K3_0463109
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨2, -2, 0, 1⟩
@@ -10000,10 +10000,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0470401
+end K3_0463109
 
-/-! ### K3_0470482: status `holdout` via `unresolved` -/
-namespace K3_0470482
+/-! ### K3_0463190: status `holdout` via `unresolved` -/
+namespace K3_0463190
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨2, -2, 0, 2⟩
@@ -10014,10 +10014,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0470482
+end K3_0463190
 
-/-! ### K3_0471387: status `holdout` via `unresolved` -/
-namespace K3_0471387
+/-! ### K3_0464095: status `holdout` via `unresolved` -/
+namespace K3_0464095
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨2, -1, 0, 1⟩
@@ -10028,10 +10028,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0471387
+end K3_0464095
 
-/-! ### K3_0471440: status `holdout` via `unresolved` -/
-namespace K3_0471440
+/-! ### K3_0464148: status `holdout` via `unresolved` -/
+namespace K3_0464148
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨2, -1, 0, 2⟩
@@ -10042,10 +10042,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0471440
+end K3_0464148
 
-/-! ### K3_0471678: status `holdout` via `unresolved` -/
-namespace K3_0471678
+/-! ### K3_0464386: status `holdout` via `unresolved` -/
+namespace K3_0464386
 
 def M0 : Mat2 := ⟨0, 2, 2, -2⟩
 def M1 : Mat2 := ⟨2, -1, 2, -2⟩
@@ -10056,10 +10056,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0471678
+end K3_0464386
 
-/-! ### K3_0472520: status `holdout` via `unresolved` -/
-namespace K3_0472520
+/-! ### K3_0465228: status `holdout` via `unresolved` -/
+namespace K3_0465228
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -2, -1⟩
@@ -10070,10 +10070,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0472520
+end K3_0465228
 
-/-! ### K3_0473512: status `holdout` via `unresolved` -/
-namespace K3_0473512
+/-! ### K3_0466220: status `holdout` via `unresolved` -/
+namespace K3_0466220
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -10084,10 +10084,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0473512
+end K3_0466220
 
-/-! ### K3_0473546: status `holdout` via `unresolved` -/
-namespace K3_0473546
+/-! ### K3_0466254: status `holdout` via `unresolved` -/
+namespace K3_0466254
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -10098,10 +10098,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0473546
+end K3_0466254
 
-/-! ### K3_0473562: status `holdout` via `unresolved` -/
-namespace K3_0473562
+/-! ### K3_0466270: status `holdout` via `unresolved` -/
+namespace K3_0466270
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -10112,10 +10112,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0473562
+end K3_0466270
 
-/-! ### K3_0473564: status `holdout` via `unresolved` -/
-namespace K3_0473564
+/-! ### K3_0466272: status `holdout` via `unresolved` -/
+namespace K3_0466272
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -10126,10 +10126,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0473564
+end K3_0466272
 
-/-! ### K3_0473573: status `holdout` via `unresolved` -/
-namespace K3_0473573
+/-! ### K3_0466281: status `holdout` via `unresolved` -/
+namespace K3_0466281
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -10140,10 +10140,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0473573
+end K3_0466281
 
-/-! ### K3_0473590: status `holdout` via `unresolved` -/
-namespace K3_0473590
+/-! ### K3_0466298: status `holdout` via `unresolved` -/
+namespace K3_0466298
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -10154,10 +10154,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0473590
+end K3_0466298
 
-/-! ### K3_0473610: status `holdout` via `unresolved` -/
-namespace K3_0473610
+/-! ### K3_0466318: status `holdout` via `unresolved` -/
+namespace K3_0466318
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -10168,10 +10168,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0473610
+end K3_0466318
 
-/-! ### K3_0473613: status `holdout` via `unresolved` -/
-namespace K3_0473613
+/-! ### K3_0466321: status `holdout` via `unresolved` -/
+namespace K3_0466321
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -10182,10 +10182,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0473613
+end K3_0466321
 
-/-! ### K3_0473621: status `holdout` via `unresolved` -/
-namespace K3_0473621
+/-! ### K3_0466329: status `holdout` via `unresolved` -/
+namespace K3_0466329
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -10196,10 +10196,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0473621
+end K3_0466329
 
-/-! ### K3_0473627: status `holdout` via `unresolved` -/
-namespace K3_0473627
+/-! ### K3_0466335: status `holdout` via `unresolved` -/
+namespace K3_0466335
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -10210,10 +10210,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0473627
+end K3_0466335
 
-/-! ### K3_0473637: status `holdout` via `unresolved` -/
-namespace K3_0473637
+/-! ### K3_0466345: status `holdout` via `unresolved` -/
+namespace K3_0466345
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -10224,10 +10224,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0473637
+end K3_0466345
 
-/-! ### K3_0473654: status `holdout` via `unresolved` -/
-namespace K3_0473654
+/-! ### K3_0466362: status `holdout` via `unresolved` -/
+namespace K3_0466362
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -10238,10 +10238,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0473654
+end K3_0466362
 
-/-! ### K3_0473659: status `holdout` via `unresolved` -/
-namespace K3_0473659
+/-! ### K3_0466367: status `holdout` via `unresolved` -/
+namespace K3_0466367
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -10252,10 +10252,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0473659
+end K3_0466367
 
-/-! ### K3_0473662: status `holdout` via `unresolved` -/
-namespace K3_0473662
+/-! ### K3_0466370: status `holdout` via `unresolved` -/
+namespace K3_0466370
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -10266,10 +10266,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0473662
+end K3_0466370
 
-/-! ### K3_0473688: status `holdout` via `unresolved` -/
-namespace K3_0473688
+/-! ### K3_0466396: status `holdout` via `unresolved` -/
+namespace K3_0466396
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -10280,10 +10280,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0473688
+end K3_0466396
 
-/-! ### K3_0473689: status `holdout` via `unresolved` -/
-namespace K3_0473689
+/-! ### K3_0466397: status `holdout` via `unresolved` -/
+namespace K3_0466397
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -10294,10 +10294,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0473689
+end K3_0466397
 
-/-! ### K3_0473949: status `holdout` via `unresolved` -/
-namespace K3_0473949
+/-! ### K3_0466657: status `holdout` via `unresolved` -/
+namespace K3_0466657
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 0, -1⟩
@@ -10308,10 +10308,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0473949
+end K3_0466657
 
-/-! ### K3_0474133: status `holdout` via `unresolved` -/
-namespace K3_0474133
+/-! ### K3_0466841: status `holdout` via `unresolved` -/
+namespace K3_0466841
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -10322,10 +10322,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0474133
+end K3_0466841
 
-/-! ### K3_0474417: status `holdout` via `unresolved` -/
-namespace K3_0474417
+/-! ### K3_0467125: status `holdout` via `unresolved` -/
+namespace K3_0467125
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 0, 2⟩
@@ -10336,10 +10336,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0474417
+end K3_0467125
 
-/-! ### K3_0475326: status `holdout` via `unresolved` -/
-namespace K3_0475326
+/-! ### K3_0468034: status `holdout` via `unresolved` -/
+namespace K3_0468034
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 2, -1⟩
@@ -10350,10 +10350,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0475326
+end K3_0468034
 
-/-! ### K3_0475361: status `holdout` via `unresolved` -/
-namespace K3_0475361
+/-! ### K3_0468069: status `holdout` via `unresolved` -/
+namespace K3_0468069
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 2, -1⟩
@@ -10364,10 +10364,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0475361
+end K3_0468069
 
-/-! ### K3_0475533: status `holdout` via `unresolved` -/
-namespace K3_0475533
+/-! ### K3_0468241: status `holdout` via `unresolved` -/
+namespace K3_0468241
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 2, 1⟩
@@ -10378,10 +10378,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0475533
+end K3_0468241
 
-/-! ### K3_0475944: status `holdout` via `unresolved` -/
-namespace K3_0475944
+/-! ### K3_0468652: status `holdout` via `unresolved` -/
+namespace K3_0468652
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -10392,10 +10392,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0475944
+end K3_0468652
 
-/-! ### K3_0475961: status `holdout` via `unresolved` -/
-namespace K3_0475961
+/-! ### K3_0468669: status `holdout` via `unresolved` -/
+namespace K3_0468669
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -10406,10 +10406,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0475961
+end K3_0468669
 
-/-! ### K3_0475968: status `holdout` via `unresolved` -/
-namespace K3_0475968
+/-! ### K3_0468676: status `holdout` via `unresolved` -/
+namespace K3_0468676
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -10420,10 +10420,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0475968
+end K3_0468676
 
-/-! ### K3_0475988: status `holdout` via `unresolved` -/
-namespace K3_0475988
+/-! ### K3_0468696: status `holdout` via `unresolved` -/
+namespace K3_0468696
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -10434,10 +10434,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0475988
+end K3_0468696
 
-/-! ### K3_0476009: status `holdout` via `unresolved` -/
-namespace K3_0476009
+/-! ### K3_0468717: status `holdout` via `unresolved` -/
+namespace K3_0468717
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -10448,10 +10448,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0476009
+end K3_0468717
 
-/-! ### K3_0476014: status `holdout` via `unresolved` -/
-namespace K3_0476014
+/-! ### K3_0468722: status `holdout` via `unresolved` -/
+namespace K3_0468722
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -10462,10 +10462,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0476014
+end K3_0468722
 
-/-! ### K3_0476026: status `holdout` via `unresolved` -/
-namespace K3_0476026
+/-! ### K3_0468734: status `holdout` via `unresolved` -/
+namespace K3_0468734
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -10476,10 +10476,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0476026
+end K3_0468734
 
-/-! ### K3_0476035: status `holdout` via `unresolved` -/
-namespace K3_0476035
+/-! ### K3_0468743: status `holdout` via `unresolved` -/
+namespace K3_0468743
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -10490,10 +10490,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0476035
+end K3_0468743
 
-/-! ### K3_0476041: status `holdout` via `unresolved` -/
-namespace K3_0476041
+/-! ### K3_0468749: status `holdout` via `unresolved` -/
+namespace K3_0468749
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -10504,10 +10504,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0476041
+end K3_0468749
 
-/-! ### K3_0476084: status `holdout` via `unresolved` -/
-namespace K3_0476084
+/-! ### K3_0468792: status `holdout` via `unresolved` -/
+namespace K3_0468792
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -10518,10 +10518,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0476084
+end K3_0468792
 
-/-! ### K3_0476109: status `holdout` via `unresolved` -/
-namespace K3_0476109
+/-! ### K3_0468817: status `holdout` via `unresolved` -/
+namespace K3_0468817
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -10532,10 +10532,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0476109
+end K3_0468817
 
-/-! ### K3_0476669: status `holdout` via `unresolved` -/
-namespace K3_0476669
+/-! ### K3_0469377: status `holdout` via `unresolved` -/
+namespace K3_0469377
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -10546,10 +10546,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0476669
+end K3_0469377
 
-/-! ### K3_0477452: status `holdout` via `unresolved` -/
-namespace K3_0477452
+/-! ### K3_0470160: status `holdout` via `unresolved` -/
+namespace K3_0470160
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -10560,10 +10560,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0477452
+end K3_0470160
 
-/-! ### K3_0477463: status `holdout` via `unresolved` -/
-namespace K3_0477463
+/-! ### K3_0470171: status `holdout` via `unresolved` -/
+namespace K3_0470171
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -10574,10 +10574,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0477463
+end K3_0470171
 
-/-! ### K3_0477476: status `holdout` via `unresolved` -/
-namespace K3_0477476
+/-! ### K3_0470184: status `holdout` via `unresolved` -/
+namespace K3_0470184
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -10588,10 +10588,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0477476
+end K3_0470184
 
-/-! ### K3_0477479: status `holdout` via `unresolved` -/
-namespace K3_0477479
+/-! ### K3_0470187: status `holdout` via `unresolved` -/
+namespace K3_0470187
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -10602,10 +10602,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0477479
+end K3_0470187
 
-/-! ### K3_0477527: status `holdout` via `unresolved` -/
-namespace K3_0477527
+/-! ### K3_0470235: status `holdout` via `unresolved` -/
+namespace K3_0470235
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -10616,10 +10616,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0477527
+end K3_0470235
 
-/-! ### K3_0477559: status `holdout` via `unresolved` -/
-namespace K3_0477559
+/-! ### K3_0470267: status `holdout` via `unresolved` -/
+namespace K3_0470267
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -10630,10 +10630,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0477559
+end K3_0470267
 
-/-! ### K3_0477567: status `holdout` via `unresolved` -/
-namespace K3_0477567
+/-! ### K3_0470275: status `holdout` via `unresolved` -/
+namespace K3_0470275
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -10644,10 +10644,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0477567
+end K3_0470275
 
-/-! ### K3_0477568: status `holdout` via `unresolved` -/
-namespace K3_0477568
+/-! ### K3_0470276: status `holdout` via `unresolved` -/
+namespace K3_0470276
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -10658,10 +10658,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0477568
+end K3_0470276
 
-/-! ### K3_0477705: status `holdout` via `unresolved` -/
-namespace K3_0477705
+/-! ### K3_0470413: status `holdout` via `unresolved` -/
+namespace K3_0470413
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -10672,10 +10672,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0477705
+end K3_0470413
 
-/-! ### K3_0477762: status `holdout` via `unresolved` -/
-namespace K3_0477762
+/-! ### K3_0470470: status `holdout` via `unresolved` -/
+namespace K3_0470470
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 2, 1⟩
@@ -10686,10 +10686,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0477762
+end K3_0470470
 
-/-! ### K3_0477772: status `holdout` via `unresolved` -/
-namespace K3_0477772
+/-! ### K3_0470480: status `holdout` via `unresolved` -/
+namespace K3_0470480
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 2, 1⟩
@@ -10700,10 +10700,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0477772
+end K3_0470480
 
-/-! ### K3_0477853: status `holdout` via `unresolved` -/
-namespace K3_0477853
+/-! ### K3_0470561: status `holdout` via `unresolved` -/
+namespace K3_0470561
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 2, 1⟩
@@ -10714,10 +10714,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0477853
+end K3_0470561
 
-/-! ### K3_0478723: status `holdout` via `unresolved` -/
-namespace K3_0478723
+/-! ### K3_0471431: status `holdout` via `unresolved` -/
+namespace K3_0471431
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, 1, 2⟩
@@ -10728,10 +10728,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0478723
+end K3_0471431
 
-/-! ### K3_0478728: status `holdout` via `unresolved` -/
-namespace K3_0478728
+/-! ### K3_0471436: status `holdout` via `unresolved` -/
+namespace K3_0471436
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, 1, 2⟩
@@ -10742,10 +10742,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0478728
+end K3_0471436
 
-/-! ### K3_0478745: status `holdout` via `unresolved` -/
-namespace K3_0478745
+/-! ### K3_0471453: status `holdout` via `unresolved` -/
+namespace K3_0471453
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, 1, 2⟩
@@ -10756,10 +10756,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0478745
+end K3_0471453
 
-/-! ### K3_0478764: status `holdout` via `unresolved` -/
-namespace K3_0478764
+/-! ### K3_0471472: status `holdout` via `unresolved` -/
+namespace K3_0471472
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, 1, 2⟩
@@ -10770,10 +10770,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0478764
+end K3_0471472
 
-/-! ### K3_0478820: status `holdout` via `unresolved` -/
-namespace K3_0478820
+/-! ### K3_0471528: status `holdout` via `unresolved` -/
+namespace K3_0471528
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, 1, 2⟩
@@ -10784,10 +10784,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0478820
+end K3_0471528
 
-/-! ### K3_0478827: status `holdout` via `unresolved` -/
-namespace K3_0478827
+/-! ### K3_0471535: status `holdout` via `unresolved` -/
+namespace K3_0471535
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, 1, 2⟩
@@ -10798,10 +10798,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0478827
+end K3_0471535
 
-/-! ### K3_0478836: status `holdout` via `unresolved` -/
-namespace K3_0478836
+/-! ### K3_0471544: status `holdout` via `unresolved` -/
+namespace K3_0471544
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, 1, 2⟩
@@ -10812,10 +10812,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0478836
+end K3_0471544
 
-/-! ### K3_0478841: status `holdout` via `unresolved` -/
-namespace K3_0478841
+/-! ### K3_0471549: status `holdout` via `unresolved` -/
+namespace K3_0471549
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, 1, 2⟩
@@ -10826,10 +10826,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0478841
+end K3_0471549
 
-/-! ### K3_0478888: status `holdout` via `unresolved` -/
-namespace K3_0478888
+/-! ### K3_0471596: status `holdout` via `unresolved` -/
+namespace K3_0471596
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, 2, -2⟩
@@ -10840,10 +10840,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0478888
+end K3_0471596
 
-/-! ### K3_0479091: status `holdout` via `unresolved` -/
-namespace K3_0479091
+/-! ### K3_0471799: status `holdout` via `unresolved` -/
+namespace K3_0471799
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, 2, 1⟩
@@ -10854,10 +10854,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0479091
+end K3_0471799
 
-/-! ### K3_0479206: status `holdout` via `unresolved` -/
-namespace K3_0479206
+/-! ### K3_0471914: status `holdout` via `unresolved` -/
+namespace K3_0471914
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 0, 2, 1⟩
@@ -10868,10 +10868,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0479206
+end K3_0471914
 
-/-! ### K3_0479411: status `holdout` via `unresolved` -/
-namespace K3_0479411
+/-! ### K3_0472119: status `holdout` via `unresolved` -/
+namespace K3_0472119
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 1, -1⟩
@@ -10882,10 +10882,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0479411
+end K3_0472119
 
-/-! ### K3_0479414: status `holdout` via `unresolved` -/
-namespace K3_0479414
+/-! ### K3_0472122: status `holdout` via `unresolved` -/
+namespace K3_0472122
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 1, -1⟩
@@ -10896,10 +10896,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0479414
+end K3_0472122
 
-/-! ### K3_0479421: status `holdout` via `unresolved` -/
-namespace K3_0479421
+/-! ### K3_0472129: status `holdout` via `unresolved` -/
+namespace K3_0472129
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 1, -1⟩
@@ -10910,10 +10910,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0479421
+end K3_0472129
 
-/-! ### K3_0479441: status `holdout` via `unresolved` -/
-namespace K3_0479441
+/-! ### K3_0472149: status `holdout` via `unresolved` -/
+namespace K3_0472149
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 1, -1⟩
@@ -10924,10 +10924,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0479441
+end K3_0472149
 
-/-! ### K3_0479462: status `holdout` via `unresolved` -/
-namespace K3_0479462
+/-! ### K3_0472170: status `holdout` via `unresolved` -/
+namespace K3_0472170
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 1, -1⟩
@@ -10938,10 +10938,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0479462
+end K3_0472170
 
-/-! ### K3_0479471: status `holdout` via `unresolved` -/
-namespace K3_0479471
+/-! ### K3_0472179: status `holdout` via `unresolved` -/
+namespace K3_0472179
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 1, 1⟩
@@ -10952,10 +10952,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0479471
+end K3_0472179
 
-/-! ### K3_0479477: status `holdout` via `unresolved` -/
-namespace K3_0479477
+/-! ### K3_0472185: status `holdout` via `unresolved` -/
+namespace K3_0472185
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 1, 1⟩
@@ -10966,10 +10966,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0479477
+end K3_0472185
 
-/-! ### K3_0479508: status `holdout` via `unresolved` -/
-namespace K3_0479508
+/-! ### K3_0472216: status `holdout` via `unresolved` -/
+namespace K3_0472216
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 1, 1⟩
@@ -10980,10 +10980,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0479508
+end K3_0472216
 
-/-! ### K3_0479519: status `holdout` via `unresolved` -/
-namespace K3_0479519
+/-! ### K3_0472227: status `holdout` via `unresolved` -/
+namespace K3_0472227
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 1, 1⟩
@@ -10994,10 +10994,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0479519
+end K3_0472227
 
-/-! ### K3_0479527: status `holdout` via `unresolved` -/
-namespace K3_0479527
+/-! ### K3_0472235: status `holdout` via `unresolved` -/
+namespace K3_0472235
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 1, 1⟩
@@ -11008,10 +11008,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0479527
+end K3_0472235
 
-/-! ### K3_0479640: status `holdout` via `unresolved` -/
-namespace K3_0479640
+/-! ### K3_0472348: status `holdout` via `unresolved` -/
+namespace K3_0472348
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, -2⟩
@@ -11022,10 +11022,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0479640
+end K3_0472348
 
-/-! ### K3_0479828: status `holdout` via `unresolved` -/
-namespace K3_0479828
+/-! ### K3_0472536: status `holdout` via `unresolved` -/
+namespace K3_0472536
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 1⟩
@@ -11036,10 +11036,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0479828
+end K3_0472536
 
-/-! ### K3_0479830: status `holdout` via `unresolved` -/
-namespace K3_0479830
+/-! ### K3_0472538: status `holdout` via `unresolved` -/
+namespace K3_0472538
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 1⟩
@@ -11050,10 +11050,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0479830
+end K3_0472538
 
-/-! ### K3_0479841: status `holdout` via `unresolved` -/
-namespace K3_0479841
+/-! ### K3_0472549: status `holdout` via `unresolved` -/
+namespace K3_0472549
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 1⟩
@@ -11064,10 +11064,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0479841
+end K3_0472549
 
-/-! ### K3_0479848: status `holdout` via `unresolved` -/
-namespace K3_0479848
+/-! ### K3_0472556: status `holdout` via `unresolved` -/
+namespace K3_0472556
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 1⟩
@@ -11078,10 +11078,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0479848
+end K3_0472556
 
-/-! ### K3_0479920: status `holdout` via `unresolved` -/
-namespace K3_0479920
+/-! ### K3_0472628: status `holdout` via `unresolved` -/
+namespace K3_0472628
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 1⟩
@@ -11092,10 +11092,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0479920
+end K3_0472628
 
-/-! ### K3_0479929: status `holdout` via `unresolved` -/
-namespace K3_0479929
+/-! ### K3_0472637: status `holdout` via `unresolved` -/
+namespace K3_0472637
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 1⟩
@@ -11106,10 +11106,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0479929
+end K3_0472637
 
-/-! ### K3_0479934: status `holdout` via `unresolved` -/
-namespace K3_0479934
+/-! ### K3_0472642: status `holdout` via `unresolved` -/
+namespace K3_0472642
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 1⟩
@@ -11120,10 +11120,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0479934
+end K3_0472642
 
-/-! ### K3_0479939: status `holdout` via `unresolved` -/
-namespace K3_0479939
+/-! ### K3_0472647: status `holdout` via `unresolved` -/
+namespace K3_0472647
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -11134,10 +11134,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0479939
+end K3_0472647
 
-/-! ### K3_0479950: status `holdout` via `unresolved` -/
-namespace K3_0479950
+/-! ### K3_0472658: status `holdout` via `unresolved` -/
+namespace K3_0472658
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -11148,10 +11148,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0479950
+end K3_0472658
 
-/-! ### K3_0479991: status `holdout` via `unresolved` -/
-namespace K3_0479991
+/-! ### K3_0472699: status `holdout` via `unresolved` -/
+namespace K3_0472699
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -11162,10 +11162,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0479991
+end K3_0472699
 
-/-! ### K3_0479999: status `holdout` via `unresolved` -/
-namespace K3_0479999
+/-! ### K3_0472707: status `holdout` via `unresolved` -/
+namespace K3_0472707
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -11176,10 +11176,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0479999
+end K3_0472707
 
-/-! ### K3_0480011: status `holdout` via `unresolved` -/
-namespace K3_0480011
+/-! ### K3_0472719: status `holdout` via `unresolved` -/
+namespace K3_0472719
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -11190,10 +11190,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0480011
+end K3_0472719
 
-/-! ### K3_0480015: status `holdout` via `unresolved` -/
-namespace K3_0480015
+/-! ### K3_0472723: status `holdout` via `unresolved` -/
+namespace K3_0472723
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -11204,10 +11204,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0480015
+end K3_0472723
 
-/-! ### K3_0480030: status `holdout` via `unresolved` -/
-namespace K3_0480030
+/-! ### K3_0472738: status `holdout` via `unresolved` -/
+namespace K3_0472738
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -11218,10 +11218,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0480030
+end K3_0472738
 
-/-! ### K3_0480031: status `holdout` via `unresolved` -/
-namespace K3_0480031
+/-! ### K3_0472739: status `holdout` via `unresolved` -/
+namespace K3_0472739
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -11232,10 +11232,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0480031
+end K3_0472739
 
-/-! ### K3_0480039: status `holdout` via `unresolved` -/
-namespace K3_0480039
+/-! ### K3_0472747: status `holdout` via `unresolved` -/
+namespace K3_0472747
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -11246,10 +11246,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0480039
+end K3_0472747
 
-/-! ### K3_0480319: status `holdout` via `unresolved` -/
-namespace K3_0480319
+/-! ### K3_0473027: status `holdout` via `unresolved` -/
+namespace K3_0473027
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, -2⟩
@@ -11260,10 +11260,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0480319
+end K3_0473027
 
-/-! ### K3_0480326: status `holdout` via `unresolved` -/
-namespace K3_0480326
+/-! ### K3_0473034: status `holdout` via `unresolved` -/
+namespace K3_0473034
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, -2⟩
@@ -11274,10 +11274,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0480326
+end K3_0473034
 
-/-! ### K3_0480346: status `holdout` via `unresolved` -/
-namespace K3_0480346
+/-! ### K3_0473054: status `holdout` via `unresolved` -/
+namespace K3_0473054
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, -2⟩
@@ -11288,10 +11288,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0480346
+end K3_0473054
 
-/-! ### K3_0480367: status `holdout` via `unresolved` -/
-namespace K3_0480367
+/-! ### K3_0473075: status `holdout` via `unresolved` -/
+namespace K3_0473075
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, -2⟩
@@ -11302,10 +11302,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0480367
+end K3_0473075
 
-/-! ### K3_0480372: status `holdout` via `unresolved` -/
-namespace K3_0480372
+/-! ### K3_0473080: status `holdout` via `unresolved` -/
+namespace K3_0473080
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, -2⟩
@@ -11316,10 +11316,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0480372
+end K3_0473080
 
-/-! ### K3_0480515: status `holdout` via `unresolved` -/
-namespace K3_0480515
+/-! ### K3_0473223: status `holdout` via `unresolved` -/
+namespace K3_0473223
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -11330,10 +11330,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0480515
+end K3_0473223
 
-/-! ### K3_0480540: status `holdout` via `unresolved` -/
-namespace K3_0480540
+/-! ### K3_0473248: status `holdout` via `unresolved` -/
+namespace K3_0473248
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -11344,10 +11344,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0480540
+end K3_0473248
 
-/-! ### K3_0480819: status `holdout` via `unresolved` -/
-namespace K3_0480819
+/-! ### K3_0473527: status `holdout` via `unresolved` -/
+namespace K3_0473527
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -11358,10 +11358,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0480819
+end K3_0473527
 
-/-! ### K3_0480873: status `holdout` via `unresolved` -/
-namespace K3_0480873
+/-! ### K3_0473581: status `holdout` via `unresolved` -/
+namespace K3_0473581
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -1, 2⟩
@@ -11372,10 +11372,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0480873
+end K3_0473581
 
-/-! ### K3_0481233: status `holdout` via `unresolved` -/
-namespace K3_0481233
+/-! ### K3_0473941: status `holdout` via `unresolved` -/
+namespace K3_0473941
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 0, 2⟩
@@ -11386,10 +11386,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0481233
+end K3_0473941
 
-/-! ### K3_0481400: status `holdout` via `unresolved` -/
-namespace K3_0481400
+/-! ### K3_0474108: status `holdout` via `unresolved` -/
+namespace K3_0474108
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨2, -2, 1, -1⟩
@@ -11400,10 +11400,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0481400
+end K3_0474108
 
-/-! ### K3_0482372: status `holdout` via `unresolved` -/
-namespace K3_0482372
+/-! ### K3_0475080: status `holdout` via `unresolved` -/
+namespace K3_0475080
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨2, -1, 1, 2⟩
@@ -11414,10 +11414,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0482372
+end K3_0475080
 
-/-! ### K3_0482384: status `holdout` via `unresolved` -/
-namespace K3_0482384
+/-! ### K3_0475092: status `holdout` via `unresolved` -/
+namespace K3_0475092
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨2, -1, 1, 2⟩
@@ -11428,10 +11428,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0482384
+end K3_0475092
 
-/-! ### K3_0482389: status `holdout` via `unresolved` -/
-namespace K3_0482389
+/-! ### K3_0475097: status `holdout` via `unresolved` -/
+namespace K3_0475097
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨2, -1, 1, 2⟩
@@ -11442,10 +11442,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0482389
+end K3_0475097
 
-/-! ### K3_0482441: status `holdout` via `unresolved` -/
-namespace K3_0482441
+/-! ### K3_0475149: status `holdout` via `unresolved` -/
+namespace K3_0475149
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨2, -1, 2, -1⟩
@@ -11456,10 +11456,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0482441
+end K3_0475149
 
-/-! ### K3_0482453: status `holdout` via `unresolved` -/
-namespace K3_0482453
+/-! ### K3_0475161: status `holdout` via `unresolved` -/
+namespace K3_0475161
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨2, -1, 2, -1⟩
@@ -11470,10 +11470,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0482453
+end K3_0475161
 
-/-! ### K3_0482470: status `holdout` via `unresolved` -/
-namespace K3_0482470
+/-! ### K3_0475178: status `holdout` via `unresolved` -/
+namespace K3_0475178
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨2, -1, 2, -1⟩
@@ -11484,10 +11484,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0482470
+end K3_0475178
 
-/-! ### K3_0482709: status `holdout` via `unresolved` -/
-namespace K3_0482709
+/-! ### K3_0475417: status `holdout` via `unresolved` -/
+namespace K3_0475417
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨2, 0, 1, 1⟩
@@ -11498,10 +11498,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0482709
+end K3_0475417
 
-/-! ### K3_0482722: status `holdout` via `unresolved` -/
-namespace K3_0482722
+/-! ### K3_0475430: status `holdout` via `unresolved` -/
+namespace K3_0475430
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨2, 0, 1, 1⟩
@@ -11512,10 +11512,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0482722
+end K3_0475430
 
-/-! ### K3_0482852: status `holdout` via `unresolved` -/
-namespace K3_0482852
+/-! ### K3_0475560: status `holdout` via `unresolved` -/
+namespace K3_0475560
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨2, 1, 1, 1⟩
@@ -11526,10 +11526,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0482852
+end K3_0475560
 
-/-! ### K3_0482857: status `holdout` via `unresolved` -/
-namespace K3_0482857
+/-! ### K3_0475565: status `holdout` via `unresolved` -/
+namespace K3_0475565
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨2, 1, 1, 1⟩
@@ -11540,10 +11540,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0482857
+end K3_0475565
 
-/-! ### K3_0482889: status `holdout` via `unresolved` -/
-namespace K3_0482889
+/-! ### K3_0475597: status `holdout` via `unresolved` -/
+namespace K3_0475597
 
 def M0 : Mat2 := ⟨0, 2, 2, -1⟩
 def M1 : Mat2 := ⟨2, 1, 2, 1⟩
@@ -11554,10 +11554,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0482889
+end K3_0475597
 
-/-! ### K3_0482958: status `holdout` via `unresolved` -/
-namespace K3_0482958
+/-! ### K3_0475666: status `holdout` via `unresolved` -/
+namespace K3_0475666
 
 def M0 : Mat2 := ⟨0, 2, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -2, -2⟩
@@ -11568,10 +11568,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0482958
+end K3_0475666
 
-/-! ### K3_0483017: status `holdout` via `unresolved` -/
-namespace K3_0483017
+/-! ### K3_0475725: status `holdout` via `unresolved` -/
+namespace K3_0475725
 
 def M0 : Mat2 := ⟨0, 2, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -2, -2⟩
@@ -11582,10 +11582,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0483017
+end K3_0475725
 
-/-! ### K3_0483633: status `holdout` via `unresolved` -/
-namespace K3_0483633
+/-! ### K3_0476341: status `holdout` via `unresolved` -/
+namespace K3_0476341
 
 def M0 : Mat2 := ⟨0, 2, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -11596,10 +11596,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0483633
+end K3_0476341
 
-/-! ### K3_0483650: status `holdout` via `unresolved` -/
-namespace K3_0483650
+/-! ### K3_0476358: status `holdout` via `unresolved` -/
+namespace K3_0476358
 
 def M0 : Mat2 := ⟨0, 2, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -11610,10 +11610,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0483650
+end K3_0476358
 
-/-! ### K3_0483699: status `holdout` via `unresolved` -/
-namespace K3_0483699
+/-! ### K3_0476407: status `holdout` via `unresolved` -/
+namespace K3_0476407
 
 def M0 : Mat2 := ⟨0, 2, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -11624,10 +11624,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0483699
+end K3_0476407
 
-/-! ### K3_0483728: status `holdout` via `unresolved` -/
-namespace K3_0483728
+/-! ### K3_0476436: status `holdout` via `unresolved` -/
+namespace K3_0476436
 
 def M0 : Mat2 := ⟨0, 2, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -11638,10 +11638,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0483728
+end K3_0476436
 
-/-! ### K3_0483782: status `holdout` via `unresolved` -/
-namespace K3_0483782
+/-! ### K3_0476490: status `holdout` via `unresolved` -/
+namespace K3_0476490
 
 def M0 : Mat2 := ⟨0, 2, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -11652,10 +11652,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0483782
+end K3_0476490
 
-/-! ### K3_0483787: status `holdout` via `unresolved` -/
-namespace K3_0483787
+/-! ### K3_0476495: status `holdout` via `unresolved` -/
+namespace K3_0476495
 
 def M0 : Mat2 := ⟨0, 2, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -11666,10 +11666,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0483787
+end K3_0476495
 
-/-! ### K3_0483813: status `holdout` via `unresolved` -/
-namespace K3_0483813
+/-! ### K3_0476521: status `holdout` via `unresolved` -/
+namespace K3_0476521
 
 def M0 : Mat2 := ⟨0, 2, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -11680,10 +11680,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0483813
+end K3_0476521
 
-/-! ### K3_0483834: status `holdout` via `unresolved` -/
-namespace K3_0483834
+/-! ### K3_0476542: status `holdout` via `unresolved` -/
+namespace K3_0476542
 
 def M0 : Mat2 := ⟨0, 2, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -11694,10 +11694,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0483834
+end K3_0476542
 
-/-! ### K3_0484141: status `holdout` via `unresolved` -/
-namespace K3_0484141
+/-! ### K3_0476849: status `holdout` via `unresolved` -/
+namespace K3_0476849
 
 def M0 : Mat2 := ⟨0, 2, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -11708,10 +11708,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0484141
+end K3_0476849
 
-/-! ### K3_0484191: status `holdout` via `unresolved` -/
-namespace K3_0484191
+/-! ### K3_0476899: status `holdout` via `unresolved` -/
+namespace K3_0476899
 
 def M0 : Mat2 := ⟨0, 2, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -11722,10 +11722,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0484191
+end K3_0476899
 
-/-! ### K3_0484425: status `holdout` via `unresolved` -/
-namespace K3_0484425
+/-! ### K3_0477133: status `holdout` via `unresolved` -/
+namespace K3_0477133
 
 def M0 : Mat2 := ⟨0, 2, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -11736,10 +11736,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0484425
+end K3_0477133
 
-/-! ### K3_0484496: status `holdout` via `unresolved` -/
-namespace K3_0484496
+/-! ### K3_0477204: status `holdout` via `unresolved` -/
+namespace K3_0477204
 
 def M0 : Mat2 := ⟨0, 2, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -11750,10 +11750,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0484496
+end K3_0477204
 
-/-! ### K3_0484499: status `holdout` via `unresolved` -/
-namespace K3_0484499
+/-! ### K3_0477207: status `holdout` via `unresolved` -/
+namespace K3_0477207
 
 def M0 : Mat2 := ⟨0, 2, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -11764,10 +11764,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0484499
+end K3_0477207
 
-/-! ### K3_0484511: status `holdout` via `unresolved` -/
-namespace K3_0484511
+/-! ### K3_0477219: status `holdout` via `unresolved` -/
+namespace K3_0477219
 
 def M0 : Mat2 := ⟨0, 2, 2, 0⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -11778,10 +11778,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0484511
+end K3_0477219
 
-/-! ### K3_0486223: status `holdout` via `unresolved` -/
-namespace K3_0486223
+/-! ### K3_0478931: status `holdout` via `unresolved` -/
+namespace K3_0478931
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -2, 1⟩
@@ -11792,10 +11792,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0486223
+end K3_0478931
 
-/-! ### K3_0486510: status `holdout` via `unresolved` -/
-namespace K3_0486510
+/-! ### K3_0479218: status `holdout` via `unresolved` -/
+namespace K3_0479218
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, -2⟩
@@ -11806,10 +11806,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0486510
+end K3_0479218
 
-/-! ### K3_0486525: status `holdout` via `unresolved` -/
-namespace K3_0486525
+/-! ### K3_0479233: status `holdout` via `unresolved` -/
+namespace K3_0479233
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, -2⟩
@@ -11820,10 +11820,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0486525
+end K3_0479233
 
-/-! ### K3_0486988: status `holdout` via `unresolved` -/
-namespace K3_0486988
+/-! ### K3_0479696: status `holdout` via `unresolved` -/
+namespace K3_0479696
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -11834,10 +11834,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0486988
+end K3_0479696
 
-/-! ### K3_0486989: status `holdout` via `unresolved` -/
-namespace K3_0486989
+/-! ### K3_0479697: status `holdout` via `unresolved` -/
+namespace K3_0479697
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -11848,10 +11848,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0486989
+end K3_0479697
 
-/-! ### K3_0487029: status `holdout` via `unresolved` -/
-namespace K3_0487029
+/-! ### K3_0479737: status `holdout` via `unresolved` -/
+namespace K3_0479737
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -11862,10 +11862,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0487029
+end K3_0479737
 
-/-! ### K3_0487063: status `holdout` via `unresolved` -/
-namespace K3_0487063
+/-! ### K3_0479771: status `holdout` via `unresolved` -/
+namespace K3_0479771
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -11876,10 +11876,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0487063
+end K3_0479771
 
-/-! ### K3_0487087: status `holdout` via `unresolved` -/
-namespace K3_0487087
+/-! ### K3_0479795: status `holdout` via `unresolved` -/
+namespace K3_0479795
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -11890,10 +11890,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0487087
+end K3_0479795
 
-/-! ### K3_0487088: status `holdout` via `unresolved` -/
-namespace K3_0487088
+/-! ### K3_0479796: status `holdout` via `unresolved` -/
+namespace K3_0479796
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -11904,10 +11904,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0487088
+end K3_0479796
 
-/-! ### K3_0487121: status `holdout` via `unresolved` -/
-namespace K3_0487121
+/-! ### K3_0479829: status `holdout` via `unresolved` -/
+namespace K3_0479829
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -11918,10 +11918,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0487121
+end K3_0479829
 
-/-! ### K3_0487128: status `holdout` via `unresolved` -/
-namespace K3_0487128
+/-! ### K3_0479836: status `holdout` via `unresolved` -/
+namespace K3_0479836
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -11932,10 +11932,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0487128
+end K3_0479836
 
-/-! ### K3_0487129: status `holdout` via `unresolved` -/
-namespace K3_0487129
+/-! ### K3_0479837: status `holdout` via `unresolved` -/
+namespace K3_0479837
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -11946,10 +11946,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0487129
+end K3_0479837
 
-/-! ### K3_0487270: status `holdout` via `unresolved` -/
-namespace K3_0487270
+/-! ### K3_0479978: status `holdout` via `unresolved` -/
+namespace K3_0479978
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 0, -2⟩
@@ -11960,10 +11960,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0487270
+end K3_0479978
 
-/-! ### K3_0487544: status `holdout` via `unresolved` -/
-namespace K3_0487544
+/-! ### K3_0480252: status `holdout` via `unresolved` -/
+namespace K3_0480252
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -11974,10 +11974,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0487544
+end K3_0480252
 
-/-! ### K3_0487619: status `holdout` via `unresolved` -/
-namespace K3_0487619
+/-! ### K3_0480327: status `holdout` via `unresolved` -/
+namespace K3_0480327
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -11988,10 +11988,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0487619
+end K3_0480327
 
-/-! ### K3_0487944: status `holdout` via `unresolved` -/
-namespace K3_0487944
+/-! ### K3_0480652: status `holdout` via `unresolved` -/
+namespace K3_0480652
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -12002,10 +12002,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0487944
+end K3_0480652
 
-/-! ### K3_0488011: status `holdout` via `unresolved` -/
-namespace K3_0488011
+/-! ### K3_0480719: status `holdout` via `unresolved` -/
+namespace K3_0480719
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -12016,10 +12016,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0488011
+end K3_0480719
 
-/-! ### K3_0488043: status `holdout` via `unresolved` -/
-namespace K3_0488043
+/-! ### K3_0480751: status `holdout` via `unresolved` -/
+namespace K3_0480751
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -12030,10 +12030,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0488043
+end K3_0480751
 
-/-! ### K3_0488247: status `holdout` via `unresolved` -/
-namespace K3_0488247
+/-! ### K3_0480955: status `holdout` via `unresolved` -/
+namespace K3_0480955
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -1⟩
@@ -12044,10 +12044,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0488247
+end K3_0480955
 
-/-! ### K3_0489045: status `holdout` via `unresolved` -/
-namespace K3_0489045
+/-! ### K3_0481753: status `holdout` via `unresolved` -/
+namespace K3_0481753
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 1⟩
@@ -12058,10 +12058,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0489045
+end K3_0481753
 
-/-! ### K3_0489086: status `holdout` via `unresolved` -/
-namespace K3_0489086
+/-! ### K3_0481794: status `holdout` via `unresolved` -/
+namespace K3_0481794
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 1⟩
@@ -12072,10 +12072,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0489086
+end K3_0481794
 
-/-! ### K3_0489102: status `holdout` via `unresolved` -/
-namespace K3_0489102
+/-! ### K3_0481810: status `holdout` via `unresolved` -/
+namespace K3_0481810
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 1⟩
@@ -12086,10 +12086,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0489102
+end K3_0481810
 
-/-! ### K3_0489210: status `holdout` via `unresolved` -/
-namespace K3_0489210
+/-! ### K3_0481918: status `holdout` via `unresolved` -/
+namespace K3_0481918
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 2⟩
@@ -12100,10 +12100,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0489210
+end K3_0481918
 
-/-! ### K3_0489251: status `holdout` via `unresolved` -/
-namespace K3_0489251
+/-! ### K3_0481959: status `holdout` via `unresolved` -/
+namespace K3_0481959
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 2⟩
@@ -12114,10 +12114,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0489251
+end K3_0481959
 
-/-! ### K3_0489284: status `holdout` via `unresolved` -/
-namespace K3_0489284
+/-! ### K3_0481992: status `holdout` via `unresolved` -/
+namespace K3_0481992
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, -2⟩
@@ -12128,10 +12128,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0489284
+end K3_0481992
 
-/-! ### K3_0489474: status `holdout` via `unresolved` -/
-namespace K3_0489474
+/-! ### K3_0482182: status `holdout` via `unresolved` -/
+namespace K3_0482182
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -12142,10 +12142,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0489474
+end K3_0482182
 
-/-! ### K3_0489509: status `holdout` via `unresolved` -/
-namespace K3_0489509
+/-! ### K3_0482217: status `holdout` via `unresolved` -/
+namespace K3_0482217
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -12156,10 +12156,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0489509
+end K3_0482217
 
-/-! ### K3_0489529: status `holdout` via `unresolved` -/
-namespace K3_0489529
+/-! ### K3_0482237: status `holdout` via `unresolved` -/
+namespace K3_0482237
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -12170,10 +12170,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0489529
+end K3_0482237
 
-/-! ### K3_0489530: status `holdout` via `unresolved` -/
-namespace K3_0489530
+/-! ### K3_0482238: status `holdout` via `unresolved` -/
+namespace K3_0482238
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -12184,10 +12184,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0489530
+end K3_0482238
 
-/-! ### K3_0489816: status `holdout` via `unresolved` -/
-namespace K3_0489816
+/-! ### K3_0482524: status `holdout` via `unresolved` -/
+namespace K3_0482524
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 0, -2⟩
@@ -12198,10 +12198,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0489816
+end K3_0482524
 
-/-! ### K3_0490190: status `holdout` via `unresolved` -/
-namespace K3_0490190
+/-! ### K3_0482898: status `holdout` via `unresolved` -/
+namespace K3_0482898
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 2⟩
@@ -12212,10 +12212,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0490190
+end K3_0482898
 
-/-! ### K3_0490193: status `holdout` via `unresolved` -/
-namespace K3_0490193
+/-! ### K3_0482901: status `holdout` via `unresolved` -/
+namespace K3_0482901
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 2⟩
@@ -12226,10 +12226,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0490193
+end K3_0482901
 
-/-! ### K3_0490888: status `holdout` via `unresolved` -/
-namespace K3_0490888
+/-! ### K3_0483596: status `holdout` via `unresolved` -/
+namespace K3_0483596
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -12240,10 +12240,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0490888
+end K3_0483596
 
-/-! ### K3_0490889: status `holdout` via `unresolved` -/
-namespace K3_0490889
+/-! ### K3_0483597: status `holdout` via `unresolved` -/
+namespace K3_0483597
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -12254,10 +12254,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0490889
+end K3_0483597
 
-/-! ### K3_0490923: status `holdout` via `unresolved` -/
-namespace K3_0490923
+/-! ### K3_0483631: status `holdout` via `unresolved` -/
+namespace K3_0483631
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -12268,10 +12268,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0490923
+end K3_0483631
 
-/-! ### K3_0490925: status `holdout` via `unresolved` -/
-namespace K3_0490925
+/-! ### K3_0483633: status `holdout` via `unresolved` -/
+namespace K3_0483633
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -12282,10 +12282,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0490925
+end K3_0483633
 
-/-! ### K3_0490976: status `holdout` via `unresolved` -/
-namespace K3_0490976
+/-! ### K3_0483684: status `holdout` via `unresolved` -/
+namespace K3_0483684
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -12296,10 +12296,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0490976
+end K3_0483684
 
-/-! ### K3_0490980: status `holdout` via `unresolved` -/
-namespace K3_0490980
+/-! ### K3_0483688: status `holdout` via `unresolved` -/
+namespace K3_0483688
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -12310,10 +12310,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0490980
+end K3_0483688
 
-/-! ### K3_0491057: status `holdout` via `unresolved` -/
-namespace K3_0491057
+/-! ### K3_0483765: status `holdout` via `unresolved` -/
+namespace K3_0483765
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -12324,10 +12324,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0491057
+end K3_0483765
 
-/-! ### K3_0492381: status `holdout` via `unresolved` -/
-namespace K3_0492381
+/-! ### K3_0485089: status `holdout` via `unresolved` -/
+namespace K3_0485089
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, 0, 2, -2⟩
@@ -12338,10 +12338,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0492381
+end K3_0485089
 
-/-! ### K3_0492529: status `holdout` via `unresolved` -/
-namespace K3_0492529
+/-! ### K3_0485237: status `holdout` via `unresolved` -/
+namespace K3_0485237
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, 0, 2, 1⟩
@@ -12352,10 +12352,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0492529
+end K3_0485237
 
-/-! ### K3_0492560: status `holdout` via `unresolved` -/
-namespace K3_0492560
+/-! ### K3_0485268: status `holdout` via `unresolved` -/
+namespace K3_0485268
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, 0, 2, 1⟩
@@ -12366,10 +12366,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0492560
+end K3_0485268
 
-/-! ### K3_0492915: status `holdout` via `unresolved` -/
-namespace K3_0492915
+/-! ### K3_0485623: status `holdout` via `unresolved` -/
+namespace K3_0485623
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, 1, 1, 1⟩
@@ -12380,10 +12380,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0492915
+end K3_0485623
 
-/-! ### K3_0493270: status `holdout` via `unresolved` -/
-namespace K3_0493270
+/-! ### K3_0485978: status `holdout` via `unresolved` -/
+namespace K3_0485978
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 1⟩
@@ -12394,10 +12394,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0493270
+end K3_0485978
 
-/-! ### K3_0493357: status `holdout` via `unresolved` -/
-namespace K3_0493357
+/-! ### K3_0486065: status `holdout` via `unresolved` -/
+namespace K3_0486065
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -12408,10 +12408,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0493357
+end K3_0486065
 
-/-! ### K3_0493362: status `holdout` via `unresolved` -/
-namespace K3_0493362
+/-! ### K3_0486070: status `holdout` via `unresolved` -/
+namespace K3_0486070
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -12422,10 +12422,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0493362
+end K3_0486070
 
-/-! ### K3_0493364: status `holdout` via `unresolved` -/
-namespace K3_0493364
+/-! ### K3_0486072: status `holdout` via `unresolved` -/
+namespace K3_0486072
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -12436,10 +12436,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0493364
+end K3_0486072
 
-/-! ### K3_0493365: status `holdout` via `unresolved` -/
-namespace K3_0493365
+/-! ### K3_0486073: status `holdout` via `unresolved` -/
+namespace K3_0486073
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -12450,10 +12450,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0493365
+end K3_0486073
 
-/-! ### K3_0493372: status `holdout` via `unresolved` -/
-namespace K3_0493372
+/-! ### K3_0486080: status `holdout` via `unresolved` -/
+namespace K3_0486080
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -12464,10 +12464,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0493372
+end K3_0486080
 
-/-! ### K3_0493373: status `holdout` via `unresolved` -/
-namespace K3_0493373
+/-! ### K3_0486081: status `holdout` via `unresolved` -/
+namespace K3_0486081
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -12478,10 +12478,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0493373
+end K3_0486081
 
-/-! ### K3_0493376: status `holdout` via `unresolved` -/
-namespace K3_0493376
+/-! ### K3_0486084: status `holdout` via `unresolved` -/
+namespace K3_0486084
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -12492,10 +12492,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0493376
+end K3_0486084
 
-/-! ### K3_0493424: status `holdout` via `unresolved` -/
-namespace K3_0493424
+/-! ### K3_0486132: status `holdout` via `unresolved` -/
+namespace K3_0486132
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -12506,10 +12506,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0493424
+end K3_0486132
 
-/-! ### K3_0493434: status `holdout` via `unresolved` -/
-namespace K3_0493434
+/-! ### K3_0486142: status `holdout` via `unresolved` -/
+namespace K3_0486142
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -12520,10 +12520,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0493434
+end K3_0486142
 
-/-! ### K3_0493736: status `holdout` via `unresolved` -/
-namespace K3_0493736
+/-! ### K3_0486444: status `holdout` via `unresolved` -/
+namespace K3_0486444
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 1⟩
@@ -12534,10 +12534,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0493736
+end K3_0486444
 
-/-! ### K3_0493739: status `holdout` via `unresolved` -/
-namespace K3_0493739
+/-! ### K3_0486447: status `holdout` via `unresolved` -/
+namespace K3_0486447
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 1⟩
@@ -12548,10 +12548,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0493739
+end K3_0486447
 
-/-! ### K3_0493810: status `holdout` via `unresolved` -/
-namespace K3_0493810
+/-! ### K3_0486518: status `holdout` via `unresolved` -/
+namespace K3_0486518
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -12562,10 +12562,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0493810
+end K3_0486518
 
-/-! ### K3_0493811: status `holdout` via `unresolved` -/
-namespace K3_0493811
+/-! ### K3_0486519: status `holdout` via `unresolved` -/
+namespace K3_0486519
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -12576,10 +12576,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0493811
+end K3_0486519
 
-/-! ### K3_0494052: status `holdout` via `unresolved` -/
-namespace K3_0494052
+/-! ### K3_0486760: status `holdout` via `unresolved` -/
+namespace K3_0486760
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -12590,10 +12590,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0494052
+end K3_0486760
 
-/-! ### K3_0494053: status `holdout` via `unresolved` -/
-namespace K3_0494053
+/-! ### K3_0486761: status `holdout` via `unresolved` -/
+namespace K3_0486761
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -12604,10 +12604,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0494053
+end K3_0486761
 
-/-! ### K3_0494756: status `holdout` via `unresolved` -/
-namespace K3_0494756
+/-! ### K3_0487464: status `holdout` via `unresolved` -/
+namespace K3_0487464
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -2, 1, 1⟩
@@ -12618,10 +12618,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0494756
+end K3_0487464
 
-/-! ### K3_0495321: status `holdout` via `unresolved` -/
-namespace K3_0495321
+/-! ### K3_0488029: status `holdout` via `unresolved` -/
+namespace K3_0488029
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -1, 0, -2⟩
@@ -12632,10 +12632,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0495321
+end K3_0488029
 
-/-! ### K3_0495662: status `holdout` via `unresolved` -/
-namespace K3_0495662
+/-! ### K3_0488370: status `holdout` via `unresolved` -/
+namespace K3_0488370
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -1, 1, 2⟩
@@ -12646,10 +12646,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0495662
+end K3_0488370
 
-/-! ### K3_0495665: status `holdout` via `unresolved` -/
-namespace K3_0495665
+/-! ### K3_0488373: status `holdout` via `unresolved` -/
+namespace K3_0488373
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -1, 1, 2⟩
@@ -12660,10 +12660,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0495665
+end K3_0488373
 
-/-! ### K3_0495674: status `holdout` via `unresolved` -/
-namespace K3_0495674
+/-! ### K3_0488382: status `holdout` via `unresolved` -/
+namespace K3_0488382
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -1, 1, 2⟩
@@ -12674,10 +12674,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0495674
+end K3_0488382
 
-/-! ### K3_0495679: status `holdout` via `unresolved` -/
-namespace K3_0495679
+/-! ### K3_0488387: status `holdout` via `unresolved` -/
+namespace K3_0488387
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -1, 1, 2⟩
@@ -12688,10 +12688,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0495679
+end K3_0488387
 
-/-! ### K3_0495717: status `holdout` via `unresolved` -/
-namespace K3_0495717
+/-! ### K3_0488425: status `holdout` via `unresolved` -/
+namespace K3_0488425
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -1, 2, -2⟩
@@ -12702,10 +12702,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0495717
+end K3_0488425
 
-/-! ### K3_0495743: status `holdout` via `unresolved` -/
-namespace K3_0495743
+/-! ### K3_0488451: status `holdout` via `unresolved` -/
+namespace K3_0488451
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -1, 2, -1⟩
@@ -12716,10 +12716,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0495743
+end K3_0488451
 
-/-! ### K3_0495747: status `holdout` via `unresolved` -/
-namespace K3_0495747
+/-! ### K3_0488455: status `holdout` via `unresolved` -/
+namespace K3_0488455
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -1, 2, -1⟩
@@ -12730,10 +12730,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0495747
+end K3_0488455
 
-/-! ### K3_0495754: status `holdout` via `unresolved` -/
-namespace K3_0495754
+/-! ### K3_0488462: status `holdout` via `unresolved` -/
+namespace K3_0488462
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -1, 2, -1⟩
@@ -12744,10 +12744,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0495754
+end K3_0488462
 
-/-! ### K3_0495756: status `holdout` via `unresolved` -/
-namespace K3_0495756
+/-! ### K3_0488464: status `holdout` via `unresolved` -/
+namespace K3_0488464
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -1, 2, -1⟩
@@ -12758,10 +12758,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0495756
+end K3_0488464
 
-/-! ### K3_0495831: status `holdout` via `unresolved` -/
-namespace K3_0495831
+/-! ### K3_0488539: status `holdout` via `unresolved` -/
+namespace K3_0488539
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨2, -1, 2, 2⟩
@@ -12772,10 +12772,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0495831
+end K3_0488539
 
-/-! ### K3_0496162: status `holdout` via `unresolved` -/
-namespace K3_0496162
+/-! ### K3_0488870: status `holdout` via `unresolved` -/
+namespace K3_0488870
 
 def M0 : Mat2 := ⟨1, -2, -2, -2⟩
 def M1 : Mat2 := ⟨2, 1, 2, 1⟩
@@ -12786,10 +12786,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0496162
+end K3_0488870
 
-/-! ### K3_0496909: status `holdout` via `unresolved` -/
-namespace K3_0496909
+/-! ### K3_0489617: status `holdout` via `unresolved` -/
+namespace K3_0489617
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -12800,10 +12800,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0496909
+end K3_0489617
 
-/-! ### K3_0496912: status `holdout` via `unresolved` -/
-namespace K3_0496912
+/-! ### K3_0489620: status `holdout` via `unresolved` -/
+namespace K3_0489620
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -12814,10 +12814,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0496912
+end K3_0489620
 
-/-! ### K3_0496985: status `holdout` via `unresolved` -/
-namespace K3_0496985
+/-! ### K3_0489693: status `holdout` via `unresolved` -/
+namespace K3_0489693
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -12828,10 +12828,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0496985
+end K3_0489693
 
-/-! ### K3_0496987: status `holdout` via `unresolved` -/
-namespace K3_0496987
+/-! ### K3_0489695: status `holdout` via `unresolved` -/
+namespace K3_0489695
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -12842,10 +12842,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0496987
+end K3_0489695
 
-/-! ### K3_0496993: status `holdout` via `unresolved` -/
-namespace K3_0496993
+/-! ### K3_0489701: status `holdout` via `unresolved` -/
+namespace K3_0489701
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -12856,10 +12856,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0496993
+end K3_0489701
 
-/-! ### K3_0496994: status `holdout` via `unresolved` -/
-namespace K3_0496994
+/-! ### K3_0489702: status `holdout` via `unresolved` -/
+namespace K3_0489702
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -12870,10 +12870,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0496994
+end K3_0489702
 
-/-! ### K3_0496998: status `holdout` via `unresolved` -/
-namespace K3_0496998
+/-! ### K3_0489706: status `holdout` via `unresolved` -/
+namespace K3_0489706
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -12884,10 +12884,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0496998
+end K3_0489706
 
-/-! ### K3_0497022: status `holdout` via `unresolved` -/
-namespace K3_0497022
+/-! ### K3_0489730: status `holdout` via `unresolved` -/
+namespace K3_0489730
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -12898,10 +12898,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0497022
+end K3_0489730
 
-/-! ### K3_0497025: status `holdout` via `unresolved` -/
-namespace K3_0497025
+/-! ### K3_0489733: status `holdout` via `unresolved` -/
+namespace K3_0489733
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -12912,10 +12912,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0497025
+end K3_0489733
 
-/-! ### K3_0497032: status `holdout` via `unresolved` -/
-namespace K3_0497032
+/-! ### K3_0489740: status `holdout` via `unresolved` -/
+namespace K3_0489740
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -12926,10 +12926,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0497032
+end K3_0489740
 
-/-! ### K3_0497038: status `holdout` via `unresolved` -/
-namespace K3_0497038
+/-! ### K3_0489746: status `holdout` via `unresolved` -/
+namespace K3_0489746
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -12940,10 +12940,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0497038
+end K3_0489746
 
-/-! ### K3_0497175: status `holdout` via `unresolved` -/
-namespace K3_0497175
+/-! ### K3_0489883: status `holdout` via `unresolved` -/
+namespace K3_0489883
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 0, -2⟩
@@ -12954,10 +12954,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0497175
+end K3_0489883
 
-/-! ### K3_0497818: status `holdout` via `unresolved` -/
-namespace K3_0497818
+/-! ### K3_0490526: status `holdout` via `unresolved` -/
+namespace K3_0490526
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -12968,10 +12968,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0497818
+end K3_0490526
 
-/-! ### K3_0497836: status `holdout` via `unresolved` -/
-namespace K3_0497836
+/-! ### K3_0490544: status `holdout` via `unresolved` -/
+namespace K3_0490544
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -12982,10 +12982,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0497836
+end K3_0490544
 
-/-! ### K3_0497843: status `holdout` via `unresolved` -/
-namespace K3_0497843
+/-! ### K3_0490551: status `holdout` via `unresolved` -/
+namespace K3_0490551
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -12996,10 +12996,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0497843
+end K3_0490551
 
-/-! ### K3_0497850: status `holdout` via `unresolved` -/
-namespace K3_0497850
+/-! ### K3_0490558: status `holdout` via `unresolved` -/
+namespace K3_0490558
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -13010,10 +13010,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0497850
+end K3_0490558
 
-/-! ### K3_0497854: status `holdout` via `unresolved` -/
-namespace K3_0497854
+/-! ### K3_0490562: status `holdout` via `unresolved` -/
+namespace K3_0490562
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -13024,10 +13024,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0497854
+end K3_0490562
 
-/-! ### K3_0498164: status `holdout` via `unresolved` -/
-namespace K3_0498164
+/-! ### K3_0490872: status `holdout` via `unresolved` -/
+namespace K3_0490872
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -13038,10 +13038,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0498164
+end K3_0490872
 
-/-! ### K3_0498405: status `holdout` via `unresolved` -/
-namespace K3_0498405
+/-! ### K3_0491113: status `holdout` via `unresolved` -/
+namespace K3_0491113
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 2, -2⟩
@@ -13052,10 +13052,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0498405
+end K3_0491113
 
-/-! ### K3_0498650: status `holdout` via `unresolved` -/
-namespace K3_0498650
+/-! ### K3_0491358: status `holdout` via `unresolved` -/
+namespace K3_0491358
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 2, 2⟩
@@ -13066,10 +13066,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0498650
+end K3_0491358
 
-/-! ### K3_0498677: status `holdout` via `unresolved` -/
-namespace K3_0498677
+/-! ### K3_0491385: status `holdout` via `unresolved` -/
+namespace K3_0491385
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -2, 2, 2⟩
@@ -13080,10 +13080,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0498677
+end K3_0491385
 
-/-! ### K3_0498756: status `holdout` via `unresolved` -/
-namespace K3_0498756
+/-! ### K3_0491464: status `holdout` via `unresolved` -/
+namespace K3_0491464
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -2⟩
@@ -13094,10 +13094,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0498756
+end K3_0491464
 
-/-! ### K3_0498811: status `holdout` via `unresolved` -/
-namespace K3_0498811
+/-! ### K3_0491519: status `holdout` via `unresolved` -/
+namespace K3_0491519
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -2⟩
@@ -13108,10 +13108,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0498811
+end K3_0491519
 
-/-! ### K3_0498870: status `holdout` via `unresolved` -/
-namespace K3_0498870
+/-! ### K3_0491578: status `holdout` via `unresolved` -/
+namespace K3_0491578
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -13122,10 +13122,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0498870
+end K3_0491578
 
-/-! ### K3_0498907: status `holdout` via `unresolved` -/
-namespace K3_0498907
+/-! ### K3_0491615: status `holdout` via `unresolved` -/
+namespace K3_0491615
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -13136,10 +13136,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0498907
+end K3_0491615
 
-/-! ### K3_0498917: status `holdout` via `unresolved` -/
-namespace K3_0498917
+/-! ### K3_0491625: status `holdout` via `unresolved` -/
+namespace K3_0491625
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -13150,10 +13150,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0498917
+end K3_0491625
 
-/-! ### K3_0498933: status `holdout` via `unresolved` -/
-namespace K3_0498933
+/-! ### K3_0491641: status `holdout` via `unresolved` -/
+namespace K3_0491641
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -13164,10 +13164,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0498933
+end K3_0491641
 
-/-! ### K3_0499064: status `holdout` via `unresolved` -/
-namespace K3_0499064
+/-! ### K3_0491772: status `holdout` via `unresolved` -/
+namespace K3_0491772
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 0, -2⟩
@@ -13178,10 +13178,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0499064
+end K3_0491772
 
-/-! ### K3_0499072: status `holdout` via `unresolved` -/
-namespace K3_0499072
+/-! ### K3_0491780: status `holdout` via `unresolved` -/
+namespace K3_0491780
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 0, -2⟩
@@ -13192,10 +13192,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0499072
+end K3_0491780
 
-/-! ### K3_0499153: status `holdout` via `unresolved` -/
-namespace K3_0499153
+/-! ### K3_0491861: status `holdout` via `unresolved` -/
+namespace K3_0491861
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 0, -2⟩
@@ -13206,10 +13206,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0499153
+end K3_0491861
 
-/-! ### K3_0499285: status `holdout` via `unresolved` -/
-namespace K3_0499285
+/-! ### K3_0491993: status `holdout` via `unresolved` -/
+namespace K3_0491993
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -13220,10 +13220,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0499285
+end K3_0491993
 
-/-! ### K3_0499287: status `holdout` via `unresolved` -/
-namespace K3_0499287
+/-! ### K3_0491995: status `holdout` via `unresolved` -/
+namespace K3_0491995
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -13234,10 +13234,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0499287
+end K3_0491995
 
-/-! ### K3_0499399: status `holdout` via `unresolved` -/
-namespace K3_0499399
+/-! ### K3_0492107: status `holdout` via `unresolved` -/
+namespace K3_0492107
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 0, 2⟩
@@ -13248,10 +13248,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0499399
+end K3_0492107
 
-/-! ### K3_0499478: status `holdout` via `unresolved` -/
-namespace K3_0499478
+/-! ### K3_0492186: status `holdout` via `unresolved` -/
+namespace K3_0492186
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 0, 2⟩
@@ -13262,10 +13262,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0499478
+end K3_0492186
 
-/-! ### K3_0499844: status `holdout` via `unresolved` -/
-namespace K3_0499844
+/-! ### K3_0492552: status `holdout` via `unresolved` -/
+namespace K3_0492552
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -13276,10 +13276,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0499844
+end K3_0492552
 
-/-! ### K3_0499861: status `holdout` via `unresolved` -/
-namespace K3_0499861
+/-! ### K3_0492569: status `holdout` via `unresolved` -/
+namespace K3_0492569
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -13290,10 +13290,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0499861
+end K3_0492569
 
-/-! ### K3_0499919: status `holdout` via `unresolved` -/
-namespace K3_0499919
+/-! ### K3_0492627: status `holdout` via `unresolved` -/
+namespace K3_0492627
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -13304,10 +13304,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0499919
+end K3_0492627
 
-/-! ### K3_0499933: status `holdout` via `unresolved` -/
-namespace K3_0499933
+/-! ### K3_0492641: status `holdout` via `unresolved` -/
+namespace K3_0492641
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -13318,10 +13318,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0499933
+end K3_0492641
 
-/-! ### K3_0499937: status `holdout` via `unresolved` -/
-namespace K3_0499937
+/-! ### K3_0492645: status `holdout` via `unresolved` -/
+namespace K3_0492645
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -13332,10 +13332,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0499937
+end K3_0492645
 
-/-! ### K3_0500258: status `holdout` via `unresolved` -/
-namespace K3_0500258
+/-! ### K3_0492966: status `holdout` via `unresolved` -/
+namespace K3_0492966
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, 0, 0, 2⟩
@@ -13346,10 +13346,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0500258
+end K3_0492966
 
-/-! ### K3_0500307: status `holdout` via `unresolved` -/
-namespace K3_0500307
+/-! ### K3_0493015: status `holdout` via `unresolved` -/
+namespace K3_0493015
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, 0, 1, -2⟩
@@ -13360,10 +13360,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0500307
+end K3_0493015
 
-/-! ### K3_0500319: status `holdout` via `unresolved` -/
-namespace K3_0500319
+/-! ### K3_0493027: status `holdout` via `unresolved` -/
+namespace K3_0493027
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, 0, 1, -2⟩
@@ -13374,10 +13374,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0500319
+end K3_0493027
 
-/-! ### K3_0500546: status `holdout` via `unresolved` -/
-namespace K3_0500546
+/-! ### K3_0493254: status `holdout` via `unresolved` -/
+namespace K3_0493254
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, 0, 2, -2⟩
@@ -13388,10 +13388,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0500546
+end K3_0493254
 
-/-! ### K3_0500826: status `holdout` via `unresolved` -/
-namespace K3_0500826
+/-! ### K3_0493534: status `holdout` via `unresolved` -/
+namespace K3_0493534
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, -2⟩
@@ -13402,10 +13402,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0500826
+end K3_0493534
 
-/-! ### K3_0500936: status `holdout` via `unresolved` -/
-namespace K3_0500936
+/-! ### K3_0493644: status `holdout` via `unresolved` -/
+namespace K3_0493644
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -13416,10 +13416,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0500936
+end K3_0493644
 
-/-! ### K3_0500949: status `holdout` via `unresolved` -/
-namespace K3_0500949
+/-! ### K3_0493657: status `holdout` via `unresolved` -/
+namespace K3_0493657
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -13430,10 +13430,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0500949
+end K3_0493657
 
-/-! ### K3_0500959: status `holdout` via `unresolved` -/
-namespace K3_0500959
+/-! ### K3_0493667: status `holdout` via `unresolved` -/
+namespace K3_0493667
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -13444,10 +13444,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0500959
+end K3_0493667
 
-/-! ### K3_0500973: status `holdout` via `unresolved` -/
-namespace K3_0500973
+/-! ### K3_0493681: status `holdout` via `unresolved` -/
+namespace K3_0493681
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -13458,10 +13458,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0500973
+end K3_0493681
 
-/-! ### K3_0501055: status `holdout` via `unresolved` -/
-namespace K3_0501055
+/-! ### K3_0493763: status `holdout` via `unresolved` -/
+namespace K3_0493763
 
 def M0 : Mat2 := ⟨1, -2, -2, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -13472,10 +13472,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0501055
+end K3_0493763
 
-/-! ### K3_0501661: status `holdout` via `unresolved` -/
-namespace K3_0501661
+/-! ### K3_0494369: status `holdout` via `unresolved` -/
+namespace K3_0494369
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -2, -1, -2⟩
@@ -13486,10 +13486,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0501661
+end K3_0494369
 
-/-! ### K3_0501807: status `holdout` via `unresolved` -/
-namespace K3_0501807
+/-! ### K3_0494515: status `holdout` via `unresolved` -/
+namespace K3_0494515
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -2, -1, -1⟩
@@ -13500,10 +13500,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0501807
+end K3_0494515
 
-/-! ### K3_0501989: status `holdout` via `unresolved` -/
-namespace K3_0501989
+/-! ### K3_0494697: status `holdout` via `unresolved` -/
+namespace K3_0494697
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -13514,10 +13514,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0501989
+end K3_0494697
 
-/-! ### K3_0502070: status `holdout` via `unresolved` -/
-namespace K3_0502070
+/-! ### K3_0494778: status `holdout` via `unresolved` -/
+namespace K3_0494778
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -13528,10 +13528,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0502070
+end K3_0494778
 
-/-! ### K3_0502073: status `holdout` via `unresolved` -/
-namespace K3_0502073
+/-! ### K3_0494781: status `holdout` via `unresolved` -/
+namespace K3_0494781
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -13542,10 +13542,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0502073
+end K3_0494781
 
-/-! ### K3_0502106: status `holdout` via `unresolved` -/
-namespace K3_0502106
+/-! ### K3_0494814: status `holdout` via `unresolved` -/
+namespace K3_0494814
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -13556,10 +13556,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0502106
+end K3_0494814
 
-/-! ### K3_0502107: status `holdout` via `unresolved` -/
-namespace K3_0502107
+/-! ### K3_0494815: status `holdout` via `unresolved` -/
+namespace K3_0494815
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -13570,10 +13570,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0502107
+end K3_0494815
 
-/-! ### K3_0502108: status `holdout` via `unresolved` -/
-namespace K3_0502108
+/-! ### K3_0494816: status `holdout` via `unresolved` -/
+namespace K3_0494816
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -13584,10 +13584,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0502108
+end K3_0494816
 
-/-! ### K3_0502113: status `holdout` via `unresolved` -/
-namespace K3_0502113
+/-! ### K3_0494821: status `holdout` via `unresolved` -/
+namespace K3_0494821
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -13598,10 +13598,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0502113
+end K3_0494821
 
-/-! ### K3_0502114: status `holdout` via `unresolved` -/
-namespace K3_0502114
+/-! ### K3_0494822: status `holdout` via `unresolved` -/
+namespace K3_0494822
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -13612,10 +13612,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0502114
+end K3_0494822
 
-/-! ### K3_0502116: status `holdout` via `unresolved` -/
-namespace K3_0502116
+/-! ### K3_0494824: status `holdout` via `unresolved` -/
+namespace K3_0494824
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -13626,10 +13626,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0502116
+end K3_0494824
 
-/-! ### K3_0502117: status `holdout` via `unresolved` -/
-namespace K3_0502117
+/-! ### K3_0494825: status `holdout` via `unresolved` -/
+namespace K3_0494825
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -13640,10 +13640,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0502117
+end K3_0494825
 
-/-! ### K3_0502118: status `holdout` via `unresolved` -/
-namespace K3_0502118
+/-! ### K3_0494826: status `holdout` via `unresolved` -/
+namespace K3_0494826
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -13654,10 +13654,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0502118
+end K3_0494826
 
-/-! ### K3_0502141: status `holdout` via `unresolved` -/
-namespace K3_0502141
+/-! ### K3_0494849: status `holdout` via `unresolved` -/
+namespace K3_0494849
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -13668,10 +13668,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0502141
+end K3_0494849
 
-/-! ### K3_0502164: status `holdout` via `unresolved` -/
-namespace K3_0502164
+/-! ### K3_0494872: status `holdout` via `unresolved` -/
+namespace K3_0494872
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -13682,10 +13682,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0502164
+end K3_0494872
 
-/-! ### K3_0502178: status `holdout` via `unresolved` -/
-namespace K3_0502178
+/-! ### K3_0494886: status `holdout` via `unresolved` -/
+namespace K3_0494886
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -13696,10 +13696,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0502178
+end K3_0494886
 
-/-! ### K3_0502199: status `holdout` via `unresolved` -/
-namespace K3_0502199
+/-! ### K3_0494907: status `holdout` via `unresolved` -/
+namespace K3_0494907
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -13710,10 +13710,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0502199
+end K3_0494907
 
-/-! ### K3_0502207: status `holdout` via `unresolved` -/
-namespace K3_0502207
+/-! ### K3_0494915: status `holdout` via `unresolved` -/
+namespace K3_0494915
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -13724,10 +13724,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0502207
+end K3_0494915
 
-/-! ### K3_0502222: status `holdout` via `unresolved` -/
-namespace K3_0502222
+/-! ### K3_0494930: status `holdout` via `unresolved` -/
+namespace K3_0494930
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -13738,10 +13738,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0502222
+end K3_0494930
 
-/-! ### K3_0502225: status `holdout` via `unresolved` -/
-namespace K3_0502225
+/-! ### K3_0494933: status `holdout` via `unresolved` -/
+namespace K3_0494933
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -13752,10 +13752,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0502225
+end K3_0494933
 
-/-! ### K3_0502226: status `holdout` via `unresolved` -/
-namespace K3_0502226
+/-! ### K3_0494934: status `holdout` via `unresolved` -/
+namespace K3_0494934
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -13766,10 +13766,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0502226
+end K3_0494934
 
-/-! ### K3_0502233: status `holdout` via `unresolved` -/
-namespace K3_0502233
+/-! ### K3_0494941: status `holdout` via `unresolved` -/
+namespace K3_0494941
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -13780,10 +13780,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0502233
+end K3_0494941
 
-/-! ### K3_0502904: status `holdout` via `unresolved` -/
-namespace K3_0502904
+/-! ### K3_0495612: status `holdout` via `unresolved` -/
+namespace K3_0495612
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -13794,10 +13794,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0502904
+end K3_0495612
 
-/-! ### K3_0503975: status `holdout` via `unresolved` -/
-namespace K3_0503975
+/-! ### K3_0496683: status `holdout` via `unresolved` -/
+namespace K3_0496683
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -13808,10 +13808,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0503975
+end K3_0496683
 
-/-! ### K3_0503985: status `holdout` via `unresolved` -/
-namespace K3_0503985
+/-! ### K3_0496693: status `holdout` via `unresolved` -/
+namespace K3_0496693
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -13822,10 +13822,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0503985
+end K3_0496693
 
-/-! ### K3_0504009: status `holdout` via `unresolved` -/
-namespace K3_0504009
+/-! ### K3_0496717: status `holdout` via `unresolved` -/
+namespace K3_0496717
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -13836,10 +13836,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0504009
+end K3_0496717
 
-/-! ### K3_0504078: status `holdout` via `unresolved` -/
-namespace K3_0504078
+/-! ### K3_0496786: status `holdout` via `unresolved` -/
+namespace K3_0496786
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -13850,10 +13850,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0504078
+end K3_0496786
 
-/-! ### K3_0504086: status `holdout` via `unresolved` -/
-namespace K3_0504086
+/-! ### K3_0496794: status `holdout` via `unresolved` -/
+namespace K3_0496794
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -13864,10 +13864,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0504086
+end K3_0496794
 
-/-! ### K3_0505032: status `holdout` via `unresolved` -/
-namespace K3_0505032
+/-! ### K3_0497740: status `holdout` via `unresolved` -/
+namespace K3_0497740
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -13878,10 +13878,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0505032
+end K3_0497740
 
-/-! ### K3_0505884: status `holdout` via `unresolved` -/
-namespace K3_0505884
+/-! ### K3_0498592: status `holdout` via `unresolved` -/
+namespace K3_0498592
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, 1, 1, -2⟩
@@ -13892,10 +13892,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0505884
+end K3_0498592
 
-/-! ### K3_0506093: status `holdout` via `unresolved` -/
-namespace K3_0506093
+/-! ### K3_0498801: status `holdout` via `unresolved` -/
+namespace K3_0498801
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -13906,10 +13906,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0506093
+end K3_0498801
 
-/-! ### K3_0506141: status `holdout` via `unresolved` -/
-namespace K3_0506141
+/-! ### K3_0498849: status `holdout` via `unresolved` -/
+namespace K3_0498849
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -13920,10 +13920,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0506141
+end K3_0498849
 
-/-! ### K3_0506192: status `holdout` via `unresolved` -/
-namespace K3_0506192
+/-! ### K3_0498900: status `holdout` via `unresolved` -/
+namespace K3_0498900
 
 def M0 : Mat2 := ⟨1, -2, -2, 1⟩
 def M1 : Mat2 := ⟨2, -2, -2, -2⟩
@@ -13934,10 +13934,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0506192
+end K3_0498900
 
-/-! ### K3_0506670: status `holdout` via `unresolved` -/
-namespace K3_0506670
+/-! ### K3_0499378: status `holdout` via `unresolved` -/
+namespace K3_0499378
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, -1, -2⟩
@@ -13948,10 +13948,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0506670
+end K3_0499378
 
-/-! ### K3_0506689: status `holdout` via `unresolved` -/
-namespace K3_0506689
+/-! ### K3_0499397: status `holdout` via `unresolved` -/
+namespace K3_0499397
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, -1, -2⟩
@@ -13962,10 +13962,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0506689
+end K3_0499397
 
-/-! ### K3_0506858: status `holdout` via `unresolved` -/
-namespace K3_0506858
+/-! ### K3_0499566: status `holdout` via `unresolved` -/
+namespace K3_0499566
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, -1, -1⟩
@@ -13976,10 +13976,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0506858
+end K3_0499566
 
-/-! ### K3_0506979: status `holdout` via `unresolved` -/
-namespace K3_0506979
+/-! ### K3_0499687: status `holdout` via `unresolved` -/
+namespace K3_0499687
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, -1, -1⟩
@@ -13990,10 +13990,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0506979
+end K3_0499687
 
-/-! ### K3_0507044: status `holdout` via `unresolved` -/
-namespace K3_0507044
+/-! ### K3_0499752: status `holdout` via `unresolved` -/
+namespace K3_0499752
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -14004,10 +14004,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0507044
+end K3_0499752
 
-/-! ### K3_0507063: status `holdout` via `unresolved` -/
-namespace K3_0507063
+/-! ### K3_0499771: status `holdout` via `unresolved` -/
+namespace K3_0499771
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -14018,10 +14018,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0507063
+end K3_0499771
 
-/-! ### K3_0507165: status `holdout` via `unresolved` -/
-namespace K3_0507165
+/-! ### K3_0499873: status `holdout` via `unresolved` -/
+namespace K3_0499873
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -14032,10 +14032,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0507165
+end K3_0499873
 
-/-! ### K3_0507193: status `holdout` via `unresolved` -/
-namespace K3_0507193
+/-! ### K3_0499901: status `holdout` via `unresolved` -/
+namespace K3_0499901
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -14046,10 +14046,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0507193
+end K3_0499901
 
-/-! ### K3_0507196: status `holdout` via `unresolved` -/
-namespace K3_0507196
+/-! ### K3_0499904: status `holdout` via `unresolved` -/
+namespace K3_0499904
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -14060,10 +14060,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0507196
+end K3_0499904
 
-/-! ### K3_0507205: status `holdout` via `unresolved` -/
-namespace K3_0507205
+/-! ### K3_0499913: status `holdout` via `unresolved` -/
+namespace K3_0499913
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -14074,10 +14074,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0507205
+end K3_0499913
 
-/-! ### K3_0507229: status `holdout` via `unresolved` -/
-namespace K3_0507229
+/-! ### K3_0499937: status `holdout` via `unresolved` -/
+namespace K3_0499937
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -14088,10 +14088,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0507229
+end K3_0499937
 
-/-! ### K3_0507230: status `holdout` via `unresolved` -/
-namespace K3_0507230
+/-! ### K3_0499938: status `holdout` via `unresolved` -/
+namespace K3_0499938
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -14102,10 +14102,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0507230
+end K3_0499938
 
-/-! ### K3_0507231: status `holdout` via `unresolved` -/
-namespace K3_0507231
+/-! ### K3_0499939: status `holdout` via `unresolved` -/
+namespace K3_0499939
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -14116,10 +14116,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0507231
+end K3_0499939
 
-/-! ### K3_0507265: status `holdout` via `unresolved` -/
-namespace K3_0507265
+/-! ### K3_0499973: status `holdout` via `unresolved` -/
+namespace K3_0499973
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -14130,10 +14130,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0507265
+end K3_0499973
 
-/-! ### K3_0507273: status `holdout` via `unresolved` -/
-namespace K3_0507273
+/-! ### K3_0499981: status `holdout` via `unresolved` -/
+namespace K3_0499981
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -14144,10 +14144,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0507273
+end K3_0499981
 
-/-! ### K3_0507279: status `holdout` via `unresolved` -/
-namespace K3_0507279
+/-! ### K3_0499987: status `holdout` via `unresolved` -/
+namespace K3_0499987
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -14158,10 +14158,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0507279
+end K3_0499987
 
-/-! ### K3_0507289: status `holdout` via `unresolved` -/
-namespace K3_0507289
+/-! ### K3_0499997: status `holdout` via `unresolved` -/
+namespace K3_0499997
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -14172,10 +14172,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0507289
+end K3_0499997
 
-/-! ### K3_0507327: status `holdout` via `unresolved` -/
-namespace K3_0507327
+/-! ### K3_0500035: status `holdout` via `unresolved` -/
+namespace K3_0500035
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -14186,10 +14186,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0507327
+end K3_0500035
 
-/-! ### K3_0507331: status `holdout` via `unresolved` -/
-namespace K3_0507331
+/-! ### K3_0500039: status `holdout` via `unresolved` -/
+namespace K3_0500039
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -14200,10 +14200,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0507331
+end K3_0500039
 
-/-! ### K3_0507336: status `holdout` via `unresolved` -/
-namespace K3_0507336
+/-! ### K3_0500044: status `holdout` via `unresolved` -/
+namespace K3_0500044
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -14214,10 +14214,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0507336
+end K3_0500044
 
-/-! ### K3_0507339: status `holdout` via `unresolved` -/
-namespace K3_0507339
+/-! ### K3_0500047: status `holdout` via `unresolved` -/
+namespace K3_0500047
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -14228,10 +14228,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0507339
+end K3_0500047
 
-/-! ### K3_0507507: status `holdout` via `unresolved` -/
-namespace K3_0507507
+/-! ### K3_0500215: status `holdout` via `unresolved` -/
+namespace K3_0500215
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, -2⟩
@@ -14242,10 +14242,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0507507
+end K3_0500215
 
-/-! ### K3_0507865: status `holdout` via `unresolved` -/
-namespace K3_0507865
+/-! ### K3_0500573: status `holdout` via `unresolved` -/
+namespace K3_0500573
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -14256,10 +14256,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0507865
+end K3_0500573
 
-/-! ### K3_0507889: status `holdout` via `unresolved` -/
-namespace K3_0507889
+/-! ### K3_0500597: status `holdout` via `unresolved` -/
+namespace K3_0500597
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -14270,10 +14270,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0507889
+end K3_0500597
 
-/-! ### K3_0508087: status `holdout` via `unresolved` -/
-namespace K3_0508087
+/-! ### K3_0500795: status `holdout` via `unresolved` -/
+namespace K3_0500795
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -14284,10 +14284,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0508087
+end K3_0500795
 
-/-! ### K3_0508090: status `holdout` via `unresolved` -/
-namespace K3_0508090
+/-! ### K3_0500798: status `holdout` via `unresolved` -/
+namespace K3_0500798
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -14298,10 +14298,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0508090
+end K3_0500798
 
-/-! ### K3_0508099: status `holdout` via `unresolved` -/
-namespace K3_0508099
+/-! ### K3_0500807: status `holdout` via `unresolved` -/
+namespace K3_0500807
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -14312,10 +14312,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0508099
+end K3_0500807
 
-/-! ### K3_0508155: status `holdout` via `unresolved` -/
-namespace K3_0508155
+/-! ### K3_0500863: status `holdout` via `unresolved` -/
+namespace K3_0500863
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -14326,10 +14326,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0508155
+end K3_0500863
 
-/-! ### K3_0508221: status `holdout` via `unresolved` -/
-namespace K3_0508221
+/-! ### K3_0500929: status `holdout` via `unresolved` -/
+namespace K3_0500929
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -14340,10 +14340,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0508221
+end K3_0500929
 
-/-! ### K3_0508502: status `holdout` via `unresolved` -/
-namespace K3_0508502
+/-! ### K3_0501210: status `holdout` via `unresolved` -/
+namespace K3_0501210
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 1⟩
@@ -14354,10 +14354,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0508502
+end K3_0501210
 
-/-! ### K3_0508686: status `holdout` via `unresolved` -/
-namespace K3_0508686
+/-! ### K3_0501394: status `holdout` via `unresolved` -/
+namespace K3_0501394
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -14368,10 +14368,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0508686
+end K3_0501394
 
-/-! ### K3_0508852: status `holdout` via `unresolved` -/
-namespace K3_0508852
+/-! ### K3_0501560: status `holdout` via `unresolved` -/
+namespace K3_0501560
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, -2⟩
@@ -14382,10 +14382,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0508852
+end K3_0501560
 
-/-! ### K3_0508891: status `holdout` via `unresolved` -/
-namespace K3_0508891
+/-! ### K3_0501599: status `holdout` via `unresolved` -/
+namespace K3_0501599
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, -2⟩
@@ -14396,10 +14396,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0508891
+end K3_0501599
 
-/-! ### K3_0509217: status `holdout` via `unresolved` -/
-namespace K3_0509217
+/-! ### K3_0501925: status `holdout` via `unresolved` -/
+namespace K3_0501925
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 1⟩
@@ -14410,10 +14410,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0509217
+end K3_0501925
 
-/-! ### K3_0509241: status `holdout` via `unresolved` -/
-namespace K3_0509241
+/-! ### K3_0501949: status `holdout` via `unresolved` -/
+namespace K3_0501949
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 1⟩
@@ -14424,10 +14424,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0509241
+end K3_0501949
 
-/-! ### K3_0509509: status `holdout` via `unresolved` -/
-namespace K3_0509509
+/-! ### K3_0502217: status `holdout` via `unresolved` -/
+namespace K3_0502217
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -14438,10 +14438,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0509509
+end K3_0502217
 
-/-! ### K3_0509546: status `holdout` via `unresolved` -/
-namespace K3_0509546
+/-! ### K3_0502254: status `holdout` via `unresolved` -/
+namespace K3_0502254
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -14452,10 +14452,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0509546
+end K3_0502254
 
-/-! ### K3_0509612: status `holdout` via `unresolved` -/
-namespace K3_0509612
+/-! ### K3_0502320: status `holdout` via `unresolved` -/
+namespace K3_0502320
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -14466,10 +14466,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0509612
+end K3_0502320
 
-/-! ### K3_0509636: status `holdout` via `unresolved` -/
-namespace K3_0509636
+/-! ### K3_0502344: status `holdout` via `unresolved` -/
+namespace K3_0502344
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -14480,10 +14480,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0509636
+end K3_0502344
 
-/-! ### K3_0509666: status `holdout` via `unresolved` -/
-namespace K3_0509666
+/-! ### K3_0502374: status `holdout` via `unresolved` -/
+namespace K3_0502374
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -14494,10 +14494,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0509666
+end K3_0502374
 
-/-! ### K3_0509683: status `holdout` via `unresolved` -/
-namespace K3_0509683
+/-! ### K3_0502391: status `holdout` via `unresolved` -/
+namespace K3_0502391
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -14508,10 +14508,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0509683
+end K3_0502391
 
-/-! ### K3_0509828: status `holdout` via `unresolved` -/
-namespace K3_0509828
+/-! ### K3_0502536: status `holdout` via `unresolved` -/
+namespace K3_0502536
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, -2⟩
@@ -14522,10 +14522,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0509828
+end K3_0502536
 
-/-! ### K3_0509839: status `holdout` via `unresolved` -/
-namespace K3_0509839
+/-! ### K3_0502547: status `holdout` via `unresolved` -/
+namespace K3_0502547
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, -2⟩
@@ -14536,10 +14536,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0509839
+end K3_0502547
 
-/-! ### K3_0509980: status `holdout` via `unresolved` -/
-namespace K3_0509980
+/-! ### K3_0502688: status `holdout` via `unresolved` -/
+namespace K3_0502688
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, -1⟩
@@ -14550,10 +14550,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0509980
+end K3_0502688
 
-/-! ### K3_0509991: status `holdout` via `unresolved` -/
-namespace K3_0509991
+/-! ### K3_0502699: status `holdout` via `unresolved` -/
+namespace K3_0502699
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, -1⟩
@@ -14564,10 +14564,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0509991
+end K3_0502699
 
-/-! ### K3_0509998: status `holdout` via `unresolved` -/
-namespace K3_0509998
+/-! ### K3_0502706: status `holdout` via `unresolved` -/
+namespace K3_0502706
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, -1⟩
@@ -14578,10 +14578,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0509998
+end K3_0502706
 
-/-! ### K3_0510077: status `holdout` via `unresolved` -/
-namespace K3_0510077
+/-! ### K3_0502785: status `holdout` via `unresolved` -/
+namespace K3_0502785
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, -1⟩
@@ -14592,10 +14592,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0510077
+end K3_0502785
 
-/-! ### K3_0510203: status `holdout` via `unresolved` -/
-namespace K3_0510203
+/-! ### K3_0502911: status `holdout` via `unresolved` -/
+namespace K3_0502911
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -14606,10 +14606,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0510203
+end K3_0502911
 
-/-! ### K3_0510227: status `holdout` via `unresolved` -/
-namespace K3_0510227
+/-! ### K3_0502935: status `holdout` via `unresolved` -/
+namespace K3_0502935
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -14620,10 +14620,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0510227
+end K3_0502935
 
-/-! ### K3_0510375: status `holdout` via `unresolved` -/
-namespace K3_0510375
+/-! ### K3_0503083: status `holdout` via `unresolved` -/
+namespace K3_0503083
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 2⟩
@@ -14634,10 +14634,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0510375
+end K3_0503083
 
-/-! ### K3_0510423: status `holdout` via `unresolved` -/
-namespace K3_0510423
+/-! ### K3_0503131: status `holdout` via `unresolved` -/
+namespace K3_0503131
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -14648,10 +14648,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0510423
+end K3_0503131
 
-/-! ### K3_0510458: status `holdout` via `unresolved` -/
-namespace K3_0510458
+/-! ### K3_0503166: status `holdout` via `unresolved` -/
+namespace K3_0503166
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -14662,10 +14662,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0510458
+end K3_0503166
 
-/-! ### K3_0510497: status `holdout` via `unresolved` -/
-namespace K3_0510497
+/-! ### K3_0503205: status `holdout` via `unresolved` -/
+namespace K3_0503205
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -14676,10 +14676,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0510497
+end K3_0503205
 
-/-! ### K3_0510521: status `holdout` via `unresolved` -/
-namespace K3_0510521
+/-! ### K3_0503229: status `holdout` via `unresolved` -/
+namespace K3_0503229
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -14690,10 +14690,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0510521
+end K3_0503229
 
-/-! ### K3_0511004: status `holdout` via `unresolved` -/
-namespace K3_0511004
+/-! ### K3_0503712: status `holdout` via `unresolved` -/
+namespace K3_0503712
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -14704,10 +14704,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0511004
+end K3_0503712
 
-/-! ### K3_0511034: status `holdout` via `unresolved` -/
-namespace K3_0511034
+/-! ### K3_0503742: status `holdout` via `unresolved` -/
+namespace K3_0503742
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -14718,10 +14718,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0511034
+end K3_0503742
 
-/-! ### K3_0511039: status `holdout` via `unresolved` -/
-namespace K3_0511039
+/-! ### K3_0503747: status `holdout` via `unresolved` -/
+namespace K3_0503747
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -14732,10 +14732,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0511039
+end K3_0503747
 
-/-! ### K3_0511136: status `holdout` via `unresolved` -/
-namespace K3_0511136
+/-! ### K3_0503844: status `holdout` via `unresolved` -/
+namespace K3_0503844
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -14746,10 +14746,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0511136
+end K3_0503844
 
-/-! ### K3_0511139: status `holdout` via `unresolved` -/
-namespace K3_0511139
+/-! ### K3_0503847: status `holdout` via `unresolved` -/
+namespace K3_0503847
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -14760,10 +14760,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0511139
+end K3_0503847
 
-/-! ### K3_0511155: status `holdout` via `unresolved` -/
-namespace K3_0511155
+/-! ### K3_0503863: status `holdout` via `unresolved` -/
+namespace K3_0503863
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -14774,10 +14774,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0511155
+end K3_0503863
 
-/-! ### K3_0511194: status `holdout` via `unresolved` -/
-namespace K3_0511194
+/-! ### K3_0503902: status `holdout` via `unresolved` -/
+namespace K3_0503902
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -14788,10 +14788,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0511194
+end K3_0503902
 
-/-! ### K3_0511218: status `holdout` via `unresolved` -/
-namespace K3_0511218
+/-! ### K3_0503926: status `holdout` via `unresolved` -/
+namespace K3_0503926
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -14802,10 +14802,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0511218
+end K3_0503926
 
-/-! ### K3_0511288: status `holdout` via `unresolved` -/
-namespace K3_0511288
+/-! ### K3_0503996: status `holdout` via `unresolved` -/
+namespace K3_0503996
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, 1⟩
@@ -14816,10 +14816,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0511288
+end K3_0503996
 
-/-! ### K3_0511402: status `holdout` via `unresolved` -/
-namespace K3_0511402
+/-! ### K3_0504110: status `holdout` via `unresolved` -/
+namespace K3_0504110
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, 2⟩
@@ -14830,10 +14830,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0511402
+end K3_0504110
 
-/-! ### K3_0511481: status `holdout` via `unresolved` -/
-namespace K3_0511481
+/-! ### K3_0504189: status `holdout` via `unresolved` -/
+namespace K3_0504189
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, 2⟩
@@ -14844,10 +14844,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0511481
+end K3_0504189
 
-/-! ### K3_0511819: status `holdout` via `unresolved` -/
-namespace K3_0511819
+/-! ### K3_0504527: status `holdout` via `unresolved` -/
+namespace K3_0504527
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, 0, 1, -2⟩
@@ -14858,10 +14858,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0511819
+end K3_0504527
 
-/-! ### K3_0511888: status `holdout` via `unresolved` -/
-namespace K3_0511888
+/-! ### K3_0504596: status `holdout` via `unresolved` -/
+namespace K3_0504596
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, 0, 1, -2⟩
@@ -14872,10 +14872,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0511888
+end K3_0504596
 
-/-! ### K3_0511912: status `holdout` via `unresolved` -/
-namespace K3_0511912
+/-! ### K3_0504620: status `holdout` via `unresolved` -/
+namespace K3_0504620
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, 0, 1, -2⟩
@@ -14886,10 +14886,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0511912
+end K3_0504620
 
-/-! ### K3_0512180: status `holdout` via `unresolved` -/
-namespace K3_0512180
+/-! ### K3_0504888: status `holdout` via `unresolved` -/
+namespace K3_0504888
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, 0, 1, 2⟩
@@ -14900,10 +14900,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0512180
+end K3_0504888
 
-/-! ### K3_0512366: status `holdout` via `unresolved` -/
-namespace K3_0512366
+/-! ### K3_0505074: status `holdout` via `unresolved` -/
+namespace K3_0505074
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, -2⟩
@@ -14914,10 +14914,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0512366
+end K3_0505074
 
-/-! ### K3_0512390: status `holdout` via `unresolved` -/
-namespace K3_0512390
+/-! ### K3_0505098: status `holdout` via `unresolved` -/
+namespace K3_0505098
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, -2⟩
@@ -14928,10 +14928,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0512390
+end K3_0505098
 
-/-! ### K3_0512504: status `holdout` via `unresolved` -/
-namespace K3_0512504
+/-! ### K3_0505212: status `holdout` via `unresolved` -/
+namespace K3_0505212
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, -1⟩
@@ -14942,10 +14942,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0512504
+end K3_0505212
 
-/-! ### K3_0512521: status `holdout` via `unresolved` -/
-namespace K3_0512521
+/-! ### K3_0505229: status `holdout` via `unresolved` -/
+namespace K3_0505229
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, 1⟩
@@ -14956,10 +14956,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0512521
+end K3_0505229
 
-/-! ### K3_0512629: status `holdout` via `unresolved` -/
-namespace K3_0512629
+/-! ### K3_0505337: status `holdout` via `unresolved` -/
+namespace K3_0505337
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, 1⟩
@@ -14970,10 +14970,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0512629
+end K3_0505337
 
-/-! ### K3_0512655: status `holdout` via `unresolved` -/
-namespace K3_0512655
+/-! ### K3_0505363: status `holdout` via `unresolved` -/
+namespace K3_0505363
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, 2⟩
@@ -14984,10 +14984,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0512655
+end K3_0505363
 
-/-! ### K3_0513162: status `holdout` via `unresolved` -/
-namespace K3_0513162
+/-! ### K3_0505870: status `holdout` via `unresolved` -/
+namespace K3_0505870
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, 1, 2, -1⟩
@@ -14998,10 +14998,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0513162
+end K3_0505870
 
-/-! ### K3_0513186: status `holdout` via `unresolved` -/
-namespace K3_0513186
+/-! ### K3_0505894: status `holdout` via `unresolved` -/
+namespace K3_0505894
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, 1, 2, -1⟩
@@ -15012,10 +15012,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0513186
+end K3_0505894
 
-/-! ### K3_0513305: status `holdout` via `unresolved` -/
-namespace K3_0513305
+/-! ### K3_0506013: status `holdout` via `unresolved` -/
+namespace K3_0506013
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -15026,10 +15026,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0513305
+end K3_0506013
 
-/-! ### K3_0513307: status `holdout` via `unresolved` -/
-namespace K3_0513307
+/-! ### K3_0506015: status `holdout` via `unresolved` -/
+namespace K3_0506015
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -15040,10 +15040,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0513307
+end K3_0506015
 
-/-! ### K3_0513340: status `holdout` via `unresolved` -/
-namespace K3_0513340
+/-! ### K3_0506048: status `holdout` via `unresolved` -/
+namespace K3_0506048
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -15054,10 +15054,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0513340
+end K3_0506048
 
-/-! ### K3_0513358: status `holdout` via `unresolved` -/
-namespace K3_0513358
+/-! ### K3_0506066: status `holdout` via `unresolved` -/
+namespace K3_0506066
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -15068,10 +15068,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0513358
+end K3_0506066
 
-/-! ### K3_0513375: status `holdout` via `unresolved` -/
-namespace K3_0513375
+/-! ### K3_0506083: status `holdout` via `unresolved` -/
+namespace K3_0506083
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -15082,10 +15082,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0513375
+end K3_0506083
 
-/-! ### K3_0513435: status `holdout` via `unresolved` -/
-namespace K3_0513435
+/-! ### K3_0506143: status `holdout` via `unresolved` -/
+namespace K3_0506143
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨2, -2, -2, -2⟩
@@ -15096,10 +15096,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0513435
+end K3_0506143
 
-/-! ### K3_0513541: status `holdout` via `unresolved` -/
-namespace K3_0513541
+/-! ### K3_0506249: status `holdout` via `unresolved` -/
+namespace K3_0506249
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -15110,10 +15110,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0513541
+end K3_0506249
 
-/-! ### K3_0513558: status `holdout` via `unresolved` -/
-namespace K3_0513558
+/-! ### K3_0506266: status `holdout` via `unresolved` -/
+namespace K3_0506266
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -15124,10 +15124,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0513558
+end K3_0506266
 
-/-! ### K3_0513741: status `holdout` via `unresolved` -/
-namespace K3_0513741
+/-! ### K3_0506449: status `holdout` via `unresolved` -/
+namespace K3_0506449
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨2, -2, -1, -1⟩
@@ -15138,10 +15138,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0513741
+end K3_0506449
 
-/-! ### K3_0513755: status `holdout` via `unresolved` -/
-namespace K3_0513755
+/-! ### K3_0506463: status `holdout` via `unresolved` -/
+namespace K3_0506463
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -15152,10 +15152,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0513755
+end K3_0506463
 
-/-! ### K3_0513762: status `holdout` via `unresolved` -/
-namespace K3_0513762
+/-! ### K3_0506470: status `holdout` via `unresolved` -/
+namespace K3_0506470
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -15166,10 +15166,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0513762
+end K3_0506470
 
-/-! ### K3_0513780: status `holdout` via `unresolved` -/
-namespace K3_0513780
+/-! ### K3_0506488: status `holdout` via `unresolved` -/
+namespace K3_0506488
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -15180,10 +15180,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0513780
+end K3_0506488
 
-/-! ### K3_0513781: status `holdout` via `unresolved` -/
-namespace K3_0513781
+/-! ### K3_0506489: status `holdout` via `unresolved` -/
+namespace K3_0506489
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -15194,10 +15194,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0513781
+end K3_0506489
 
-/-! ### K3_0513808: status `holdout` via `unresolved` -/
-namespace K3_0513808
+/-! ### K3_0506516: status `holdout` via `unresolved` -/
+namespace K3_0506516
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -15208,10 +15208,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0513808
+end K3_0506516
 
-/-! ### K3_0513812: status `holdout` via `unresolved` -/
-namespace K3_0513812
+/-! ### K3_0506520: status `holdout` via `unresolved` -/
+namespace K3_0506520
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -15222,10 +15222,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0513812
+end K3_0506520
 
-/-! ### K3_0513820: status `holdout` via `unresolved` -/
-namespace K3_0513820
+/-! ### K3_0506528: status `holdout` via `unresolved` -/
+namespace K3_0506528
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -15236,10 +15236,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0513820
+end K3_0506528
 
-/-! ### K3_0513835: status `holdout` via `unresolved` -/
-namespace K3_0513835
+/-! ### K3_0506543: status `holdout` via `unresolved` -/
+namespace K3_0506543
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -15250,10 +15250,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0513835
+end K3_0506543
 
-/-! ### K3_0513917: status `holdout` via `unresolved` -/
-namespace K3_0513917
+/-! ### K3_0506625: status `holdout` via `unresolved` -/
+namespace K3_0506625
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 2⟩
@@ -15264,10 +15264,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0513917
+end K3_0506625
 
-/-! ### K3_0514003: status `holdout` via `unresolved` -/
-namespace K3_0514003
+/-! ### K3_0506711: status `holdout` via `unresolved` -/
+namespace K3_0506711
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨2, -2, 0, -2⟩
@@ -15278,10 +15278,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0514003
+end K3_0506711
 
-/-! ### K3_0514063: status `holdout` via `unresolved` -/
-namespace K3_0514063
+/-! ### K3_0506771: status `holdout` via `unresolved` -/
+namespace K3_0506771
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨2, -2, 0, -1⟩
@@ -15292,10 +15292,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0514063
+end K3_0506771
 
-/-! ### K3_0514087: status `holdout` via `unresolved` -/
-namespace K3_0514087
+/-! ### K3_0506795: status `holdout` via `unresolved` -/
+namespace K3_0506795
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨2, -2, 0, -1⟩
@@ -15306,10 +15306,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0514087
+end K3_0506795
 
-/-! ### K3_0514144: status `holdout` via `unresolved` -/
-namespace K3_0514144
+/-! ### K3_0506852: status `holdout` via `unresolved` -/
+namespace K3_0506852
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨2, -2, 0, 1⟩
@@ -15320,10 +15320,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0514144
+end K3_0506852
 
-/-! ### K3_0514168: status `holdout` via `unresolved` -/
-namespace K3_0514168
+/-! ### K3_0506876: status `holdout` via `unresolved` -/
+namespace K3_0506876
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨2, -2, 0, 1⟩
@@ -15334,10 +15334,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0514168
+end K3_0506876
 
-/-! ### K3_0514223: status `holdout` via `unresolved` -/
-namespace K3_0514223
+/-! ### K3_0506931: status `holdout` via `unresolved` -/
+namespace K3_0506931
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨2, -2, 0, 2⟩
@@ -15348,10 +15348,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0514223
+end K3_0506931
 
-/-! ### K3_0514247: status `holdout` via `unresolved` -/
-namespace K3_0514247
+/-! ### K3_0506955: status `holdout` via `unresolved` -/
+namespace K3_0506955
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨2, -2, 0, 2⟩
@@ -15362,10 +15362,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0514247
+end K3_0506955
 
-/-! ### K3_0514356: status `holdout` via `unresolved` -/
-namespace K3_0514356
+/-! ### K3_0507064: status `holdout` via `unresolved` -/
+namespace K3_0507064
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨2, -2, 1, -1⟩
@@ -15376,10 +15376,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0514356
+end K3_0507064
 
-/-! ### K3_0514388: status `holdout` via `unresolved` -/
-namespace K3_0514388
+/-! ### K3_0507096: status `holdout` via `unresolved` -/
+namespace K3_0507096
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨2, -2, 1, -1⟩
@@ -15390,10 +15390,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0514388
+end K3_0507096
 
-/-! ### K3_0515173: status `holdout` via `unresolved` -/
-namespace K3_0515173
+/-! ### K3_0507881: status `holdout` via `unresolved` -/
+namespace K3_0507881
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨2, -1, 0, 2⟩
@@ -15404,10 +15404,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0515173
+end K3_0507881
 
-/-! ### K3_0515330: status `holdout` via `unresolved` -/
-namespace K3_0515330
+/-! ### K3_0508038: status `holdout` via `unresolved` -/
+namespace K3_0508038
 
 def M0 : Mat2 := ⟨1, -2, -2, 2⟩
 def M1 : Mat2 := ⟨2, -1, 1, 2⟩
@@ -15418,10 +15418,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0515330
+end K3_0508038
 
-/-! ### K3_0516044: status `holdout` via `unresolved` -/
-namespace K3_0516044
+/-! ### K3_0508752: status `holdout` via `unresolved` -/
+namespace K3_0508752
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -15432,10 +15432,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0516044
+end K3_0508752
 
-/-! ### K3_0516047: status `holdout` via `unresolved` -/
-namespace K3_0516047
+/-! ### K3_0508755: status `holdout` via `unresolved` -/
+namespace K3_0508755
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -15446,10 +15446,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0516047
+end K3_0508755
 
-/-! ### K3_0516057: status `holdout` via `unresolved` -/
-namespace K3_0516057
+/-! ### K3_0508765: status `holdout` via `unresolved` -/
+namespace K3_0508765
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -15460,10 +15460,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0516057
+end K3_0508765
 
-/-! ### K3_0516081: status `holdout` via `unresolved` -/
-namespace K3_0516081
+/-! ### K3_0508789: status `holdout` via `unresolved` -/
+namespace K3_0508789
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -15474,10 +15474,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0516081
+end K3_0508789
 
-/-! ### K3_0516100: status `holdout` via `unresolved` -/
-namespace K3_0516100
+/-! ### K3_0508808: status `holdout` via `unresolved` -/
+namespace K3_0508808
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -15488,10 +15488,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0516100
+end K3_0508808
 
-/-! ### K3_0516118: status `holdout` via `unresolved` -/
-namespace K3_0516118
+/-! ### K3_0508826: status `holdout` via `unresolved` -/
+namespace K3_0508826
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -15502,10 +15502,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0516118
+end K3_0508826
 
-/-! ### K3_0516306: status `holdout` via `unresolved` -/
-namespace K3_0516306
+/-! ### K3_0509014: status `holdout` via `unresolved` -/
+namespace K3_0509014
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -15516,10 +15516,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0516306
+end K3_0509014
 
-/-! ### K3_0516311: status `holdout` via `unresolved` -/
-namespace K3_0516311
+/-! ### K3_0509019: status `holdout` via `unresolved` -/
+namespace K3_0509019
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -15530,10 +15530,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0516311
+end K3_0509019
 
-/-! ### K3_0516314: status `holdout` via `unresolved` -/
-namespace K3_0516314
+/-! ### K3_0509022: status `holdout` via `unresolved` -/
+namespace K3_0509022
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -15544,10 +15544,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0516314
+end K3_0509022
 
-/-! ### K3_0516322: status `holdout` via `unresolved` -/
-namespace K3_0516322
+/-! ### K3_0509030: status `holdout` via `unresolved` -/
+namespace K3_0509030
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -15558,10 +15558,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0516322
+end K3_0509030
 
-/-! ### K3_0516325: status `holdout` via `unresolved` -/
-namespace K3_0516325
+/-! ### K3_0509033: status `holdout` via `unresolved` -/
+namespace K3_0509033
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -15572,10 +15572,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0516325
+end K3_0509033
 
-/-! ### K3_0516327: status `holdout` via `unresolved` -/
-namespace K3_0516327
+/-! ### K3_0509035: status `holdout` via `unresolved` -/
+namespace K3_0509035
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -15586,10 +15586,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0516327
+end K3_0509035
 
-/-! ### K3_0516335: status `holdout` via `unresolved` -/
-namespace K3_0516335
+/-! ### K3_0509043: status `holdout` via `unresolved` -/
+namespace K3_0509043
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -15600,10 +15600,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0516335
+end K3_0509043
 
-/-! ### K3_0516338: status `holdout` via `unresolved` -/
-namespace K3_0516338
+/-! ### K3_0509046: status `holdout` via `unresolved` -/
+namespace K3_0509046
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -15614,10 +15614,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0516338
+end K3_0509046
 
-/-! ### K3_0516340: status `holdout` via `unresolved` -/
-namespace K3_0516340
+/-! ### K3_0509048: status `holdout` via `unresolved` -/
+namespace K3_0509048
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -15628,10 +15628,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0516340
+end K3_0509048
 
-/-! ### K3_0516349: status `holdout` via `unresolved` -/
-namespace K3_0516349
+/-! ### K3_0509057: status `holdout` via `unresolved` -/
+namespace K3_0509057
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -15642,10 +15642,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0516349
+end K3_0509057
 
-/-! ### K3_0516362: status `holdout` via `unresolved` -/
-namespace K3_0516362
+/-! ### K3_0509070: status `holdout` via `unresolved` -/
+namespace K3_0509070
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -15656,10 +15656,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0516362
+end K3_0509070
 
-/-! ### K3_0516375: status `holdout` via `unresolved` -/
-namespace K3_0516375
+/-! ### K3_0509083: status `holdout` via `unresolved` -/
+namespace K3_0509083
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -15670,10 +15670,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0516375
+end K3_0509083
 
-/-! ### K3_0516383: status `holdout` via `unresolved` -/
-namespace K3_0516383
+/-! ### K3_0509091: status `holdout` via `unresolved` -/
+namespace K3_0509091
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -15684,10 +15684,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0516383
+end K3_0509091
 
-/-! ### K3_0516386: status `holdout` via `unresolved` -/
-namespace K3_0516386
+/-! ### K3_0509094: status `holdout` via `unresolved` -/
+namespace K3_0509094
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -15698,10 +15698,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0516386
+end K3_0509094
 
-/-! ### K3_0516391: status `holdout` via `unresolved` -/
-namespace K3_0516391
+/-! ### K3_0509099: status `holdout` via `unresolved` -/
+namespace K3_0509099
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -15712,10 +15712,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0516391
+end K3_0509099
 
-/-! ### K3_0516991: status `holdout` via `unresolved` -/
-namespace K3_0516991
+/-! ### K3_0509699: status `holdout` via `unresolved` -/
+namespace K3_0509699
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 2⟩
@@ -15726,10 +15726,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0516991
+end K3_0509699
 
-/-! ### K3_0517005: status `holdout` via `unresolved` -/
-namespace K3_0517005
+/-! ### K3_0509713: status `holdout` via `unresolved` -/
+namespace K3_0509713
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 2⟩
@@ -15740,10 +15740,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0517005
+end K3_0509713
 
-/-! ### K3_0517010: status `holdout` via `unresolved` -/
-namespace K3_0517010
+/-! ### K3_0509718: status `holdout` via `unresolved` -/
+namespace K3_0509718
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 2⟩
@@ -15754,10 +15754,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0517010
+end K3_0509718
 
-/-! ### K3_0517031: status `holdout` via `unresolved` -/
-namespace K3_0517031
+/-! ### K3_0509739: status `holdout` via `unresolved` -/
+namespace K3_0509739
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 2⟩
@@ -15768,10 +15768,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0517031
+end K3_0509739
 
-/-! ### K3_0517062: status `holdout` via `unresolved` -/
-namespace K3_0517062
+/-! ### K3_0509770: status `holdout` via `unresolved` -/
+namespace K3_0509770
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 2⟩
@@ -15782,10 +15782,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0517062
+end K3_0509770
 
-/-! ### K3_0517122: status `holdout` via `unresolved` -/
-namespace K3_0517122
+/-! ### K3_0509830: status `holdout` via `unresolved` -/
+namespace K3_0509830
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 2⟩
@@ -15796,10 +15796,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0517122
+end K3_0509830
 
-/-! ### K3_0517149: status `holdout` via `unresolved` -/
-namespace K3_0517149
+/-! ### K3_0509857: status `holdout` via `unresolved` -/
+namespace K3_0509857
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -15810,10 +15810,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0517149
+end K3_0509857
 
-/-! ### K3_0517211: status `holdout` via `unresolved` -/
-namespace K3_0517211
+/-! ### K3_0509919: status `holdout` via `unresolved` -/
+namespace K3_0509919
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -15824,10 +15824,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0517211
+end K3_0509919
 
-/-! ### K3_0517219: status `holdout` via `unresolved` -/
-namespace K3_0517219
+/-! ### K3_0509927: status `holdout` via `unresolved` -/
+namespace K3_0509927
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -15838,10 +15838,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0517219
+end K3_0509927
 
-/-! ### K3_0517227: status `holdout` via `unresolved` -/
-namespace K3_0517227
+/-! ### K3_0509935: status `holdout` via `unresolved` -/
+namespace K3_0509935
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -15852,10 +15852,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0517227
+end K3_0509935
 
-/-! ### K3_0517232: status `holdout` via `unresolved` -/
-namespace K3_0517232
+/-! ### K3_0509940: status `holdout` via `unresolved` -/
+namespace K3_0509940
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -15866,10 +15866,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0517232
+end K3_0509940
 
-/-! ### K3_0517240: status `holdout` via `unresolved` -/
-namespace K3_0517240
+/-! ### K3_0509948: status `holdout` via `unresolved` -/
+namespace K3_0509948
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -15880,10 +15880,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0517240
+end K3_0509948
 
-/-! ### K3_0517243: status `holdout` via `unresolved` -/
-namespace K3_0517243
+/-! ### K3_0509951: status `holdout` via `unresolved` -/
+namespace K3_0509951
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -15894,10 +15894,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0517243
+end K3_0509951
 
-/-! ### K3_0517264: status `holdout` via `unresolved` -/
-namespace K3_0517264
+/-! ### K3_0509972: status `holdout` via `unresolved` -/
+namespace K3_0509972
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -15908,10 +15908,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0517264
+end K3_0509972
 
-/-! ### K3_0517267: status `holdout` via `unresolved` -/
-namespace K3_0517267
+/-! ### K3_0509975: status `holdout` via `unresolved` -/
+namespace K3_0509975
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -15922,10 +15922,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0517267
+end K3_0509975
 
-/-! ### K3_0517272: status `holdout` via `unresolved` -/
-namespace K3_0517272
+/-! ### K3_0509980: status `holdout` via `unresolved` -/
+namespace K3_0509980
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -15936,10 +15936,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0517272
+end K3_0509980
 
-/-! ### K3_0517280: status `holdout` via `unresolved` -/
-namespace K3_0517280
+/-! ### K3_0509988: status `holdout` via `unresolved` -/
+namespace K3_0509988
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -15950,10 +15950,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0517280
+end K3_0509988
 
-/-! ### K3_0517288: status `holdout` via `unresolved` -/
-namespace K3_0517288
+/-! ### K3_0509996: status `holdout` via `unresolved` -/
+namespace K3_0509996
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -15964,10 +15964,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0517288
+end K3_0509996
 
-/-! ### K3_0517291: status `holdout` via `unresolved` -/
-namespace K3_0517291
+/-! ### K3_0509999: status `holdout` via `unresolved` -/
+namespace K3_0509999
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -15978,10 +15978,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0517291
+end K3_0509999
 
-/-! ### K3_0517296: status `holdout` via `unresolved` -/
-namespace K3_0517296
+/-! ### K3_0510004: status `holdout` via `unresolved` -/
+namespace K3_0510004
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -15992,10 +15992,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0517296
+end K3_0510004
 
-/-! ### K3_0517443: status `holdout` via `unresolved` -/
-namespace K3_0517443
+/-! ### K3_0510151: status `holdout` via `unresolved` -/
+namespace K3_0510151
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -1⟩
@@ -16006,10 +16006,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0517443
+end K3_0510151
 
-/-! ### K3_0517460: status `holdout` via `unresolved` -/
-namespace K3_0517460
+/-! ### K3_0510168: status `holdout` via `unresolved` -/
+namespace K3_0510168
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -1⟩
@@ -16020,10 +16020,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0517460
+end K3_0510168
 
-/-! ### K3_0517876: status `holdout` via `unresolved` -/
-namespace K3_0517876
+/-! ### K3_0510584: status `holdout` via `unresolved` -/
+namespace K3_0510584
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 2, -2⟩
@@ -16034,10 +16034,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0517876
+end K3_0510584
 
-/-! ### K3_0517895: status `holdout` via `unresolved` -/
-namespace K3_0517895
+/-! ### K3_0510603: status `holdout` via `unresolved` -/
+namespace K3_0510603
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 2, -2⟩
@@ -16048,10 +16048,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0517895
+end K3_0510603
 
-/-! ### K3_0517971: status `holdout` via `unresolved` -/
-namespace K3_0517971
+/-! ### K3_0510679: status `holdout` via `unresolved` -/
+namespace K3_0510679
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 2, -2⟩
@@ -16062,10 +16062,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0517971
+end K3_0510679
 
-/-! ### K3_0518242: status `holdout` via `unresolved` -/
-namespace K3_0518242
+/-! ### K3_0510950: status `holdout` via `unresolved` -/
+namespace K3_0510950
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 1⟩
@@ -16076,10 +16076,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0518242
+end K3_0510950
 
-/-! ### K3_0518395: status `holdout` via `unresolved` -/
-namespace K3_0518395
+/-! ### K3_0511103: status `holdout` via `unresolved` -/
+namespace K3_0511103
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 2⟩
@@ -16090,10 +16090,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0518395
+end K3_0511103
 
-/-! ### K3_0518409: status `holdout` via `unresolved` -/
-namespace K3_0518409
+/-! ### K3_0511117: status `holdout` via `unresolved` -/
+namespace K3_0511117
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 2⟩
@@ -16104,10 +16104,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0518409
+end K3_0511117
 
-/-! ### K3_0518414: status `holdout` via `unresolved` -/
-namespace K3_0518414
+/-! ### K3_0511122: status `holdout` via `unresolved` -/
+namespace K3_0511122
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 2⟩
@@ -16118,10 +16118,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0518414
+end K3_0511122
 
-/-! ### K3_0518466: status `holdout` via `unresolved` -/
-namespace K3_0518466
+/-! ### K3_0511174: status `holdout` via `unresolved` -/
+namespace K3_0511174
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 2⟩
@@ -16132,10 +16132,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0518466
+end K3_0511174
 
-/-! ### K3_0518507: status `holdout` via `unresolved` -/
-namespace K3_0518507
+/-! ### K3_0511215: status `holdout` via `unresolved` -/
+namespace K3_0511215
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 2⟩
@@ -16146,10 +16146,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0518507
+end K3_0511215
 
-/-! ### K3_0518526: status `holdout` via `unresolved` -/
-namespace K3_0518526
+/-! ### K3_0511234: status `holdout` via `unresolved` -/
+namespace K3_0511234
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 2⟩
@@ -16160,10 +16160,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0518526
+end K3_0511234
 
-/-! ### K3_0518529: status `holdout` via `unresolved` -/
-namespace K3_0518529
+/-! ### K3_0511237: status `holdout` via `unresolved` -/
+namespace K3_0511237
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, -2⟩
@@ -16174,10 +16174,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0518529
+end K3_0511237
 
-/-! ### K3_0518539: status `holdout` via `unresolved` -/
-namespace K3_0518539
+/-! ### K3_0511247: status `holdout` via `unresolved` -/
+namespace K3_0511247
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, -2⟩
@@ -16188,10 +16188,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0518539
+end K3_0511247
 
-/-! ### K3_0518564: status `holdout` via `unresolved` -/
-namespace K3_0518564
+/-! ### K3_0511272: status `holdout` via `unresolved` -/
+namespace K3_0511272
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, -2⟩
@@ -16202,10 +16202,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0518564
+end K3_0511272
 
-/-! ### K3_0518567: status `holdout` via `unresolved` -/
-namespace K3_0518567
+/-! ### K3_0511275: status `holdout` via `unresolved` -/
+namespace K3_0511275
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, -2⟩
@@ -16216,10 +16216,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0518567
+end K3_0511275
 
-/-! ### K3_0518633: status `holdout` via `unresolved` -/
-namespace K3_0518633
+/-! ### K3_0511341: status `holdout` via `unresolved` -/
+namespace K3_0511341
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, -1⟩
@@ -16230,10 +16230,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0518633
+end K3_0511341
 
-/-! ### K3_0518957: status `holdout` via `unresolved` -/
-namespace K3_0518957
+/-! ### K3_0511665: status `holdout` via `unresolved` -/
+namespace K3_0511665
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -16244,10 +16244,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0518957
+end K3_0511665
 
-/-! ### K3_0518960: status `holdout` via `unresolved` -/
-namespace K3_0518960
+/-! ### K3_0511668: status `holdout` via `unresolved` -/
+namespace K3_0511668
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -16258,10 +16258,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0518960
+end K3_0511668
 
-/-! ### K3_0518971: status `holdout` via `unresolved` -/
-namespace K3_0518971
+/-! ### K3_0511679: status `holdout` via `unresolved` -/
+namespace K3_0511679
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -16272,10 +16272,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0518971
+end K3_0511679
 
-/-! ### K3_0518979: status `holdout` via `unresolved` -/
-namespace K3_0518979
+/-! ### K3_0511687: status `holdout` via `unresolved` -/
+namespace K3_0511687
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -16286,10 +16286,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0518979
+end K3_0511687
 
-/-! ### K3_0518996: status `holdout` via `unresolved` -/
-namespace K3_0518996
+/-! ### K3_0511704: status `holdout` via `unresolved` -/
+namespace K3_0511704
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -16300,10 +16300,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0518996
+end K3_0511704
 
-/-! ### K3_0519002: status `holdout` via `unresolved` -/
-namespace K3_0519002
+/-! ### K3_0511710: status `holdout` via `unresolved` -/
+namespace K3_0511710
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -16314,10 +16314,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519002
+end K3_0511710
 
-/-! ### K3_0519003: status `holdout` via `unresolved` -/
-namespace K3_0519003
+/-! ### K3_0511711: status `holdout` via `unresolved` -/
+namespace K3_0511711
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -16328,10 +16328,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519003
+end K3_0511711
 
-/-! ### K3_0519022: status `holdout` via `unresolved` -/
-namespace K3_0519022
+/-! ### K3_0511730: status `holdout` via `unresolved` -/
+namespace K3_0511730
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -16342,10 +16342,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519022
+end K3_0511730
 
-/-! ### K3_0519026: status `holdout` via `unresolved` -/
-namespace K3_0519026
+/-! ### K3_0511734: status `holdout` via `unresolved` -/
+namespace K3_0511734
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -16356,10 +16356,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519026
+end K3_0511734
 
-/-! ### K3_0519028: status `holdout` via `unresolved` -/
-namespace K3_0519028
+/-! ### K3_0511736: status `holdout` via `unresolved` -/
+namespace K3_0511736
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -16370,10 +16370,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519028
+end K3_0511736
 
-/-! ### K3_0519038: status `holdout` via `unresolved` -/
-namespace K3_0519038
+/-! ### K3_0511746: status `holdout` via `unresolved` -/
+namespace K3_0511746
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -16384,10 +16384,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519038
+end K3_0511746
 
-/-! ### K3_0519047: status `holdout` via `unresolved` -/
-namespace K3_0519047
+/-! ### K3_0511755: status `holdout` via `unresolved` -/
+namespace K3_0511755
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -16398,10 +16398,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519047
+end K3_0511755
 
-/-! ### K3_0519052: status `holdout` via `unresolved` -/
-namespace K3_0519052
+/-! ### K3_0511760: status `holdout` via `unresolved` -/
+namespace K3_0511760
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -16412,10 +16412,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519052
+end K3_0511760
 
-/-! ### K3_0519053: status `holdout` via `unresolved` -/
-namespace K3_0519053
+/-! ### K3_0511761: status `holdout` via `unresolved` -/
+namespace K3_0511761
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -16426,10 +16426,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519053
+end K3_0511761
 
-/-! ### K3_0519056: status `holdout` via `unresolved` -/
-namespace K3_0519056
+/-! ### K3_0511764: status `holdout` via `unresolved` -/
+namespace K3_0511764
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -16440,10 +16440,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519056
+end K3_0511764
 
-/-! ### K3_0519061: status `holdout` via `unresolved` -/
-namespace K3_0519061
+/-! ### K3_0511769: status `holdout` via `unresolved` -/
+namespace K3_0511769
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -16454,10 +16454,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519061
+end K3_0511769
 
-/-! ### K3_0519067: status `holdout` via `unresolved` -/
-namespace K3_0519067
+/-! ### K3_0511775: status `holdout` via `unresolved` -/
+namespace K3_0511775
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -16468,10 +16468,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519067
+end K3_0511775
 
-/-! ### K3_0519070: status `holdout` via `unresolved` -/
-namespace K3_0519070
+/-! ### K3_0511778: status `holdout` via `unresolved` -/
+namespace K3_0511778
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -16482,10 +16482,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519070
+end K3_0511778
 
-/-! ### K3_0519076: status `holdout` via `unresolved` -/
-namespace K3_0519076
+/-! ### K3_0511784: status `holdout` via `unresolved` -/
+namespace K3_0511784
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -16496,10 +16496,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519076
+end K3_0511784
 
-/-! ### K3_0519117: status `holdout` via `unresolved` -/
-namespace K3_0519117
+/-! ### K3_0511825: status `holdout` via `unresolved` -/
+namespace K3_0511825
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -16510,10 +16510,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519117
+end K3_0511825
 
-/-! ### K3_0519121: status `holdout` via `unresolved` -/
-namespace K3_0519121
+/-! ### K3_0511829: status `holdout` via `unresolved` -/
+namespace K3_0511829
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -16524,10 +16524,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519121
+end K3_0511829
 
-/-! ### K3_0519135: status `holdout` via `unresolved` -/
-namespace K3_0519135
+/-! ### K3_0511843: status `holdout` via `unresolved` -/
+namespace K3_0511843
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, -2⟩
@@ -16538,10 +16538,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519135
+end K3_0511843
 
-/-! ### K3_0519291: status `holdout` via `unresolved` -/
-namespace K3_0519291
+/-! ### K3_0511999: status `holdout` via `unresolved` -/
+namespace K3_0511999
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -16552,10 +16552,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519291
+end K3_0511999
 
-/-! ### K3_0519301: status `holdout` via `unresolved` -/
-namespace K3_0519301
+/-! ### K3_0512009: status `holdout` via `unresolved` -/
+namespace K3_0512009
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -16566,10 +16566,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519301
+end K3_0512009
 
-/-! ### K3_0519362: status `holdout` via `unresolved` -/
-namespace K3_0519362
+/-! ### K3_0512070: status `holdout` via `unresolved` -/
+namespace K3_0512070
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -16580,10 +16580,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519362
+end K3_0512070
 
-/-! ### K3_0519365: status `holdout` via `unresolved` -/
-namespace K3_0519365
+/-! ### K3_0512073: status `holdout` via `unresolved` -/
+namespace K3_0512073
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -16594,10 +16594,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519365
+end K3_0512073
 
-/-! ### K3_0519381: status `holdout` via `unresolved` -/
-namespace K3_0519381
+/-! ### K3_0512089: status `holdout` via `unresolved` -/
+namespace K3_0512089
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -16608,10 +16608,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519381
+end K3_0512089
 
-/-! ### K3_0519477: status `holdout` via `unresolved` -/
-namespace K3_0519477
+/-! ### K3_0512185: status `holdout` via `unresolved` -/
+namespace K3_0512185
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -16622,10 +16622,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519477
+end K3_0512185
 
-/-! ### K3_0519526: status `holdout` via `unresolved` -/
-namespace K3_0519526
+/-! ### K3_0512234: status `holdout` via `unresolved` -/
+namespace K3_0512234
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -16636,10 +16636,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519526
+end K3_0512234
 
-/-! ### K3_0519531: status `holdout` via `unresolved` -/
-namespace K3_0519531
+/-! ### K3_0512239: status `holdout` via `unresolved` -/
+namespace K3_0512239
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -16650,10 +16650,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519531
+end K3_0512239
 
-/-! ### K3_0519536: status `holdout` via `unresolved` -/
-namespace K3_0519536
+/-! ### K3_0512244: status `holdout` via `unresolved` -/
+namespace K3_0512244
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -16664,10 +16664,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519536
+end K3_0512244
 
-/-! ### K3_0519544: status `holdout` via `unresolved` -/
-namespace K3_0519544
+/-! ### K3_0512252: status `holdout` via `unresolved` -/
+namespace K3_0512252
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -16678,10 +16678,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519544
+end K3_0512252
 
-/-! ### K3_0519547: status `holdout` via `unresolved` -/
-namespace K3_0519547
+/-! ### K3_0512255: status `holdout` via `unresolved` -/
+namespace K3_0512255
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -16692,10 +16692,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519547
+end K3_0512255
 
-/-! ### K3_0519550: status `holdout` via `unresolved` -/
-namespace K3_0519550
+/-! ### K3_0512258: status `holdout` via `unresolved` -/
+namespace K3_0512258
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -16706,10 +16706,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519550
+end K3_0512258
 
-/-! ### K3_0519552: status `holdout` via `unresolved` -/
-namespace K3_0519552
+/-! ### K3_0512260: status `holdout` via `unresolved` -/
+namespace K3_0512260
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -16720,10 +16720,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519552
+end K3_0512260
 
-/-! ### K3_0519554: status `holdout` via `unresolved` -/
-namespace K3_0519554
+/-! ### K3_0512262: status `holdout` via `unresolved` -/
+namespace K3_0512262
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -16734,10 +16734,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519554
+end K3_0512262
 
-/-! ### K3_0519560: status `holdout` via `unresolved` -/
-namespace K3_0519560
+/-! ### K3_0512268: status `holdout` via `unresolved` -/
+namespace K3_0512268
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -16748,10 +16748,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519560
+end K3_0512268
 
-/-! ### K3_0519565: status `holdout` via `unresolved` -/
-namespace K3_0519565
+/-! ### K3_0512273: status `holdout` via `unresolved` -/
+namespace K3_0512273
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -16762,10 +16762,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519565
+end K3_0512273
 
-/-! ### K3_0519574: status `holdout` via `unresolved` -/
-namespace K3_0519574
+/-! ### K3_0512282: status `holdout` via `unresolved` -/
+namespace K3_0512282
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -16776,10 +16776,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519574
+end K3_0512282
 
-/-! ### K3_0519600: status `holdout` via `unresolved` -/
-namespace K3_0519600
+/-! ### K3_0512308: status `holdout` via `unresolved` -/
+namespace K3_0512308
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -16790,10 +16790,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519600
+end K3_0512308
 
-/-! ### K3_0519793: status `holdout` via `unresolved` -/
-namespace K3_0519793
+/-! ### K3_0512501: status `holdout` via `unresolved` -/
+namespace K3_0512501
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, 0, -2⟩
@@ -16804,10 +16804,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519793
+end K3_0512501
 
-/-! ### K3_0519955: status `holdout` via `unresolved` -/
-namespace K3_0519955
+/-! ### K3_0512663: status `holdout` via `unresolved` -/
+namespace K3_0512663
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, 0, -1⟩
@@ -16818,10 +16818,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0519955
+end K3_0512663
 
-/-! ### K3_0520276: status `holdout` via `unresolved` -/
-namespace K3_0520276
+/-! ### K3_0512984: status `holdout` via `unresolved` -/
+namespace K3_0512984
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 2⟩
@@ -16832,10 +16832,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0520276
+end K3_0512984
 
-/-! ### K3_0520435: status `holdout` via `unresolved` -/
-namespace K3_0520435
+/-! ### K3_0513143: status `holdout` via `unresolved` -/
+namespace K3_0513143
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -16846,10 +16846,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0520435
+end K3_0513143
 
-/-! ### K3_0521072: status `holdout` via `unresolved` -/
-namespace K3_0521072
+/-! ### K3_0513780: status `holdout` via `unresolved` -/
+namespace K3_0513780
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -16860,10 +16860,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0521072
+end K3_0513780
 
-/-! ### K3_0521079: status `holdout` via `unresolved` -/
-namespace K3_0521079
+/-! ### K3_0513787: status `holdout` via `unresolved` -/
+namespace K3_0513787
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -16874,10 +16874,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0521079
+end K3_0513787
 
-/-! ### K3_0521083: status `holdout` via `unresolved` -/
-namespace K3_0521083
+/-! ### K3_0513791: status `holdout` via `unresolved` -/
+namespace K3_0513791
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -16888,10 +16888,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0521083
+end K3_0513791
 
-/-! ### K3_0521089: status `holdout` via `unresolved` -/
-namespace K3_0521089
+/-! ### K3_0513797: status `holdout` via `unresolved` -/
+namespace K3_0513797
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -16902,10 +16902,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0521089
+end K3_0513797
 
-/-! ### K3_0521094: status `holdout` via `unresolved` -/
-namespace K3_0521094
+/-! ### K3_0513802: status `holdout` via `unresolved` -/
+namespace K3_0513802
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -16916,10 +16916,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0521094
+end K3_0513802
 
-/-! ### K3_0521095: status `holdout` via `unresolved` -/
-namespace K3_0521095
+/-! ### K3_0513803: status `holdout` via `unresolved` -/
+namespace K3_0513803
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -16930,10 +16930,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0521095
+end K3_0513803
 
-/-! ### K3_0521110: status `holdout` via `unresolved` -/
-namespace K3_0521110
+/-! ### K3_0513818: status `holdout` via `unresolved` -/
+namespace K3_0513818
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -16944,10 +16944,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0521110
+end K3_0513818
 
-/-! ### K3_0521114: status `holdout` via `unresolved` -/
-namespace K3_0521114
+/-! ### K3_0513822: status `holdout` via `unresolved` -/
+namespace K3_0513822
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -16958,10 +16958,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0521114
+end K3_0513822
 
-/-! ### K3_0521118: status `holdout` via `unresolved` -/
-namespace K3_0521118
+/-! ### K3_0513826: status `holdout` via `unresolved` -/
+namespace K3_0513826
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -16972,10 +16972,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0521118
+end K3_0513826
 
-/-! ### K3_0521120: status `holdout` via `unresolved` -/
-namespace K3_0521120
+/-! ### K3_0513828: status `holdout` via `unresolved` -/
+namespace K3_0513828
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -16986,10 +16986,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0521120
+end K3_0513828
 
-/-! ### K3_0521126: status `holdout` via `unresolved` -/
-namespace K3_0521126
+/-! ### K3_0513834: status `holdout` via `unresolved` -/
+namespace K3_0513834
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -17000,10 +17000,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0521126
+end K3_0513834
 
-/-! ### K3_0521159: status `holdout` via `unresolved` -/
-namespace K3_0521159
+/-! ### K3_0513867: status `holdout` via `unresolved` -/
+namespace K3_0513867
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -17014,10 +17014,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0521159
+end K3_0513867
 
-/-! ### K3_0521162: status `holdout` via `unresolved` -/
-namespace K3_0521162
+/-! ### K3_0513870: status `holdout` via `unresolved` -/
+namespace K3_0513870
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -17028,10 +17028,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0521162
+end K3_0513870
 
-/-! ### K3_0521173: status `holdout` via `unresolved` -/
-namespace K3_0521173
+/-! ### K3_0513881: status `holdout` via `unresolved` -/
+namespace K3_0513881
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -17042,10 +17042,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0521173
+end K3_0513881
 
-/-! ### K3_0521177: status `holdout` via `unresolved` -/
-namespace K3_0521177
+/-! ### K3_0513885: status `holdout` via `unresolved` -/
+namespace K3_0513885
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -17056,10 +17056,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0521177
+end K3_0513885
 
-/-! ### K3_0521192: status `holdout` via `unresolved` -/
-namespace K3_0521192
+/-! ### K3_0513900: status `holdout` via `unresolved` -/
+namespace K3_0513900
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -17070,10 +17070,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0521192
+end K3_0513900
 
-/-! ### K3_0521202: status `holdout` via `unresolved` -/
-namespace K3_0521202
+/-! ### K3_0513910: status `holdout` via `unresolved` -/
+namespace K3_0513910
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -17084,10 +17084,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0521202
+end K3_0513910
 
-/-! ### K3_0521206: status `holdout` via `unresolved` -/
-namespace K3_0521206
+/-! ### K3_0513914: status `holdout` via `unresolved` -/
+namespace K3_0513914
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -17098,10 +17098,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0521206
+end K3_0513914
 
-/-! ### K3_0521208: status `holdout` via `unresolved` -/
-namespace K3_0521208
+/-! ### K3_0513916: status `holdout` via `unresolved` -/
+namespace K3_0513916
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -17112,10 +17112,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0521208
+end K3_0513916
 
-/-! ### K3_0521209: status `holdout` via `unresolved` -/
-namespace K3_0521209
+/-! ### K3_0513917: status `holdout` via `unresolved` -/
+namespace K3_0513917
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -17126,10 +17126,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0521209
+end K3_0513917
 
-/-! ### K3_0521213: status `holdout` via `unresolved` -/
-namespace K3_0521213
+/-! ### K3_0513921: status `holdout` via `unresolved` -/
+namespace K3_0513921
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -17140,10 +17140,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0521213
+end K3_0513921
 
-/-! ### K3_0521557: status `holdout` via `unresolved` -/
-namespace K3_0521557
+/-! ### K3_0514265: status `holdout` via `unresolved` -/
+namespace K3_0514265
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, 2⟩
@@ -17154,10 +17154,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0521557
+end K3_0514265
 
-/-! ### K3_0521562: status `holdout` via `unresolved` -/
-namespace K3_0521562
+/-! ### K3_0514270: status `holdout` via `unresolved` -/
+namespace K3_0514270
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, -1, 2, 2⟩
@@ -17168,10 +17168,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0521562
+end K3_0514270
 
-/-! ### K3_0521760: status `holdout` via `unresolved` -/
-namespace K3_0521760
+/-! ### K3_0514468: status `holdout` via `unresolved` -/
+namespace K3_0514468
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 0, -2, -2⟩
@@ -17182,10 +17182,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0521760
+end K3_0514468
 
-/-! ### K3_0522134: status `holdout` via `unresolved` -/
-namespace K3_0522134
+/-! ### K3_0514842: status `holdout` via `unresolved` -/
+namespace K3_0514842
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 0, -2, 2⟩
@@ -17196,10 +17196,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0522134
+end K3_0514842
 
-/-! ### K3_0522153: status `holdout` via `unresolved` -/
-namespace K3_0522153
+/-! ### K3_0514861: status `holdout` via `unresolved` -/
+namespace K3_0514861
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 0, -2, 2⟩
@@ -17210,10 +17210,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0522153
+end K3_0514861
 
-/-! ### K3_0522190: status `holdout` via `unresolved` -/
-namespace K3_0522190
+/-! ### K3_0514898: status `holdout` via `unresolved` -/
+namespace K3_0514898
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 0, -2, 2⟩
@@ -17224,10 +17224,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0522190
+end K3_0514898
 
-/-! ### K3_0522205: status `holdout` via `unresolved` -/
-namespace K3_0522205
+/-! ### K3_0514913: status `holdout` via `unresolved` -/
+namespace K3_0514913
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 0, -2, 2⟩
@@ -17238,10 +17238,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0522205
+end K3_0514913
 
-/-! ### K3_0522751: status `holdout` via `unresolved` -/
-namespace K3_0522751
+/-! ### K3_0515459: status `holdout` via `unresolved` -/
+namespace K3_0515459
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 0, -1, 2⟩
@@ -17252,10 +17252,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0522751
+end K3_0515459
 
-/-! ### K3_0522754: status `holdout` via `unresolved` -/
-namespace K3_0522754
+/-! ### K3_0515462: status `holdout` via `unresolved` -/
+namespace K3_0515462
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 0, -1, 2⟩
@@ -17266,10 +17266,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0522754
+end K3_0515462
 
-/-! ### K3_0522857: status `holdout` via `unresolved` -/
-namespace K3_0522857
+/-! ### K3_0515565: status `holdout` via `unresolved` -/
+namespace K3_0515565
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 0, 0, -2⟩
@@ -17280,10 +17280,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0522857
+end K3_0515565
 
-/-! ### K3_0522871: status `holdout` via `unresolved` -/
-namespace K3_0522871
+/-! ### K3_0515579: status `holdout` via `unresolved` -/
+namespace K3_0515579
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 0, 0, -2⟩
@@ -17294,10 +17294,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0522871
+end K3_0515579
 
-/-! ### K3_0522876: status `holdout` via `unresolved` -/
-namespace K3_0522876
+/-! ### K3_0515584: status `holdout` via `unresolved` -/
+namespace K3_0515584
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 0, 0, -2⟩
@@ -17308,10 +17308,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0522876
+end K3_0515584
 
-/-! ### K3_0522928: status `holdout` via `unresolved` -/
-namespace K3_0522928
+/-! ### K3_0515636: status `holdout` via `unresolved` -/
+namespace K3_0515636
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 0, 0, -2⟩
@@ -17322,10 +17322,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0522928
+end K3_0515636
 
-/-! ### K3_0522988: status `holdout` via `unresolved` -/
-namespace K3_0522988
+/-! ### K3_0515696: status `holdout` via `unresolved` -/
+namespace K3_0515696
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 0, 0, -2⟩
@@ -17336,10 +17336,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0522988
+end K3_0515696
 
-/-! ### K3_0523953: status `holdout` via `unresolved` -/
-namespace K3_0523953
+/-! ### K3_0516661: status `holdout` via `unresolved` -/
+namespace K3_0516661
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 0, 2, -2⟩
@@ -17350,10 +17350,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0523953
+end K3_0516661
 
-/-! ### K3_0523971: status `holdout` via `unresolved` -/
-namespace K3_0523971
+/-! ### K3_0516679: status `holdout` via `unresolved` -/
+namespace K3_0516679
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 0, 2, -2⟩
@@ -17364,10 +17364,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0523971
+end K3_0516679
 
-/-! ### K3_0524046: status `holdout` via `unresolved` -/
-namespace K3_0524046
+/-! ### K3_0516754: status `holdout` via `unresolved` -/
+namespace K3_0516754
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 0, 2, -2⟩
@@ -17378,10 +17378,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0524046
+end K3_0516754
 
-/-! ### K3_0524411: status `holdout` via `unresolved` -/
-namespace K3_0524411
+/-! ### K3_0517119: status `holdout` via `unresolved` -/
+namespace K3_0517119
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 0, 2, 2⟩
@@ -17392,10 +17392,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0524411
+end K3_0517119
 
-/-! ### K3_0524481: status `holdout` via `unresolved` -/
-namespace K3_0524481
+/-! ### K3_0517189: status `holdout` via `unresolved` -/
+namespace K3_0517189
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -17406,10 +17406,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0524481
+end K3_0517189
 
-/-! ### K3_0524491: status `holdout` via `unresolved` -/
-namespace K3_0524491
+/-! ### K3_0517199: status `holdout` via `unresolved` -/
+namespace K3_0517199
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -17420,10 +17420,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0524491
+end K3_0517199
 
-/-! ### K3_0524494: status `holdout` via `unresolved` -/
-namespace K3_0524494
+/-! ### K3_0517202: status `holdout` via `unresolved` -/
+namespace K3_0517202
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -17434,10 +17434,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0524494
+end K3_0517202
 
-/-! ### K3_0524496: status `holdout` via `unresolved` -/
-namespace K3_0524496
+/-! ### K3_0517204: status `holdout` via `unresolved` -/
+namespace K3_0517204
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -17448,10 +17448,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0524496
+end K3_0517204
 
-/-! ### K3_0524499: status `holdout` via `unresolved` -/
-namespace K3_0524499
+/-! ### K3_0517207: status `holdout` via `unresolved` -/
+namespace K3_0517207
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -17462,10 +17462,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0524499
+end K3_0517207
 
-/-! ### K3_0524501: status `holdout` via `unresolved` -/
-namespace K3_0524501
+/-! ### K3_0517209: status `holdout` via `unresolved` -/
+namespace K3_0517209
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -17476,10 +17476,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0524501
+end K3_0517209
 
-/-! ### K3_0524516: status `holdout` via `unresolved` -/
-namespace K3_0524516
+/-! ### K3_0517224: status `holdout` via `unresolved` -/
+namespace K3_0517224
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -17490,10 +17490,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0524516
+end K3_0517224
 
-/-! ### K3_0524530: status `holdout` via `unresolved` -/
-namespace K3_0524530
+/-! ### K3_0517238: status `holdout` via `unresolved` -/
+namespace K3_0517238
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -17504,10 +17504,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0524530
+end K3_0517238
 
-/-! ### K3_0524532: status `holdout` via `unresolved` -/
-namespace K3_0524532
+/-! ### K3_0517240: status `holdout` via `unresolved` -/
+namespace K3_0517240
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -17518,10 +17518,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0524532
+end K3_0517240
 
-/-! ### K3_0524548: status `holdout` via `unresolved` -/
-namespace K3_0524548
+/-! ### K3_0517256: status `holdout` via `unresolved` -/
+namespace K3_0517256
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -17532,10 +17532,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0524548
+end K3_0517256
 
-/-! ### K3_0524571: status `holdout` via `unresolved` -/
-namespace K3_0524571
+/-! ### K3_0517279: status `holdout` via `unresolved` -/
+namespace K3_0517279
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -17546,10 +17546,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0524571
+end K3_0517279
 
-/-! ### K3_0524574: status `holdout` via `unresolved` -/
-namespace K3_0524574
+/-! ### K3_0517282: status `holdout` via `unresolved` -/
+namespace K3_0517282
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -17560,10 +17560,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0524574
+end K3_0517282
 
-/-! ### K3_0524575: status `holdout` via `unresolved` -/
-namespace K3_0524575
+/-! ### K3_0517283: status `holdout` via `unresolved` -/
+namespace K3_0517283
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -17574,10 +17574,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0524575
+end K3_0517283
 
-/-! ### K3_0524594: status `holdout` via `unresolved` -/
-namespace K3_0524594
+/-! ### K3_0517302: status `holdout` via `unresolved` -/
+namespace K3_0517302
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -17588,10 +17588,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0524594
+end K3_0517302
 
-/-! ### K3_0524595: status `holdout` via `unresolved` -/
-namespace K3_0524595
+/-! ### K3_0517303: status `holdout` via `unresolved` -/
+namespace K3_0517303
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -17602,10 +17602,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0524595
+end K3_0517303
 
-/-! ### K3_0524624: status `holdout` via `unresolved` -/
-namespace K3_0524624
+/-! ### K3_0517332: status `holdout` via `unresolved` -/
+namespace K3_0517332
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -1⟩
@@ -17616,10 +17616,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0524624
+end K3_0517332
 
-/-! ### K3_0524634: status `holdout` via `unresolved` -/
-namespace K3_0524634
+/-! ### K3_0517342: status `holdout` via `unresolved` -/
+namespace K3_0517342
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -1⟩
@@ -17630,10 +17630,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0524634
+end K3_0517342
 
-/-! ### K3_0524654: status `holdout` via `unresolved` -/
-namespace K3_0524654
+/-! ### K3_0517362: status `holdout` via `unresolved` -/
+namespace K3_0517362
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -1⟩
@@ -17644,10 +17644,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0524654
+end K3_0517362
 
-/-! ### K3_0524669: status `holdout` via `unresolved` -/
-namespace K3_0524669
+/-! ### K3_0517377: status `holdout` via `unresolved` -/
+namespace K3_0517377
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -1⟩
@@ -17658,10 +17658,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0524669
+end K3_0517377
 
-/-! ### K3_0524693: status `holdout` via `unresolved` -/
-namespace K3_0524693
+/-! ### K3_0517401: status `holdout` via `unresolved` -/
+namespace K3_0517401
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -1⟩
@@ -17672,10 +17672,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0524693
+end K3_0517401
 
-/-! ### K3_0524710: status `holdout` via `unresolved` -/
-namespace K3_0524710
+/-! ### K3_0517418: status `holdout` via `unresolved` -/
+namespace K3_0517418
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -1⟩
@@ -17686,10 +17686,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0524710
+end K3_0517418
 
-/-! ### K3_0525605: status `holdout` via `unresolved` -/
-namespace K3_0525605
+/-! ### K3_0518313: status `holdout` via `unresolved` -/
+namespace K3_0518313
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 0, -1⟩
@@ -17700,10 +17700,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0525605
+end K3_0518313
 
-/-! ### K3_0525640: status `holdout` via `unresolved` -/
-namespace K3_0525640
+/-! ### K3_0518348: status `holdout` via `unresolved` -/
+namespace K3_0518348
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 0, -1⟩
@@ -17714,10 +17714,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0525640
+end K3_0518348
 
-/-! ### K3_0525655: status `holdout` via `unresolved` -/
-namespace K3_0525655
+/-! ### K3_0518363: status `holdout` via `unresolved` -/
+namespace K3_0518363
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 0, -1⟩
@@ -17728,10 +17728,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0525655
+end K3_0518363
 
-/-! ### K3_0525679: status `holdout` via `unresolved` -/
-namespace K3_0525679
+/-! ### K3_0518387: status `holdout` via `unresolved` -/
+namespace K3_0518387
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 0, -1⟩
@@ -17742,10 +17742,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0525679
+end K3_0518387
 
-/-! ### K3_0525695: status `holdout` via `unresolved` -/
-namespace K3_0525695
+/-! ### K3_0518403: status `holdout` via `unresolved` -/
+namespace K3_0518403
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 0, -1⟩
@@ -17756,10 +17756,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0525695
+end K3_0518403
 
-/-! ### K3_0525717: status `holdout` via `unresolved` -/
-namespace K3_0525717
+/-! ### K3_0518425: status `holdout` via `unresolved` -/
+namespace K3_0518425
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 0, 1⟩
@@ -17770,10 +17770,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0525717
+end K3_0518425
 
-/-! ### K3_0525721: status `holdout` via `unresolved` -/
-namespace K3_0525721
+/-! ### K3_0518429: status `holdout` via `unresolved` -/
+namespace K3_0518429
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 0, 1⟩
@@ -17784,10 +17784,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0525721
+end K3_0518429
 
-/-! ### K3_0525826: status `holdout` via `unresolved` -/
-namespace K3_0525826
+/-! ### K3_0518534: status `holdout` via `unresolved` -/
+namespace K3_0518534
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 0, 1⟩
@@ -17798,10 +17798,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0525826
+end K3_0518534
 
-/-! ### K3_0525829: status `holdout` via `unresolved` -/
-namespace K3_0525829
+/-! ### K3_0518537: status `holdout` via `unresolved` -/
+namespace K3_0518537
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 0, 1⟩
@@ -17812,10 +17812,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0525829
+end K3_0518537
 
-/-! ### K3_0526183: status `holdout` via `unresolved` -/
-namespace K3_0526183
+/-! ### K3_0518891: status `holdout` via `unresolved` -/
+namespace K3_0518891
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 1, 1⟩
@@ -17826,10 +17826,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526183
+end K3_0518891
 
-/-! ### K3_0526188: status `holdout` via `unresolved` -/
-namespace K3_0526188
+/-! ### K3_0518896: status `holdout` via `unresolved` -/
+namespace K3_0518896
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 1, 1⟩
@@ -17840,10 +17840,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526188
+end K3_0518896
 
-/-! ### K3_0526191: status `holdout` via `unresolved` -/
-namespace K3_0526191
+/-! ### K3_0518899: status `holdout` via `unresolved` -/
+namespace K3_0518899
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 1, 1⟩
@@ -17854,10 +17854,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526191
+end K3_0518899
 
-/-! ### K3_0526193: status `holdout` via `unresolved` -/
-namespace K3_0526193
+/-! ### K3_0518901: status `holdout` via `unresolved` -/
+namespace K3_0518901
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 1, 1⟩
@@ -17868,10 +17868,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526193
+end K3_0518901
 
-/-! ### K3_0526222: status `holdout` via `unresolved` -/
-namespace K3_0526222
+/-! ### K3_0518930: status `holdout` via `unresolved` -/
+namespace K3_0518930
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 1, 1⟩
@@ -17882,10 +17882,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526222
+end K3_0518930
 
-/-! ### K3_0526233: status `holdout` via `unresolved` -/
-namespace K3_0526233
+/-! ### K3_0518941: status `holdout` via `unresolved` -/
+namespace K3_0518941
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 1, 1⟩
@@ -17896,10 +17896,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526233
+end K3_0518941
 
-/-! ### K3_0526235: status `holdout` via `unresolved` -/
-namespace K3_0526235
+/-! ### K3_0518943: status `holdout` via `unresolved` -/
+namespace K3_0518943
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 1, 1⟩
@@ -17910,10 +17910,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526235
+end K3_0518943
 
-/-! ### K3_0526244: status `holdout` via `unresolved` -/
-namespace K3_0526244
+/-! ### K3_0518952: status `holdout` via `unresolved` -/
+namespace K3_0518952
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 1, 1⟩
@@ -17924,10 +17924,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526244
+end K3_0518952
 
-/-! ### K3_0526264: status `holdout` via `unresolved` -/
-namespace K3_0526264
+/-! ### K3_0518972: status `holdout` via `unresolved` -/
+namespace K3_0518972
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 1, 1⟩
@@ -17938,10 +17938,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526264
+end K3_0518972
 
-/-! ### K3_0526265: status `holdout` via `unresolved` -/
-namespace K3_0526265
+/-! ### K3_0518973: status `holdout` via `unresolved` -/
+namespace K3_0518973
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 1, 1⟩
@@ -17952,10 +17952,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526265
+end K3_0518973
 
-/-! ### K3_0526278: status `holdout` via `unresolved` -/
-namespace K3_0526278
+/-! ### K3_0518986: status `holdout` via `unresolved` -/
+namespace K3_0518986
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 1, 1⟩
@@ -17966,10 +17966,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526278
+end K3_0518986
 
-/-! ### K3_0526284: status `holdout` via `unresolved` -/
-namespace K3_0526284
+/-! ### K3_0518992: status `holdout` via `unresolved` -/
+namespace K3_0518992
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 1, 1⟩
@@ -17980,10 +17980,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526284
+end K3_0518992
 
-/-! ### K3_0526285: status `holdout` via `unresolved` -/
-namespace K3_0526285
+/-! ### K3_0518993: status `holdout` via `unresolved` -/
+namespace K3_0518993
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 1, 1⟩
@@ -17994,10 +17994,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526285
+end K3_0518993
 
-/-! ### K3_0526286: status `holdout` via `unresolved` -/
-namespace K3_0526286
+/-! ### K3_0518994: status `holdout` via `unresolved` -/
+namespace K3_0518994
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 1, 1⟩
@@ -18008,10 +18008,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526286
+end K3_0518994
 
-/-! ### K3_0526289: status `holdout` via `unresolved` -/
-namespace K3_0526289
+/-! ### K3_0518997: status `holdout` via `unresolved` -/
+namespace K3_0518997
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 1, 1⟩
@@ -18022,10 +18022,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526289
+end K3_0518997
 
-/-! ### K3_0526689: status `holdout` via `unresolved` -/
-namespace K3_0526689
+/-! ### K3_0519397: status `holdout` via `unresolved` -/
+namespace K3_0519397
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -18036,10 +18036,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526689
+end K3_0519397
 
-/-! ### K3_0526692: status `holdout` via `unresolved` -/
-namespace K3_0526692
+/-! ### K3_0519400: status `holdout` via `unresolved` -/
+namespace K3_0519400
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -18050,10 +18050,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526692
+end K3_0519400
 
-/-! ### K3_0526694: status `holdout` via `unresolved` -/
-namespace K3_0526694
+/-! ### K3_0519402: status `holdout` via `unresolved` -/
+namespace K3_0519402
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -18064,10 +18064,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526694
+end K3_0519402
 
-/-! ### K3_0526695: status `holdout` via `unresolved` -/
-namespace K3_0526695
+/-! ### K3_0519403: status `holdout` via `unresolved` -/
+namespace K3_0519403
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -18078,10 +18078,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526695
+end K3_0519403
 
-/-! ### K3_0526697: status `holdout` via `unresolved` -/
-namespace K3_0526697
+/-! ### K3_0519405: status `holdout` via `unresolved` -/
+namespace K3_0519405
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -18092,10 +18092,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526697
+end K3_0519405
 
-/-! ### K3_0526699: status `holdout` via `unresolved` -/
-namespace K3_0526699
+/-! ### K3_0519407: status `holdout` via `unresolved` -/
+namespace K3_0519407
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -18106,10 +18106,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526699
+end K3_0519407
 
-/-! ### K3_0526723: status `holdout` via `unresolved` -/
-namespace K3_0526723
+/-! ### K3_0519431: status `holdout` via `unresolved` -/
+namespace K3_0519431
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -18120,10 +18120,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526723
+end K3_0519431
 
-/-! ### K3_0526730: status `holdout` via `unresolved` -/
-namespace K3_0526730
+/-! ### K3_0519438: status `holdout` via `unresolved` -/
+namespace K3_0519438
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -18134,10 +18134,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526730
+end K3_0519438
 
-/-! ### K3_0526737: status `holdout` via `unresolved` -/
-namespace K3_0526737
+/-! ### K3_0519445: status `holdout` via `unresolved` -/
+namespace K3_0519445
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -18148,10 +18148,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526737
+end K3_0519445
 
-/-! ### K3_0526746: status `holdout` via `unresolved` -/
-namespace K3_0526746
+/-! ### K3_0519454: status `holdout` via `unresolved` -/
+namespace K3_0519454
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -18162,10 +18162,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526746
+end K3_0519454
 
-/-! ### K3_0526752: status `holdout` via `unresolved` -/
-namespace K3_0526752
+/-! ### K3_0519460: status `holdout` via `unresolved` -/
+namespace K3_0519460
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -18176,10 +18176,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526752
+end K3_0519460
 
-/-! ### K3_0526769: status `holdout` via `unresolved` -/
-namespace K3_0526769
+/-! ### K3_0519477: status `holdout` via `unresolved` -/
+namespace K3_0519477
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -18190,10 +18190,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526769
+end K3_0519477
 
-/-! ### K3_0526772: status `holdout` via `unresolved` -/
-namespace K3_0526772
+/-! ### K3_0519480: status `holdout` via `unresolved` -/
+namespace K3_0519480
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -18204,10 +18204,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526772
+end K3_0519480
 
-/-! ### K3_0526773: status `holdout` via `unresolved` -/
-namespace K3_0526773
+/-! ### K3_0519481: status `holdout` via `unresolved` -/
+namespace K3_0519481
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -18218,10 +18218,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526773
+end K3_0519481
 
-/-! ### K3_0526774: status `holdout` via `unresolved` -/
-namespace K3_0526774
+/-! ### K3_0519482: status `holdout` via `unresolved` -/
+namespace K3_0519482
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -18232,10 +18232,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526774
+end K3_0519482
 
-/-! ### K3_0526786: status `holdout` via `unresolved` -/
-namespace K3_0526786
+/-! ### K3_0519494: status `holdout` via `unresolved` -/
+namespace K3_0519494
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -18246,10 +18246,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526786
+end K3_0519494
 
-/-! ### K3_0526790: status `holdout` via `unresolved` -/
-namespace K3_0526790
+/-! ### K3_0519498: status `holdout` via `unresolved` -/
+namespace K3_0519498
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -18260,10 +18260,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526790
+end K3_0519498
 
-/-! ### K3_0526792: status `holdout` via `unresolved` -/
-namespace K3_0526792
+/-! ### K3_0519500: status `holdout` via `unresolved` -/
+namespace K3_0519500
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -18274,10 +18274,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526792
+end K3_0519500
 
-/-! ### K3_0526793: status `holdout` via `unresolved` -/
-namespace K3_0526793
+/-! ### K3_0519501: status `holdout` via `unresolved` -/
+namespace K3_0519501
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -18288,10 +18288,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526793
+end K3_0519501
 
-/-! ### K3_0526797: status `holdout` via `unresolved` -/
-namespace K3_0526797
+/-! ### K3_0519505: status `holdout` via `unresolved` -/
+namespace K3_0519505
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -18302,10 +18302,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526797
+end K3_0519505
 
-/-! ### K3_0526849: status `holdout` via `unresolved` -/
-namespace K3_0526849
+/-! ### K3_0519557: status `holdout` via `unresolved` -/
+namespace K3_0519557
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, -2, -2⟩
@@ -18316,10 +18316,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526849
+end K3_0519557
 
-/-! ### K3_0526890: status `holdout` via `unresolved` -/
-namespace K3_0526890
+/-! ### K3_0519598: status `holdout` via `unresolved` -/
+namespace K3_0519598
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, -2, -2⟩
@@ -18330,10 +18330,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526890
+end K3_0519598
 
-/-! ### K3_0526909: status `holdout` via `unresolved` -/
-namespace K3_0526909
+/-! ### K3_0519617: status `holdout` via `unresolved` -/
+namespace K3_0519617
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, -2, -2⟩
@@ -18344,10 +18344,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0526909
+end K3_0519617
 
-/-! ### K3_0527154: status `holdout` via `unresolved` -/
-namespace K3_0527154
+/-! ### K3_0519862: status `holdout` via `unresolved` -/
+namespace K3_0519862
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, -2, 2⟩
@@ -18358,10 +18358,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0527154
+end K3_0519862
 
-/-! ### K3_0527245: status `holdout` via `unresolved` -/
-namespace K3_0527245
+/-! ### K3_0519953: status `holdout` via `unresolved` -/
+namespace K3_0519953
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -18372,10 +18372,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0527245
+end K3_0519953
 
-/-! ### K3_0527250: status `holdout` via `unresolved` -/
-namespace K3_0527250
+/-! ### K3_0519958: status `holdout` via `unresolved` -/
+namespace K3_0519958
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -18386,10 +18386,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0527250
+end K3_0519958
 
-/-! ### K3_0527253: status `holdout` via `unresolved` -/
-namespace K3_0527253
+/-! ### K3_0519961: status `holdout` via `unresolved` -/
+namespace K3_0519961
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -18400,10 +18400,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0527253
+end K3_0519961
 
-/-! ### K3_0527261: status `holdout` via `unresolved` -/
-namespace K3_0527261
+/-! ### K3_0519969: status `holdout` via `unresolved` -/
+namespace K3_0519969
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -18414,10 +18414,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0527261
+end K3_0519969
 
-/-! ### K3_0527266: status `holdout` via `unresolved` -/
-namespace K3_0527266
+/-! ### K3_0519974: status `holdout` via `unresolved` -/
+namespace K3_0519974
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -18428,10 +18428,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0527266
+end K3_0519974
 
-/-! ### K3_0527274: status `holdout` via `unresolved` -/
-namespace K3_0527274
+/-! ### K3_0519982: status `holdout` via `unresolved` -/
+namespace K3_0519982
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -18442,10 +18442,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0527274
+end K3_0519982
 
-/-! ### K3_0527277: status `holdout` via `unresolved` -/
-namespace K3_0527277
+/-! ### K3_0519985: status `holdout` via `unresolved` -/
+namespace K3_0519985
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -18456,10 +18456,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0527277
+end K3_0519985
 
-/-! ### K3_0527282: status `holdout` via `unresolved` -/
-namespace K3_0527282
+/-! ### K3_0519990: status `holdout` via `unresolved` -/
+namespace K3_0519990
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -18470,10 +18470,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0527282
+end K3_0519990
 
-/-! ### K3_0527301: status `holdout` via `unresolved` -/
-namespace K3_0527301
+/-! ### K3_0520009: status `holdout` via `unresolved` -/
+namespace K3_0520009
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -18484,10 +18484,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0527301
+end K3_0520009
 
-/-! ### K3_0527306: status `holdout` via `unresolved` -/
-namespace K3_0527306
+/-! ### K3_0520014: status `holdout` via `unresolved` -/
+namespace K3_0520014
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -18498,10 +18498,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0527306
+end K3_0520014
 
-/-! ### K3_0527314: status `holdout` via `unresolved` -/
-namespace K3_0527314
+/-! ### K3_0520022: status `holdout` via `unresolved` -/
+namespace K3_0520022
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -18512,10 +18512,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0527314
+end K3_0520022
 
-/-! ### K3_0527322: status `holdout` via `unresolved` -/
-namespace K3_0527322
+/-! ### K3_0520030: status `holdout` via `unresolved` -/
+namespace K3_0520030
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -18526,10 +18526,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0527322
+end K3_0520030
 
-/-! ### K3_0527325: status `holdout` via `unresolved` -/
-namespace K3_0527325
+/-! ### K3_0520033: status `holdout` via `unresolved` -/
+namespace K3_0520033
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -18540,10 +18540,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0527325
+end K3_0520033
 
-/-! ### K3_0527330: status `holdout` via `unresolved` -/
-namespace K3_0527330
+/-! ### K3_0520038: status `holdout` via `unresolved` -/
+namespace K3_0520038
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -18554,10 +18554,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0527330
+end K3_0520038
 
-/-! ### K3_0527437: status `holdout` via `unresolved` -/
-namespace K3_0527437
+/-! ### K3_0520145: status `holdout` via `unresolved` -/
+namespace K3_0520145
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, -1, -1⟩
@@ -18568,10 +18568,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0527437
+end K3_0520145
 
-/-! ### K3_0527724: status `holdout` via `unresolved` -/
-namespace K3_0527724
+/-! ### K3_0520432: status `holdout` via `unresolved` -/
+namespace K3_0520432
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, 0, -2⟩
@@ -18582,10 +18582,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0527724
+end K3_0520432
 
-/-! ### K3_0527743: status `holdout` via `unresolved` -/
-namespace K3_0527743
+/-! ### K3_0520451: status `holdout` via `unresolved` -/
+namespace K3_0520451
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, 0, -2⟩
@@ -18596,10 +18596,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0527743
+end K3_0520451
 
-/-! ### K3_0527935: status `holdout` via `unresolved` -/
-namespace K3_0527935
+/-! ### K3_0520643: status `holdout` via `unresolved` -/
+namespace K3_0520643
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, 0, 1⟩
@@ -18610,10 +18610,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0527935
+end K3_0520643
 
-/-! ### K3_0527938: status `holdout` via `unresolved` -/
-namespace K3_0527938
+/-! ### K3_0520646: status `holdout` via `unresolved` -/
+namespace K3_0520646
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, 0, 1⟩
@@ -18624,10 +18624,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0527938
+end K3_0520646
 
-/-! ### K3_0527977: status `holdout` via `unresolved` -/
-namespace K3_0527977
+/-! ### K3_0520685: status `holdout` via `unresolved` -/
+namespace K3_0520685
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, 0, 2⟩
@@ -18638,10 +18638,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0527977
+end K3_0520685
 
-/-! ### K3_0528124: status `holdout` via `unresolved` -/
-namespace K3_0528124
+/-! ### K3_0520832: status `holdout` via `unresolved` -/
+namespace K3_0520832
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, 1, -1⟩
@@ -18652,10 +18652,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528124
+end K3_0520832
 
-/-! ### K3_0528202: status `holdout` via `unresolved` -/
-namespace K3_0528202
+/-! ### K3_0520910: status `holdout` via `unresolved` -/
+namespace K3_0520910
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, 1, 1⟩
@@ -18666,10 +18666,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528202
+end K3_0520910
 
-/-! ### K3_0528217: status `holdout` via `unresolved` -/
-namespace K3_0528217
+/-! ### K3_0520925: status `holdout` via `unresolved` -/
+namespace K3_0520925
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, 1, 1⟩
@@ -18680,10 +18680,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528217
+end K3_0520925
 
-/-! ### K3_0528282: status `holdout` via `unresolved` -/
-namespace K3_0528282
+/-! ### K3_0520990: status `holdout` via `unresolved` -/
+namespace K3_0520990
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, 1, 2⟩
@@ -18694,10 +18694,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528282
+end K3_0520990
 
-/-! ### K3_0528290: status `holdout` via `unresolved` -/
-namespace K3_0528290
+/-! ### K3_0520998: status `holdout` via `unresolved` -/
+namespace K3_0520998
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, 1, 2⟩
@@ -18708,10 +18708,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528290
+end K3_0520998
 
-/-! ### K3_0528298: status `holdout` via `unresolved` -/
-namespace K3_0528298
+/-! ### K3_0521006: status `holdout` via `unresolved` -/
+namespace K3_0521006
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, 1, 2⟩
@@ -18722,10 +18722,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528298
+end K3_0521006
 
-/-! ### K3_0528303: status `holdout` via `unresolved` -/
-namespace K3_0528303
+/-! ### K3_0521011: status `holdout` via `unresolved` -/
+namespace K3_0521011
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, 1, 2⟩
@@ -18736,10 +18736,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528303
+end K3_0521011
 
-/-! ### K3_0528311: status `holdout` via `unresolved` -/
-namespace K3_0528311
+/-! ### K3_0521019: status `holdout` via `unresolved` -/
+namespace K3_0521019
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, 1, 2⟩
@@ -18750,10 +18750,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528311
+end K3_0521019
 
-/-! ### K3_0528314: status `holdout` via `unresolved` -/
-namespace K3_0528314
+/-! ### K3_0521022: status `holdout` via `unresolved` -/
+namespace K3_0521022
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, 1, 2⟩
@@ -18764,10 +18764,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528314
+end K3_0521022
 
-/-! ### K3_0528316: status `holdout` via `unresolved` -/
-namespace K3_0528316
+/-! ### K3_0521024: status `holdout` via `unresolved` -/
+namespace K3_0521024
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, 1, 2⟩
@@ -18778,10 +18778,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528316
+end K3_0521024
 
-/-! ### K3_0528319: status `holdout` via `unresolved` -/
-namespace K3_0528319
+/-! ### K3_0521027: status `holdout` via `unresolved` -/
+namespace K3_0521027
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, 1, 2⟩
@@ -18792,10 +18792,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528319
+end K3_0521027
 
-/-! ### K3_0528325: status `holdout` via `unresolved` -/
-namespace K3_0528325
+/-! ### K3_0521033: status `holdout` via `unresolved` -/
+namespace K3_0521033
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, 1, 2⟩
@@ -18806,10 +18806,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528325
+end K3_0521033
 
-/-! ### K3_0528338: status `holdout` via `unresolved` -/
-namespace K3_0528338
+/-! ### K3_0521046: status `holdout` via `unresolved` -/
+namespace K3_0521046
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, 1, 2⟩
@@ -18820,10 +18820,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528338
+end K3_0521046
 
-/-! ### K3_0528351: status `holdout` via `unresolved` -/
-namespace K3_0528351
+/-! ### K3_0521059: status `holdout` via `unresolved` -/
+namespace K3_0521059
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, 1, 2⟩
@@ -18834,10 +18834,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528351
+end K3_0521059
 
-/-! ### K3_0528359: status `holdout` via `unresolved` -/
-namespace K3_0528359
+/-! ### K3_0521067: status `holdout` via `unresolved` -/
+namespace K3_0521067
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, 1, 2⟩
@@ -18848,10 +18848,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528359
+end K3_0521067
 
-/-! ### K3_0528362: status `holdout` via `unresolved` -/
-namespace K3_0528362
+/-! ### K3_0521070: status `holdout` via `unresolved` -/
+namespace K3_0521070
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, 1, 2⟩
@@ -18862,10 +18862,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528362
+end K3_0521070
 
-/-! ### K3_0528367: status `holdout` via `unresolved` -/
-namespace K3_0528367
+/-! ### K3_0521075: status `holdout` via `unresolved` -/
+namespace K3_0521075
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨1, 2, 1, 2⟩
@@ -18876,10 +18876,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528367
+end K3_0521075
 
-/-! ### K3_0528373: status `holdout` via `unresolved` -/
-namespace K3_0528373
+/-! ### K3_0521081: status `holdout` via `unresolved` -/
+namespace K3_0521081
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, -2⟩
@@ -18890,10 +18890,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528373
+end K3_0521081
 
-/-! ### K3_0528376: status `holdout` via `unresolved` -/
-namespace K3_0528376
+/-! ### K3_0521084: status `holdout` via `unresolved` -/
+namespace K3_0521084
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, -2⟩
@@ -18904,10 +18904,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528376
+end K3_0521084
 
-/-! ### K3_0528392: status `holdout` via `unresolved` -/
-namespace K3_0528392
+/-! ### K3_0521100: status `holdout` via `unresolved` -/
+namespace K3_0521100
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, -2⟩
@@ -18918,10 +18918,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528392
+end K3_0521100
 
-/-! ### K3_0528471: status `holdout` via `unresolved` -/
-namespace K3_0528471
+/-! ### K3_0521179: status `holdout` via `unresolved` -/
+namespace K3_0521179
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -18932,10 +18932,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528471
+end K3_0521179
 
-/-! ### K3_0528476: status `holdout` via `unresolved` -/
-namespace K3_0528476
+/-! ### K3_0521184: status `holdout` via `unresolved` -/
+namespace K3_0521184
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -18946,10 +18946,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528476
+end K3_0521184
 
-/-! ### K3_0528484: status `holdout` via `unresolved` -/
-namespace K3_0528484
+/-! ### K3_0521192: status `holdout` via `unresolved` -/
+namespace K3_0521192
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -18960,10 +18960,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528484
+end K3_0521192
 
-/-! ### K3_0528487: status `holdout` via `unresolved` -/
-namespace K3_0528487
+/-! ### K3_0521195: status `holdout` via `unresolved` -/
+namespace K3_0521195
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -18974,10 +18974,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528487
+end K3_0521195
 
-/-! ### K3_0528490: status `holdout` via `unresolved` -/
-namespace K3_0528490
+/-! ### K3_0521198: status `holdout` via `unresolved` -/
+namespace K3_0521198
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -18988,10 +18988,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528490
+end K3_0521198
 
-/-! ### K3_0528492: status `holdout` via `unresolved` -/
-namespace K3_0528492
+/-! ### K3_0521200: status `holdout` via `unresolved` -/
+namespace K3_0521200
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -19002,10 +19002,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528492
+end K3_0521200
 
-/-! ### K3_0528494: status `holdout` via `unresolved` -/
-namespace K3_0528494
+/-! ### K3_0521202: status `holdout` via `unresolved` -/
+namespace K3_0521202
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -19016,10 +19016,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528494
+end K3_0521202
 
-/-! ### K3_0528500: status `holdout` via `unresolved` -/
-namespace K3_0528500
+/-! ### K3_0521208: status `holdout` via `unresolved` -/
+namespace K3_0521208
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -19030,10 +19030,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528500
+end K3_0521208
 
-/-! ### K3_0528505: status `holdout` via `unresolved` -/
-namespace K3_0528505
+/-! ### K3_0521213: status `holdout` via `unresolved` -/
+namespace K3_0521213
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -19044,10 +19044,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528505
+end K3_0521213
 
-/-! ### K3_0528514: status `holdout` via `unresolved` -/
-namespace K3_0528514
+/-! ### K3_0521222: status `holdout` via `unresolved` -/
+namespace K3_0521222
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -19058,10 +19058,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528514
+end K3_0521222
 
-/-! ### K3_0528540: status `holdout` via `unresolved` -/
-namespace K3_0528540
+/-! ### K3_0521248: status `holdout` via `unresolved` -/
+namespace K3_0521248
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -19072,10 +19072,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528540
+end K3_0521248
 
-/-! ### K3_0528579: status `holdout` via `unresolved` -/
-namespace K3_0528579
+/-! ### K3_0521287: status `holdout` via `unresolved` -/
+namespace K3_0521287
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, -1, -2⟩
@@ -19086,10 +19086,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528579
+end K3_0521287
 
-/-! ### K3_0528703: status `holdout` via `unresolved` -/
-namespace K3_0528703
+/-! ### K3_0521411: status `holdout` via `unresolved` -/
+namespace K3_0521411
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -19100,10 +19100,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528703
+end K3_0521411
 
-/-! ### K3_0528705: status `holdout` via `unresolved` -/
-namespace K3_0528705
+/-! ### K3_0521413: status `holdout` via `unresolved` -/
+namespace K3_0521413
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -19114,10 +19114,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528705
+end K3_0521413
 
-/-! ### K3_0528708: status `holdout` via `unresolved` -/
-namespace K3_0528708
+/-! ### K3_0521416: status `holdout` via `unresolved` -/
+namespace K3_0521416
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -19128,10 +19128,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528708
+end K3_0521416
 
-/-! ### K3_0528710: status `holdout` via `unresolved` -/
-namespace K3_0528710
+/-! ### K3_0521418: status `holdout` via `unresolved` -/
+namespace K3_0521418
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -19142,10 +19142,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528710
+end K3_0521418
 
-/-! ### K3_0528711: status `holdout` via `unresolved` -/
-namespace K3_0528711
+/-! ### K3_0521419: status `holdout` via `unresolved` -/
+namespace K3_0521419
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -19156,10 +19156,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528711
+end K3_0521419
 
-/-! ### K3_0528712: status `holdout` via `unresolved` -/
-namespace K3_0528712
+/-! ### K3_0521420: status `holdout` via `unresolved` -/
+namespace K3_0521420
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -19170,10 +19170,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528712
+end K3_0521420
 
-/-! ### K3_0528723: status `holdout` via `unresolved` -/
-namespace K3_0528723
+/-! ### K3_0521431: status `holdout` via `unresolved` -/
+namespace K3_0521431
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -19184,10 +19184,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528723
+end K3_0521431
 
-/-! ### K3_0528732: status `holdout` via `unresolved` -/
-namespace K3_0528732
+/-! ### K3_0521440: status `holdout` via `unresolved` -/
+namespace K3_0521440
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -19198,10 +19198,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528732
+end K3_0521440
 
-/-! ### K3_0528752: status `holdout` via `unresolved` -/
-namespace K3_0528752
+/-! ### K3_0521460: status `holdout` via `unresolved` -/
+namespace K3_0521460
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 1⟩
@@ -19212,10 +19212,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528752
+end K3_0521460
 
-/-! ### K3_0528792: status `holdout` via `unresolved` -/
-namespace K3_0528792
+/-! ### K3_0521500: status `holdout` via `unresolved` -/
+namespace K3_0521500
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 2⟩
@@ -19226,10 +19226,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528792
+end K3_0521500
 
-/-! ### K3_0528807: status `holdout` via `unresolved` -/
-namespace K3_0528807
+/-! ### K3_0521515: status `holdout` via `unresolved` -/
+namespace K3_0521515
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 2⟩
@@ -19240,10 +19240,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528807
+end K3_0521515
 
-/-! ### K3_0528831: status `holdout` via `unresolved` -/
-namespace K3_0528831
+/-! ### K3_0521539: status `holdout` via `unresolved` -/
+namespace K3_0521539
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 2⟩
@@ -19254,10 +19254,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528831
+end K3_0521539
 
-/-! ### K3_0528848: status `holdout` via `unresolved` -/
-namespace K3_0528848
+/-! ### K3_0521556: status `holdout` via `unresolved` -/
+namespace K3_0521556
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 2⟩
@@ -19268,10 +19268,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0528848
+end K3_0521556
 
-/-! ### K3_0529221: status `holdout` via `unresolved` -/
-namespace K3_0529221
+/-! ### K3_0521929: status `holdout` via `unresolved` -/
+namespace K3_0521929
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, 1, -2⟩
@@ -19282,10 +19282,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0529221
+end K3_0521929
 
-/-! ### K3_0529236: status `holdout` via `unresolved` -/
-namespace K3_0529236
+/-! ### K3_0521944: status `holdout` via `unresolved` -/
+namespace K3_0521944
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, 1, -2⟩
@@ -19296,10 +19296,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0529236
+end K3_0521944
 
-/-! ### K3_0529260: status `holdout` via `unresolved` -/
-namespace K3_0529260
+/-! ### K3_0521968: status `holdout` via `unresolved` -/
+namespace K3_0521968
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, 1, -2⟩
@@ -19310,10 +19310,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0529260
+end K3_0521968
 
-/-! ### K3_0529464: status `holdout` via `unresolved` -/
-namespace K3_0529464
+/-! ### K3_0522172: status `holdout` via `unresolved` -/
+namespace K3_0522172
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, 1, 2⟩
@@ -19324,10 +19324,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0529464
+end K3_0522172
 
-/-! ### K3_0529479: status `holdout` via `unresolved` -/
-namespace K3_0529479
+/-! ### K3_0522187: status `holdout` via `unresolved` -/
+namespace K3_0522187
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, 1, 2⟩
@@ -19338,10 +19338,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0529479
+end K3_0522187
 
-/-! ### K3_0529503: status `holdout` via `unresolved` -/
-namespace K3_0529503
+/-! ### K3_0522211: status `holdout` via `unresolved` -/
+namespace K3_0522211
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, 1, 2⟩
@@ -19352,10 +19352,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0529503
+end K3_0522211
 
-/-! ### K3_0529520: status `holdout` via `unresolved` -/
-namespace K3_0529520
+/-! ### K3_0522228: status `holdout` via `unresolved` -/
+namespace K3_0522228
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -2, 1, 2⟩
@@ -19366,10 +19366,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0529520
+end K3_0522228
 
-/-! ### K3_0529852: status `holdout` via `unresolved` -/
-namespace K3_0529852
+/-! ### K3_0522560: status `holdout` via `unresolved` -/
+namespace K3_0522560
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, -2, -2⟩
@@ -19380,10 +19380,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0529852
+end K3_0522560
 
-/-! ### K3_0529867: status `holdout` via `unresolved` -/
-namespace K3_0529867
+/-! ### K3_0522575: status `holdout` via `unresolved` -/
+namespace K3_0522575
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, -2, -2⟩
@@ -19394,10 +19394,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0529867
+end K3_0522575
 
-/-! ### K3_0529948: status `holdout` via `unresolved` -/
-namespace K3_0529948
+/-! ### K3_0522656: status `holdout` via `unresolved` -/
+namespace K3_0522656
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, -2, 1⟩
@@ -19408,10 +19408,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0529948
+end K3_0522656
 
-/-! ### K3_0529951: status `holdout` via `unresolved` -/
-namespace K3_0529951
+/-! ### K3_0522659: status `holdout` via `unresolved` -/
+namespace K3_0522659
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, -2, 1⟩
@@ -19422,10 +19422,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0529951
+end K3_0522659
 
-/-! ### K3_0529953: status `holdout` via `unresolved` -/
-namespace K3_0529953
+/-! ### K3_0522661: status `holdout` via `unresolved` -/
+namespace K3_0522661
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, -2, 1⟩
@@ -19436,10 +19436,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0529953
+end K3_0522661
 
-/-! ### K3_0529961: status `holdout` via `unresolved` -/
-namespace K3_0529961
+/-! ### K3_0522669: status `holdout` via `unresolved` -/
+namespace K3_0522669
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, -2, 1⟩
@@ -19450,10 +19450,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0529961
+end K3_0522669
 
-/-! ### K3_0529964: status `holdout` via `unresolved` -/
-namespace K3_0529964
+/-! ### K3_0522672: status `holdout` via `unresolved` -/
+namespace K3_0522672
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, -2, 1⟩
@@ -19464,10 +19464,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0529964
+end K3_0522672
 
-/-! ### K3_0529975: status `holdout` via `unresolved` -/
-namespace K3_0529975
+/-! ### K3_0522683: status `holdout` via `unresolved` -/
+namespace K3_0522683
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, -2, 1⟩
@@ -19478,10 +19478,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0529975
+end K3_0522683
 
-/-! ### K3_0529988: status `holdout` via `unresolved` -/
-namespace K3_0529988
+/-! ### K3_0522696: status `holdout` via `unresolved` -/
+namespace K3_0522696
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, -2, 1⟩
@@ -19492,10 +19492,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0529988
+end K3_0522696
 
-/-! ### K3_0530001: status `holdout` via `unresolved` -/
-namespace K3_0530001
+/-! ### K3_0522709: status `holdout` via `unresolved` -/
+namespace K3_0522709
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, -2, 1⟩
@@ -19506,10 +19506,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0530001
+end K3_0522709
 
-/-! ### K3_0530003: status `holdout` via `unresolved` -/
-namespace K3_0530003
+/-! ### K3_0522711: status `holdout` via `unresolved` -/
+namespace K3_0522711
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, -2, 1⟩
@@ -19520,10 +19520,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0530003
+end K3_0522711
 
-/-! ### K3_0530008: status `holdout` via `unresolved` -/
-namespace K3_0530008
+/-! ### K3_0522716: status `holdout` via `unresolved` -/
+namespace K3_0522716
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, -2, 1⟩
@@ -19534,10 +19534,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0530008
+end K3_0522716
 
-/-! ### K3_0530011: status `holdout` via `unresolved` -/
-namespace K3_0530011
+/-! ### K3_0522719: status `holdout` via `unresolved` -/
+namespace K3_0522719
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, -2, 1⟩
@@ -19548,10 +19548,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0530011
+end K3_0522719
 
-/-! ### K3_0530012: status `holdout` via `unresolved` -/
-namespace K3_0530012
+/-! ### K3_0522720: status `holdout` via `unresolved` -/
+namespace K3_0522720
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, -2, 1⟩
@@ -19562,10 +19562,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0530012
+end K3_0522720
 
-/-! ### K3_0530016: status `holdout` via `unresolved` -/
-namespace K3_0530016
+/-! ### K3_0522724: status `holdout` via `unresolved` -/
+namespace K3_0522724
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, -2, 1⟩
@@ -19576,10 +19576,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0530016
+end K3_0522724
 
-/-! ### K3_0530018: status `holdout` via `unresolved` -/
-namespace K3_0530018
+/-! ### K3_0522726: status `holdout` via `unresolved` -/
+namespace K3_0522726
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, -2, 1⟩
@@ -19590,10 +19590,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0530018
+end K3_0522726
 
-/-! ### K3_0530034: status `holdout` via `unresolved` -/
-namespace K3_0530034
+/-! ### K3_0522742: status `holdout` via `unresolved` -/
+namespace K3_0522742
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, -2, 2⟩
@@ -19604,10 +19604,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0530034
+end K3_0522742
 
-/-! ### K3_0530058: status `holdout` via `unresolved` -/
-namespace K3_0530058
+/-! ### K3_0522766: status `holdout` via `unresolved` -/
+namespace K3_0522766
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, -2, 2⟩
@@ -19618,10 +19618,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0530058
+end K3_0522766
 
-/-! ### K3_0530074: status `holdout` via `unresolved` -/
-namespace K3_0530074
+/-! ### K3_0522782: status `holdout` via `unresolved` -/
+namespace K3_0522782
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, -2, 2⟩
@@ -19632,10 +19632,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0530074
+end K3_0522782
 
-/-! ### K3_0530247: status `holdout` via `unresolved` -/
-namespace K3_0530247
+/-! ### K3_0522955: status `holdout` via `unresolved` -/
+namespace K3_0522955
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, -1, 1⟩
@@ -19646,10 +19646,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0530247
+end K3_0522955
 
-/-! ### K3_0530271: status `holdout` via `unresolved` -/
-namespace K3_0530271
+/-! ### K3_0522979: status `holdout` via `unresolved` -/
+namespace K3_0522979
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, -1, 1⟩
@@ -19660,10 +19660,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0530271
+end K3_0522979
 
-/-! ### K3_0530384: status `holdout` via `unresolved` -/
-namespace K3_0530384
+/-! ### K3_0523092: status `holdout` via `unresolved` -/
+namespace K3_0523092
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, 0, -2⟩
@@ -19674,10 +19674,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0530384
+end K3_0523092
 
-/-! ### K3_0530408: status `holdout` via `unresolved` -/
-namespace K3_0530408
+/-! ### K3_0523116: status `holdout` via `unresolved` -/
+namespace K3_0523116
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, 0, -2⟩
@@ -19688,10 +19688,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0530408
+end K3_0523116
 
-/-! ### K3_0530441: status `holdout` via `unresolved` -/
-namespace K3_0530441
+/-! ### K3_0523149: status `holdout` via `unresolved` -/
+namespace K3_0523149
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, 0, -2⟩
@@ -19702,10 +19702,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0530441
+end K3_0523149
 
-/-! ### K3_0530444: status `holdout` via `unresolved` -/
-namespace K3_0530444
+/-! ### K3_0523152: status `holdout` via `unresolved` -/
+namespace K3_0523152
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, 0, -2⟩
@@ -19716,10 +19716,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0530444
+end K3_0523152
 
-/-! ### K3_0530892: status `holdout` via `unresolved` -/
-namespace K3_0530892
+/-! ### K3_0523600: status `holdout` via `unresolved` -/
+namespace K3_0523600
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, 2, -2⟩
@@ -19730,10 +19730,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0530892
+end K3_0523600
 
-/-! ### K3_0530916: status `holdout` via `unresolved` -/
-namespace K3_0530916
+/-! ### K3_0523624: status `holdout` via `unresolved` -/
+namespace K3_0523624
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, 2, -2⟩
@@ -19744,10 +19744,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0530916
+end K3_0523624
 
-/-! ### K3_0530932: status `holdout` via `unresolved` -/
-namespace K3_0530932
+/-! ### K3_0523640: status `holdout` via `unresolved` -/
+namespace K3_0523640
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, 2, -2⟩
@@ -19758,10 +19758,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0530932
+end K3_0523640
 
-/-! ### K3_0530953: status `holdout` via `unresolved` -/
-namespace K3_0530953
+/-! ### K3_0523661: status `holdout` via `unresolved` -/
+namespace K3_0523661
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, 2, -1⟩
@@ -19772,10 +19772,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0530953
+end K3_0523661
 
-/-! ### K3_0530955: status `holdout` via `unresolved` -/
-namespace K3_0530955
+/-! ### K3_0523663: status `holdout` via `unresolved` -/
+namespace K3_0523663
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, 2, -1⟩
@@ -19786,10 +19786,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0530955
+end K3_0523663
 
-/-! ### K3_0530974: status `holdout` via `unresolved` -/
-namespace K3_0530974
+/-! ### K3_0523682: status `holdout` via `unresolved` -/
+namespace K3_0523682
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, 2, -1⟩
@@ -19800,10 +19800,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0530974
+end K3_0523682
 
-/-! ### K3_0530977: status `holdout` via `unresolved` -/
-namespace K3_0530977
+/-! ### K3_0523685: status `holdout` via `unresolved` -/
+namespace K3_0523685
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, 2, -1⟩
@@ -19814,10 +19814,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0530977
+end K3_0523685
 
-/-! ### K3_0530990: status `holdout` via `unresolved` -/
-namespace K3_0530990
+/-! ### K3_0523698: status `holdout` via `unresolved` -/
+namespace K3_0523698
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, 2, -1⟩
@@ -19828,10 +19828,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0530990
+end K3_0523698
 
-/-! ### K3_0530992: status `holdout` via `unresolved` -/
-namespace K3_0530992
+/-! ### K3_0523700: status `holdout` via `unresolved` -/
+namespace K3_0523700
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, 2, -1⟩
@@ -19842,10 +19842,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0530992
+end K3_0523700
 
-/-! ### K3_0530997: status `holdout` via `unresolved` -/
-namespace K3_0530997
+/-! ### K3_0523705: status `holdout` via `unresolved` -/
+namespace K3_0523705
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, 2, -1⟩
@@ -19856,10 +19856,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0530997
+end K3_0523705
 
-/-! ### K3_0531000: status `holdout` via `unresolved` -/
-namespace K3_0531000
+/-! ### K3_0523708: status `holdout` via `unresolved` -/
+namespace K3_0523708
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, 2, -1⟩
@@ -19870,10 +19870,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0531000
+end K3_0523708
 
-/-! ### K3_0531001: status `holdout` via `unresolved` -/
-namespace K3_0531001
+/-! ### K3_0523709: status `holdout` via `unresolved` -/
+namespace K3_0523709
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, 2, -1⟩
@@ -19884,10 +19884,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0531001
+end K3_0523709
 
-/-! ### K3_0531005: status `holdout` via `unresolved` -/
-namespace K3_0531005
+/-! ### K3_0523713: status `holdout` via `unresolved` -/
+namespace K3_0523713
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, 2, -1⟩
@@ -19898,10 +19898,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0531005
+end K3_0523713
 
-/-! ### K3_0531007: status `holdout` via `unresolved` -/
-namespace K3_0531007
+/-! ### K3_0523715: status `holdout` via `unresolved` -/
+namespace K3_0523715
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, 2, -1⟩
@@ -19912,10 +19912,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0531007
+end K3_0523715
 
-/-! ### K3_0531088: status `holdout` via `unresolved` -/
-namespace K3_0531088
+/-! ### K3_0523796: status `holdout` via `unresolved` -/
+namespace K3_0523796
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, 2, 2⟩
@@ -19926,10 +19926,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0531088
+end K3_0523796
 
-/-! ### K3_0531105: status `holdout` via `unresolved` -/
-namespace K3_0531105
+/-! ### K3_0523813: status `holdout` via `unresolved` -/
+namespace K3_0523813
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, 2, 2⟩
@@ -19940,10 +19940,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0531105
+end K3_0523813
 
-/-! ### K3_0531124: status `holdout` via `unresolved` -/
-namespace K3_0531124
+/-! ### K3_0523832: status `holdout` via `unresolved` -/
+namespace K3_0523832
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, -1, 2, 2⟩
@@ -19954,10 +19954,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0531124
+end K3_0523832
 
-/-! ### K3_0531217: status `holdout` via `unresolved` -/
-namespace K3_0531217
+/-! ### K3_0523925: status `holdout` via `unresolved` -/
+namespace K3_0523925
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 0, -2, -1⟩
@@ -19968,10 +19968,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0531217
+end K3_0523925
 
-/-! ### K3_0531232: status `holdout` via `unresolved` -/
-namespace K3_0531232
+/-! ### K3_0523940: status `holdout` via `unresolved` -/
+namespace K3_0523940
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 0, -2, -1⟩
@@ -19982,10 +19982,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0531232
+end K3_0523940
 
-/-! ### K3_0531235: status `holdout` via `unresolved` -/
-namespace K3_0531235
+/-! ### K3_0523943: status `holdout` via `unresolved` -/
+namespace K3_0523943
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 0, -2, -1⟩
@@ -19996,10 +19996,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0531235
+end K3_0523943
 
-/-! ### K3_0531254: status `holdout` via `unresolved` -/
-namespace K3_0531254
+/-! ### K3_0523962: status `holdout` via `unresolved` -/
+namespace K3_0523962
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 0, -2, 1⟩
@@ -20010,10 +20010,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0531254
+end K3_0523962
 
-/-! ### K3_0531270: status `holdout` via `unresolved` -/
-namespace K3_0531270
+/-! ### K3_0523978: status `holdout` via `unresolved` -/
+namespace K3_0523978
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 0, -2, 1⟩
@@ -20024,10 +20024,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0531270
+end K3_0523978
 
-/-! ### K3_0531664: status `holdout` via `unresolved` -/
-namespace K3_0531664
+/-! ### K3_0524372: status `holdout` via `unresolved` -/
+namespace K3_0524372
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 0, 0, 1⟩
@@ -20038,10 +20038,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0531664
+end K3_0524372
 
-/-! ### K3_0531679: status `holdout` via `unresolved` -/
-namespace K3_0531679
+/-! ### K3_0524387: status `holdout` via `unresolved` -/
+namespace K3_0524387
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 0, 0, 1⟩
@@ -20052,10 +20052,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0531679
+end K3_0524387
 
-/-! ### K3_0531682: status `holdout` via `unresolved` -/
-namespace K3_0531682
+/-! ### K3_0524390: status `holdout` via `unresolved` -/
+namespace K3_0524390
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 0, 0, 1⟩
@@ -20066,10 +20066,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0531682
+end K3_0524390
 
-/-! ### K3_0532066: status `holdout` via `unresolved` -/
-namespace K3_0532066
+/-! ### K3_0524774: status `holdout` via `unresolved` -/
+namespace K3_0524774
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 1, -2, -2⟩
@@ -20080,10 +20080,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532066
+end K3_0524774
 
-/-! ### K3_0532086: status `holdout` via `unresolved` -/
-namespace K3_0532086
+/-! ### K3_0524794: status `holdout` via `unresolved` -/
+namespace K3_0524794
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 1, -2, -1⟩
@@ -20094,10 +20094,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532086
+end K3_0524794
 
-/-! ### K3_0532099: status `holdout` via `unresolved` -/
-namespace K3_0532099
+/-! ### K3_0524807: status `holdout` via `unresolved` -/
+namespace K3_0524807
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 1, -2, -1⟩
@@ -20108,10 +20108,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532099
+end K3_0524807
 
-/-! ### K3_0532106: status `holdout` via `unresolved` -/
-namespace K3_0532106
+/-! ### K3_0524814: status `holdout` via `unresolved` -/
+namespace K3_0524814
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 1, -2, -1⟩
@@ -20122,10 +20122,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532106
+end K3_0524814
 
-/-! ### K3_0532109: status `holdout` via `unresolved` -/
-namespace K3_0532109
+/-! ### K3_0524817: status `holdout` via `unresolved` -/
+namespace K3_0524817
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 1, -2, -1⟩
@@ -20136,10 +20136,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532109
+end K3_0524817
 
-/-! ### K3_0532110: status `holdout` via `unresolved` -/
-namespace K3_0532110
+/-! ### K3_0524818: status `holdout` via `unresolved` -/
+namespace K3_0524818
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 1, -2, -1⟩
@@ -20150,10 +20150,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532110
+end K3_0524818
 
-/-! ### K3_0532114: status `holdout` via `unresolved` -/
-namespace K3_0532114
+/-! ### K3_0524822: status `holdout` via `unresolved` -/
+namespace K3_0524822
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 1, -2, -1⟩
@@ -20164,10 +20164,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532114
+end K3_0524822
 
-/-! ### K3_0532165: status `holdout` via `unresolved` -/
-namespace K3_0532165
+/-! ### K3_0524873: status `holdout` via `unresolved` -/
+namespace K3_0524873
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 1, -2, 2⟩
@@ -20178,10 +20178,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532165
+end K3_0524873
 
-/-! ### K3_0532313: status `holdout` via `unresolved` -/
-namespace K3_0532313
+/-! ### K3_0525021: status `holdout` via `unresolved` -/
+namespace K3_0525021
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 1, 0, -2⟩
@@ -20192,10 +20192,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532313
+end K3_0525021
 
-/-! ### K3_0532379: status `holdout` via `unresolved` -/
-namespace K3_0532379
+/-! ### K3_0525087: status `holdout` via `unresolved` -/
+namespace K3_0525087
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 1, 0, 1⟩
@@ -20206,10 +20206,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532379
+end K3_0525087
 
-/-! ### K3_0532382: status `holdout` via `unresolved` -/
-namespace K3_0532382
+/-! ### K3_0525090: status `holdout` via `unresolved` -/
+namespace K3_0525090
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 1, 0, 1⟩
@@ -20220,10 +20220,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532382
+end K3_0525090
 
-/-! ### K3_0532404: status `holdout` via `unresolved` -/
-namespace K3_0532404
+/-! ### K3_0525112: status `holdout` via `unresolved` -/
+namespace K3_0525112
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 1, 0, 2⟩
@@ -20234,10 +20234,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532404
+end K3_0525112
 
-/-! ### K3_0532407: status `holdout` via `unresolved` -/
-namespace K3_0532407
+/-! ### K3_0525115: status `holdout` via `unresolved` -/
+namespace K3_0525115
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 1, 0, 2⟩
@@ -20248,10 +20248,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532407
+end K3_0525115
 
-/-! ### K3_0532496: status `holdout` via `unresolved` -/
-namespace K3_0532496
+/-! ### K3_0525204: status `holdout` via `unresolved` -/
+namespace K3_0525204
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 1, 2, -2⟩
@@ -20262,10 +20262,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532496
+end K3_0525204
 
-/-! ### K3_0532523: status `holdout` via `unresolved` -/
-namespace K3_0532523
+/-! ### K3_0525231: status `holdout` via `unresolved` -/
+namespace K3_0525231
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 1, 2, 1⟩
@@ -20276,10 +20276,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532523
+end K3_0525231
 
-/-! ### K3_0532526: status `holdout` via `unresolved` -/
-namespace K3_0532526
+/-! ### K3_0525234: status `holdout` via `unresolved` -/
+namespace K3_0525234
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 1, 2, 1⟩
@@ -20290,10 +20290,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532526
+end K3_0525234
 
-/-! ### K3_0532527: status `holdout` via `unresolved` -/
-namespace K3_0532527
+/-! ### K3_0525235: status `holdout` via `unresolved` -/
+namespace K3_0525235
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 1, 2, 1⟩
@@ -20304,10 +20304,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532527
+end K3_0525235
 
-/-! ### K3_0532531: status `holdout` via `unresolved` -/
-namespace K3_0532531
+/-! ### K3_0525239: status `holdout` via `unresolved` -/
+namespace K3_0525239
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 1, 2, 1⟩
@@ -20318,10 +20318,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532531
+end K3_0525239
 
-/-! ### K3_0532624: status `holdout` via `unresolved` -/
-namespace K3_0532624
+/-! ### K3_0525332: status `holdout` via `unresolved` -/
+namespace K3_0525332
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 2, -1, -2⟩
@@ -20332,10 +20332,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532624
+end K3_0525332
 
-/-! ### K3_0532673: status `holdout` via `unresolved` -/
-namespace K3_0532673
+/-! ### K3_0525381: status `holdout` via `unresolved` -/
+namespace K3_0525381
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 2, 0, 1⟩
@@ -20346,10 +20346,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532673
+end K3_0525381
 
-/-! ### K3_0532676: status `holdout` via `unresolved` -/
-namespace K3_0532676
+/-! ### K3_0525384: status `holdout` via `unresolved` -/
+namespace K3_0525384
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 2, 0, 1⟩
@@ -20360,10 +20360,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532676
+end K3_0525384
 
-/-! ### K3_0532679: status `holdout` via `unresolved` -/
-namespace K3_0532679
+/-! ### K3_0525387: status `holdout` via `unresolved` -/
+namespace K3_0525387
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 2, 0, 2⟩
@@ -20374,10 +20374,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532679
+end K3_0525387
 
-/-! ### K3_0532682: status `holdout` via `unresolved` -/
-namespace K3_0532682
+/-! ### K3_0525390: status `holdout` via `unresolved` -/
+namespace K3_0525390
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 2, 0, 2⟩
@@ -20388,10 +20388,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532682
+end K3_0525390
 
-/-! ### K3_0532686: status `holdout` via `unresolved` -/
-namespace K3_0532686
+/-! ### K3_0525394: status `holdout` via `unresolved` -/
+namespace K3_0525394
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 2, 1, -2⟩
@@ -20402,10 +20402,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532686
+end K3_0525394
 
-/-! ### K3_0532693: status `holdout` via `unresolved` -/
-namespace K3_0532693
+/-! ### K3_0525401: status `holdout` via `unresolved` -/
+namespace K3_0525401
 
 def M0 : Mat2 := ⟨1, -2, -1, -2⟩
 def M1 : Mat2 := ⟨2, 2, 1, 2⟩
@@ -20416,10 +20416,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532693
+end K3_0525401
 
-/-! ### K3_0532747: status `holdout` via `unresolved` -/
-namespace K3_0532747
+/-! ### K3_0525455: status `holdout` via `unresolved` -/
+namespace K3_0525455
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 1⟩
@@ -20430,10 +20430,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532747
+end K3_0525455
 
-/-! ### K3_0532886: status `holdout` via `unresolved` -/
-namespace K3_0532886
+/-! ### K3_0525594: status `holdout` via `unresolved` -/
+namespace K3_0525594
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -20444,10 +20444,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532886
+end K3_0525594
 
-/-! ### K3_0532891: status `holdout` via `unresolved` -/
-namespace K3_0532891
+/-! ### K3_0525599: status `holdout` via `unresolved` -/
+namespace K3_0525599
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -20458,10 +20458,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532891
+end K3_0525599
 
-/-! ### K3_0532976: status `holdout` via `unresolved` -/
-namespace K3_0532976
+/-! ### K3_0525684: status `holdout` via `unresolved` -/
+namespace K3_0525684
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -20472,10 +20472,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0532976
+end K3_0525684
 
-/-! ### K3_0533000: status `holdout` via `unresolved` -/
-namespace K3_0533000
+/-! ### K3_0525708: status `holdout` via `unresolved` -/
+namespace K3_0525708
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -20486,10 +20486,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0533000
+end K3_0525708
 
-/-! ### K3_0533062: status `holdout` via `unresolved` -/
-namespace K3_0533062
+/-! ### K3_0525770: status `holdout` via `unresolved` -/
+namespace K3_0525770
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -2, 0, -2⟩
@@ -20500,10 +20500,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0533062
+end K3_0525770
 
-/-! ### K3_0533723: status `holdout` via `unresolved` -/
-namespace K3_0533723
+/-! ### K3_0526431: status `holdout` via `unresolved` -/
+namespace K3_0526431
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -20514,10 +20514,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0533723
+end K3_0526431
 
-/-! ### K3_0533801: status `holdout` via `unresolved` -/
-namespace K3_0533801
+/-! ### K3_0526509: status `holdout` via `unresolved` -/
+namespace K3_0526509
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -20528,10 +20528,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0533801
+end K3_0526509
 
-/-! ### K3_0533820: status `holdout` via `unresolved` -/
-namespace K3_0533820
+/-! ### K3_0526528: status `holdout` via `unresolved` -/
+namespace K3_0526528
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -20542,10 +20542,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0533820
+end K3_0526528
 
-/-! ### K3_0533837: status `holdout` via `unresolved` -/
-namespace K3_0533837
+/-! ### K3_0526545: status `holdout` via `unresolved` -/
+namespace K3_0526545
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -20556,10 +20556,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0533837
+end K3_0526545
 
-/-! ### K3_0534255: status `holdout` via `unresolved` -/
-namespace K3_0534255
+/-! ### K3_0526963: status `holdout` via `unresolved` -/
+namespace K3_0526963
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -20570,10 +20570,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0534255
+end K3_0526963
 
-/-! ### K3_0534277: status `holdout` via `unresolved` -/
-namespace K3_0534277
+/-! ### K3_0526985: status `holdout` via `unresolved` -/
+namespace K3_0526985
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -2, 2, -2⟩
@@ -20584,10 +20584,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0534277
+end K3_0526985
 
-/-! ### K3_0534314: status `holdout` via `unresolved` -/
-namespace K3_0534314
+/-! ### K3_0527022: status `holdout` via `unresolved` -/
+namespace K3_0527022
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -2, 2, -2⟩
@@ -20598,10 +20598,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0534314
+end K3_0527022
 
-/-! ### K3_0534693: status `holdout` via `unresolved` -/
-namespace K3_0534693
+/-! ### K3_0527401: status `holdout` via `unresolved` -/
+namespace K3_0527401
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -2, 2, 2⟩
@@ -20612,10 +20612,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0534693
+end K3_0527401
 
-/-! ### K3_0534730: status `holdout` via `unresolved` -/
-namespace K3_0534730
+/-! ### K3_0527438: status `holdout` via `unresolved` -/
+namespace K3_0527438
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -2, 2, 2⟩
@@ -20626,10 +20626,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0534730
+end K3_0527438
 
-/-! ### K3_0534744: status `holdout` via `unresolved` -/
-namespace K3_0534744
+/-! ### K3_0527452: status `holdout` via `unresolved` -/
+namespace K3_0527452
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -2, 2, 2⟩
@@ -20640,10 +20640,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0534744
+end K3_0527452
 
-/-! ### K3_0534748: status `holdout` via `unresolved` -/
-namespace K3_0534748
+/-! ### K3_0527456: status `holdout` via `unresolved` -/
+namespace K3_0527456
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -2, 2, 2⟩
@@ -20654,10 +20654,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0534748
+end K3_0527456
 
-/-! ### K3_0534845: status `holdout` via `unresolved` -/
-namespace K3_0534845
+/-! ### K3_0527553: status `holdout` via `unresolved` -/
+namespace K3_0527553
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -2, 2, 2⟩
@@ -20668,10 +20668,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0534845
+end K3_0527553
 
-/-! ### K3_0534937: status `holdout` via `unresolved` -/
-namespace K3_0534937
+/-! ### K3_0527645: status `holdout` via `unresolved` -/
+namespace K3_0527645
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 1⟩
@@ -20682,10 +20682,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0534937
+end K3_0527645
 
-/-! ### K3_0534958: status `holdout` via `unresolved` -/
-namespace K3_0534958
+/-! ### K3_0527666: status `holdout` via `unresolved` -/
+namespace K3_0527666
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 1⟩
@@ -20696,10 +20696,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0534958
+end K3_0527666
 
-/-! ### K3_0534965: status `holdout` via `unresolved` -/
-namespace K3_0534965
+/-! ### K3_0527673: status `holdout` via `unresolved` -/
+namespace K3_0527673
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 1⟩
@@ -20710,10 +20710,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0534965
+end K3_0527673
 
-/-! ### K3_0534981: status `holdout` via `unresolved` -/
-namespace K3_0534981
+/-! ### K3_0527689: status `holdout` via `unresolved` -/
+namespace K3_0527689
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 1⟩
@@ -20724,10 +20724,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0534981
+end K3_0527689
 
-/-! ### K3_0535042: status `holdout` via `unresolved` -/
-namespace K3_0535042
+/-! ### K3_0527750: status `holdout` via `unresolved` -/
+namespace K3_0527750
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 1⟩
@@ -20738,10 +20738,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535042
+end K3_0527750
 
-/-! ### K3_0535070: status `holdout` via `unresolved` -/
-namespace K3_0535070
+/-! ### K3_0527778: status `holdout` via `unresolved` -/
+namespace K3_0527778
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -20752,10 +20752,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535070
+end K3_0527778
 
-/-! ### K3_0535074: status `holdout` via `unresolved` -/
-namespace K3_0535074
+/-! ### K3_0527782: status `holdout` via `unresolved` -/
+namespace K3_0527782
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -20766,10 +20766,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535074
+end K3_0527782
 
-/-! ### K3_0535075: status `holdout` via `unresolved` -/
-namespace K3_0535075
+/-! ### K3_0527783: status `holdout` via `unresolved` -/
+namespace K3_0527783
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -20780,10 +20780,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535075
+end K3_0527783
 
-/-! ### K3_0535079: status `holdout` via `unresolved` -/
-namespace K3_0535079
+/-! ### K3_0527787: status `holdout` via `unresolved` -/
+namespace K3_0527787
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -20794,10 +20794,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535079
+end K3_0527787
 
-/-! ### K3_0535082: status `holdout` via `unresolved` -/
-namespace K3_0535082
+/-! ### K3_0527790: status `holdout` via `unresolved` -/
+namespace K3_0527790
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -20808,10 +20808,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535082
+end K3_0527790
 
-/-! ### K3_0535083: status `holdout` via `unresolved` -/
-namespace K3_0535083
+/-! ### K3_0527791: status `holdout` via `unresolved` -/
+namespace K3_0527791
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -20822,10 +20822,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535083
+end K3_0527791
 
-/-! ### K3_0535091: status `holdout` via `unresolved` -/
-namespace K3_0535091
+/-! ### K3_0527799: status `holdout` via `unresolved` -/
+namespace K3_0527799
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -20836,10 +20836,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535091
+end K3_0527799
 
-/-! ### K3_0535102: status `holdout` via `unresolved` -/
-namespace K3_0535102
+/-! ### K3_0527810: status `holdout` via `unresolved` -/
+namespace K3_0527810
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -20850,10 +20850,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535102
+end K3_0527810
 
-/-! ### K3_0535111: status `holdout` via `unresolved` -/
-namespace K3_0535111
+/-! ### K3_0527819: status `holdout` via `unresolved` -/
+namespace K3_0527819
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -20864,10 +20864,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535111
+end K3_0527819
 
-/-! ### K3_0535113: status `holdout` via `unresolved` -/
-namespace K3_0535113
+/-! ### K3_0527821: status `holdout` via `unresolved` -/
+namespace K3_0527821
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -20878,10 +20878,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535113
+end K3_0527821
 
-/-! ### K3_0535189: status `holdout` via `unresolved` -/
-namespace K3_0535189
+/-! ### K3_0527897: status `holdout` via `unresolved` -/
+namespace K3_0527897
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -20892,10 +20892,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535189
+end K3_0527897
 
-/-! ### K3_0535195: status `holdout` via `unresolved` -/
-namespace K3_0535195
+/-! ### K3_0527903: status `holdout` via `unresolved` -/
+namespace K3_0527903
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -20906,10 +20906,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535195
+end K3_0527903
 
-/-! ### K3_0535198: status `holdout` via `unresolved` -/
-namespace K3_0535198
+/-! ### K3_0527906: status `holdout` via `unresolved` -/
+namespace K3_0527906
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -20920,10 +20920,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535198
+end K3_0527906
 
-/-! ### K3_0535236: status `holdout` via `unresolved` -/
-namespace K3_0535236
+/-! ### K3_0527944: status `holdout` via `unresolved` -/
+namespace K3_0527944
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -2⟩
@@ -20934,10 +20934,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535236
+end K3_0527944
 
-/-! ### K3_0535250: status `holdout` via `unresolved` -/
-namespace K3_0535250
+/-! ### K3_0527958: status `holdout` via `unresolved` -/
+namespace K3_0527958
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -2⟩
@@ -20948,10 +20948,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535250
+end K3_0527958
 
-/-! ### K3_0535253: status `holdout` via `unresolved` -/
-namespace K3_0535253
+/-! ### K3_0527961: status `holdout` via `unresolved` -/
+namespace K3_0527961
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -2⟩
@@ -20962,10 +20962,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535253
+end K3_0527961
 
-/-! ### K3_0535348: status `holdout` via `unresolved` -/
-namespace K3_0535348
+/-! ### K3_0528056: status `holdout` via `unresolved` -/
+namespace K3_0528056
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -2⟩
@@ -20976,10 +20976,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535348
+end K3_0528056
 
-/-! ### K3_0535460: status `holdout` via `unresolved` -/
-namespace K3_0535460
+/-! ### K3_0528168: status `holdout` via `unresolved` -/
+namespace K3_0528168
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -20990,10 +20990,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535460
+end K3_0528168
 
-/-! ### K3_0535481: status `holdout` via `unresolved` -/
-namespace K3_0535481
+/-! ### K3_0528189: status `holdout` via `unresolved` -/
+namespace K3_0528189
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -21004,10 +21004,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535481
+end K3_0528189
 
-/-! ### K3_0535501: status `holdout` via `unresolved` -/
-namespace K3_0535501
+/-! ### K3_0528209: status `holdout` via `unresolved` -/
+namespace K3_0528209
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -21018,10 +21018,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535501
+end K3_0528209
 
-/-! ### K3_0535515: status `holdout` via `unresolved` -/
-namespace K3_0535515
+/-! ### K3_0528223: status `holdout` via `unresolved` -/
+namespace K3_0528223
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -21032,10 +21032,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535515
+end K3_0528223
 
-/-! ### K3_0535547: status `holdout` via `unresolved` -/
-namespace K3_0535547
+/-! ### K3_0528255: status `holdout` via `unresolved` -/
+namespace K3_0528255
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -21046,10 +21046,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535547
+end K3_0528255
 
-/-! ### K3_0535565: status `holdout` via `unresolved` -/
-namespace K3_0535565
+/-! ### K3_0528273: status `holdout` via `unresolved` -/
+namespace K3_0528273
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -21060,10 +21060,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535565
+end K3_0528273
 
-/-! ### K3_0535577: status `holdout` via `unresolved` -/
-namespace K3_0535577
+/-! ### K3_0528285: status `holdout` via `unresolved` -/
+namespace K3_0528285
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -21074,10 +21074,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535577
+end K3_0528285
 
-/-! ### K3_0535583: status `holdout` via `unresolved` -/
-namespace K3_0535583
+/-! ### K3_0528291: status `holdout` via `unresolved` -/
+namespace K3_0528291
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -21088,10 +21088,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535583
+end K3_0528291
 
-/-! ### K3_0535621: status `holdout` via `unresolved` -/
-namespace K3_0535621
+/-! ### K3_0528329: status `holdout` via `unresolved` -/
+namespace K3_0528329
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 2⟩
@@ -21102,10 +21102,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535621
+end K3_0528329
 
-/-! ### K3_0535641: status `holdout` via `unresolved` -/
-namespace K3_0535641
+/-! ### K3_0528349: status `holdout` via `unresolved` -/
+namespace K3_0528349
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 2⟩
@@ -21116,10 +21116,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535641
+end K3_0528349
 
-/-! ### K3_0535648: status `holdout` via `unresolved` -/
-namespace K3_0535648
+/-! ### K3_0528356: status `holdout` via `unresolved` -/
+namespace K3_0528356
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 2⟩
@@ -21130,10 +21130,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535648
+end K3_0528356
 
-/-! ### K3_0535664: status `holdout` via `unresolved` -/
-namespace K3_0535664
+/-! ### K3_0528372: status `holdout` via `unresolved` -/
+namespace K3_0528372
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 2⟩
@@ -21144,10 +21144,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535664
+end K3_0528372
 
-/-! ### K3_0535702: status `holdout` via `unresolved` -/
-namespace K3_0535702
+/-! ### K3_0528410: status `holdout` via `unresolved` -/
+namespace K3_0528410
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 2⟩
@@ -21158,10 +21158,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535702
+end K3_0528410
 
-/-! ### K3_0535723: status `holdout` via `unresolved` -/
-namespace K3_0535723
+/-! ### K3_0528431: status `holdout` via `unresolved` -/
+namespace K3_0528431
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 2⟩
@@ -21172,10 +21172,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0535723
+end K3_0528431
 
-/-! ### K3_0536024: status `holdout` via `unresolved` -/
-namespace K3_0536024
+/-! ### K3_0528732: status `holdout` via `unresolved` -/
+namespace K3_0528732
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -21186,10 +21186,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0536024
+end K3_0528732
 
-/-! ### K3_0536093: status `holdout` via `unresolved` -/
-namespace K3_0536093
+/-! ### K3_0528801: status `holdout` via `unresolved` -/
+namespace K3_0528801
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -21200,10 +21200,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0536093
+end K3_0528801
 
-/-! ### K3_0537387: status `holdout` via `unresolved` -/
-namespace K3_0537387
+/-! ### K3_0530095: status `holdout` via `unresolved` -/
+namespace K3_0530095
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 0, -2, 1⟩
@@ -21214,10 +21214,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0537387
+end K3_0530095
 
-/-! ### K3_0537426: status `holdout` via `unresolved` -/
-namespace K3_0537426
+/-! ### K3_0530134: status `holdout` via `unresolved` -/
+namespace K3_0530134
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 0, -2, 1⟩
@@ -21228,10 +21228,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0537426
+end K3_0530134
 
-/-! ### K3_0537501: status `holdout` via `unresolved` -/
-namespace K3_0537501
+/-! ### K3_0530209: status `holdout` via `unresolved` -/
+namespace K3_0530209
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 0, -2, 2⟩
@@ -21242,10 +21242,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0537501
+end K3_0530209
 
-/-! ### K3_0537527: status `holdout` via `unresolved` -/
-namespace K3_0537527
+/-! ### K3_0530235: status `holdout` via `unresolved` -/
+namespace K3_0530235
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 0, -2, 2⟩
@@ -21256,10 +21256,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0537527
+end K3_0530235
 
-/-! ### K3_0537529: status `holdout` via `unresolved` -/
-namespace K3_0537529
+/-! ### K3_0530237: status `holdout` via `unresolved` -/
+namespace K3_0530237
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 0, -2, 2⟩
@@ -21270,10 +21270,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0537529
+end K3_0530237
 
-/-! ### K3_0537541: status `holdout` via `unresolved` -/
-namespace K3_0537541
+/-! ### K3_0530249: status `holdout` via `unresolved` -/
+namespace K3_0530249
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 0, -2, 2⟩
@@ -21284,10 +21284,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0537541
+end K3_0530249
 
-/-! ### K3_0537592: status `holdout` via `unresolved` -/
-namespace K3_0537592
+/-! ### K3_0530300: status `holdout` via `unresolved` -/
+namespace K3_0530300
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 0, -2, 2⟩
@@ -21298,10 +21298,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0537592
+end K3_0530300
 
-/-! ### K3_0537628: status `holdout` via `unresolved` -/
-namespace K3_0537628
+/-! ### K3_0530336: status `holdout` via `unresolved` -/
+namespace K3_0530336
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 0, -1, -2⟩
@@ -21312,10 +21312,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0537628
+end K3_0530336
 
-/-! ### K3_0537713: status `holdout` via `unresolved` -/
-namespace K3_0537713
+/-! ### K3_0530421: status `holdout` via `unresolved` -/
+namespace K3_0530421
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 0, -1, -2⟩
@@ -21326,10 +21326,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0537713
+end K3_0530421
 
-/-! ### K3_0537801: status `holdout` via `unresolved` -/
-namespace K3_0537801
+/-! ### K3_0530509: status `holdout` via `unresolved` -/
+namespace K3_0530509
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 0, -1, 1⟩
@@ -21340,10 +21340,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0537801
+end K3_0530509
 
-/-! ### K3_0537936: status `holdout` via `unresolved` -/
-namespace K3_0537936
+/-! ### K3_0530644: status `holdout` via `unresolved` -/
+namespace K3_0530644
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 0, -1, 2⟩
@@ -21354,10 +21354,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0537936
+end K3_0530644
 
-/-! ### K3_0538015: status `holdout` via `unresolved` -/
-namespace K3_0538015
+/-! ### K3_0530723: status `holdout` via `unresolved` -/
+namespace K3_0530723
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 0, 0, -2⟩
@@ -21368,10 +21368,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0538015
+end K3_0530723
 
-/-! ### K3_0538028: status `holdout` via `unresolved` -/
-namespace K3_0538028
+/-! ### K3_0530736: status `holdout` via `unresolved` -/
+namespace K3_0530736
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 0, 0, -2⟩
@@ -21382,10 +21382,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0538028
+end K3_0530736
 
-/-! ### K3_0538111: status `holdout` via `unresolved` -/
-namespace K3_0538111
+/-! ### K3_0530819: status `holdout` via `unresolved` -/
+namespace K3_0530819
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 0, 0, -2⟩
@@ -21396,10 +21396,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0538111
+end K3_0530819
 
-/-! ### K3_0538360: status `holdout` via `unresolved` -/
-namespace K3_0538360
+/-! ### K3_0531068: status `holdout` via `unresolved` -/
+namespace K3_0531068
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 0, 1, -2⟩
@@ -21410,10 +21410,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0538360
+end K3_0531068
 
-/-! ### K3_0538533: status `holdout` via `unresolved` -/
-namespace K3_0538533
+/-! ### K3_0531241: status `holdout` via `unresolved` -/
+namespace K3_0531241
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 0, 1, 2⟩
@@ -21424,10 +21424,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0538533
+end K3_0531241
 
-/-! ### K3_0538587: status `holdout` via `unresolved` -/
-namespace K3_0538587
+/-! ### K3_0531295: status `holdout` via `unresolved` -/
+namespace K3_0531295
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 0, 1, 2⟩
@@ -21438,10 +21438,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0538587
+end K3_0531295
 
-/-! ### K3_0538612: status `holdout` via `unresolved` -/
-namespace K3_0538612
+/-! ### K3_0531320: status `holdout` via `unresolved` -/
+namespace K3_0531320
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 0, 1, 2⟩
@@ -21452,10 +21452,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0538612
+end K3_0531320
 
-/-! ### K3_0538615: status `holdout` via `unresolved` -/
-namespace K3_0538615
+/-! ### K3_0531323: status `holdout` via `unresolved` -/
+namespace K3_0531323
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 0, 2, -2⟩
@@ -21466,10 +21466,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0538615
+end K3_0531323
 
-/-! ### K3_0538780: status `holdout` via `unresolved` -/
-namespace K3_0538780
+/-! ### K3_0531488: status `holdout` via `unresolved` -/
+namespace K3_0531488
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 0, 2, 2⟩
@@ -21480,10 +21480,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0538780
+end K3_0531488
 
-/-! ### K3_0538849: status `holdout` via `unresolved` -/
-namespace K3_0538849
+/-! ### K3_0531557: status `holdout` via `unresolved` -/
+namespace K3_0531557
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 0, 2, 2⟩
@@ -21494,10 +21494,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0538849
+end K3_0531557
 
-/-! ### K3_0538857: status `holdout` via `unresolved` -/
-namespace K3_0538857
+/-! ### K3_0531565: status `holdout` via `unresolved` -/
+namespace K3_0531565
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 0, 2, 2⟩
@@ -21508,10 +21508,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0538857
+end K3_0531565
 
-/-! ### K3_0538860: status `holdout` via `unresolved` -/
-namespace K3_0538860
+/-! ### K3_0531568: status `holdout` via `unresolved` -/
+namespace K3_0531568
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -21522,10 +21522,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0538860
+end K3_0531568
 
-/-! ### K3_0538871: status `holdout` via `unresolved` -/
-namespace K3_0538871
+/-! ### K3_0531579: status `holdout` via `unresolved` -/
+namespace K3_0531579
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -21536,10 +21536,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0538871
+end K3_0531579
 
-/-! ### K3_0538877: status `holdout` via `unresolved` -/
-namespace K3_0538877
+/-! ### K3_0531585: status `holdout` via `unresolved` -/
+namespace K3_0531585
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -21550,10 +21550,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0538877
+end K3_0531585
 
-/-! ### K3_0538885: status `holdout` via `unresolved` -/
-namespace K3_0538885
+/-! ### K3_0531593: status `holdout` via `unresolved` -/
+namespace K3_0531593
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -21564,10 +21564,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0538885
+end K3_0531593
 
-/-! ### K3_0538887: status `holdout` via `unresolved` -/
-namespace K3_0538887
+/-! ### K3_0531595: status `holdout` via `unresolved` -/
+namespace K3_0531595
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -21578,10 +21578,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0538887
+end K3_0531595
 
-/-! ### K3_0538897: status `holdout` via `unresolved` -/
-namespace K3_0538897
+/-! ### K3_0531605: status `holdout` via `unresolved` -/
+namespace K3_0531605
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -21592,10 +21592,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0538897
+end K3_0531605
 
-/-! ### K3_0538899: status `holdout` via `unresolved` -/
-namespace K3_0538899
+/-! ### K3_0531607: status `holdout` via `unresolved` -/
+namespace K3_0531607
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -21606,10 +21606,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0538899
+end K3_0531607
 
-/-! ### K3_0538900: status `holdout` via `unresolved` -/
-namespace K3_0538900
+/-! ### K3_0531608: status `holdout` via `unresolved` -/
+namespace K3_0531608
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -21620,10 +21620,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0538900
+end K3_0531608
 
-/-! ### K3_0538902: status `holdout` via `unresolved` -/
-namespace K3_0538902
+/-! ### K3_0531610: status `holdout` via `unresolved` -/
+namespace K3_0531610
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -21634,10 +21634,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0538902
+end K3_0531610
 
-/-! ### K3_0538911: status `holdout` via `unresolved` -/
-namespace K3_0538911
+/-! ### K3_0531619: status `holdout` via `unresolved` -/
+namespace K3_0531619
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -21648,10 +21648,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0538911
+end K3_0531619
 
-/-! ### K3_0538928: status `holdout` via `unresolved` -/
-namespace K3_0538928
+/-! ### K3_0531636: status `holdout` via `unresolved` -/
+namespace K3_0531636
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -21662,10 +21662,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0538928
+end K3_0531636
 
-/-! ### K3_0538942: status `holdout` via `unresolved` -/
-namespace K3_0538942
+/-! ### K3_0531650: status `holdout` via `unresolved` -/
+namespace K3_0531650
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -21676,10 +21676,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0538942
+end K3_0531650
 
-/-! ### K3_0539102: status `holdout` via `unresolved` -/
-namespace K3_0539102
+/-! ### K3_0531810: status `holdout` via `unresolved` -/
+namespace K3_0531810
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 1, -1, -2⟩
@@ -21690,10 +21690,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0539102
+end K3_0531810
 
-/-! ### K3_0539114: status `holdout` via `unresolved` -/
-namespace K3_0539114
+/-! ### K3_0531822: status `holdout` via `unresolved` -/
+namespace K3_0531822
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 1, -1, -2⟩
@@ -21704,10 +21704,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0539114
+end K3_0531822
 
-/-! ### K3_0539128: status `holdout` via `unresolved` -/
-namespace K3_0539128
+/-! ### K3_0531836: status `holdout` via `unresolved` -/
+namespace K3_0531836
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 1, -1, -2⟩
@@ -21718,10 +21718,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0539128
+end K3_0531836
 
-/-! ### K3_0539176: status `holdout` via `unresolved` -/
-namespace K3_0539176
+/-! ### K3_0531884: status `holdout` via `unresolved` -/
+namespace K3_0531884
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 1, -1, -2⟩
@@ -21732,10 +21732,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0539176
+end K3_0531884
 
-/-! ### K3_0539741: status `holdout` via `unresolved` -/
-namespace K3_0539741
+/-! ### K3_0532449: status `holdout` via `unresolved` -/
+namespace K3_0532449
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -21746,10 +21746,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0539741
+end K3_0532449
 
-/-! ### K3_0539746: status `holdout` via `unresolved` -/
-namespace K3_0539746
+/-! ### K3_0532454: status `holdout` via `unresolved` -/
+namespace K3_0532454
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -21760,10 +21760,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0539746
+end K3_0532454
 
-/-! ### K3_0539747: status `holdout` via `unresolved` -/
-namespace K3_0539747
+/-! ### K3_0532455: status `holdout` via `unresolved` -/
+namespace K3_0532455
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -21774,10 +21774,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0539747
+end K3_0532455
 
-/-! ### K3_0539749: status `holdout` via `unresolved` -/
-namespace K3_0539749
+/-! ### K3_0532457: status `holdout` via `unresolved` -/
+namespace K3_0532457
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -21788,10 +21788,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0539749
+end K3_0532457
 
-/-! ### K3_0539773: status `holdout` via `unresolved` -/
-namespace K3_0539773
+/-! ### K3_0532481: status `holdout` via `unresolved` -/
+namespace K3_0532481
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -21802,10 +21802,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0539773
+end K3_0532481
 
-/-! ### K3_0539783: status `holdout` via `unresolved` -/
-namespace K3_0539783
+/-! ### K3_0532491: status `holdout` via `unresolved` -/
+namespace K3_0532491
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -21816,10 +21816,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0539783
+end K3_0532491
 
-/-! ### K3_0539791: status `holdout` via `unresolved` -/
-namespace K3_0539791
+/-! ### K3_0532499: status `holdout` via `unresolved` -/
+namespace K3_0532499
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -21830,10 +21830,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0539791
+end K3_0532499
 
-/-! ### K3_0539803: status `holdout` via `unresolved` -/
-namespace K3_0539803
+/-! ### K3_0532511: status `holdout` via `unresolved` -/
+namespace K3_0532511
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -21844,10 +21844,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0539803
+end K3_0532511
 
-/-! ### K3_0539804: status `holdout` via `unresolved` -/
-namespace K3_0539804
+/-! ### K3_0532512: status `holdout` via `unresolved` -/
+namespace K3_0532512
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -21858,10 +21858,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0539804
+end K3_0532512
 
-/-! ### K3_0539806: status `holdout` via `unresolved` -/
-namespace K3_0539806
+/-! ### K3_0532514: status `holdout` via `unresolved` -/
+namespace K3_0532514
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -21872,10 +21872,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0539806
+end K3_0532514
 
-/-! ### K3_0539874: status `holdout` via `unresolved` -/
-namespace K3_0539874
+/-! ### K3_0532582: status `holdout` via `unresolved` -/
+namespace K3_0532582
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 2, -2, -2⟩
@@ -21886,10 +21886,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0539874
+end K3_0532582
 
-/-! ### K3_0540004: status `holdout` via `unresolved` -/
-namespace K3_0540004
+/-! ### K3_0532712: status `holdout` via `unresolved` -/
+namespace K3_0532712
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -21900,10 +21900,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0540004
+end K3_0532712
 
-/-! ### K3_0540011: status `holdout` via `unresolved` -/
-namespace K3_0540011
+/-! ### K3_0532719: status `holdout` via `unresolved` -/
+namespace K3_0532719
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -21914,10 +21914,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0540011
+end K3_0532719
 
-/-! ### K3_0540145: status `holdout` via `unresolved` -/
-namespace K3_0540145
+/-! ### K3_0532853: status `holdout` via `unresolved` -/
+namespace K3_0532853
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 2, -1, 2⟩
@@ -21928,10 +21928,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0540145
+end K3_0532853
 
-/-! ### K3_0540150: status `holdout` via `unresolved` -/
-namespace K3_0540150
+/-! ### K3_0532858: status `holdout` via `unresolved` -/
+namespace K3_0532858
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 2, 0, -2⟩
@@ -21942,10 +21942,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0540150
+end K3_0532858
 
-/-! ### K3_0540201: status `holdout` via `unresolved` -/
-namespace K3_0540201
+/-! ### K3_0532909: status `holdout` via `unresolved` -/
+namespace K3_0532909
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 2, 0, -2⟩
@@ -21956,10 +21956,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0540201
+end K3_0532909
 
-/-! ### K3_0540294: status `holdout` via `unresolved` -/
-namespace K3_0540294
+/-! ### K3_0533002: status `holdout` via `unresolved` -/
+namespace K3_0533002
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 2, 0, 2⟩
@@ -21970,10 +21970,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0540294
+end K3_0533002
 
-/-! ### K3_0540333: status `holdout` via `unresolved` -/
-namespace K3_0540333
+/-! ### K3_0533041: status `holdout` via `unresolved` -/
+namespace K3_0533041
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 2, 1, 2⟩
@@ -21984,10 +21984,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0540333
+end K3_0533041
 
-/-! ### K3_0540339: status `holdout` via `unresolved` -/
-namespace K3_0540339
+/-! ### K3_0533047: status `holdout` via `unresolved` -/
+namespace K3_0533047
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 2, 1, 2⟩
@@ -21998,10 +21998,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0540339
+end K3_0533047
 
-/-! ### K3_0540340: status `holdout` via `unresolved` -/
-namespace K3_0540340
+/-! ### K3_0533048: status `holdout` via `unresolved` -/
+namespace K3_0533048
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨1, 2, 1, 2⟩
@@ -22012,10 +22012,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0540340
+end K3_0533048
 
-/-! ### K3_0540440: status `holdout` via `unresolved` -/
-namespace K3_0540440
+/-! ### K3_0533148: status `holdout` via `unresolved` -/
+namespace K3_0533148
 
 def M0 : Mat2 := ⟨1, -2, -1, -1⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -22026,10 +22026,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0540440
+end K3_0533148
 
-/-! ### K3_0541180: status `holdout` via `unresolved` -/
-namespace K3_0541180
+/-! ### K3_0533888: status `holdout` via `unresolved` -/
+namespace K3_0533888
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -22040,10 +22040,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0541180
+end K3_0533888
 
-/-! ### K3_0541204: status `holdout` via `unresolved` -/
-namespace K3_0541204
+/-! ### K3_0533912: status `holdout` via `unresolved` -/
+namespace K3_0533912
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -22054,10 +22054,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0541204
+end K3_0533912
 
-/-! ### K3_0541219: status `holdout` via `unresolved` -/
-namespace K3_0541219
+/-! ### K3_0533927: status `holdout` via `unresolved` -/
+namespace K3_0533927
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -2, -1, 2⟩
@@ -22068,10 +22068,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0541219
+end K3_0533927
 
-/-! ### K3_0541547: status `holdout` via `unresolved` -/
-namespace K3_0541547
+/-! ### K3_0534255: status `holdout` via `unresolved` -/
+namespace K3_0534255
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -2, 0, -1⟩
@@ -22082,10 +22082,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0541547
+end K3_0534255
 
-/-! ### K3_0541714: status `holdout` via `unresolved` -/
-namespace K3_0541714
+/-! ### K3_0534422: status `holdout` via `unresolved` -/
+namespace K3_0534422
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -22096,10 +22096,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0541714
+end K3_0534422
 
-/-! ### K3_0541727: status `holdout` via `unresolved` -/
-namespace K3_0541727
+/-! ### K3_0534435: status `holdout` via `unresolved` -/
+namespace K3_0534435
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -22110,10 +22110,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0541727
+end K3_0534435
 
-/-! ### K3_0541966: status `holdout` via `unresolved` -/
-namespace K3_0541966
+/-! ### K3_0534674: status `holdout` via `unresolved` -/
+namespace K3_0534674
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -22124,10 +22124,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0541966
+end K3_0534674
 
-/-! ### K3_0541990: status `holdout` via `unresolved` -/
-namespace K3_0541990
+/-! ### K3_0534698: status `holdout` via `unresolved` -/
+namespace K3_0534698
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -22138,10 +22138,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0541990
+end K3_0534698
 
-/-! ### K3_0542005: status `holdout` via `unresolved` -/
-namespace K3_0542005
+/-! ### K3_0534713: status `holdout` via `unresolved` -/
+namespace K3_0534713
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -2, 1, -2⟩
@@ -22152,10 +22152,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0542005
+end K3_0534713
 
-/-! ### K3_0542384: status `holdout` via `unresolved` -/
-namespace K3_0542384
+/-! ### K3_0535092: status `holdout` via `unresolved` -/
+namespace K3_0535092
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -22166,10 +22166,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0542384
+end K3_0535092
 
-/-! ### K3_0542394: status `holdout` via `unresolved` -/
-namespace K3_0542394
+/-! ### K3_0535102: status `holdout` via `unresolved` -/
+namespace K3_0535102
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -22180,10 +22180,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0542394
+end K3_0535102
 
-/-! ### K3_0542435: status `holdout` via `unresolved` -/
-namespace K3_0542435
+/-! ### K3_0535143: status `holdout` via `unresolved` -/
+namespace K3_0535143
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -22194,10 +22194,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0542435
+end K3_0535143
 
-/-! ### K3_0542449: status `holdout` via `unresolved` -/
-namespace K3_0542449
+/-! ### K3_0535157: status `holdout` via `unresolved` -/
+namespace K3_0535157
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -22208,10 +22208,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0542449
+end K3_0535157
 
-/-! ### K3_0542464: status `holdout` via `unresolved` -/
-namespace K3_0542464
+/-! ### K3_0535172: status `holdout` via `unresolved` -/
+namespace K3_0535172
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -22222,10 +22222,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0542464
+end K3_0535172
 
-/-! ### K3_0542479: status `holdout` via `unresolved` -/
-namespace K3_0542479
+/-! ### K3_0535187: status `holdout` via `unresolved` -/
+namespace K3_0535187
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -22236,10 +22236,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0542479
+end K3_0535187
 
-/-! ### K3_0543165: status `holdout` via `unresolved` -/
-namespace K3_0543165
+/-! ### K3_0535873: status `holdout` via `unresolved` -/
+namespace K3_0535873
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -22250,10 +22250,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0543165
+end K3_0535873
 
-/-! ### K3_0543170: status `holdout` via `unresolved` -/
-namespace K3_0543170
+/-! ### K3_0535878: status `holdout` via `unresolved` -/
+namespace K3_0535878
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -22264,10 +22264,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0543170
+end K3_0535878
 
-/-! ### K3_0543186: status `holdout` via `unresolved` -/
-namespace K3_0543186
+/-! ### K3_0535894: status `holdout` via `unresolved` -/
+namespace K3_0535894
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -22278,10 +22278,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0543186
+end K3_0535894
 
-/-! ### K3_0543194: status `holdout` via `unresolved` -/
-namespace K3_0543194
+/-! ### K3_0535902: status `holdout` via `unresolved` -/
+namespace K3_0535902
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -22292,10 +22292,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0543194
+end K3_0535902
 
-/-! ### K3_0543216: status `holdout` via `unresolved` -/
-namespace K3_0543216
+/-! ### K3_0535924: status `holdout` via `unresolved` -/
+namespace K3_0535924
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -22306,10 +22306,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0543216
+end K3_0535924
 
-/-! ### K3_0543266: status `holdout` via `unresolved` -/
-namespace K3_0543266
+/-! ### K3_0535974: status `holdout` via `unresolved` -/
+namespace K3_0535974
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -22320,10 +22320,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0543266
+end K3_0535974
 
-/-! ### K3_0543270: status `holdout` via `unresolved` -/
-namespace K3_0543270
+/-! ### K3_0535978: status `holdout` via `unresolved` -/
+namespace K3_0535978
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, -2, 2⟩
@@ -22334,10 +22334,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0543270
+end K3_0535978
 
-/-! ### K3_0543506: status `holdout` via `unresolved` -/
-namespace K3_0543506
+/-! ### K3_0536214: status `holdout` via `unresolved` -/
+namespace K3_0536214
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -22348,10 +22348,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0543506
+end K3_0536214
 
-/-! ### K3_0543510: status `holdout` via `unresolved` -/
-namespace K3_0543510
+/-! ### K3_0536218: status `holdout` via `unresolved` -/
+namespace K3_0536218
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -22362,10 +22362,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0543510
+end K3_0536218
 
-/-! ### K3_0543606: status `holdout` via `unresolved` -/
-namespace K3_0543606
+/-! ### K3_0536314: status `holdout` via `unresolved` -/
+namespace K3_0536314
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -22376,10 +22376,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0543606
+end K3_0536314
 
-/-! ### K3_0543611: status `holdout` via `unresolved` -/
-namespace K3_0543611
+/-! ### K3_0536319: status `holdout` via `unresolved` -/
+namespace K3_0536319
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -22390,10 +22390,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0543611
+end K3_0536319
 
-/-! ### K3_0543615: status `holdout` via `unresolved` -/
-namespace K3_0543615
+/-! ### K3_0536323: status `holdout` via `unresolved` -/
+namespace K3_0536323
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -22404,10 +22404,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0543615
+end K3_0536323
 
-/-! ### K3_0543675: status `holdout` via `unresolved` -/
-namespace K3_0543675
+/-! ### K3_0536383: status `holdout` via `unresolved` -/
+namespace K3_0536383
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 1⟩
@@ -22418,10 +22418,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0543675
+end K3_0536383
 
-/-! ### K3_0543727: status `holdout` via `unresolved` -/
-namespace K3_0543727
+/-! ### K3_0536435: status `holdout` via `unresolved` -/
+namespace K3_0536435
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 2⟩
@@ -22432,10 +22432,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0543727
+end K3_0536435
 
-/-! ### K3_0543743: status `holdout` via `unresolved` -/
-namespace K3_0543743
+/-! ### K3_0536451: status `holdout` via `unresolved` -/
+namespace K3_0536451
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 2⟩
@@ -22446,10 +22446,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0543743
+end K3_0536451
 
-/-! ### K3_0544145: status `holdout` via `unresolved` -/
-namespace K3_0544145
+/-! ### K3_0536853: status `holdout` via `unresolved` -/
+namespace K3_0536853
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -22460,10 +22460,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0544145
+end K3_0536853
 
-/-! ### K3_0544158: status `holdout` via `unresolved` -/
-namespace K3_0544158
+/-! ### K3_0536866: status `holdout` via `unresolved` -/
+namespace K3_0536866
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -22474,10 +22474,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0544158
+end K3_0536866
 
-/-! ### K3_0544236: status `holdout` via `unresolved` -/
-namespace K3_0544236
+/-! ### K3_0536944: status `holdout` via `unresolved` -/
+namespace K3_0536944
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 0, 2⟩
@@ -22488,10 +22488,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0544236
+end K3_0536944
 
-/-! ### K3_0544251: status `holdout` via `unresolved` -/
-namespace K3_0544251
+/-! ### K3_0536959: status `holdout` via `unresolved` -/
+namespace K3_0536959
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 0, 2⟩
@@ -22502,10 +22502,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0544251
+end K3_0536959
 
-/-! ### K3_0544340: status `holdout` via `unresolved` -/
-namespace K3_0544340
+/-! ### K3_0537048: status `holdout` via `unresolved` -/
+namespace K3_0537048
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 0, 2⟩
@@ -22516,10 +22516,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0544340
+end K3_0537048
 
-/-! ### K3_0544347: status `holdout` via `unresolved` -/
-namespace K3_0544347
+/-! ### K3_0537055: status `holdout` via `unresolved` -/
+namespace K3_0537055
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -22530,10 +22530,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0544347
+end K3_0537055
 
-/-! ### K3_0544371: status `holdout` via `unresolved` -/
-namespace K3_0544371
+/-! ### K3_0537079: status `holdout` via `unresolved` -/
+namespace K3_0537079
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -22544,10 +22544,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0544371
+end K3_0537079
 
-/-! ### K3_0544386: status `holdout` via `unresolved` -/
-namespace K3_0544386
+/-! ### K3_0537094: status `holdout` via `unresolved` -/
+namespace K3_0537094
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -22558,10 +22558,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0544386
+end K3_0537094
 
-/-! ### K3_0544390: status `holdout` via `unresolved` -/
-namespace K3_0544390
+/-! ### K3_0537098: status `holdout` via `unresolved` -/
+namespace K3_0537098
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -22572,10 +22572,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0544390
+end K3_0537098
 
-/-! ### K3_0544399: status `holdout` via `unresolved` -/
-namespace K3_0544399
+/-! ### K3_0537107: status `holdout` via `unresolved` -/
+namespace K3_0537107
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -22586,10 +22586,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0544399
+end K3_0537107
 
-/-! ### K3_0544448: status `holdout` via `unresolved` -/
-namespace K3_0544448
+/-! ### K3_0537156: status `holdout` via `unresolved` -/
+namespace K3_0537156
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -22600,10 +22600,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0544448
+end K3_0537156
 
-/-! ### K3_0544462: status `holdout` via `unresolved` -/
-namespace K3_0544462
+/-! ### K3_0537170: status `holdout` via `unresolved` -/
+namespace K3_0537170
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -22614,10 +22614,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0544462
+end K3_0537170
 
-/-! ### K3_0544825: status `holdout` via `unresolved` -/
-namespace K3_0544825
+/-! ### K3_0537533: status `holdout` via `unresolved` -/
+namespace K3_0537533
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -22628,10 +22628,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0544825
+end K3_0537533
 
-/-! ### K3_0544829: status `holdout` via `unresolved` -/
-namespace K3_0544829
+/-! ### K3_0537537: status `holdout` via `unresolved` -/
+namespace K3_0537537
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -22642,10 +22642,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0544829
+end K3_0537537
 
-/-! ### K3_0544841: status `holdout` via `unresolved` -/
-namespace K3_0544841
+/-! ### K3_0537549: status `holdout` via `unresolved` -/
+namespace K3_0537549
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -22656,10 +22656,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0544841
+end K3_0537549
 
-/-! ### K3_0544846: status `holdout` via `unresolved` -/
-namespace K3_0544846
+/-! ### K3_0537554: status `holdout` via `unresolved` -/
+namespace K3_0537554
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -22670,10 +22670,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0544846
+end K3_0537554
 
-/-! ### K3_0544849: status `holdout` via `unresolved` -/
-namespace K3_0544849
+/-! ### K3_0537557: status `holdout` via `unresolved` -/
+namespace K3_0537557
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -22684,10 +22684,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0544849
+end K3_0537557
 
-/-! ### K3_0544897: status `holdout` via `unresolved` -/
-namespace K3_0544897
+/-! ### K3_0537605: status `holdout` via `unresolved` -/
+namespace K3_0537605
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -22698,10 +22698,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0544897
+end K3_0537605
 
-/-! ### K3_0544905: status `holdout` via `unresolved` -/
-namespace K3_0544905
+/-! ### K3_0537613: status `holdout` via `unresolved` -/
+namespace K3_0537613
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -22712,10 +22712,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0544905
+end K3_0537613
 
-/-! ### K3_0544917: status `holdout` via `unresolved` -/
-namespace K3_0544917
+/-! ### K3_0537625: status `holdout` via `unresolved` -/
+namespace K3_0537625
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -2⟩
@@ -22726,10 +22726,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0544917
+end K3_0537625
 
-/-! ### K3_0544973: status `holdout` via `unresolved` -/
-namespace K3_0544973
+/-! ### K3_0537681: status `holdout` via `unresolved` -/
+namespace K3_0537681
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -22740,10 +22740,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0544973
+end K3_0537681
 
-/-! ### K3_0544990: status `holdout` via `unresolved` -/
-namespace K3_0544990
+/-! ### K3_0537698: status `holdout` via `unresolved` -/
+namespace K3_0537698
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -22754,10 +22754,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0544990
+end K3_0537698
 
-/-! ### K3_0544999: status `holdout` via `unresolved` -/
-namespace K3_0544999
+/-! ### K3_0537707: status `holdout` via `unresolved` -/
+namespace K3_0537707
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -22768,10 +22768,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0544999
+end K3_0537707
 
-/-! ### K3_0545059: status `holdout` via `unresolved` -/
-namespace K3_0545059
+/-! ### K3_0537767: status `holdout` via `unresolved` -/
+namespace K3_0537767
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -22782,10 +22782,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0545059
+end K3_0537767
 
-/-! ### K3_0545427: status `holdout` via `unresolved` -/
-namespace K3_0545427
+/-! ### K3_0538135: status `holdout` via `unresolved` -/
+namespace K3_0538135
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 0, -2, -1⟩
@@ -22796,10 +22796,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0545427
+end K3_0538135
 
-/-! ### K3_0545440: status `holdout` via `unresolved` -/
-namespace K3_0545440
+/-! ### K3_0538148: status `holdout` via `unresolved` -/
+namespace K3_0538148
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 0, -2, -1⟩
@@ -22810,10 +22810,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0545440
+end K3_0538148
 
-/-! ### K3_0545529: status `holdout` via `unresolved` -/
-namespace K3_0545529
+/-! ### K3_0538237: status `holdout` via `unresolved` -/
+namespace K3_0538237
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 0, -2, 1⟩
@@ -22824,10 +22824,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0545529
+end K3_0538237
 
-/-! ### K3_0545607: status `holdout` via `unresolved` -/
-namespace K3_0545607
+/-! ### K3_0538315: status `holdout` via `unresolved` -/
+namespace K3_0538315
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 0, -2, 2⟩
@@ -22838,10 +22838,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0545607
+end K3_0538315
 
-/-! ### K3_0545845: status `holdout` via `unresolved` -/
-namespace K3_0545845
+/-! ### K3_0538553: status `holdout` via `unresolved` -/
+namespace K3_0538553
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 0, -1, -1⟩
@@ -22852,10 +22852,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0545845
+end K3_0538553
 
-/-! ### K3_0545941: status `holdout` via `unresolved` -/
-namespace K3_0545941
+/-! ### K3_0538649: status `holdout` via `unresolved` -/
+namespace K3_0538649
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 0, -1, 1⟩
@@ -22866,10 +22866,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0545941
+end K3_0538649
 
-/-! ### K3_0546014: status `holdout` via `unresolved` -/
-namespace K3_0546014
+/-! ### K3_0538722: status `holdout` via `unresolved` -/
+namespace K3_0538722
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 0, -1, 2⟩
@@ -22880,10 +22880,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0546014
+end K3_0538722
 
-/-! ### K3_0546027: status `holdout` via `unresolved` -/
-namespace K3_0546027
+/-! ### K3_0538735: status `holdout` via `unresolved` -/
+namespace K3_0538735
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 0, -1, 2⟩
@@ -22894,10 +22894,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0546027
+end K3_0538735
 
-/-! ### K3_0546096: status `holdout` via `unresolved` -/
-namespace K3_0546096
+/-! ### K3_0538804: status `holdout` via `unresolved` -/
+namespace K3_0538804
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 0, -1, 2⟩
@@ -22908,10 +22908,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0546096
+end K3_0538804
 
-/-! ### K3_0546365: status `holdout` via `unresolved` -/
-namespace K3_0546365
+/-! ### K3_0539073: status `holdout` via `unresolved` -/
+namespace K3_0539073
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 0, 0, 2⟩
@@ -22922,10 +22922,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0546365
+end K3_0539073
 
-/-! ### K3_0546378: status `holdout` via `unresolved` -/
-namespace K3_0546378
+/-! ### K3_0539086: status `holdout` via `unresolved` -/
+namespace K3_0539086
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 0, 0, 2⟩
@@ -22936,10 +22936,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0546378
+end K3_0539086
 
-/-! ### K3_0546478: status `holdout` via `unresolved` -/
-namespace K3_0546478
+/-! ### K3_0539186: status `holdout` via `unresolved` -/
+namespace K3_0539186
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 0, 1, -2⟩
@@ -22950,10 +22950,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0546478
+end K3_0539186
 
-/-! ### K3_0546514: status `holdout` via `unresolved` -/
-namespace K3_0546514
+/-! ### K3_0539222: status `holdout` via `unresolved` -/
+namespace K3_0539222
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 0, 1, -2⟩
@@ -22964,10 +22964,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0546514
+end K3_0539222
 
-/-! ### K3_0546721: status `holdout` via `unresolved` -/
-namespace K3_0546721
+/-! ### K3_0539429: status `holdout` via `unresolved` -/
+namespace K3_0539429
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 0, 2, -2⟩
@@ -22978,10 +22978,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0546721
+end K3_0539429
 
-/-! ### K3_0546733: status `holdout` via `unresolved` -/
-namespace K3_0546733
+/-! ### K3_0539441: status `holdout` via `unresolved` -/
+namespace K3_0539441
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 0, 2, -2⟩
@@ -22992,10 +22992,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0546733
+end K3_0539441
 
-/-! ### K3_0546825: status `holdout` via `unresolved` -/
-namespace K3_0546825
+/-! ### K3_0539533: status `holdout` via `unresolved` -/
+namespace K3_0539533
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 0, 2, 1⟩
@@ -23006,10 +23006,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0546825
+end K3_0539533
 
-/-! ### K3_0546972: status `holdout` via `unresolved` -/
-namespace K3_0546972
+/-! ### K3_0539680: status `holdout` via `unresolved` -/
+namespace K3_0539680
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -23020,10 +23020,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0546972
+end K3_0539680
 
-/-! ### K3_0546982: status `holdout` via `unresolved` -/
-namespace K3_0546982
+/-! ### K3_0539690: status `holdout` via `unresolved` -/
+namespace K3_0539690
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -23034,10 +23034,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0546982
+end K3_0539690
 
-/-! ### K3_0546983: status `holdout` via `unresolved` -/
-namespace K3_0546983
+/-! ### K3_0539691: status `holdout` via `unresolved` -/
+namespace K3_0539691
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -23048,10 +23048,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0546983
+end K3_0539691
 
-/-! ### K3_0546993: status `holdout` via `unresolved` -/
-namespace K3_0546993
+/-! ### K3_0539701: status `holdout` via `unresolved` -/
+namespace K3_0539701
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -23062,10 +23062,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0546993
+end K3_0539701
 
-/-! ### K3_0547001: status `holdout` via `unresolved` -/
-namespace K3_0547001
+/-! ### K3_0539709: status `holdout` via `unresolved` -/
+namespace K3_0539709
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -23076,10 +23076,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0547001
+end K3_0539709
 
-/-! ### K3_0547003: status `holdout` via `unresolved` -/
-namespace K3_0547003
+/-! ### K3_0539711: status `holdout` via `unresolved` -/
+namespace K3_0539711
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -23090,10 +23090,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0547003
+end K3_0539711
 
-/-! ### K3_0547004: status `holdout` via `unresolved` -/
-namespace K3_0547004
+/-! ### K3_0539712: status `holdout` via `unresolved` -/
+namespace K3_0539712
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -23104,10 +23104,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0547004
+end K3_0539712
 
-/-! ### K3_0547015: status `holdout` via `unresolved` -/
-namespace K3_0547015
+/-! ### K3_0539723: status `holdout` via `unresolved` -/
+namespace K3_0539723
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -23118,10 +23118,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0547015
+end K3_0539723
 
-/-! ### K3_0547017: status `holdout` via `unresolved` -/
-namespace K3_0547017
+/-! ### K3_0539725: status `holdout` via `unresolved` -/
+namespace K3_0539725
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -23132,10 +23132,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0547017
+end K3_0539725
 
-/-! ### K3_0547020: status `holdout` via `unresolved` -/
-namespace K3_0547020
+/-! ### K3_0539728: status `holdout` via `unresolved` -/
+namespace K3_0539728
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -23146,10 +23146,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0547020
+end K3_0539728
 
-/-! ### K3_0547022: status `holdout` via `unresolved` -/
-namespace K3_0547022
+/-! ### K3_0539730: status `holdout` via `unresolved` -/
+namespace K3_0539730
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -23160,10 +23160,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0547022
+end K3_0539730
 
-/-! ### K3_0547051: status `holdout` via `unresolved` -/
-namespace K3_0547051
+/-! ### K3_0539759: status `holdout` via `unresolved` -/
+namespace K3_0539759
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 1, -2, -2⟩
@@ -23174,10 +23174,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0547051
+end K3_0539759
 
-/-! ### K3_0547857: status `holdout` via `unresolved` -/
-namespace K3_0547857
+/-! ### K3_0540565: status `holdout` via `unresolved` -/
+namespace K3_0540565
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -23188,10 +23188,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0547857
+end K3_0540565
 
-/-! ### K3_0547863: status `holdout` via `unresolved` -/
-namespace K3_0547863
+/-! ### K3_0540571: status `holdout` via `unresolved` -/
+namespace K3_0540571
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -23202,10 +23202,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0547863
+end K3_0540571
 
-/-! ### K3_0547871: status `holdout` via `unresolved` -/
-namespace K3_0547871
+/-! ### K3_0540579: status `holdout` via `unresolved` -/
+namespace K3_0540579
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -23216,10 +23216,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0547871
+end K3_0540579
 
-/-! ### K3_0547873: status `holdout` via `unresolved` -/
-namespace K3_0547873
+/-! ### K3_0540581: status `holdout` via `unresolved` -/
+namespace K3_0540581
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -23230,10 +23230,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0547873
+end K3_0540581
 
-/-! ### K3_0547878: status `holdout` via `unresolved` -/
-namespace K3_0547878
+/-! ### K3_0540586: status `holdout` via `unresolved` -/
+namespace K3_0540586
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -23244,10 +23244,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0547878
+end K3_0540586
 
-/-! ### K3_0547880: status `holdout` via `unresolved` -/
-namespace K3_0547880
+/-! ### K3_0540588: status `holdout` via `unresolved` -/
+namespace K3_0540588
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -23258,10 +23258,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0547880
+end K3_0540588
 
-/-! ### K3_0547882: status `holdout` via `unresolved` -/
-namespace K3_0547882
+/-! ### K3_0540590: status `holdout` via `unresolved` -/
+namespace K3_0540590
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 1, 2, 2⟩
@@ -23272,10 +23272,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0547882
+end K3_0540590
 
-/-! ### K3_0548096: status `holdout` via `unresolved` -/
-namespace K3_0548096
+/-! ### K3_0540804: status `holdout` via `unresolved` -/
+namespace K3_0540804
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -23286,10 +23286,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0548096
+end K3_0540804
 
-/-! ### K3_0548101: status `holdout` via `unresolved` -/
-namespace K3_0548101
+/-! ### K3_0540809: status `holdout` via `unresolved` -/
+namespace K3_0540809
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -23300,10 +23300,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0548101
+end K3_0540809
 
-/-! ### K3_0548116: status `holdout` via `unresolved` -/
-namespace K3_0548116
+/-! ### K3_0540824: status `holdout` via `unresolved` -/
+namespace K3_0540824
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -23314,10 +23314,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0548116
+end K3_0540824
 
-/-! ### K3_0548121: status `holdout` via `unresolved` -/
-namespace K3_0548121
+/-! ### K3_0540829: status `holdout` via `unresolved` -/
+namespace K3_0540829
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 2, -1, -2⟩
@@ -23328,10 +23328,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0548121
+end K3_0540829
 
-/-! ### K3_0548445: status `holdout` via `unresolved` -/
-namespace K3_0548445
+/-! ### K3_0541153: status `holdout` via `unresolved` -/
+namespace K3_0541153
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨1, 2, 1, 2⟩
@@ -23342,10 +23342,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0548445
+end K3_0541153
 
-/-! ### K3_0548543: status `holdout` via `unresolved` -/
-namespace K3_0548543
+/-! ### K3_0541251: status `holdout` via `unresolved` -/
+namespace K3_0541251
 
 def M0 : Mat2 := ⟨1, -2, -1, 1⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -23356,10 +23356,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0548543
+end K3_0541251
 
-/-! ### K3_0549308: status `holdout` via `unresolved` -/
-namespace K3_0549308
+/-! ### K3_0542016: status `holdout` via `unresolved` -/
+namespace K3_0542016
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, -2⟩
@@ -23370,10 +23370,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549308
+end K3_0542016
 
-/-! ### K3_0549320: status `holdout` via `unresolved` -/
-namespace K3_0549320
+/-! ### K3_0542028: status `holdout` via `unresolved` -/
+namespace K3_0542028
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, -2⟩
@@ -23384,10 +23384,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549320
+end K3_0542028
 
-/-! ### K3_0549397: status `holdout` via `unresolved` -/
-namespace K3_0549397
+/-! ### K3_0542105: status `holdout` via `unresolved` -/
+namespace K3_0542105
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, -2⟩
@@ -23398,10 +23398,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549397
+end K3_0542105
 
-/-! ### K3_0549416: status `holdout` via `unresolved` -/
-namespace K3_0549416
+/-! ### K3_0542124: status `holdout` via `unresolved` -/
+namespace K3_0542124
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, -2⟩
@@ -23412,10 +23412,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549416
+end K3_0542124
 
-/-! ### K3_0549427: status `holdout` via `unresolved` -/
-namespace K3_0549427
+/-! ### K3_0542135: status `holdout` via `unresolved` -/
+namespace K3_0542135
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, -2⟩
@@ -23426,10 +23426,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549427
+end K3_0542135
 
-/-! ### K3_0549443: status `holdout` via `unresolved` -/
-namespace K3_0549443
+/-! ### K3_0542151: status `holdout` via `unresolved` -/
+namespace K3_0542151
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, -1⟩
@@ -23440,10 +23440,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549443
+end K3_0542151
 
-/-! ### K3_0549520: status `holdout` via `unresolved` -/
-namespace K3_0549520
+/-! ### K3_0542228: status `holdout` via `unresolved` -/
+namespace K3_0542228
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, -1⟩
@@ -23454,10 +23454,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549520
+end K3_0542228
 
-/-! ### K3_0549525: status `holdout` via `unresolved` -/
-namespace K3_0549525
+/-! ### K3_0542233: status `holdout` via `unresolved` -/
+namespace K3_0542233
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, -1⟩
@@ -23468,10 +23468,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549525
+end K3_0542233
 
-/-! ### K3_0549549: status `holdout` via `unresolved` -/
-namespace K3_0549549
+/-! ### K3_0542257: status `holdout` via `unresolved` -/
+namespace K3_0542257
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, -1⟩
@@ -23482,10 +23482,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549549
+end K3_0542257
 
-/-! ### K3_0549559: status `holdout` via `unresolved` -/
-namespace K3_0549559
+/-! ### K3_0542267: status `holdout` via `unresolved` -/
+namespace K3_0542267
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, -1⟩
@@ -23496,10 +23496,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549559
+end K3_0542267
 
-/-! ### K3_0549565: status `holdout` via `unresolved` -/
-namespace K3_0549565
+/-! ### K3_0542273: status `holdout` via `unresolved` -/
+namespace K3_0542273
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, -1⟩
@@ -23510,10 +23510,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549565
+end K3_0542273
 
-/-! ### K3_0549580: status `holdout` via `unresolved` -/
-namespace K3_0549580
+/-! ### K3_0542288: status `holdout` via `unresolved` -/
+namespace K3_0542288
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, -1⟩
@@ -23524,10 +23524,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549580
+end K3_0542288
 
-/-! ### K3_0549621: status `holdout` via `unresolved` -/
-namespace K3_0549621
+/-! ### K3_0542329: status `holdout` via `unresolved` -/
+namespace K3_0542329
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -23538,10 +23538,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549621
+end K3_0542329
 
-/-! ### K3_0549645: status `holdout` via `unresolved` -/
-namespace K3_0549645
+/-! ### K3_0542353: status `holdout` via `unresolved` -/
+namespace K3_0542353
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -23552,10 +23552,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549645
+end K3_0542353
 
-/-! ### K3_0549683: status `holdout` via `unresolved` -/
-namespace K3_0549683
+/-! ### K3_0542391: status `holdout` via `unresolved` -/
+namespace K3_0542391
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -23566,10 +23566,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549683
+end K3_0542391
 
-/-! ### K3_0549698: status `holdout` via `unresolved` -/
-namespace K3_0549698
+/-! ### K3_0542406: status `holdout` via `unresolved` -/
+namespace K3_0542406
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -23580,10 +23580,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549698
+end K3_0542406
 
-/-! ### K3_0549709: status `holdout` via `unresolved` -/
-namespace K3_0549709
+/-! ### K3_0542417: status `holdout` via `unresolved` -/
+namespace K3_0542417
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -23594,10 +23594,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549709
+end K3_0542417
 
-/-! ### K3_0549722: status `holdout` via `unresolved` -/
-namespace K3_0549722
+/-! ### K3_0542430: status `holdout` via `unresolved` -/
+namespace K3_0542430
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -23608,10 +23608,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549722
+end K3_0542430
 
-/-! ### K3_0549733: status `holdout` via `unresolved` -/
-namespace K3_0549733
+/-! ### K3_0542441: status `holdout` via `unresolved` -/
+namespace K3_0542441
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -23622,10 +23622,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549733
+end K3_0542441
 
-/-! ### K3_0549738: status `holdout` via `unresolved` -/
-namespace K3_0549738
+/-! ### K3_0542446: status `holdout` via `unresolved` -/
+namespace K3_0542446
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -23636,10 +23636,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549738
+end K3_0542446
 
-/-! ### K3_0549748: status `holdout` via `unresolved` -/
-namespace K3_0549748
+/-! ### K3_0542456: status `holdout` via `unresolved` -/
+namespace K3_0542456
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -23650,10 +23650,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549748
+end K3_0542456
 
-/-! ### K3_0549761: status `holdout` via `unresolved` -/
-namespace K3_0549761
+/-! ### K3_0542469: status `holdout` via `unresolved` -/
+namespace K3_0542469
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 1⟩
@@ -23664,10 +23664,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549761
+end K3_0542469
 
-/-! ### K3_0549788: status `holdout` via `unresolved` -/
-namespace K3_0549788
+/-! ### K3_0542496: status `holdout` via `unresolved` -/
+namespace K3_0542496
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 2⟩
@@ -23678,10 +23678,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549788
+end K3_0542496
 
-/-! ### K3_0549812: status `holdout` via `unresolved` -/
-namespace K3_0549812
+/-! ### K3_0542520: status `holdout` via `unresolved` -/
+namespace K3_0542520
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 2⟩
@@ -23692,10 +23692,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549812
+end K3_0542520
 
-/-! ### K3_0549813: status `holdout` via `unresolved` -/
-namespace K3_0549813
+/-! ### K3_0542521: status `holdout` via `unresolved` -/
+namespace K3_0542521
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 2⟩
@@ -23706,10 +23706,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549813
+end K3_0542521
 
-/-! ### K3_0549814: status `holdout` via `unresolved` -/
-namespace K3_0549814
+/-! ### K3_0542522: status `holdout` via `unresolved` -/
+namespace K3_0542522
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 2⟩
@@ -23720,10 +23720,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549814
+end K3_0542522
 
-/-! ### K3_0549820: status `holdout` via `unresolved` -/
-namespace K3_0549820
+/-! ### K3_0542528: status `holdout` via `unresolved` -/
+namespace K3_0542528
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 2⟩
@@ -23734,10 +23734,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549820
+end K3_0542528
 
-/-! ### K3_0549850: status `holdout` via `unresolved` -/
-namespace K3_0549850
+/-! ### K3_0542558: status `holdout` via `unresolved` -/
+namespace K3_0542558
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 2⟩
@@ -23748,10 +23748,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549850
+end K3_0542558
 
-/-! ### K3_0549873: status `holdout` via `unresolved` -/
-namespace K3_0549873
+/-! ### K3_0542581: status `holdout` via `unresolved` -/
+namespace K3_0542581
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 2⟩
@@ -23762,10 +23762,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549873
+end K3_0542581
 
-/-! ### K3_0549889: status `holdout` via `unresolved` -/
-namespace K3_0549889
+/-! ### K3_0542597: status `holdout` via `unresolved` -/
+namespace K3_0542597
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 2⟩
@@ -23776,10 +23776,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549889
+end K3_0542597
 
-/-! ### K3_0549900: status `holdout` via `unresolved` -/
-namespace K3_0549900
+/-! ### K3_0542608: status `holdout` via `unresolved` -/
+namespace K3_0542608
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 2⟩
@@ -23790,10 +23790,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549900
+end K3_0542608
 
-/-! ### K3_0549904: status `holdout` via `unresolved` -/
-namespace K3_0549904
+/-! ### K3_0542612: status `holdout` via `unresolved` -/
+namespace K3_0542612
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 2⟩
@@ -23804,10 +23804,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549904
+end K3_0542612
 
-/-! ### K3_0549905: status `holdout` via `unresolved` -/
-namespace K3_0549905
+/-! ### K3_0542613: status `holdout` via `unresolved` -/
+namespace K3_0542613
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 2⟩
@@ -23818,10 +23818,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549905
+end K3_0542613
 
-/-! ### K3_0549909: status `holdout` via `unresolved` -/
-namespace K3_0549909
+/-! ### K3_0542617: status `holdout` via `unresolved` -/
+namespace K3_0542617
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 2⟩
@@ -23832,10 +23832,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549909
+end K3_0542617
 
-/-! ### K3_0549924: status `holdout` via `unresolved` -/
-namespace K3_0549924
+/-! ### K3_0542632: status `holdout` via `unresolved` -/
+namespace K3_0542632
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 2⟩
@@ -23846,10 +23846,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549924
+end K3_0542632
 
-/-! ### K3_0549928: status `holdout` via `unresolved` -/
-namespace K3_0549928
+/-! ### K3_0542636: status `holdout` via `unresolved` -/
+namespace K3_0542636
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 0, 2⟩
@@ -23860,10 +23860,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0549928
+end K3_0542636
 
-/-! ### K3_0550194: status `holdout` via `unresolved` -/
-namespace K3_0550194
+/-! ### K3_0542902: status `holdout` via `unresolved` -/
+namespace K3_0542902
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -1⟩
@@ -23874,10 +23874,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550194
+end K3_0542902
 
-/-! ### K3_0550230: status `holdout` via `unresolved` -/
-namespace K3_0550230
+/-! ### K3_0542938: status `holdout` via `unresolved` -/
+namespace K3_0542938
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -1⟩
@@ -23888,10 +23888,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550230
+end K3_0542938
 
-/-! ### K3_0550233: status `holdout` via `unresolved` -/
-namespace K3_0550233
+/-! ### K3_0542941: status `holdout` via `unresolved` -/
+namespace K3_0542941
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -1⟩
@@ -23902,10 +23902,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550233
+end K3_0542941
 
-/-! ### K3_0550237: status `holdout` via `unresolved` -/
-namespace K3_0550237
+/-! ### K3_0542945: status `holdout` via `unresolved` -/
+namespace K3_0542945
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, -1⟩
@@ -23916,10 +23916,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550237
+end K3_0542945
 
-/-! ### K3_0550271: status `holdout` via `unresolved` -/
-namespace K3_0550271
+/-! ### K3_0542979: status `holdout` via `unresolved` -/
+namespace K3_0542979
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 1⟩
@@ -23930,10 +23930,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550271
+end K3_0542979
 
-/-! ### K3_0550283: status `holdout` via `unresolved` -/
-namespace K3_0550283
+/-! ### K3_0542991: status `holdout` via `unresolved` -/
+namespace K3_0542991
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 1⟩
@@ -23944,10 +23944,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550283
+end K3_0542991
 
-/-! ### K3_0550285: status `holdout` via `unresolved` -/
-namespace K3_0550285
+/-! ### K3_0542993: status `holdout` via `unresolved` -/
+namespace K3_0542993
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 1⟩
@@ -23958,10 +23958,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550285
+end K3_0542993
 
-/-! ### K3_0550336: status `holdout` via `unresolved` -/
-namespace K3_0550336
+/-! ### K3_0543044: status `holdout` via `unresolved` -/
+namespace K3_0543044
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 1⟩
@@ -23972,10 +23972,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550336
+end K3_0543044
 
-/-! ### K3_0550359: status `holdout` via `unresolved` -/
-namespace K3_0550359
+/-! ### K3_0543067: status `holdout` via `unresolved` -/
+namespace K3_0543067
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 1⟩
@@ -23986,10 +23986,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550359
+end K3_0543067
 
-/-! ### K3_0550374: status `holdout` via `unresolved` -/
-namespace K3_0550374
+/-! ### K3_0543082: status `holdout` via `unresolved` -/
+namespace K3_0543082
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 1⟩
@@ -24000,10 +24000,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550374
+end K3_0543082
 
-/-! ### K3_0550392: status `holdout` via `unresolved` -/
-namespace K3_0550392
+/-! ### K3_0543100: status `holdout` via `unresolved` -/
+namespace K3_0543100
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 1⟩
@@ -24014,10 +24014,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550392
+end K3_0543100
 
-/-! ### K3_0550400: status `holdout` via `unresolved` -/
-namespace K3_0550400
+/-! ### K3_0543108: status `holdout` via `unresolved` -/
+namespace K3_0543108
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 1⟩
@@ -24028,10 +24028,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550400
+end K3_0543108
 
-/-! ### K3_0550472: status `holdout` via `unresolved` -/
-namespace K3_0550472
+/-! ### K3_0543180: status `holdout` via `unresolved` -/
+namespace K3_0543180
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -24042,10 +24042,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550472
+end K3_0543180
 
-/-! ### K3_0550482: status `holdout` via `unresolved` -/
-namespace K3_0550482
+/-! ### K3_0543190: status `holdout` via `unresolved` -/
+namespace K3_0543190
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -24056,10 +24056,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550482
+end K3_0543190
 
-/-! ### K3_0550501: status `holdout` via `unresolved` -/
-namespace K3_0550501
+/-! ### K3_0543209: status `holdout` via `unresolved` -/
+namespace K3_0543209
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -24070,10 +24070,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550501
+end K3_0543209
 
-/-! ### K3_0550503: status `holdout` via `unresolved` -/
-namespace K3_0550503
+/-! ### K3_0543211: status `holdout` via `unresolved` -/
+namespace K3_0543211
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -24084,10 +24084,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550503
+end K3_0543211
 
-/-! ### K3_0550508: status `holdout` via `unresolved` -/
-namespace K3_0550508
+/-! ### K3_0543216: status `holdout` via `unresolved` -/
+namespace K3_0543216
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -24098,10 +24098,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550508
+end K3_0543216
 
-/-! ### K3_0550511: status `holdout` via `unresolved` -/
-namespace K3_0550511
+/-! ### K3_0543219: status `holdout` via `unresolved` -/
+namespace K3_0543219
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -24112,10 +24112,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550511
+end K3_0543219
 
-/-! ### K3_0550516: status `holdout` via `unresolved` -/
-namespace K3_0550516
+/-! ### K3_0543224: status `holdout` via `unresolved` -/
+namespace K3_0543224
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -24126,10 +24126,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550516
+end K3_0543224
 
-/-! ### K3_0550518: status `holdout` via `unresolved` -/
-namespace K3_0550518
+/-! ### K3_0543226: status `holdout` via `unresolved` -/
+namespace K3_0543226
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -24140,10 +24140,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550518
+end K3_0543226
 
-/-! ### K3_0550520: status `holdout` via `unresolved` -/
-namespace K3_0550520
+/-! ### K3_0543228: status `holdout` via `unresolved` -/
+namespace K3_0543228
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -24154,10 +24154,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550520
+end K3_0543228
 
-/-! ### K3_0550523: status `holdout` via `unresolved` -/
-namespace K3_0550523
+/-! ### K3_0543231: status `holdout` via `unresolved` -/
+namespace K3_0543231
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -24168,10 +24168,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550523
+end K3_0543231
 
-/-! ### K3_0550531: status `holdout` via `unresolved` -/
-namespace K3_0550531
+/-! ### K3_0543239: status `holdout` via `unresolved` -/
+namespace K3_0543239
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -24182,10 +24182,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550531
+end K3_0543239
 
-/-! ### K3_0550534: status `holdout` via `unresolved` -/
-namespace K3_0550534
+/-! ### K3_0543242: status `holdout` via `unresolved` -/
+namespace K3_0543242
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -24196,10 +24196,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550534
+end K3_0543242
 
-/-! ### K3_0550555: status `holdout` via `unresolved` -/
-namespace K3_0550555
+/-! ### K3_0543263: status `holdout` via `unresolved` -/
+namespace K3_0543263
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -24210,10 +24210,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550555
+end K3_0543263
 
-/-! ### K3_0550558: status `holdout` via `unresolved` -/
-namespace K3_0550558
+/-! ### K3_0543266: status `holdout` via `unresolved` -/
+namespace K3_0543266
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -24224,10 +24224,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550558
+end K3_0543266
 
-/-! ### K3_0550563: status `holdout` via `unresolved` -/
-namespace K3_0550563
+/-! ### K3_0543271: status `holdout` via `unresolved` -/
+namespace K3_0543271
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -24238,10 +24238,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550563
+end K3_0543271
 
-/-! ### K3_0550571: status `holdout` via `unresolved` -/
-namespace K3_0550571
+/-! ### K3_0543279: status `holdout` via `unresolved` -/
+namespace K3_0543279
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -24252,10 +24252,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550571
+end K3_0543279
 
-/-! ### K3_0550573: status `holdout` via `unresolved` -/
-namespace K3_0550573
+/-! ### K3_0543281: status `holdout` via `unresolved` -/
+namespace K3_0543281
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -24266,10 +24266,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550573
+end K3_0543281
 
-/-! ### K3_0550578: status `holdout` via `unresolved` -/
-namespace K3_0550578
+/-! ### K3_0543286: status `holdout` via `unresolved` -/
+namespace K3_0543286
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -24280,10 +24280,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550578
+end K3_0543286
 
-/-! ### K3_0550581: status `holdout` via `unresolved` -/
-namespace K3_0550581
+/-! ### K3_0543289: status `holdout` via `unresolved` -/
+namespace K3_0543289
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -24294,10 +24294,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550581
+end K3_0543289
 
-/-! ### K3_0550586: status `holdout` via `unresolved` -/
-namespace K3_0550586
+/-! ### K3_0543294: status `holdout` via `unresolved` -/
+namespace K3_0543294
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -24308,10 +24308,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550586
+end K3_0543294
 
-/-! ### K3_0550588: status `holdout` via `unresolved` -/
-namespace K3_0550588
+/-! ### K3_0543296: status `holdout` via `unresolved` -/
+namespace K3_0543296
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -24322,10 +24322,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550588
+end K3_0543296
 
-/-! ### K3_0550589: status `holdout` via `unresolved` -/
-namespace K3_0550589
+/-! ### K3_0543297: status `holdout` via `unresolved` -/
+namespace K3_0543297
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 1, 2⟩
@@ -24336,10 +24336,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550589
+end K3_0543297
 
-/-! ### K3_0550596: status `holdout` via `unresolved` -/
-namespace K3_0550596
+/-! ### K3_0543304: status `holdout` via `unresolved` -/
+namespace K3_0543304
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, -2⟩
@@ -24350,10 +24350,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550596
+end K3_0543304
 
-/-! ### K3_0550599: status `holdout` via `unresolved` -/
-namespace K3_0550599
+/-! ### K3_0543307: status `holdout` via `unresolved` -/
+namespace K3_0543307
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, -2⟩
@@ -24364,10 +24364,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550599
+end K3_0543307
 
-/-! ### K3_0550632: status `holdout` via `unresolved` -/
-namespace K3_0550632
+/-! ### K3_0543340: status `holdout` via `unresolved` -/
+namespace K3_0543340
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, -2⟩
@@ -24378,10 +24378,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550632
+end K3_0543340
 
-/-! ### K3_0550639: status `holdout` via `unresolved` -/
-namespace K3_0550639
+/-! ### K3_0543347: status `holdout` via `unresolved` -/
+namespace K3_0543347
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, -2⟩
@@ -24392,10 +24392,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550639
+end K3_0543347
 
-/-! ### K3_0550642: status `holdout` via `unresolved` -/
-namespace K3_0550642
+/-! ### K3_0543350: status `holdout` via `unresolved` -/
+namespace K3_0543350
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, -2⟩
@@ -24406,10 +24406,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550642
+end K3_0543350
 
-/-! ### K3_0550644: status `holdout` via `unresolved` -/
-namespace K3_0550644
+/-! ### K3_0543352: status `holdout` via `unresolved` -/
+namespace K3_0543352
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, -2⟩
@@ -24420,10 +24420,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550644
+end K3_0543352
 
-/-! ### K3_0550661: status `holdout` via `unresolved` -/
-namespace K3_0550661
+/-! ### K3_0543369: status `holdout` via `unresolved` -/
+namespace K3_0543369
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, -2⟩
@@ -24434,10 +24434,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550661
+end K3_0543369
 
-/-! ### K3_0550751: status `holdout` via `unresolved` -/
-namespace K3_0550751
+/-! ### K3_0543459: status `holdout` via `unresolved` -/
+namespace K3_0543459
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, -2⟩
@@ -24448,10 +24448,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550751
+end K3_0543459
 
-/-! ### K3_0550883: status `holdout` via `unresolved` -/
-namespace K3_0550883
+/-! ### K3_0543591: status `holdout` via `unresolved` -/
+namespace K3_0543591
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, -1⟩
@@ -24462,10 +24462,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550883
+end K3_0543591
 
-/-! ### K3_0550917: status `holdout` via `unresolved` -/
-namespace K3_0550917
+/-! ### K3_0543625: status `holdout` via `unresolved` -/
+namespace K3_0543625
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 1⟩
@@ -24476,10 +24476,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550917
+end K3_0543625
 
-/-! ### K3_0550919: status `holdout` via `unresolved` -/
-namespace K3_0550919
+/-! ### K3_0543627: status `holdout` via `unresolved` -/
+namespace K3_0543627
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 1⟩
@@ -24490,10 +24490,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550919
+end K3_0543627
 
-/-! ### K3_0550982: status `holdout` via `unresolved` -/
-namespace K3_0550982
+/-! ### K3_0543690: status `holdout` via `unresolved` -/
+namespace K3_0543690
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 1⟩
@@ -24504,10 +24504,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0550982
+end K3_0543690
 
-/-! ### K3_0551014: status `holdout` via `unresolved` -/
-namespace K3_0551014
+/-! ### K3_0543722: status `holdout` via `unresolved` -/
+namespace K3_0543722
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 1⟩
@@ -24518,10 +24518,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551014
+end K3_0543722
 
-/-! ### K3_0551076: status `holdout` via `unresolved` -/
-namespace K3_0551076
+/-! ### K3_0543784: status `holdout` via `unresolved` -/
+namespace K3_0543784
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 2⟩
@@ -24532,10 +24532,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551076
+end K3_0543784
 
-/-! ### K3_0551079: status `holdout` via `unresolved` -/
-namespace K3_0551079
+/-! ### K3_0543787: status `holdout` via `unresolved` -/
+namespace K3_0543787
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 2⟩
@@ -24546,10 +24546,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551079
+end K3_0543787
 
-/-! ### K3_0551082: status `holdout` via `unresolved` -/
-namespace K3_0551082
+/-! ### K3_0543790: status `holdout` via `unresolved` -/
+namespace K3_0543790
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 2⟩
@@ -24560,10 +24560,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551082
+end K3_0543790
 
-/-! ### K3_0551112: status `holdout` via `unresolved` -/
-namespace K3_0551112
+/-! ### K3_0543820: status `holdout` via `unresolved` -/
+namespace K3_0543820
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 2⟩
@@ -24574,10 +24574,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551112
+end K3_0543820
 
-/-! ### K3_0551114: status `holdout` via `unresolved` -/
-namespace K3_0551114
+/-! ### K3_0543822: status `holdout` via `unresolved` -/
+namespace K3_0543822
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 2⟩
@@ -24588,10 +24588,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551114
+end K3_0543822
 
-/-! ### K3_0551119: status `holdout` via `unresolved` -/
-namespace K3_0551119
+/-! ### K3_0543827: status `holdout` via `unresolved` -/
+namespace K3_0543827
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 2⟩
@@ -24602,10 +24602,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551119
+end K3_0543827
 
-/-! ### K3_0551120: status `holdout` via `unresolved` -/
-namespace K3_0551120
+/-! ### K3_0543828: status `holdout` via `unresolved` -/
+namespace K3_0543828
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 2⟩
@@ -24616,10 +24616,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551120
+end K3_0543828
 
-/-! ### K3_0551122: status `holdout` via `unresolved` -/
-namespace K3_0551122
+/-! ### K3_0543830: status `holdout` via `unresolved` -/
+namespace K3_0543830
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 2⟩
@@ -24630,10 +24630,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551122
+end K3_0543830
 
-/-! ### K3_0551124: status `holdout` via `unresolved` -/
-namespace K3_0551124
+/-! ### K3_0543832: status `holdout` via `unresolved` -/
+namespace K3_0543832
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 2⟩
@@ -24644,10 +24644,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551124
+end K3_0543832
 
-/-! ### K3_0551141: status `holdout` via `unresolved` -/
-namespace K3_0551141
+/-! ### K3_0543849: status `holdout` via `unresolved` -/
+namespace K3_0543849
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 2⟩
@@ -24658,10 +24658,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551141
+end K3_0543849
 
-/-! ### K3_0551224: status `holdout` via `unresolved` -/
-namespace K3_0551224
+/-! ### K3_0543932: status `holdout` via `unresolved` -/
+namespace K3_0543932
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 2⟩
@@ -24672,10 +24672,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551224
+end K3_0543932
 
-/-! ### K3_0551231: status `holdout` via `unresolved` -/
-namespace K3_0551231
+/-! ### K3_0543939: status `holdout` via `unresolved` -/
+namespace K3_0543939
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -2, 2, 2⟩
@@ -24686,10 +24686,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551231
+end K3_0543939
 
-/-! ### K3_0551478: status `holdout` via `unresolved` -/
-namespace K3_0551478
+/-! ### K3_0544186: status `holdout` via `unresolved` -/
+namespace K3_0544186
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -24700,10 +24700,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551478
+end K3_0544186
 
-/-! ### K3_0551490: status `holdout` via `unresolved` -/
-namespace K3_0551490
+/-! ### K3_0544198: status `holdout` via `unresolved` -/
+namespace K3_0544198
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -24714,10 +24714,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551490
+end K3_0544198
 
-/-! ### K3_0551494: status `holdout` via `unresolved` -/
-namespace K3_0551494
+/-! ### K3_0544202: status `holdout` via `unresolved` -/
+namespace K3_0544202
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -24728,10 +24728,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551494
+end K3_0544202
 
-/-! ### K3_0551499: status `holdout` via `unresolved` -/
-namespace K3_0551499
+/-! ### K3_0544207: status `holdout` via `unresolved` -/
+namespace K3_0544207
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -24742,10 +24742,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551499
+end K3_0544207
 
-/-! ### K3_0551507: status `holdout` via `unresolved` -/
-namespace K3_0551507
+/-! ### K3_0544215: status `holdout` via `unresolved` -/
+namespace K3_0544215
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -24756,10 +24756,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551507
+end K3_0544215
 
-/-! ### K3_0551510: status `holdout` via `unresolved` -/
-namespace K3_0551510
+/-! ### K3_0544218: status `holdout` via `unresolved` -/
+namespace K3_0544218
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -24770,10 +24770,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551510
+end K3_0544218
 
-/-! ### K3_0551522: status `holdout` via `unresolved` -/
-namespace K3_0551522
+/-! ### K3_0544230: status `holdout` via `unresolved` -/
+namespace K3_0544230
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -24784,10 +24784,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551522
+end K3_0544230
 
-/-! ### K3_0551528: status `holdout` via `unresolved` -/
-namespace K3_0551528
+/-! ### K3_0544236: status `holdout` via `unresolved` -/
+namespace K3_0544236
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -24798,10 +24798,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551528
+end K3_0544236
 
-/-! ### K3_0551530: status `holdout` via `unresolved` -/
-namespace K3_0551530
+/-! ### K3_0544238: status `holdout` via `unresolved` -/
+namespace K3_0544238
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -24812,10 +24812,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551530
+end K3_0544238
 
-/-! ### K3_0551531: status `holdout` via `unresolved` -/
-namespace K3_0551531
+/-! ### K3_0544239: status `holdout` via `unresolved` -/
+namespace K3_0544239
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -24826,10 +24826,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551531
+end K3_0544239
 
-/-! ### K3_0551535: status `holdout` via `unresolved` -/
-namespace K3_0551535
+/-! ### K3_0544243: status `holdout` via `unresolved` -/
+namespace K3_0544243
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -24840,10 +24840,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551535
+end K3_0544243
 
-/-! ### K3_0551536: status `holdout` via `unresolved` -/
-namespace K3_0551536
+/-! ### K3_0544244: status `holdout` via `unresolved` -/
+namespace K3_0544244
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -24854,10 +24854,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551536
+end K3_0544244
 
-/-! ### K3_0551576: status `holdout` via `unresolved` -/
-namespace K3_0551576
+/-! ### K3_0544284: status `holdout` via `unresolved` -/
+namespace K3_0544284
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -24868,10 +24868,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551576
+end K3_0544284
 
-/-! ### K3_0551579: status `holdout` via `unresolved` -/
-namespace K3_0551579
+/-! ### K3_0544287: status `holdout` via `unresolved` -/
+namespace K3_0544287
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, -1⟩
@@ -24882,10 +24882,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551579
+end K3_0544287
 
-/-! ### K3_0551797: status `holdout` via `unresolved` -/
-namespace K3_0551797
+/-! ### K3_0544505: status `holdout` via `unresolved` -/
+namespace K3_0544505
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 2⟩
@@ -24896,10 +24896,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551797
+end K3_0544505
 
-/-! ### K3_0551801: status `holdout` via `unresolved` -/
-namespace K3_0551801
+/-! ### K3_0544509: status `holdout` via `unresolved` -/
+namespace K3_0544509
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 2⟩
@@ -24910,10 +24910,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551801
+end K3_0544509
 
-/-! ### K3_0551839: status `holdout` via `unresolved` -/
-namespace K3_0551839
+/-! ### K3_0544547: status `holdout` via `unresolved` -/
+namespace K3_0544547
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 2⟩
@@ -24924,10 +24924,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551839
+end K3_0544547
 
-/-! ### K3_0551842: status `holdout` via `unresolved` -/
-namespace K3_0551842
+/-! ### K3_0544550: status `holdout` via `unresolved` -/
+namespace K3_0544550
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 2⟩
@@ -24938,10 +24938,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551842
+end K3_0544550
 
-/-! ### K3_0551846: status `holdout` via `unresolved` -/
-namespace K3_0551846
+/-! ### K3_0544554: status `holdout` via `unresolved` -/
+namespace K3_0544554
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 2⟩
@@ -24952,10 +24952,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551846
+end K3_0544554
 
-/-! ### K3_0551850: status `holdout` via `unresolved` -/
-namespace K3_0551850
+/-! ### K3_0544558: status `holdout` via `unresolved` -/
+namespace K3_0544558
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 2⟩
@@ -24966,10 +24966,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551850
+end K3_0544558
 
-/-! ### K3_0551852: status `holdout` via `unresolved` -/
-namespace K3_0551852
+/-! ### K3_0544560: status `holdout` via `unresolved` -/
+namespace K3_0544560
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 2⟩
@@ -24980,10 +24980,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551852
+end K3_0544560
 
-/-! ### K3_0551867: status `holdout` via `unresolved` -/
-namespace K3_0551867
+/-! ### K3_0544575: status `holdout` via `unresolved` -/
+namespace K3_0544575
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 2⟩
@@ -24994,10 +24994,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551867
+end K3_0544575
 
-/-! ### K3_0551881: status `holdout` via `unresolved` -/
-namespace K3_0551881
+/-! ### K3_0544589: status `holdout` via `unresolved` -/
+namespace K3_0544589
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 2⟩
@@ -25008,10 +25008,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551881
+end K3_0544589
 
-/-! ### K3_0551906: status `holdout` via `unresolved` -/
-namespace K3_0551906
+/-! ### K3_0544614: status `holdout` via `unresolved` -/
+namespace K3_0544614
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 2⟩
@@ -25022,10 +25022,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551906
+end K3_0544614
 
-/-! ### K3_0551909: status `holdout` via `unresolved` -/
-namespace K3_0551909
+/-! ### K3_0544617: status `holdout` via `unresolved` -/
+namespace K3_0544617
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 2⟩
@@ -25036,10 +25036,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551909
+end K3_0544617
 
-/-! ### K3_0551913: status `holdout` via `unresolved` -/
-namespace K3_0551913
+/-! ### K3_0544621: status `holdout` via `unresolved` -/
+namespace K3_0544621
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, -1, 2⟩
@@ -25050,10 +25050,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551913
+end K3_0544621
 
-/-! ### K3_0551956: status `holdout` via `unresolved` -/
-namespace K3_0551956
+/-! ### K3_0544664: status `holdout` via `unresolved` -/
+namespace K3_0544664
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, -2⟩
@@ -25064,10 +25064,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551956
+end K3_0544664
 
-/-! ### K3_0551969: status `holdout` via `unresolved` -/
-namespace K3_0551969
+/-! ### K3_0544677: status `holdout` via `unresolved` -/
+namespace K3_0544677
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, -2⟩
@@ -25078,10 +25078,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551969
+end K3_0544677
 
-/-! ### K3_0551970: status `holdout` via `unresolved` -/
-namespace K3_0551970
+/-! ### K3_0544678: status `holdout` via `unresolved` -/
+namespace K3_0544678
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, -2⟩
@@ -25092,10 +25092,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551970
+end K3_0544678
 
-/-! ### K3_0551990: status `holdout` via `unresolved` -/
-namespace K3_0551990
+/-! ### K3_0544698: status `holdout` via `unresolved` -/
+namespace K3_0544698
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, -2⟩
@@ -25106,10 +25106,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551990
+end K3_0544698
 
-/-! ### K3_0551993: status `holdout` via `unresolved` -/
-namespace K3_0551993
+/-! ### K3_0544701: status `holdout` via `unresolved` -/
+namespace K3_0544701
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, -2⟩
@@ -25120,10 +25120,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0551993
+end K3_0544701
 
-/-! ### K3_0552007: status `holdout` via `unresolved` -/
-namespace K3_0552007
+/-! ### K3_0544715: status `holdout` via `unresolved` -/
+namespace K3_0544715
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, -2⟩
@@ -25134,10 +25134,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552007
+end K3_0544715
 
-/-! ### K3_0552082: status `holdout` via `unresolved` -/
-namespace K3_0552082
+/-! ### K3_0544790: status `holdout` via `unresolved` -/
+namespace K3_0544790
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, -2⟩
@@ -25148,10 +25148,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552082
+end K3_0544790
 
-/-! ### K3_0552253: status `holdout` via `unresolved` -/
-namespace K3_0552253
+/-! ### K3_0544961: status `holdout` via `unresolved` -/
+namespace K3_0544961
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -25162,10 +25162,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552253
+end K3_0544961
 
-/-! ### K3_0552257: status `holdout` via `unresolved` -/
-namespace K3_0552257
+/-! ### K3_0544965: status `holdout` via `unresolved` -/
+namespace K3_0544965
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -25176,10 +25176,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552257
+end K3_0544965
 
-/-! ### K3_0552277: status `holdout` via `unresolved` -/
-namespace K3_0552277
+/-! ### K3_0544985: status `holdout` via `unresolved` -/
+namespace K3_0544985
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -25190,10 +25190,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552277
+end K3_0544985
 
-/-! ### K3_0552315: status `holdout` via `unresolved` -/
-namespace K3_0552315
+/-! ### K3_0545023: status `holdout` via `unresolved` -/
+namespace K3_0545023
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -25204,10 +25204,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552315
+end K3_0545023
 
-/-! ### K3_0552334: status `holdout` via `unresolved` -/
-namespace K3_0552334
+/-! ### K3_0545042: status `holdout` via `unresolved` -/
+namespace K3_0545042
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -25218,10 +25218,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552334
+end K3_0545042
 
-/-! ### K3_0552338: status `holdout` via `unresolved` -/
-namespace K3_0552338
+/-! ### K3_0545046: status `holdout` via `unresolved` -/
+namespace K3_0545046
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -25232,10 +25232,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552338
+end K3_0545046
 
-/-! ### K3_0552354: status `holdout` via `unresolved` -/
-namespace K3_0552354
+/-! ### K3_0545062: status `holdout` via `unresolved` -/
+namespace K3_0545062
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -25246,10 +25246,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552354
+end K3_0545062
 
-/-! ### K3_0552374: status `holdout` via `unresolved` -/
-namespace K3_0552374
+/-! ### K3_0545082: status `holdout` via `unresolved` -/
+namespace K3_0545082
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -25260,10 +25260,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552374
+end K3_0545082
 
-/-! ### K3_0552385: status `holdout` via `unresolved` -/
-namespace K3_0552385
+/-! ### K3_0545093: status `holdout` via `unresolved` -/
+namespace K3_0545093
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -25274,10 +25274,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552385
+end K3_0545093
 
-/-! ### K3_0552393: status `holdout` via `unresolved` -/
-namespace K3_0552393
+/-! ### K3_0545101: status `holdout` via `unresolved` -/
+namespace K3_0545101
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -25288,10 +25288,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552393
+end K3_0545101
 
-/-! ### K3_0552405: status `holdout` via `unresolved` -/
-namespace K3_0552405
+/-! ### K3_0545113: status `holdout` via `unresolved` -/
+namespace K3_0545113
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 2⟩
@@ -25302,10 +25302,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552405
+end K3_0545113
 
-/-! ### K3_0552406: status `holdout` via `unresolved` -/
-namespace K3_0552406
+/-! ### K3_0545114: status `holdout` via `unresolved` -/
+namespace K3_0545114
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 2⟩
@@ -25316,10 +25316,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552406
+end K3_0545114
 
-/-! ### K3_0552425: status `holdout` via `unresolved` -/
-namespace K3_0552425
+/-! ### K3_0545133: status `holdout` via `unresolved` -/
+namespace K3_0545133
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 2⟩
@@ -25330,10 +25330,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552425
+end K3_0545133
 
-/-! ### K3_0552427: status `holdout` via `unresolved` -/
-namespace K3_0552427
+/-! ### K3_0545135: status `holdout` via `unresolved` -/
+namespace K3_0545135
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 2⟩
@@ -25344,10 +25344,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552427
+end K3_0545135
 
-/-! ### K3_0552429: status `holdout` via `unresolved` -/
-namespace K3_0552429
+/-! ### K3_0545137: status `holdout` via `unresolved` -/
+namespace K3_0545137
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 2⟩
@@ -25358,10 +25358,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552429
+end K3_0545137
 
-/-! ### K3_0552443: status `holdout` via `unresolved` -/
-namespace K3_0552443
+/-! ### K3_0545151: status `holdout` via `unresolved` -/
+namespace K3_0545151
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 2⟩
@@ -25372,10 +25372,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552443
+end K3_0545151
 
-/-! ### K3_0552444: status `holdout` via `unresolved` -/
-namespace K3_0552444
+/-! ### K3_0545152: status `holdout` via `unresolved` -/
+namespace K3_0545152
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 2⟩
@@ -25386,10 +25386,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552444
+end K3_0545152
 
-/-! ### K3_0552519: status `holdout` via `unresolved` -/
-namespace K3_0552519
+/-! ### K3_0545227: status `holdout` via `unresolved` -/
+namespace K3_0545227
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 2⟩
@@ -25400,10 +25400,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552519
+end K3_0545227
 
-/-! ### K3_0552576: status `holdout` via `unresolved` -/
-namespace K3_0552576
+/-! ### K3_0545284: status `holdout` via `unresolved` -/
+namespace K3_0545284
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -25414,10 +25414,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552576
+end K3_0545284
 
-/-! ### K3_0552584: status `holdout` via `unresolved` -/
-namespace K3_0552584
+/-! ### K3_0545292: status `holdout` via `unresolved` -/
+namespace K3_0545292
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -25428,10 +25428,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552584
+end K3_0545292
 
-/-! ### K3_0552593: status `holdout` via `unresolved` -/
-namespace K3_0552593
+/-! ### K3_0545301: status `holdout` via `unresolved` -/
+namespace K3_0545301
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -25442,10 +25442,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552593
+end K3_0545301
 
-/-! ### K3_0552597: status `holdout` via `unresolved` -/
-namespace K3_0552597
+/-! ### K3_0545305: status `holdout` via `unresolved` -/
+namespace K3_0545305
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -25456,10 +25456,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552597
+end K3_0545305
 
-/-! ### K3_0552666: status `holdout` via `unresolved` -/
-namespace K3_0552666
+/-! ### K3_0545374: status `holdout` via `unresolved` -/
+namespace K3_0545374
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -25470,10 +25470,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552666
+end K3_0545374
 
-/-! ### K3_0552669: status `holdout` via `unresolved` -/
-namespace K3_0552669
+/-! ### K3_0545377: status `holdout` via `unresolved` -/
+namespace K3_0545377
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -25484,10 +25484,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552669
+end K3_0545377
 
-/-! ### K3_0552684: status `holdout` via `unresolved` -/
-namespace K3_0552684
+/-! ### K3_0545392: status `holdout` via `unresolved` -/
+namespace K3_0545392
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -25498,10 +25498,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552684
+end K3_0545392
 
-/-! ### K3_0552688: status `holdout` via `unresolved` -/
-namespace K3_0552688
+/-! ### K3_0545396: status `holdout` via `unresolved` -/
+namespace K3_0545396
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -25512,10 +25512,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552688
+end K3_0545396
 
-/-! ### K3_0552993: status `holdout` via `unresolved` -/
-namespace K3_0552993
+/-! ### K3_0545701: status `holdout` via `unresolved` -/
+namespace K3_0545701
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 1, 2⟩
@@ -25526,10 +25526,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0552993
+end K3_0545701
 
-/-! ### K3_0553078: status `holdout` via `unresolved` -/
-namespace K3_0553078
+/-! ### K3_0545786: status `holdout` via `unresolved` -/
+namespace K3_0545786
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 1, 2⟩
@@ -25540,10 +25540,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553078
+end K3_0545786
 
-/-! ### K3_0553284: status `holdout` via `unresolved` -/
-namespace K3_0553284
+/-! ### K3_0545992: status `holdout` via `unresolved` -/
+namespace K3_0545992
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -25554,10 +25554,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553284
+end K3_0545992
 
-/-! ### K3_0553286: status `holdout` via `unresolved` -/
-namespace K3_0553286
+/-! ### K3_0545994: status `holdout` via `unresolved` -/
+namespace K3_0545994
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -25568,10 +25568,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553286
+end K3_0545994
 
-/-! ### K3_0553287: status `holdout` via `unresolved` -/
-namespace K3_0553287
+/-! ### K3_0545995: status `holdout` via `unresolved` -/
+namespace K3_0545995
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -25582,10 +25582,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553287
+end K3_0545995
 
-/-! ### K3_0553308: status `holdout` via `unresolved` -/
-namespace K3_0553308
+/-! ### K3_0546016: status `holdout` via `unresolved` -/
+namespace K3_0546016
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -25596,10 +25596,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553308
+end K3_0546016
 
-/-! ### K3_0553312: status `holdout` via `unresolved` -/
-namespace K3_0553312
+/-! ### K3_0546020: status `holdout` via `unresolved` -/
+namespace K3_0546020
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -25610,10 +25610,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553312
+end K3_0546020
 
-/-! ### K3_0553315: status `holdout` via `unresolved` -/
-namespace K3_0553315
+/-! ### K3_0546023: status `holdout` via `unresolved` -/
+namespace K3_0546023
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -25624,10 +25624,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553315
+end K3_0546023
 
-/-! ### K3_0553320: status `holdout` via `unresolved` -/
-namespace K3_0553320
+/-! ### K3_0546028: status `holdout` via `unresolved` -/
+namespace K3_0546028
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -25638,10 +25638,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553320
+end K3_0546028
 
-/-! ### K3_0553328: status `holdout` via `unresolved` -/
-namespace K3_0553328
+/-! ### K3_0546036: status `holdout` via `unresolved` -/
+namespace K3_0546036
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -25652,10 +25652,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553328
+end K3_0546036
 
-/-! ### K3_0553341: status `holdout` via `unresolved` -/
-namespace K3_0553341
+/-! ### K3_0546049: status `holdout` via `unresolved` -/
+namespace K3_0546049
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -25666,10 +25666,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553341
+end K3_0546049
 
-/-! ### K3_0553347: status `holdout` via `unresolved` -/
-namespace K3_0553347
+/-! ### K3_0546055: status `holdout` via `unresolved` -/
+namespace K3_0546055
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -25680,10 +25680,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553347
+end K3_0546055
 
-/-! ### K3_0553353: status `holdout` via `unresolved` -/
-namespace K3_0553353
+/-! ### K3_0546061: status `holdout` via `unresolved` -/
+namespace K3_0546061
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -25694,10 +25694,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553353
+end K3_0546061
 
-/-! ### K3_0553367: status `holdout` via `unresolved` -/
-namespace K3_0553367
+/-! ### K3_0546075: status `holdout` via `unresolved` -/
+namespace K3_0546075
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -25708,10 +25708,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553367
+end K3_0546075
 
-/-! ### K3_0553369: status `holdout` via `unresolved` -/
-namespace K3_0553369
+/-! ### K3_0546077: status `holdout` via `unresolved` -/
+namespace K3_0546077
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -25722,10 +25722,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553369
+end K3_0546077
 
-/-! ### K3_0553378: status `holdout` via `unresolved` -/
-namespace K3_0553378
+/-! ### K3_0546086: status `holdout` via `unresolved` -/
+namespace K3_0546086
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -25736,10 +25736,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553378
+end K3_0546086
 
-/-! ### K3_0553393: status `holdout` via `unresolved` -/
-namespace K3_0553393
+/-! ### K3_0546101: status `holdout` via `unresolved` -/
+namespace K3_0546101
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -25750,10 +25750,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553393
+end K3_0546101
 
-/-! ### K3_0553394: status `holdout` via `unresolved` -/
-namespace K3_0553394
+/-! ### K3_0546102: status `holdout` via `unresolved` -/
+namespace K3_0546102
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -25764,10 +25764,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553394
+end K3_0546102
 
-/-! ### K3_0553397: status `holdout` via `unresolved` -/
-namespace K3_0553397
+/-! ### K3_0546105: status `holdout` via `unresolved` -/
+namespace K3_0546105
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, -1⟩
@@ -25778,10 +25778,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553397
+end K3_0546105
 
-/-! ### K3_0553587: status `holdout` via `unresolved` -/
-namespace K3_0553587
+/-! ### K3_0546295: status `holdout` via `unresolved` -/
+namespace K3_0546295
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, 2⟩
@@ -25792,10 +25792,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553587
+end K3_0546295
 
-/-! ### K3_0553608: status `holdout` via `unresolved` -/
-namespace K3_0553608
+/-! ### K3_0546316: status `holdout` via `unresolved` -/
+namespace K3_0546316
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, 2⟩
@@ -25806,10 +25806,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553608
+end K3_0546316
 
-/-! ### K3_0553614: status `holdout` via `unresolved` -/
-namespace K3_0553614
+/-! ### K3_0546322: status `holdout` via `unresolved` -/
+namespace K3_0546322
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, 2⟩
@@ -25820,10 +25820,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553614
+end K3_0546322
 
-/-! ### K3_0553637: status `holdout` via `unresolved` -/
-namespace K3_0553637
+/-! ### K3_0546345: status `holdout` via `unresolved` -/
+namespace K3_0546345
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, 2⟩
@@ -25834,10 +25834,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553637
+end K3_0546345
 
-/-! ### K3_0553655: status `holdout` via `unresolved` -/
-namespace K3_0553655
+/-! ### K3_0546363: status `holdout` via `unresolved` -/
+namespace K3_0546363
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, 2⟩
@@ -25848,10 +25848,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553655
+end K3_0546363
 
-/-! ### K3_0553670: status `holdout` via `unresolved` -/
-namespace K3_0553670
+/-! ### K3_0546378: status `holdout` via `unresolved` -/
+namespace K3_0546378
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 2, 2⟩
@@ -25862,10 +25862,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553670
+end K3_0546378
 
-/-! ### K3_0553726: status `holdout` via `unresolved` -/
-namespace K3_0553726
+/-! ### K3_0546434: status `holdout` via `unresolved` -/
+namespace K3_0546434
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, -2⟩
@@ -25876,10 +25876,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553726
+end K3_0546434
 
-/-! ### K3_0553734: status `holdout` via `unresolved` -/
-namespace K3_0553734
+/-! ### K3_0546442: status `holdout` via `unresolved` -/
+namespace K3_0546442
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, -2⟩
@@ -25890,10 +25890,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553734
+end K3_0546442
 
-/-! ### K3_0553738: status `holdout` via `unresolved` -/
-namespace K3_0553738
+/-! ### K3_0546446: status `holdout` via `unresolved` -/
+namespace K3_0546446
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, -2⟩
@@ -25904,10 +25904,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553738
+end K3_0546446
 
-/-! ### K3_0553838: status `holdout` via `unresolved` -/
-namespace K3_0553838
+/-! ### K3_0546546: status `holdout` via `unresolved` -/
+namespace K3_0546546
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, -2⟩
@@ -25918,10 +25918,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553838
+end K3_0546546
 
-/-! ### K3_0553845: status `holdout` via `unresolved` -/
-namespace K3_0553845
+/-! ### K3_0546553: status `holdout` via `unresolved` -/
+namespace K3_0546553
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, -2⟩
@@ -25932,10 +25932,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553845
+end K3_0546553
 
-/-! ### K3_0553880: status `holdout` via `unresolved` -/
-namespace K3_0553880
+/-! ### K3_0546588: status `holdout` via `unresolved` -/
+namespace K3_0546588
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, -1⟩
@@ -25946,10 +25946,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553880
+end K3_0546588
 
-/-! ### K3_0553899: status `holdout` via `unresolved` -/
-namespace K3_0553899
+/-! ### K3_0546607: status `holdout` via `unresolved` -/
+namespace K3_0546607
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, -1⟩
@@ -25960,10 +25960,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553899
+end K3_0546607
 
-/-! ### K3_0553903: status `holdout` via `unresolved` -/
-namespace K3_0553903
+/-! ### K3_0546611: status `holdout` via `unresolved` -/
+namespace K3_0546611
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, -1⟩
@@ -25974,10 +25974,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553903
+end K3_0546611
 
-/-! ### K3_0553907: status `holdout` via `unresolved` -/
-namespace K3_0553907
+/-! ### K3_0546615: status `holdout` via `unresolved` -/
+namespace K3_0546615
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, -1⟩
@@ -25988,10 +25988,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553907
+end K3_0546615
 
-/-! ### K3_0553914: status `holdout` via `unresolved` -/
-namespace K3_0553914
+/-! ### K3_0546622: status `holdout` via `unresolved` -/
+namespace K3_0546622
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, -1⟩
@@ -26002,10 +26002,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553914
+end K3_0546622
 
-/-! ### K3_0553917: status `holdout` via `unresolved` -/
-namespace K3_0553917
+/-! ### K3_0546625: status `holdout` via `unresolved` -/
+namespace K3_0546625
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, -1⟩
@@ -26016,10 +26016,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553917
+end K3_0546625
 
-/-! ### K3_0553968: status `holdout` via `unresolved` -/
-namespace K3_0553968
+/-! ### K3_0546676: status `holdout` via `unresolved` -/
+namespace K3_0546676
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, -1⟩
@@ -26030,10 +26030,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553968
+end K3_0546676
 
-/-! ### K3_0553983: status `holdout` via `unresolved` -/
-namespace K3_0553983
+/-! ### K3_0546691: status `holdout` via `unresolved` -/
+namespace K3_0546691
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, -1⟩
@@ -26044,10 +26044,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0553983
+end K3_0546691
 
-/-! ### K3_0554004: status `holdout` via `unresolved` -/
-namespace K3_0554004
+/-! ### K3_0546712: status `holdout` via `unresolved` -/
+namespace K3_0546712
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, 1⟩
@@ -26058,10 +26058,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554004
+end K3_0546712
 
-/-! ### K3_0554035: status `holdout` via `unresolved` -/
-namespace K3_0554035
+/-! ### K3_0546743: status `holdout` via `unresolved` -/
+namespace K3_0546743
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, 1⟩
@@ -26072,10 +26072,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554035
+end K3_0546743
 
-/-! ### K3_0554039: status `holdout` via `unresolved` -/
-namespace K3_0554039
+/-! ### K3_0546747: status `holdout` via `unresolved` -/
+namespace K3_0546747
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, 1⟩
@@ -26086,10 +26086,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554039
+end K3_0546747
 
-/-! ### K3_0554042: status `holdout` via `unresolved` -/
-namespace K3_0554042
+/-! ### K3_0546750: status `holdout` via `unresolved` -/
+namespace K3_0546750
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, 1⟩
@@ -26100,10 +26100,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554042
+end K3_0546750
 
-/-! ### K3_0554045: status `holdout` via `unresolved` -/
-namespace K3_0554045
+/-! ### K3_0546753: status `holdout` via `unresolved` -/
+namespace K3_0546753
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, 1⟩
@@ -26114,10 +26114,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554045
+end K3_0546753
 
-/-! ### K3_0554056: status `holdout` via `unresolved` -/
-namespace K3_0554056
+/-! ### K3_0546764: status `holdout` via `unresolved` -/
+namespace K3_0546764
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, 1⟩
@@ -26128,10 +26128,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554056
+end K3_0546764
 
-/-! ### K3_0554061: status `holdout` via `unresolved` -/
-namespace K3_0554061
+/-! ### K3_0546769: status `holdout` via `unresolved` -/
+namespace K3_0546769
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, 1⟩
@@ -26142,10 +26142,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554061
+end K3_0546769
 
-/-! ### K3_0554064: status `holdout` via `unresolved` -/
-namespace K3_0554064
+/-! ### K3_0546772: status `holdout` via `unresolved` -/
+namespace K3_0546772
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, 1⟩
@@ -26156,10 +26156,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554064
+end K3_0546772
 
-/-! ### K3_0554080: status `holdout` via `unresolved` -/
-namespace K3_0554080
+/-! ### K3_0546788: status `holdout` via `unresolved` -/
+namespace K3_0546788
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, 1⟩
@@ -26170,10 +26170,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554080
+end K3_0546788
 
-/-! ### K3_0554114: status `holdout` via `unresolved` -/
-namespace K3_0554114
+/-! ### K3_0546822: status `holdout` via `unresolved` -/
+namespace K3_0546822
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, 1⟩
@@ -26184,10 +26184,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554114
+end K3_0546822
 
-/-! ### K3_0554121: status `holdout` via `unresolved` -/
-namespace K3_0554121
+/-! ### K3_0546829: status `holdout` via `unresolved` -/
+namespace K3_0546829
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, 1⟩
@@ -26198,10 +26198,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554121
+end K3_0546829
 
-/-! ### K3_0554141: status `holdout` via `unresolved` -/
-namespace K3_0554141
+/-! ### K3_0546849: status `holdout` via `unresolved` -/
+namespace K3_0546849
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, 2⟩
@@ -26212,10 +26212,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554141
+end K3_0546849
 
-/-! ### K3_0554143: status `holdout` via `unresolved` -/
-namespace K3_0554143
+/-! ### K3_0546851: status `holdout` via `unresolved` -/
+namespace K3_0546851
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, 2⟩
@@ -26226,10 +26226,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554143
+end K3_0546851
 
-/-! ### K3_0554151: status `holdout` via `unresolved` -/
-namespace K3_0554151
+/-! ### K3_0546859: status `holdout` via `unresolved` -/
+namespace K3_0546859
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, 2⟩
@@ -26240,10 +26240,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554151
+end K3_0546859
 
-/-! ### K3_0554170: status `holdout` via `unresolved` -/
-namespace K3_0554170
+/-! ### K3_0546878: status `holdout` via `unresolved` -/
+namespace K3_0546878
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, 2⟩
@@ -26254,10 +26254,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554170
+end K3_0546878
 
-/-! ### K3_0554176: status `holdout` via `unresolved` -/
-namespace K3_0554176
+/-! ### K3_0546884: status `holdout` via `unresolved` -/
+namespace K3_0546884
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, 2⟩
@@ -26268,10 +26268,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554176
+end K3_0546884
 
-/-! ### K3_0554179: status `holdout` via `unresolved` -/
-namespace K3_0554179
+/-! ### K3_0546887: status `holdout` via `unresolved` -/
+namespace K3_0546887
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, 2⟩
@@ -26282,10 +26282,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554179
+end K3_0546887
 
-/-! ### K3_0554195: status `holdout` via `unresolved` -/
-namespace K3_0554195
+/-! ### K3_0546903: status `holdout` via `unresolved` -/
+namespace K3_0546903
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, 2⟩
@@ -26296,10 +26296,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554195
+end K3_0546903
 
-/-! ### K3_0554199: status `holdout` via `unresolved` -/
-namespace K3_0554199
+/-! ### K3_0546907: status `holdout` via `unresolved` -/
+namespace K3_0546907
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, 2⟩
@@ -26310,10 +26310,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554199
+end K3_0546907
 
-/-! ### K3_0554201: status `holdout` via `unresolved` -/
-namespace K3_0554201
+/-! ### K3_0546909: status `holdout` via `unresolved` -/
+namespace K3_0546909
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, 2⟩
@@ -26324,10 +26324,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554201
+end K3_0546909
 
-/-! ### K3_0554230: status `holdout` via `unresolved` -/
-namespace K3_0554230
+/-! ### K3_0546938: status `holdout` via `unresolved` -/
+namespace K3_0546938
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -2, 2⟩
@@ -26338,10 +26338,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554230
+end K3_0546938
 
-/-! ### K3_0554342: status `holdout` via `unresolved` -/
-namespace K3_0554342
+/-! ### K3_0547050: status `holdout` via `unresolved` -/
+namespace K3_0547050
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -1, -2⟩
@@ -26352,10 +26352,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554342
+end K3_0547050
 
-/-! ### K3_0554366: status `holdout` via `unresolved` -/
-namespace K3_0554366
+/-! ### K3_0547074: status `holdout` via `unresolved` -/
+namespace K3_0547074
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -1, -2⟩
@@ -26366,10 +26366,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554366
+end K3_0547074
 
-/-! ### K3_0554424: status `holdout` via `unresolved` -/
-namespace K3_0554424
+/-! ### K3_0547132: status `holdout` via `unresolved` -/
+namespace K3_0547132
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -1, -1⟩
@@ -26380,10 +26380,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554424
+end K3_0547132
 
-/-! ### K3_0554462: status `holdout` via `unresolved` -/
-namespace K3_0554462
+/-! ### K3_0547170: status `holdout` via `unresolved` -/
+namespace K3_0547170
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -1, -1⟩
@@ -26394,10 +26394,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554462
+end K3_0547170
 
-/-! ### K3_0554468: status `holdout` via `unresolved` -/
-namespace K3_0554468
+/-! ### K3_0547176: status `holdout` via `unresolved` -/
+namespace K3_0547176
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -1, -1⟩
@@ -26408,10 +26408,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554468
+end K3_0547176
 
-/-! ### K3_0554478: status `holdout` via `unresolved` -/
-namespace K3_0554478
+/-! ### K3_0547186: status `holdout` via `unresolved` -/
+namespace K3_0547186
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -1, -1⟩
@@ -26422,10 +26422,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554478
+end K3_0547186
 
-/-! ### K3_0554515: status `holdout` via `unresolved` -/
-namespace K3_0554515
+/-! ### K3_0547223: status `holdout` via `unresolved` -/
+namespace K3_0547223
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -1, -1⟩
@@ -26436,10 +26436,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554515
+end K3_0547223
 
-/-! ### K3_0554583: status `holdout` via `unresolved` -/
-namespace K3_0554583
+/-! ### K3_0547291: status `holdout` via `unresolved` -/
+namespace K3_0547291
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -1, 1⟩
@@ -26450,10 +26450,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554583
+end K3_0547291
 
-/-! ### K3_0554586: status `holdout` via `unresolved` -/
-namespace K3_0554586
+/-! ### K3_0547294: status `holdout` via `unresolved` -/
+namespace K3_0547294
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -1, 1⟩
@@ -26464,10 +26464,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554586
+end K3_0547294
 
-/-! ### K3_0554605: status `holdout` via `unresolved` -/
-namespace K3_0554605
+/-! ### K3_0547313: status `holdout` via `unresolved` -/
+namespace K3_0547313
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -1, 1⟩
@@ -26478,10 +26478,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554605
+end K3_0547313
 
-/-! ### K3_0554640: status `holdout` via `unresolved` -/
-namespace K3_0554640
+/-! ### K3_0547348: status `holdout` via `unresolved` -/
+namespace K3_0547348
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -1, 1⟩
@@ -26492,10 +26492,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554640
+end K3_0547348
 
-/-! ### K3_0554648: status `holdout` via `unresolved` -/
-namespace K3_0554648
+/-! ### K3_0547356: status `holdout` via `unresolved` -/
+namespace K3_0547356
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -1, 1⟩
@@ -26506,10 +26506,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554648
+end K3_0547356
 
-/-! ### K3_0554716: status `holdout` via `unresolved` -/
-namespace K3_0554716
+/-! ### K3_0547424: status `holdout` via `unresolved` -/
+namespace K3_0547424
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -1, 2⟩
@@ -26520,10 +26520,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554716
+end K3_0547424
 
-/-! ### K3_0554727: status `holdout` via `unresolved` -/
-namespace K3_0554727
+/-! ### K3_0547435: status `holdout` via `unresolved` -/
+namespace K3_0547435
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -1, 2⟩
@@ -26534,10 +26534,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554727
+end K3_0547435
 
-/-! ### K3_0554734: status `holdout` via `unresolved` -/
-namespace K3_0554734
+/-! ### K3_0547442: status `holdout` via `unresolved` -/
+namespace K3_0547442
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -1, 2⟩
@@ -26548,10 +26548,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554734
+end K3_0547442
 
-/-! ### K3_0554745: status `holdout` via `unresolved` -/
-namespace K3_0554745
+/-! ### K3_0547453: status `holdout` via `unresolved` -/
+namespace K3_0547453
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -1, 2⟩
@@ -26562,10 +26562,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554745
+end K3_0547453
 
-/-! ### K3_0554766: status `holdout` via `unresolved` -/
-namespace K3_0554766
+/-! ### K3_0547474: status `holdout` via `unresolved` -/
+namespace K3_0547474
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -1, 2⟩
@@ -26576,10 +26576,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554766
+end K3_0547474
 
-/-! ### K3_0554769: status `holdout` via `unresolved` -/
-namespace K3_0554769
+/-! ### K3_0547477: status `holdout` via `unresolved` -/
+namespace K3_0547477
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, -1, 2⟩
@@ -26590,10 +26590,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554769
+end K3_0547477
 
-/-! ### K3_0554814: status `holdout` via `unresolved` -/
-namespace K3_0554814
+/-! ### K3_0547522: status `holdout` via `unresolved` -/
+namespace K3_0547522
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 0, -2⟩
@@ -26604,10 +26604,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554814
+end K3_0547522
 
-/-! ### K3_0554816: status `holdout` via `unresolved` -/
-namespace K3_0554816
+/-! ### K3_0547524: status `holdout` via `unresolved` -/
+namespace K3_0547524
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 0, -2⟩
@@ -26618,10 +26618,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554816
+end K3_0547524
 
-/-! ### K3_0554826: status `holdout` via `unresolved` -/
-namespace K3_0554826
+/-! ### K3_0547534: status `holdout` via `unresolved` -/
+namespace K3_0547534
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 0, -2⟩
@@ -26632,10 +26632,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554826
+end K3_0547534
 
-/-! ### K3_0554843: status `holdout` via `unresolved` -/
-namespace K3_0554843
+/-! ### K3_0547551: status `holdout` via `unresolved` -/
+namespace K3_0547551
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 0, -2⟩
@@ -26646,10 +26646,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554843
+end K3_0547551
 
-/-! ### K3_0554847: status `holdout` via `unresolved` -/
-namespace K3_0554847
+/-! ### K3_0547555: status `holdout` via `unresolved` -/
+namespace K3_0547555
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 0, -2⟩
@@ -26660,10 +26660,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554847
+end K3_0547555
 
-/-! ### K3_0554911: status `holdout` via `unresolved` -/
-namespace K3_0554911
+/-! ### K3_0547619: status `holdout` via `unresolved` -/
+namespace K3_0547619
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 0, -2⟩
@@ -26674,10 +26674,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554911
+end K3_0547619
 
-/-! ### K3_0554922: status `holdout` via `unresolved` -/
-namespace K3_0554922
+/-! ### K3_0547630: status `holdout` via `unresolved` -/
+namespace K3_0547630
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 0, -2⟩
@@ -26688,10 +26688,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554922
+end K3_0547630
 
-/-! ### K3_0554933: status `holdout` via `unresolved` -/
-namespace K3_0554933
+/-! ### K3_0547641: status `holdout` via `unresolved` -/
+namespace K3_0547641
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 0, -2⟩
@@ -26702,10 +26702,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0554933
+end K3_0547641
 
-/-! ### K3_0555207: status `holdout` via `unresolved` -/
-namespace K3_0555207
+/-! ### K3_0547915: status `holdout` via `unresolved` -/
+namespace K3_0547915
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 0, 2⟩
@@ -26716,10 +26716,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0555207
+end K3_0547915
 
-/-! ### K3_0555209: status `holdout` via `unresolved` -/
-namespace K3_0555209
+/-! ### K3_0547917: status `holdout` via `unresolved` -/
+namespace K3_0547917
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 0, 2⟩
@@ -26730,10 +26730,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0555209
+end K3_0547917
 
-/-! ### K3_0555292: status `holdout` via `unresolved` -/
-namespace K3_0555292
+/-! ### K3_0548000: status `holdout` via `unresolved` -/
+namespace K3_0548000
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 0, 2⟩
@@ -26744,10 +26744,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0555292
+end K3_0548000
 
-/-! ### K3_0555336: status `holdout` via `unresolved` -/
-namespace K3_0555336
+/-! ### K3_0548044: status `holdout` via `unresolved` -/
+namespace K3_0548044
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 1, -2⟩
@@ -26758,10 +26758,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0555336
+end K3_0548044
 
-/-! ### K3_0555344: status `holdout` via `unresolved` -/
-namespace K3_0555344
+/-! ### K3_0548052: status `holdout` via `unresolved` -/
+namespace K3_0548052
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 1, -2⟩
@@ -26772,10 +26772,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0555344
+end K3_0548052
 
-/-! ### K3_0555372: status `holdout` via `unresolved` -/
-namespace K3_0555372
+/-! ### K3_0548080: status `holdout` via `unresolved` -/
+namespace K3_0548080
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 1, -2⟩
@@ -26786,10 +26786,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0555372
+end K3_0548080
 
-/-! ### K3_0555380: status `holdout` via `unresolved` -/
-namespace K3_0555380
+/-! ### K3_0548088: status `holdout` via `unresolved` -/
+namespace K3_0548088
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 1, -2⟩
@@ -26800,10 +26800,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0555380
+end K3_0548088
 
-/-! ### K3_0555387: status `holdout` via `unresolved` -/
-namespace K3_0555387
+/-! ### K3_0548095: status `holdout` via `unresolved` -/
+namespace K3_0548095
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 1, -2⟩
@@ -26814,10 +26814,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0555387
+end K3_0548095
 
-/-! ### K3_0555398: status `holdout` via `unresolved` -/
-namespace K3_0555398
+/-! ### K3_0548106: status `holdout` via `unresolved` -/
+namespace K3_0548106
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 1, -2⟩
@@ -26828,10 +26828,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0555398
+end K3_0548106
 
-/-! ### K3_0555422: status `holdout` via `unresolved` -/
-namespace K3_0555422
+/-! ### K3_0548130: status `holdout` via `unresolved` -/
+namespace K3_0548130
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 1, -2⟩
@@ -26842,10 +26842,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0555422
+end K3_0548130
 
-/-! ### K3_0555442: status `holdout` via `unresolved` -/
-namespace K3_0555442
+/-! ### K3_0548150: status `holdout` via `unresolved` -/
+namespace K3_0548150
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 1, -2⟩
@@ -26856,10 +26856,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0555442
+end K3_0548150
 
-/-! ### K3_0555446: status `holdout` via `unresolved` -/
-namespace K3_0555446
+/-! ### K3_0548154: status `holdout` via `unresolved` -/
+namespace K3_0548154
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 1, -2⟩
@@ -26870,10 +26870,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0555446
+end K3_0548154
 
-/-! ### K3_0555518: status `holdout` via `unresolved` -/
-namespace K3_0555518
+/-! ### K3_0548226: status `holdout` via `unresolved` -/
+namespace K3_0548226
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 1, -1⟩
@@ -26884,10 +26884,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0555518
+end K3_0548226
 
-/-! ### K3_0555636: status `holdout` via `unresolved` -/
-namespace K3_0555636
+/-! ### K3_0548344: status `holdout` via `unresolved` -/
+namespace K3_0548344
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 1, 1⟩
@@ -26898,10 +26898,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0555636
+end K3_0548344
 
-/-! ### K3_0555793: status `holdout` via `unresolved` -/
-namespace K3_0555793
+/-! ### K3_0548501: status `holdout` via `unresolved` -/
+namespace K3_0548501
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 1, 2⟩
@@ -26912,10 +26912,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0555793
+end K3_0548501
 
-/-! ### K3_0555832: status `holdout` via `unresolved` -/
-namespace K3_0555832
+/-! ### K3_0548540: status `holdout` via `unresolved` -/
+namespace K3_0548540
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, -2⟩
@@ -26926,10 +26926,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0555832
+end K3_0548540
 
-/-! ### K3_0555857: status `holdout` via `unresolved` -/
-namespace K3_0555857
+/-! ### K3_0548565: status `holdout` via `unresolved` -/
+namespace K3_0548565
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, -2⟩
@@ -26940,10 +26940,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0555857
+end K3_0548565
 
-/-! ### K3_0555917: status `holdout` via `unresolved` -/
-namespace K3_0555917
+/-! ### K3_0548625: status `holdout` via `unresolved` -/
+namespace K3_0548625
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, -2⟩
@@ -26954,10 +26954,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0555917
+end K3_0548625
 
-/-! ### K3_0555982: status `holdout` via `unresolved` -/
-namespace K3_0555982
+/-! ### K3_0548690: status `holdout` via `unresolved` -/
+namespace K3_0548690
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, -1⟩
@@ -26968,10 +26968,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0555982
+end K3_0548690
 
-/-! ### K3_0555984: status `holdout` via `unresolved` -/
-namespace K3_0555984
+/-! ### K3_0548692: status `holdout` via `unresolved` -/
+namespace K3_0548692
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, -1⟩
@@ -26982,10 +26982,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0555984
+end K3_0548692
 
-/-! ### K3_0555985: status `holdout` via `unresolved` -/
-namespace K3_0555985
+/-! ### K3_0548693: status `holdout` via `unresolved` -/
+namespace K3_0548693
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, -1⟩
@@ -26996,10 +26996,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0555985
+end K3_0548693
 
-/-! ### K3_0555990: status `holdout` via `unresolved` -/
-namespace K3_0555990
+/-! ### K3_0548698: status `holdout` via `unresolved` -/
+namespace K3_0548698
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, -1⟩
@@ -27010,10 +27010,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0555990
+end K3_0548698
 
-/-! ### K3_0555992: status `holdout` via `unresolved` -/
-namespace K3_0555992
+/-! ### K3_0548700: status `holdout` via `unresolved` -/
+namespace K3_0548700
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, -1⟩
@@ -27024,10 +27024,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0555992
+end K3_0548700
 
-/-! ### K3_0555999: status `holdout` via `unresolved` -/
-namespace K3_0555999
+/-! ### K3_0548707: status `holdout` via `unresolved` -/
+namespace K3_0548707
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, -1⟩
@@ -27038,10 +27038,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0555999
+end K3_0548707
 
-/-! ### K3_0556004: status `holdout` via `unresolved` -/
-namespace K3_0556004
+/-! ### K3_0548712: status `holdout` via `unresolved` -/
+namespace K3_0548712
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, -1⟩
@@ -27052,10 +27052,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556004
+end K3_0548712
 
-/-! ### K3_0556038: status `holdout` via `unresolved` -/
-namespace K3_0556038
+/-! ### K3_0548746: status `holdout` via `unresolved` -/
+namespace K3_0548746
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, -1⟩
@@ -27066,10 +27066,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556038
+end K3_0548746
 
-/-! ### K3_0556066: status `holdout` via `unresolved` -/
-namespace K3_0556066
+/-! ### K3_0548774: status `holdout` via `unresolved` -/
+namespace K3_0548774
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, -1⟩
@@ -27080,10 +27080,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556066
+end K3_0548774
 
-/-! ### K3_0556079: status `holdout` via `unresolved` -/
-namespace K3_0556079
+/-! ### K3_0548787: status `holdout` via `unresolved` -/
+namespace K3_0548787
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, 1⟩
@@ -27094,10 +27094,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556079
+end K3_0548787
 
-/-! ### K3_0556083: status `holdout` via `unresolved` -/
-namespace K3_0556083
+/-! ### K3_0548791: status `holdout` via `unresolved` -/
+namespace K3_0548791
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, 1⟩
@@ -27108,10 +27108,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556083
+end K3_0548791
 
-/-! ### K3_0556102: status `holdout` via `unresolved` -/
-namespace K3_0556102
+/-! ### K3_0548810: status `holdout` via `unresolved` -/
+namespace K3_0548810
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, 1⟩
@@ -27122,10 +27122,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556102
+end K3_0548810
 
-/-! ### K3_0556110: status `holdout` via `unresolved` -/
-namespace K3_0556110
+/-! ### K3_0548818: status `holdout` via `unresolved` -/
+namespace K3_0548818
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, 1⟩
@@ -27136,10 +27136,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556110
+end K3_0548818
 
-/-! ### K3_0556146: status `holdout` via `unresolved` -/
-namespace K3_0556146
+/-! ### K3_0548854: status `holdout` via `unresolved` -/
+namespace K3_0548854
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, 1⟩
@@ -27150,10 +27150,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556146
+end K3_0548854
 
-/-! ### K3_0556159: status `holdout` via `unresolved` -/
-namespace K3_0556159
+/-! ### K3_0548867: status `holdout` via `unresolved` -/
+namespace K3_0548867
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, 1⟩
@@ -27164,10 +27164,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556159
+end K3_0548867
 
-/-! ### K3_0556176: status `holdout` via `unresolved` -/
-namespace K3_0556176
+/-! ### K3_0548884: status `holdout` via `unresolved` -/
+namespace K3_0548884
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, 1⟩
@@ -27178,10 +27178,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556176
+end K3_0548884
 
-/-! ### K3_0556179: status `holdout` via `unresolved` -/
-namespace K3_0556179
+/-! ### K3_0548887: status `holdout` via `unresolved` -/
+namespace K3_0548887
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, 1⟩
@@ -27192,10 +27192,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556179
+end K3_0548887
 
-/-! ### K3_0556180: status `holdout` via `unresolved` -/
-namespace K3_0556180
+/-! ### K3_0548888: status `holdout` via `unresolved` -/
+namespace K3_0548888
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, 1⟩
@@ -27206,10 +27206,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556180
+end K3_0548888
 
-/-! ### K3_0556184: status `holdout` via `unresolved` -/
-namespace K3_0556184
+/-! ### K3_0548892: status `holdout` via `unresolved` -/
+namespace K3_0548892
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, 1⟩
@@ -27220,10 +27220,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556184
+end K3_0548892
 
-/-! ### K3_0556186: status `holdout` via `unresolved` -/
-namespace K3_0556186
+/-! ### K3_0548894: status `holdout` via `unresolved` -/
+namespace K3_0548894
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, 1⟩
@@ -27234,10 +27234,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556186
+end K3_0548894
 
-/-! ### K3_0556189: status `holdout` via `unresolved` -/
-namespace K3_0556189
+/-! ### K3_0548897: status `holdout` via `unresolved` -/
+namespace K3_0548897
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, 2⟩
@@ -27248,10 +27248,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556189
+end K3_0548897
 
-/-! ### K3_0556191: status `holdout` via `unresolved` -/
-namespace K3_0556191
+/-! ### K3_0548899: status `holdout` via `unresolved` -/
+namespace K3_0548899
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, 2⟩
@@ -27262,10 +27262,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556191
+end K3_0548899
 
-/-! ### K3_0556196: status `holdout` via `unresolved` -/
-namespace K3_0556196
+/-! ### K3_0548904: status `holdout` via `unresolved` -/
+namespace K3_0548904
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, 2⟩
@@ -27276,10 +27276,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556196
+end K3_0548904
 
-/-! ### K3_0556201: status `holdout` via `unresolved` -/
-namespace K3_0556201
+/-! ### K3_0548909: status `holdout` via `unresolved` -/
+namespace K3_0548909
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, 2⟩
@@ -27290,10 +27290,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556201
+end K3_0548909
 
-/-! ### K3_0556216: status `holdout` via `unresolved` -/
-namespace K3_0556216
+/-! ### K3_0548924: status `holdout` via `unresolved` -/
+namespace K3_0548924
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, 2⟩
@@ -27304,10 +27304,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556216
+end K3_0548924
 
-/-! ### K3_0556248: status `holdout` via `unresolved` -/
-namespace K3_0556248
+/-! ### K3_0548956: status `holdout` via `unresolved` -/
+namespace K3_0548956
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, 2⟩
@@ -27318,10 +27318,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556248
+end K3_0548956
 
-/-! ### K3_0556306: status `holdout` via `unresolved` -/
-namespace K3_0556306
+/-! ### K3_0549014: status `holdout` via `unresolved` -/
+namespace K3_0549014
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 2, 2⟩
@@ -27332,10 +27332,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556306
+end K3_0549014
 
-/-! ### K3_0556428: status `holdout` via `unresolved` -/
-namespace K3_0556428
+/-! ### K3_0549136: status `holdout` via `unresolved` -/
+namespace K3_0549136
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -1⟩
@@ -27346,10 +27346,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556428
+end K3_0549136
 
-/-! ### K3_0556434: status `holdout` via `unresolved` -/
-namespace K3_0556434
+/-! ### K3_0549142: status `holdout` via `unresolved` -/
+namespace K3_0549142
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -1⟩
@@ -27360,10 +27360,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556434
+end K3_0549142
 
-/-! ### K3_0556438: status `holdout` via `unresolved` -/
-namespace K3_0556438
+/-! ### K3_0549146: status `holdout` via `unresolved` -/
+namespace K3_0549146
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -1⟩
@@ -27374,10 +27374,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556438
+end K3_0549146
 
-/-! ### K3_0556441: status `holdout` via `unresolved` -/
-namespace K3_0556441
+/-! ### K3_0549149: status `holdout` via `unresolved` -/
+namespace K3_0549149
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -1⟩
@@ -27388,10 +27388,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556441
+end K3_0549149
 
-/-! ### K3_0556443: status `holdout` via `unresolved` -/
-namespace K3_0556443
+/-! ### K3_0549151: status `holdout` via `unresolved` -/
+namespace K3_0549151
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -1⟩
@@ -27402,10 +27402,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556443
+end K3_0549151
 
-/-! ### K3_0556450: status `holdout` via `unresolved` -/
-namespace K3_0556450
+/-! ### K3_0549158: status `holdout` via `unresolved` -/
+namespace K3_0549158
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -1⟩
@@ -27416,10 +27416,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556450
+end K3_0549158
 
-/-! ### K3_0556451: status `holdout` via `unresolved` -/
-namespace K3_0556451
+/-! ### K3_0549159: status `holdout` via `unresolved` -/
+namespace K3_0549159
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -1⟩
@@ -27430,10 +27430,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556451
+end K3_0549159
 
-/-! ### K3_0556462: status `holdout` via `unresolved` -/
-namespace K3_0556462
+/-! ### K3_0549170: status `holdout` via `unresolved` -/
+namespace K3_0549170
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -1⟩
@@ -27444,10 +27444,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556462
+end K3_0549170
 
-/-! ### K3_0556476: status `holdout` via `unresolved` -/
-namespace K3_0556476
+/-! ### K3_0549184: status `holdout` via `unresolved` -/
+namespace K3_0549184
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -1⟩
@@ -27458,10 +27458,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556476
+end K3_0549184
 
-/-! ### K3_0556477: status `holdout` via `unresolved` -/
-namespace K3_0556477
+/-! ### K3_0549185: status `holdout` via `unresolved` -/
+namespace K3_0549185
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, -1⟩
@@ -27472,10 +27472,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556477
+end K3_0549185
 
-/-! ### K3_0556545: status `holdout` via `unresolved` -/
-namespace K3_0556545
+/-! ### K3_0549253: status `holdout` via `unresolved` -/
+namespace K3_0549253
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, 1⟩
@@ -27486,10 +27486,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556545
+end K3_0549253
 
-/-! ### K3_0556551: status `holdout` via `unresolved` -/
-namespace K3_0556551
+/-! ### K3_0549259: status `holdout` via `unresolved` -/
+namespace K3_0549259
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, 1⟩
@@ -27500,10 +27500,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556551
+end K3_0549259
 
-/-! ### K3_0556553: status `holdout` via `unresolved` -/
-namespace K3_0556553
+/-! ### K3_0549261: status `holdout` via `unresolved` -/
+namespace K3_0549261
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, 1⟩
@@ -27514,10 +27514,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556553
+end K3_0549261
 
-/-! ### K3_0556555: status `holdout` via `unresolved` -/
-namespace K3_0556555
+/-! ### K3_0549263: status `holdout` via `unresolved` -/
+namespace K3_0549263
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, 1⟩
@@ -27528,10 +27528,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556555
+end K3_0549263
 
-/-! ### K3_0556590: status `holdout` via `unresolved` -/
-namespace K3_0556590
+/-! ### K3_0549298: status `holdout` via `unresolved` -/
+namespace K3_0549298
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, 1⟩
@@ -27542,10 +27542,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556590
+end K3_0549298
 
-/-! ### K3_0556593: status `holdout` via `unresolved` -/
-namespace K3_0556593
+/-! ### K3_0549301: status `holdout` via `unresolved` -/
+namespace K3_0549301
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, 1⟩
@@ -27556,10 +27556,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556593
+end K3_0549301
 
-/-! ### K3_0556602: status `holdout` via `unresolved` -/
-namespace K3_0556602
+/-! ### K3_0549310: status `holdout` via `unresolved` -/
+namespace K3_0549310
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, 1⟩
@@ -27570,10 +27570,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556602
+end K3_0549310
 
-/-! ### K3_0556604: status `holdout` via `unresolved` -/
-namespace K3_0556604
+/-! ### K3_0549312: status `holdout` via `unresolved` -/
+namespace K3_0549312
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, 1⟩
@@ -27584,10 +27584,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556604
+end K3_0549312
 
-/-! ### K3_0556649: status `holdout` via `unresolved` -/
-namespace K3_0556649
+/-! ### K3_0549357: status `holdout` via `unresolved` -/
+namespace K3_0549357
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, 1⟩
@@ -27598,10 +27598,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556649
+end K3_0549357
 
-/-! ### K3_0556653: status `holdout` via `unresolved` -/
-namespace K3_0556653
+/-! ### K3_0549361: status `holdout` via `unresolved` -/
+namespace K3_0549361
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, 1⟩
@@ -27612,10 +27612,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556653
+end K3_0549361
 
-/-! ### K3_0556659: status `holdout` via `unresolved` -/
-namespace K3_0556659
+/-! ### K3_0549367: status `holdout` via `unresolved` -/
+namespace K3_0549367
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, 1⟩
@@ -27626,10 +27626,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556659
+end K3_0549367
 
-/-! ### K3_0556666: status `holdout` via `unresolved` -/
-namespace K3_0556666
+/-! ### K3_0549374: status `holdout` via `unresolved` -/
+namespace K3_0549374
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, 2⟩
@@ -27640,10 +27640,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556666
+end K3_0549374
 
-/-! ### K3_0556670: status `holdout` via `unresolved` -/
-namespace K3_0556670
+/-! ### K3_0549378: status `holdout` via `unresolved` -/
+namespace K3_0549378
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, 2⟩
@@ -27654,10 +27654,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556670
+end K3_0549378
 
-/-! ### K3_0556674: status `holdout` via `unresolved` -/
-namespace K3_0556674
+/-! ### K3_0549382: status `holdout` via `unresolved` -/
+namespace K3_0549382
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, 2⟩
@@ -27668,10 +27668,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556674
+end K3_0549382
 
-/-! ### K3_0556679: status `holdout` via `unresolved` -/
-namespace K3_0556679
+/-! ### K3_0549387: status `holdout` via `unresolved` -/
+namespace K3_0549387
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, 2⟩
@@ -27682,10 +27682,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556679
+end K3_0549387
 
-/-! ### K3_0556682: status `holdout` via `unresolved` -/
-namespace K3_0556682
+/-! ### K3_0549390: status `holdout` via `unresolved` -/
+namespace K3_0549390
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, 2⟩
@@ -27696,10 +27696,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556682
+end K3_0549390
 
-/-! ### K3_0556706: status `holdout` via `unresolved` -/
-namespace K3_0556706
+/-! ### K3_0549414: status `holdout` via `unresolved` -/
+namespace K3_0549414
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, 2⟩
@@ -27710,10 +27710,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556706
+end K3_0549414
 
-/-! ### K3_0556717: status `holdout` via `unresolved` -/
-namespace K3_0556717
+/-! ### K3_0549425: status `holdout` via `unresolved` -/
+namespace K3_0549425
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, 2⟩
@@ -27724,10 +27724,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556717
+end K3_0549425
 
-/-! ### K3_0556734: status `holdout` via `unresolved` -/
-namespace K3_0556734
+/-! ### K3_0549442: status `holdout` via `unresolved` -/
+namespace K3_0549442
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, 2⟩
@@ -27738,10 +27738,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556734
+end K3_0549442
 
-/-! ### K3_0556769: status `holdout` via `unresolved` -/
-namespace K3_0556769
+/-! ### K3_0549477: status `holdout` via `unresolved` -/
+namespace K3_0549477
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, 2⟩
@@ -27752,10 +27752,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556769
+end K3_0549477
 
-/-! ### K3_0556776: status `holdout` via `unresolved` -/
-namespace K3_0556776
+/-! ### K3_0549484: status `holdout` via `unresolved` -/
+namespace K3_0549484
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -2, 2⟩
@@ -27766,10 +27766,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556776
+end K3_0549484
 
-/-! ### K3_0556806: status `holdout` via `unresolved` -/
-namespace K3_0556806
+/-! ### K3_0549514: status `holdout` via `unresolved` -/
+namespace K3_0549514
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -1, -2⟩
@@ -27780,10 +27780,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556806
+end K3_0549514
 
-/-! ### K3_0556865: status `holdout` via `unresolved` -/
-namespace K3_0556865
+/-! ### K3_0549573: status `holdout` via `unresolved` -/
+namespace K3_0549573
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, -1, -2⟩
@@ -27794,10 +27794,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0556865
+end K3_0549573
 
-/-! ### K3_0557239: status `holdout` via `unresolved` -/
-namespace K3_0557239
+/-! ### K3_0549947: status `holdout` via `unresolved` -/
+namespace K3_0549947
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, 0, -2⟩
@@ -27808,10 +27808,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0557239
+end K3_0549947
 
-/-! ### K3_0557242: status `holdout` via `unresolved` -/
-namespace K3_0557242
+/-! ### K3_0549950: status `holdout` via `unresolved` -/
+namespace K3_0549950
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, 0, -2⟩
@@ -27822,10 +27822,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0557242
+end K3_0549950
 
-/-! ### K3_0557255: status `holdout` via `unresolved` -/
-namespace K3_0557255
+/-! ### K3_0549963: status `holdout` via `unresolved` -/
+namespace K3_0549963
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, 0, -2⟩
@@ -27836,10 +27836,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0557255
+end K3_0549963
 
-/-! ### K3_0557282: status `holdout` via `unresolved` -/
-namespace K3_0557282
+/-! ### K3_0549990: status `holdout` via `unresolved` -/
+namespace K3_0549990
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, 0, -2⟩
@@ -27850,10 +27850,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0557282
+end K3_0549990
 
-/-! ### K3_0557314: status `holdout` via `unresolved` -/
-namespace K3_0557314
+/-! ### K3_0550022: status `holdout` via `unresolved` -/
+namespace K3_0550022
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, 0, -2⟩
@@ -27864,10 +27864,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0557314
+end K3_0550022
 
-/-! ### K3_0557344: status `holdout` via `unresolved` -/
-namespace K3_0557344
+/-! ### K3_0550052: status `holdout` via `unresolved` -/
+namespace K3_0550052
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, 0, -1⟩
@@ -27878,10 +27878,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0557344
+end K3_0550052
 
-/-! ### K3_0557349: status `holdout` via `unresolved` -/
-namespace K3_0557349
+/-! ### K3_0550057: status `holdout` via `unresolved` -/
+namespace K3_0550057
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, 0, -1⟩
@@ -27892,10 +27892,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0557349
+end K3_0550057
 
-/-! ### K3_0557352: status `holdout` via `unresolved` -/
-namespace K3_0557352
+/-! ### K3_0550060: status `holdout` via `unresolved` -/
+namespace K3_0550060
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, 0, -1⟩
@@ -27906,10 +27906,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0557352
+end K3_0550060
 
-/-! ### K3_0557364: status `holdout` via `unresolved` -/
-namespace K3_0557364
+/-! ### K3_0550072: status `holdout` via `unresolved` -/
+namespace K3_0550072
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, 0, -1⟩
@@ -27920,10 +27920,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0557364
+end K3_0550072
 
-/-! ### K3_0557440: status `holdout` via `unresolved` -/
-namespace K3_0557440
+/-! ### K3_0550148: status `holdout` via `unresolved` -/
+namespace K3_0550148
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, 0, -1⟩
@@ -27934,10 +27934,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0557440
+end K3_0550148
 
-/-! ### K3_0557560: status `holdout` via `unresolved` -/
-namespace K3_0557560
+/-! ### K3_0550268: status `holdout` via `unresolved` -/
+namespace K3_0550268
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, 0, 2⟩
@@ -27948,10 +27948,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0557560
+end K3_0550268
 
-/-! ### K3_0557561: status `holdout` via `unresolved` -/
-namespace K3_0557561
+/-! ### K3_0550269: status `holdout` via `unresolved` -/
+namespace K3_0550269
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, 0, 2⟩
@@ -27962,10 +27962,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0557561
+end K3_0550269
 
-/-! ### K3_0557563: status `holdout` via `unresolved` -/
-namespace K3_0557563
+/-! ### K3_0550271: status `holdout` via `unresolved` -/
+namespace K3_0550271
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, 0, 2⟩
@@ -27976,10 +27976,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0557563
+end K3_0550271
 
-/-! ### K3_0557565: status `holdout` via `unresolved` -/
-namespace K3_0557565
+/-! ### K3_0550273: status `holdout` via `unresolved` -/
+namespace K3_0550273
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, 0, 2⟩
@@ -27990,10 +27990,10 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0557565
+end K3_0550273
 
-/-! ### K3_0557572: status `holdout` via `unresolved` -/
-namespace K3_0557572
+/-! ### K3_0550280: status `holdout` via `unresolved` -/
+namespace K3_0550280
 
 def M0 : Mat2 := ⟨1, -2, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, 0, 2⟩
@@ -28004,6 +28004,6 @@ def S : List Mat2 := [M0, M1, M2]
 theorem mortal : Mortal S := sorry
 theorem immortal : Immortal S := sorry
 
-end K3_0557572
+end K3_0550280
 
 end Mortality.K3_holdouts_003

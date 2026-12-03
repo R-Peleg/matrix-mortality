@@ -2,16 +2,15 @@
   {
     "k": 2,
     "bound": 2,
-    "representatives": 7372,
-    "raw_sets": 195312,
+    "representatives": 7292,
+    "raw_sets": 194064,
     "by_method": {
       "immortal:all_invertible": 4754,
       "immortal:arcs": 567,
       "immortal:colines": 72,
       "immortal:lines": 797,
       "immortal:mod": 225,
-      "mortal:orbit_bfs": 877,
-      "mortal:zero": 80
+      "mortal:orbit_bfs": 877
     },
     "by_method_raw": {
       "immortal:all_invertible": 122512,
@@ -19,16 +18,15 @@
       "immortal:colines": 2304,
       "immortal:lines": 23792,
       "immortal:mod": 6912,
-      "mortal:orbit_bfs": 21584,
-      "mortal:zero": 1248
+      "mortal:orbit_bfs": 21584
     },
-    "seconds": 0.5
+    "seconds": 0.4
   },
   {
     "k": 3,
     "bound": 2,
-    "representatives": 660812,
-    "raw_sets": 40494688,
+    "representatives": 653520,
+    "raw_sets": 40106560,
     "by_method": {
       "holdout:unresolved": 9019,
       "immortal:all_invertible": 331678,
@@ -37,8 +35,7 @@
       "immortal:lines": 16433,
       "immortal:mod": 44444,
       "mortal:mitm": 1613,
-      "mortal:orbit_bfs": 214800,
-      "mortal:zero": 7292
+      "mortal:orbit_bfs": 214800
     },
     "by_method_raw": {
       "holdout:unresolved": 574208,
@@ -48,8 +45,7 @@
       "immortal:lines": 1028448,
       "immortal:mod": 2811168,
       "mortal:mitm": 101504,
-      "mortal:orbit_bfs": 13268512,
-      "mortal:zero": 388128
+      "mortal:orbit_bfs": 13268512
     },
     "seconds": 505.7
   }

@@ -6,8 +6,8 @@ import Mortality.Tactic
 namespace Mortality.MITM
 open Mortality
 
-/-! ### K3_0088061: status `mortal` via `mitm` -/
-namespace K3_0088061
+/-! ### K3_0080769: status `mortal` via `mitm` -/
+namespace K3_0080769
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨0, 2, -2, -1⟩
@@ -30,10 +30,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1, M1, M2, M1, M2, M1, M1, M2, M2, M1, M2, M0] = ⟨3200, -3200, 3200, -3200⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K3_0088061
+end K3_0080769
 
-/-! ### K3_0183493: status `mortal` via `mitm` -/
-namespace K3_0183493
+/-! ### K3_0176201: status `mortal` via `mitm` -/
+namespace K3_0176201
 
 def M0 : Mat2 := ⟨0, 0, 2, -1⟩
 def M1 : Mat2 := ⟨0, 2, -1, 1⟩
@@ -57,6 +57,6 @@ theorem mortal : Mortal S := by
   have h1 : prod [M2, M1, M2, M1, M2, M1, M2, M1, M1, M1, M1, M1, M0] = ⟨-162, 81, -324, 162⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K3_0183493
+end K3_0176201
 
 end Mortality.MITM

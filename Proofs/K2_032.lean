@@ -9,8 +9,8 @@ open Mortality
 /-! ### K2_0006400: status `immortal` via `all_invertible` -/
 namespace K2_0006400
 
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨1, 0, 1, 2⟩
+def M0 : Mat2 := ⟨1, -1, -1, -1⟩
+def M1 : Mat2 := ⟨2, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1]
 
 def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
@@ -28,8 +28,8 @@ end K2_0006400
 /-! ### K2_0006401: status `immortal` via `all_invertible` -/
 namespace K2_0006401
 
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨1, 1, 1, -2⟩
+def M0 : Mat2 := ⟨1, -1, -1, -1⟩
+def M1 : Mat2 := ⟨2, -1, 1, 2⟩
 def S : List Mat2 := [M0, M1]
 
 def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
@@ -47,8 +47,8 @@ end K2_0006401
 /-! ### K2_0006402: status `immortal` via `all_invertible` -/
 namespace K2_0006402
 
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨1, 1, 1, -1⟩
+def M0 : Mat2 := ⟨1, -1, -1, -1⟩
+def M1 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1]
 
 def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
@@ -63,39 +63,30 @@ theorem immortal : Immortal S := by
 
 end K2_0006402
 
-/-! ### K2_0006403: status `immortal` via `arcs` -/
+/-! ### K2_0006403: status `immortal` via `all_invertible` -/
 namespace K2_0006403
 
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨1, 1, 1, 1⟩
+def M0 : Mat2 := ⟨1, -1, -1, -1⟩
+def M1 : Mat2 := ⟨2, 0, 0, -2⟩
 def S : List Mat2 := [M0, M1]
 
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    ((0 ≤ -x + y ∧ 0 ≤ x)
-      ∨ (0 ≤ x - y ∧ 0 ≤ -x))
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
 
 set_option maxHeartbeats 1000000 in
 theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
   intro M hM
   simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
 end K2_0006403
 
 /-! ### K2_0006404: status `immortal` via `all_invertible` -/
 namespace K2_0006404
 
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨1, 1, 1, 2⟩
+def M0 : Mat2 := ⟨1, -1, -1, -1⟩
+def M1 : Mat2 := ⟨2, 0, 0, 2⟩
 def S : List Mat2 := [M0, M1]
 
 def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
@@ -113,8 +104,8 @@ end K2_0006404
 /-! ### K2_0006405: status `immortal` via `all_invertible` -/
 namespace K2_0006405
 
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, -2, -2, -2⟩
+def M0 : Mat2 := ⟨1, -1, -1, -1⟩
+def M1 : Mat2 := ⟨2, 0, 1, -2⟩
 def S : List Mat2 := [M0, M1]
 
 def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
@@ -129,45 +120,30 @@ theorem immortal : Immortal S := by
 
 end K2_0006405
 
-/-! ### K2_0006406: status `immortal` via `arcs` -/
+/-! ### K2_0006406: status `immortal` via `all_invertible` -/
 namespace K2_0006406
 
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, -2, -2, 2⟩
+def M0 : Mat2 := ⟨1, -1, -1, -1⟩
+def M1 : Mat2 := ⟨2, 0, 2, -2⟩
 def S : List Mat2 := [M0, M1]
 
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    ((0 ≤ -7 * x + 5 * y ∧ 0 ≤ 4 * x + y)
-      ∨ (0 ≤ 7 * x - 5 * y ∧ 0 ≤ -4 * x - y)
-      ∨ -x - y = 0
-      ∨ -x + 2 * y = 0)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
 
 set_option maxHeartbeats 1000000 in
 theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (-1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
   intro M hM
   simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h | h | h
-    · first | exact ⟨by omega, Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| Or.inr <| Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · rcases Int.le_total 0 (2 * x + y) with hs | hs <;> first | exact ⟨by omega, Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h | h | h
-    · first | exact ⟨by omega, Or.inr <| Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
 end K2_0006406
 
 /-! ### K2_0006407: status `immortal` via `all_invertible` -/
 namespace K2_0006407
 
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, -2, -1, -2⟩
+def M0 : Mat2 := ⟨1, -1, -1, -1⟩
+def M1 : Mat2 := ⟨2, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1]
 
 def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
@@ -185,8 +161,8 @@ end K2_0006407
 /-! ### K2_0006408: status `immortal` via `all_invertible` -/
 namespace K2_0006408
 
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, -2, -1, 2⟩
+def M0 : Mat2 := ⟨1, -1, -1, -1⟩
+def M1 : Mat2 := ⟨2, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1]
 
 def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
@@ -204,8 +180,8 @@ end K2_0006408
 /-! ### K2_0006409: status `immortal` via `all_invertible` -/
 namespace K2_0006409
 
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, -2, 0, -2⟩
+def M0 : Mat2 := ⟨1, -1, -1, -1⟩
+def M1 : Mat2 := ⟨2, 2, 2, -2⟩
 def S : List Mat2 := [M0, M1]
 
 def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
@@ -220,1540 +196,8 @@ theorem immortal : Immortal S := by
 
 end K2_0006409
 
-/-! ### K2_0006410: status `immortal` via `all_invertible` -/
+/-! ### K2_0006410: status `immortal` via `arcs` -/
 namespace K2_0006410
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, -2, 0, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006410
-
-/-! ### K2_0006411: status `immortal` via `all_invertible` -/
-namespace K2_0006411
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, -2, 1, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006411
-
-/-! ### K2_0006412: status `immortal` via `all_invertible` -/
-namespace K2_0006412
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, -2, 1, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006412
-
-/-! ### K2_0006413: status `mortal` via `orbit_bfs` -/
-namespace K2_0006413
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, -2, 2, -2⟩
-def S : List Mat2 := [M0, M1]
-
-theorem mortal : Mortal S := by
-  refine ⟨[M1, M1], by decide, ?_⟩
-  have h1 : prod [M1] = ⟨2, -2, 2, -2⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
-
-end K2_0006413
-
-/-! ### K2_0006414: status `immortal` via `all_invertible` -/
-namespace K2_0006414
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, -2, 2, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006414
-
-/-! ### K2_0006415: status `immortal` via `all_invertible` -/
-namespace K2_0006415
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, -1, -1, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006415
-
-/-! ### K2_0006416: status `immortal` via `all_invertible` -/
-namespace K2_0006416
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, -1, -1, -1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006416
-
-/-! ### K2_0006417: status `immortal` via `all_invertible` -/
-namespace K2_0006417
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, -1, -1, 1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006417
-
-/-! ### K2_0006418: status `immortal` via `all_invertible` -/
-namespace K2_0006418
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, -1, -1, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006418
-
-/-! ### K2_0006419: status `immortal` via `all_invertible` -/
-namespace K2_0006419
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, -1, 0, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006419
-
-/-! ### K2_0006420: status `immortal` via `all_invertible` -/
-namespace K2_0006420
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, -1, 0, -1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006420
-
-/-! ### K2_0006421: status `immortal` via `all_invertible` -/
-namespace K2_0006421
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, -1, 0, 1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006421
-
-/-! ### K2_0006422: status `immortal` via `all_invertible` -/
-namespace K2_0006422
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, -1, 0, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006422
-
-/-! ### K2_0006423: status `immortal` via `all_invertible` -/
-namespace K2_0006423
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, -1, 1, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006423
-
-/-! ### K2_0006424: status `immortal` via `all_invertible` -/
-namespace K2_0006424
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, -1, 1, -1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006424
-
-/-! ### K2_0006425: status `immortal` via `all_invertible` -/
-namespace K2_0006425
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, -1, 1, 1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006425
-
-/-! ### K2_0006426: status `immortal` via `all_invertible` -/
-namespace K2_0006426
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, -1, 1, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006426
-
-/-! ### K2_0006427: status `immortal` via `all_invertible` -/
-namespace K2_0006427
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, -1, 2, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006427
-
-/-! ### K2_0006428: status `immortal` via `all_invertible` -/
-namespace K2_0006428
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, -1, 2, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006428
-
-/-! ### K2_0006429: status `immortal` via `all_invertible` -/
-namespace K2_0006429
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, 0, 0, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006429
-
-/-! ### K2_0006430: status `immortal` via `all_invertible` -/
-namespace K2_0006430
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, 0, 0, -1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006430
-
-/-! ### K2_0006431: status `immortal` via `all_invertible` -/
-namespace K2_0006431
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, 0, 0, 1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006431
-
-/-! ### K2_0006432: status `immortal` via `all_invertible` -/
-namespace K2_0006432
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, 0, 0, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006432
-
-/-! ### K2_0006433: status `immortal` via `all_invertible` -/
-namespace K2_0006433
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, 0, 1, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006433
-
-/-! ### K2_0006434: status `immortal` via `all_invertible` -/
-namespace K2_0006434
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, 0, 1, -1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006434
-
-/-! ### K2_0006435: status `immortal` via `all_invertible` -/
-namespace K2_0006435
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, 0, 1, 1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006435
-
-/-! ### K2_0006436: status `immortal` via `all_invertible` -/
-namespace K2_0006436
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, 0, 1, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006436
-
-/-! ### K2_0006437: status `immortal` via `all_invertible` -/
-namespace K2_0006437
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, 0, 2, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006437
-
-/-! ### K2_0006438: status `immortal` via `all_invertible` -/
-namespace K2_0006438
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, 0, 2, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006438
-
-/-! ### K2_0006439: status `immortal` via `all_invertible` -/
-namespace K2_0006439
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, 1, 1, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006439
-
-/-! ### K2_0006440: status `immortal` via `all_invertible` -/
-namespace K2_0006440
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, 1, 1, -1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006440
-
-/-! ### K2_0006441: status `immortal` via `all_invertible` -/
-namespace K2_0006441
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, 1, 1, 1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006441
-
-/-! ### K2_0006442: status `immortal` via `all_invertible` -/
-namespace K2_0006442
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, 1, 1, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006442
-
-/-! ### K2_0006443: status `immortal` via `all_invertible` -/
-namespace K2_0006443
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, 1, 2, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006443
-
-/-! ### K2_0006444: status `immortal` via `all_invertible` -/
-namespace K2_0006444
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, 1, 2, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006444
-
-/-! ### K2_0006445: status `immortal` via `all_invertible` -/
-namespace K2_0006445
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, 2, 2, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006445
-
-/-! ### K2_0006446: status `immortal` via `arcs` -/
-namespace K2_0006446
-
-def M0 : Mat2 := ⟨1, -1, -1, -2⟩
-def M1 : Mat2 := ⟨2, 2, 2, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    ((0 ≤ -x + y ∧ 0 ≤ x)
-      ∨ (0 ≤ x - y ∧ 0 ≤ -x))
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0006446
-
-/-! ### K2_0006447: status `immortal` via `lines` -/
-namespace K2_0006447
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨1, -1, -1, 1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x - y = 0
-      ∨ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (-1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0006447
-
-/-! ### K2_0006448: status `immortal` via `all_invertible` -/
-namespace K2_0006448
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨1, -1, -1, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006448
-
-/-! ### K2_0006449: status `immortal` via `all_invertible` -/
-namespace K2_0006449
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨1, -1, 0, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006449
-
-/-! ### K2_0006450: status `immortal` via `all_invertible` -/
-namespace K2_0006450
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨1, -1, 0, -1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006450
-
-/-! ### K2_0006451: status `immortal` via `all_invertible` -/
-namespace K2_0006451
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨1, -1, 0, 1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006451
-
-/-! ### K2_0006452: status `immortal` via `all_invertible` -/
-namespace K2_0006452
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨1, -1, 0, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006452
-
-/-! ### K2_0006453: status `immortal` via `all_invertible` -/
-namespace K2_0006453
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨1, -1, 1, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006453
-
-/-! ### K2_0006454: status `mortal` via `orbit_bfs` -/
-namespace K2_0006454
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨1, -1, 1, -1⟩
-def S : List Mat2 := [M0, M1]
-
-theorem mortal : Mortal S := by
-  refine ⟨[M1, M1], by decide, ?_⟩
-  have h1 : prod [M1] = ⟨1, -1, 1, -1⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
-
-end K2_0006454
-
-/-! ### K2_0006455: status `immortal` via `all_invertible` -/
-namespace K2_0006455
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨1, -1, 1, 1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006455
-
-/-! ### K2_0006456: status `immortal` via `all_invertible` -/
-namespace K2_0006456
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨1, -1, 1, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006456
-
-/-! ### K2_0006457: status `immortal` via `all_invertible` -/
-namespace K2_0006457
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨1, 0, 0, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006457
-
-/-! ### K2_0006458: status `immortal` via `all_invertible` -/
-namespace K2_0006458
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨1, 0, 0, -1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006458
-
-/-! ### K2_0006459: status `immortal` via `all_invertible` -/
-namespace K2_0006459
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨1, 0, 0, 1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006459
-
-/-! ### K2_0006460: status `immortal` via `all_invertible` -/
-namespace K2_0006460
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨1, 0, 0, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006460
-
-/-! ### K2_0006461: status `immortal` via `all_invertible` -/
-namespace K2_0006461
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨1, 0, 1, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006461
-
-/-! ### K2_0006462: status `immortal` via `all_invertible` -/
-namespace K2_0006462
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨1, 0, 1, -1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006462
-
-/-! ### K2_0006463: status `immortal` via `all_invertible` -/
-namespace K2_0006463
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨1, 0, 1, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006463
-
-/-! ### K2_0006464: status `immortal` via `all_invertible` -/
-namespace K2_0006464
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨1, 1, 1, -1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006464
-
-/-! ### K2_0006465: status `immortal` via `all_invertible` -/
-namespace K2_0006465
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨1, 1, 1, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006465
-
-/-! ### K2_0006466: status `immortal` via `all_invertible` -/
-namespace K2_0006466
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨2, -2, -2, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006466
-
-/-! ### K2_0006467: status `immortal` via `lines` -/
-namespace K2_0006467
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨2, -2, -2, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x - y = 0
-      ∨ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (-1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0006467
-
-/-! ### K2_0006468: status `immortal` via `all_invertible` -/
-namespace K2_0006468
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨2, -2, -1, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006468
-
-/-! ### K2_0006469: status `immortal` via `all_invertible` -/
-namespace K2_0006469
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨2, -2, -1, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006469
-
-/-! ### K2_0006470: status `immortal` via `all_invertible` -/
-namespace K2_0006470
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨2, -2, 0, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006470
-
-/-! ### K2_0006471: status `immortal` via `all_invertible` -/
-namespace K2_0006471
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨2, -2, 0, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006471
-
-/-! ### K2_0006472: status `immortal` via `all_invertible` -/
-namespace K2_0006472
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨2, -2, 1, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006472
-
-/-! ### K2_0006473: status `immortal` via `all_invertible` -/
-namespace K2_0006473
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨2, -2, 1, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006473
-
-/-! ### K2_0006474: status `mortal` via `orbit_bfs` -/
-namespace K2_0006474
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨2, -2, 2, -2⟩
-def S : List Mat2 := [M0, M1]
-
-theorem mortal : Mortal S := by
-  refine ⟨[M1, M1], by decide, ?_⟩
-  have h1 : prod [M1] = ⟨2, -2, 2, -2⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
-
-end K2_0006474
-
-/-! ### K2_0006475: status `immortal` via `all_invertible` -/
-namespace K2_0006475
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨2, -2, 2, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006475
-
-/-! ### K2_0006476: status `immortal` via `all_invertible` -/
-namespace K2_0006476
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨2, -1, -1, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006476
-
-/-! ### K2_0006477: status `immortal` via `all_invertible` -/
-namespace K2_0006477
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨2, -1, -1, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006477
-
-/-! ### K2_0006478: status `immortal` via `all_invertible` -/
-namespace K2_0006478
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨2, -1, 0, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006478
-
-/-! ### K2_0006479: status `immortal` via `all_invertible` -/
-namespace K2_0006479
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨2, -1, 0, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006479
-
-/-! ### K2_0006480: status `immortal` via `all_invertible` -/
-namespace K2_0006480
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨2, -1, 1, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006480
-
-/-! ### K2_0006481: status `immortal` via `all_invertible` -/
-namespace K2_0006481
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨2, -1, 1, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006481
-
-/-! ### K2_0006482: status `immortal` via `all_invertible` -/
-namespace K2_0006482
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨2, -1, 2, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006482
-
-/-! ### K2_0006483: status `immortal` via `all_invertible` -/
-namespace K2_0006483
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨2, 0, 0, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006483
-
-/-! ### K2_0006484: status `immortal` via `all_invertible` -/
-namespace K2_0006484
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨2, 0, 0, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006484
-
-/-! ### K2_0006485: status `immortal` via `all_invertible` -/
-namespace K2_0006485
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨2, 0, 1, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006485
-
-/-! ### K2_0006486: status `immortal` via `all_invertible` -/
-namespace K2_0006486
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨2, 0, 2, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006486
-
-/-! ### K2_0006487: status `immortal` via `all_invertible` -/
-namespace K2_0006487
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨2, 1, 1, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006487
-
-/-! ### K2_0006488: status `immortal` via `all_invertible` -/
-namespace K2_0006488
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨2, 1, 2, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006488
-
-/-! ### K2_0006489: status `immortal` via `all_invertible` -/
-namespace K2_0006489
-
-def M0 : Mat2 := ⟨1, -1, -1, -1⟩
-def M1 : Mat2 := ⟨2, 2, 2, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
-
-end K2_0006489
-
-/-! ### K2_0006490: status `immortal` via `arcs` -/
-namespace K2_0006490
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, -1, 2⟩
@@ -1778,10 +222,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0006490
+end K2_0006410
 
-/-! ### K2_0006491: status `mortal` via `orbit_bfs` -/
-namespace K2_0006491
+/-! ### K2_0006411: status `mortal` via `orbit_bfs` -/
+namespace K2_0006411
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 0, -2⟩
@@ -1793,10 +237,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1, M0] = ⟨2, -2, 2, -2⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K2_0006491
+end K2_0006411
 
-/-! ### K2_0006492: status `immortal` via `lines` -/
-namespace K2_0006492
+/-! ### K2_0006412: status `immortal` via `lines` -/
+namespace K2_0006412
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 0, -1⟩
@@ -1821,10 +265,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0006492
+end K2_0006412
 
-/-! ### K2_0006493: status `immortal` via `arcs` -/
-namespace K2_0006493
+/-! ### K2_0006413: status `immortal` via `arcs` -/
+namespace K2_0006413
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -1849,10 +293,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0006493
+end K2_0006413
 
-/-! ### K2_0006494: status `immortal` via `lines` -/
-namespace K2_0006494
+/-! ### K2_0006414: status `immortal` via `lines` -/
+namespace K2_0006414
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 0, 2⟩
@@ -1872,10 +316,10 @@ theorem immortal : Immortal S := by
   · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
     first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0006494
+end K2_0006414
 
-/-! ### K2_0006495: status `immortal` via `arcs` -/
-namespace K2_0006495
+/-! ### K2_0006415: status `immortal` via `arcs` -/
+namespace K2_0006415
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -1900,10 +344,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0006495
+end K2_0006415
 
-/-! ### K2_0006496: status `mortal` via `orbit_bfs` -/
-namespace K2_0006496
+/-! ### K2_0006416: status `mortal` via `orbit_bfs` -/
+namespace K2_0006416
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 1, -1⟩
@@ -1914,10 +358,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1] = ⟨1, -1, 1, -1⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K2_0006496
+end K2_0006416
 
-/-! ### K2_0006497: status `mortal` via `orbit_bfs` -/
-namespace K2_0006497
+/-! ### K2_0006417: status `mortal` via `orbit_bfs` -/
+namespace K2_0006417
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 1, 1⟩
@@ -1930,10 +374,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1, M1, M0] = ⟨2, -2, 2, -2⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K2_0006497
+end K2_0006417
 
-/-! ### K2_0006498: status `mortal` via `orbit_bfs` -/
-namespace K2_0006498
+/-! ### K2_0006418: status `mortal` via `orbit_bfs` -/
+namespace K2_0006418
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨1, -1, 1, 2⟩
@@ -1947,10 +391,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1, M1, M1, M0] = ⟨3, -3, 3, -3⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K2_0006498
+end K2_0006418
 
-/-! ### K2_0006499: status `immortal` via `arcs` -/
-namespace K2_0006499
+/-! ### K2_0006419: status `immortal` via `arcs` -/
+namespace K2_0006419
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨1, 0, 0, -2⟩
@@ -1975,10 +419,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0006499
+end K2_0006419
 
-/-! ### K2_0006500: status `mortal` via `orbit_bfs` -/
-namespace K2_0006500
+/-! ### K2_0006420: status `mortal` via `orbit_bfs` -/
+namespace K2_0006420
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨1, 0, 0, -1⟩
@@ -1990,10 +434,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1, M0] = ⟨1, -1, 1, -1⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K2_0006500
+end K2_0006420
 
-/-! ### K2_0006501: status `immortal` via `lines` -/
-namespace K2_0006501
+/-! ### K2_0006421: status `immortal` via `lines` -/
+namespace K2_0006421
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨1, 0, 0, 1⟩
@@ -2013,10 +457,10 @@ theorem immortal : Immortal S := by
   · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
     first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0006501
+end K2_0006421
 
-/-! ### K2_0006502: status `immortal` via `arcs` -/
-namespace K2_0006502
+/-! ### K2_0006422: status `immortal` via `arcs` -/
+namespace K2_0006422
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨1, 0, 0, 2⟩
@@ -2041,10 +485,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0006502
+end K2_0006422
 
-/-! ### K2_0006503: status `immortal` via `arcs` -/
-namespace K2_0006503
+/-! ### K2_0006423: status `immortal` via `arcs` -/
+namespace K2_0006423
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨1, 0, 1, -2⟩
@@ -2069,10 +513,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0006503
+end K2_0006423
 
-/-! ### K2_0006504: status `mortal` via `orbit_bfs` -/
-namespace K2_0006504
+/-! ### K2_0006424: status `mortal` via `orbit_bfs` -/
+namespace K2_0006424
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨1, 0, 1, 1⟩
@@ -2085,10 +529,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1, M1, M0] = ⟨1, -1, 1, -1⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K2_0006504
+end K2_0006424
 
-/-! ### K2_0006505: status `immortal` via `lines` -/
-namespace K2_0006505
+/-! ### K2_0006425: status `immortal` via `lines` -/
+namespace K2_0006425
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨1, 0, 1, 2⟩
@@ -2108,10 +552,10 @@ theorem immortal : Immortal S := by
   · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
     first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0006505
+end K2_0006425
 
-/-! ### K2_0006506: status `mortal` via `orbit_bfs` -/
-namespace K2_0006506
+/-! ### K2_0006426: status `mortal` via `orbit_bfs` -/
+namespace K2_0006426
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨1, 1, 1, 1⟩
@@ -2122,10 +566,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M0] = ⟨1, -1, -1, 1⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K2_0006506
+end K2_0006426
 
-/-! ### K2_0006507: status `immortal` via `arcs` -/
-namespace K2_0006507
+/-! ### K2_0006427: status `immortal` via `arcs` -/
+namespace K2_0006427
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨1, 1, 1, 2⟩
@@ -2150,10 +594,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0006507
+end K2_0006427
 
-/-! ### K2_0006508: status `immortal` via `lines` -/
-namespace K2_0006508
+/-! ### K2_0006428: status `immortal` via `lines` -/
+namespace K2_0006428
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨2, -2, -2, -2⟩
@@ -2178,10 +622,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0006508
+end K2_0006428
 
-/-! ### K2_0006509: status `immortal` via `lines` -/
-namespace K2_0006509
+/-! ### K2_0006429: status `immortal` via `lines` -/
+namespace K2_0006429
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -2201,10 +645,10 @@ theorem immortal : Immortal S := by
   · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
     first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0006509
+end K2_0006429
 
-/-! ### K2_0006510: status `immortal` via `lines` -/
-namespace K2_0006510
+/-! ### K2_0006430: status `immortal` via `lines` -/
+namespace K2_0006430
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨2, -2, -1, -2⟩
@@ -2229,10 +673,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0006510
+end K2_0006430
 
-/-! ### K2_0006511: status `immortal` via `arcs` -/
-namespace K2_0006511
+/-! ### K2_0006431: status `immortal` via `arcs` -/
+namespace K2_0006431
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨2, -2, -1, 2⟩
@@ -2257,10 +701,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0006511
+end K2_0006431
 
-/-! ### K2_0006512: status `immortal` via `lines` -/
-namespace K2_0006512
+/-! ### K2_0006432: status `immortal` via `lines` -/
+namespace K2_0006432
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨2, -2, 0, -2⟩
@@ -2285,10 +729,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0006512
+end K2_0006432
 
-/-! ### K2_0006513: status `immortal` via `arcs` -/
-namespace K2_0006513
+/-! ### K2_0006433: status `immortal` via `arcs` -/
+namespace K2_0006433
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨2, -2, 0, 2⟩
@@ -2313,10 +757,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0006513
+end K2_0006433
 
-/-! ### K2_0006514: status `immortal` via `lines` -/
-namespace K2_0006514
+/-! ### K2_0006434: status `immortal` via `lines` -/
+namespace K2_0006434
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨2, -2, 1, -2⟩
@@ -2341,10 +785,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0006514
+end K2_0006434
 
-/-! ### K2_0006515: status `immortal` via `mod` -/
-namespace K2_0006515
+/-! ### K2_0006435: status `immortal` via `mod` -/
+namespace K2_0006435
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨2, -2, 1, 2⟩
@@ -2355,10 +799,10 @@ theorem immortal : Immortal S :=
     [(1, 2)]
     (1) (-1) (by decide) (by decide) (by decide) (by decide)
 
-end K2_0006515
+end K2_0006435
 
-/-! ### K2_0006516: status `mortal` via `orbit_bfs` -/
-namespace K2_0006516
+/-! ### K2_0006436: status `mortal` via `orbit_bfs` -/
+namespace K2_0006436
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨2, -2, 2, -2⟩
@@ -2369,10 +813,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1] = ⟨2, -2, 2, -2⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K2_0006516
+end K2_0006436
 
-/-! ### K2_0006517: status `mortal` via `orbit_bfs` -/
-namespace K2_0006517
+/-! ### K2_0006437: status `mortal` via `orbit_bfs` -/
+namespace K2_0006437
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨2, -2, 2, 2⟩
@@ -2385,10 +829,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1, M1, M0] = ⟨8, -8, 8, -8⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K2_0006517
+end K2_0006437
 
-/-! ### K2_0006518: status `immortal` via `lines` -/
-namespace K2_0006518
+/-! ### K2_0006438: status `immortal` via `lines` -/
+namespace K2_0006438
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨2, -1, -1, -2⟩
@@ -2413,10 +857,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0006518
+end K2_0006438
 
-/-! ### K2_0006519: status `immortal` via `lines` -/
-namespace K2_0006519
+/-! ### K2_0006439: status `immortal` via `lines` -/
+namespace K2_0006439
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨2, -1, -1, 2⟩
@@ -2436,10 +880,10 @@ theorem immortal : Immortal S := by
   · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
     first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0006519
+end K2_0006439
 
-/-! ### K2_0006520: status `immortal` via `lines` -/
-namespace K2_0006520
+/-! ### K2_0006440: status `immortal` via `lines` -/
+namespace K2_0006440
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨2, -1, 0, -2⟩
@@ -2464,10 +908,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0006520
+end K2_0006440
 
-/-! ### K2_0006521: status `immortal` via `arcs` -/
-namespace K2_0006521
+/-! ### K2_0006441: status `immortal` via `arcs` -/
+namespace K2_0006441
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨2, -1, 0, 2⟩
@@ -2492,10 +936,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0006521
+end K2_0006441
 
-/-! ### K2_0006522: status `mortal` via `orbit_bfs` -/
-namespace K2_0006522
+/-! ### K2_0006442: status `mortal` via `orbit_bfs` -/
+namespace K2_0006442
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨2, -1, 1, -2⟩
@@ -2507,10 +951,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1, M0] = ⟨3, -3, 3, -3⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K2_0006522
+end K2_0006442
 
-/-! ### K2_0006523: status `immortal` via `mod` -/
-namespace K2_0006523
+/-! ### K2_0006443: status `immortal` via `mod` -/
+namespace K2_0006443
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨2, -1, 1, 2⟩
@@ -2521,10 +965,10 @@ theorem immortal : Immortal S :=
     [(1, 4), (2, 1), (3, 4)]
     (1) (-1) (by decide) (by decide) (by decide) (by decide)
 
-end K2_0006523
+end K2_0006443
 
-/-! ### K2_0006524: status `mortal` via `orbit_bfs` -/
-namespace K2_0006524
+/-! ### K2_0006444: status `mortal` via `orbit_bfs` -/
+namespace K2_0006444
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨2, -1, 2, 2⟩
@@ -2537,10 +981,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1, M1, M0] = ⟨6, -6, 6, -6⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K2_0006524
+end K2_0006444
 
-/-! ### K2_0006525: status `mortal` via `orbit_bfs` -/
-namespace K2_0006525
+/-! ### K2_0006445: status `mortal` via `orbit_bfs` -/
+namespace K2_0006445
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨2, 0, 0, -2⟩
@@ -2552,10 +996,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1, M0] = ⟨2, -2, 2, -2⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K2_0006525
+end K2_0006445
 
-/-! ### K2_0006526: status `immortal` via `lines` -/
-namespace K2_0006526
+/-! ### K2_0006446: status `immortal` via `lines` -/
+namespace K2_0006446
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨2, 0, 0, 2⟩
@@ -2575,10 +1019,10 @@ theorem immortal : Immortal S := by
   · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
     first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0006526
+end K2_0006446
 
-/-! ### K2_0006527: status `mortal` via `orbit_bfs` -/
-namespace K2_0006527
+/-! ### K2_0006447: status `mortal` via `orbit_bfs` -/
+namespace K2_0006447
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨2, 0, 1, 2⟩
@@ -2593,10 +1037,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1, M1, M1, M1, M0] = ⟨16, -16, 16, -16⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K2_0006527
+end K2_0006447
 
-/-! ### K2_0006528: status `mortal` via `orbit_bfs` -/
-namespace K2_0006528
+/-! ### K2_0006448: status `mortal` via `orbit_bfs` -/
+namespace K2_0006448
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨2, 0, 2, 2⟩
@@ -2609,10 +1053,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1, M1, M0] = ⟨4, -4, 4, -4⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K2_0006528
+end K2_0006448
 
-/-! ### K2_0006529: status `immortal` via `lines` -/
-namespace K2_0006529
+/-! ### K2_0006449: status `immortal` via `lines` -/
+namespace K2_0006449
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨2, 1, 1, 2⟩
@@ -2632,10 +1076,10 @@ theorem immortal : Immortal S := by
   · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
     first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0006529
+end K2_0006449
 
-/-! ### K2_0006530: status `mortal` via `orbit_bfs` -/
-namespace K2_0006530
+/-! ### K2_0006450: status `mortal` via `orbit_bfs` -/
+namespace K2_0006450
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨2, 1, 2, 2⟩
@@ -2648,10 +1092,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1, M1, M0] = ⟨2, -2, 2, -2⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K2_0006530
+end K2_0006450
 
-/-! ### K2_0006531: status `mortal` via `orbit_bfs` -/
-namespace K2_0006531
+/-! ### K2_0006451: status `mortal` via `orbit_bfs` -/
+namespace K2_0006451
 
 def M0 : Mat2 := ⟨1, -1, -1, 1⟩
 def M1 : Mat2 := ⟨2, 2, 2, 2⟩
@@ -2662,10 +1106,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M0] = ⟨1, -1, -1, 1⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K2_0006531
+end K2_0006451
 
-/-! ### K2_0006532: status `immortal` via `all_invertible` -/
-namespace K2_0006532
+/-! ### K2_0006452: status `immortal` via `all_invertible` -/
+namespace K2_0006452
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, -2⟩
@@ -2681,10 +1125,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006532
+end K2_0006452
 
-/-! ### K2_0006533: status `immortal` via `all_invertible` -/
-namespace K2_0006533
+/-! ### K2_0006453: status `immortal` via `all_invertible` -/
+namespace K2_0006453
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, -1⟩
@@ -2700,10 +1144,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006533
+end K2_0006453
 
-/-! ### K2_0006534: status `immortal` via `all_invertible` -/
-namespace K2_0006534
+/-! ### K2_0006454: status `immortal` via `all_invertible` -/
+namespace K2_0006454
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -2719,10 +1163,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006534
+end K2_0006454
 
-/-! ### K2_0006535: status `immortal` via `all_invertible` -/
-namespace K2_0006535
+/-! ### K2_0006455: status `immortal` via `all_invertible` -/
+namespace K2_0006455
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 2⟩
@@ -2738,10 +1182,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006535
+end K2_0006455
 
-/-! ### K2_0006536: status `immortal` via `all_invertible` -/
-namespace K2_0006536
+/-! ### K2_0006456: status `immortal` via `all_invertible` -/
+namespace K2_0006456
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 1, -2⟩
@@ -2757,10 +1201,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006536
+end K2_0006456
 
-/-! ### K2_0006537: status `mortal` via `orbit_bfs` -/
-namespace K2_0006537
+/-! ### K2_0006457: status `mortal` via `orbit_bfs` -/
+namespace K2_0006457
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 1, -1⟩
@@ -2771,10 +1215,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1] = ⟨1, -1, 1, -1⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K2_0006537
+end K2_0006457
 
-/-! ### K2_0006538: status `immortal` via `all_invertible` -/
-namespace K2_0006538
+/-! ### K2_0006458: status `immortal` via `all_invertible` -/
+namespace K2_0006458
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 1, 1⟩
@@ -2790,10 +1234,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006538
+end K2_0006458
 
-/-! ### K2_0006539: status `immortal` via `all_invertible` -/
-namespace K2_0006539
+/-! ### K2_0006459: status `immortal` via `all_invertible` -/
+namespace K2_0006459
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨1, -1, 1, 2⟩
@@ -2809,10 +1253,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006539
+end K2_0006459
 
-/-! ### K2_0006540: status `immortal` via `all_invertible` -/
-namespace K2_0006540
+/-! ### K2_0006460: status `immortal` via `all_invertible` -/
+namespace K2_0006460
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 0, -2⟩
@@ -2828,10 +1272,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006540
+end K2_0006460
 
-/-! ### K2_0006541: status `immortal` via `all_invertible` -/
-namespace K2_0006541
+/-! ### K2_0006461: status `immortal` via `all_invertible` -/
+namespace K2_0006461
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 0, -1⟩
@@ -2847,10 +1291,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006541
+end K2_0006461
 
-/-! ### K2_0006542: status `immortal` via `all_invertible` -/
-namespace K2_0006542
+/-! ### K2_0006462: status `immortal` via `all_invertible` -/
+namespace K2_0006462
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 0, 1⟩
@@ -2866,10 +1310,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006542
+end K2_0006462
 
-/-! ### K2_0006543: status `immortal` via `all_invertible` -/
-namespace K2_0006543
+/-! ### K2_0006463: status `immortal` via `all_invertible` -/
+namespace K2_0006463
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 0, 2⟩
@@ -2885,10 +1329,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006543
+end K2_0006463
 
-/-! ### K2_0006544: status `immortal` via `all_invertible` -/
-namespace K2_0006544
+/-! ### K2_0006464: status `immortal` via `all_invertible` -/
+namespace K2_0006464
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 1, -2⟩
@@ -2904,10 +1348,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006544
+end K2_0006464
 
-/-! ### K2_0006545: status `immortal` via `all_invertible` -/
-namespace K2_0006545
+/-! ### K2_0006465: status `immortal` via `all_invertible` -/
+namespace K2_0006465
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 1, -1⟩
@@ -2923,10 +1367,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006545
+end K2_0006465
 
-/-! ### K2_0006546: status `immortal` via `all_invertible` -/
-namespace K2_0006546
+/-! ### K2_0006466: status `immortal` via `all_invertible` -/
+namespace K2_0006466
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 1, 1⟩
@@ -2942,10 +1386,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006546
+end K2_0006466
 
-/-! ### K2_0006547: status `immortal` via `all_invertible` -/
-namespace K2_0006547
+/-! ### K2_0006467: status `immortal` via `all_invertible` -/
+namespace K2_0006467
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨1, 0, 1, 2⟩
@@ -2961,10 +1405,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006547
+end K2_0006467
 
-/-! ### K2_0006548: status `immortal` via `all_invertible` -/
-namespace K2_0006548
+/-! ### K2_0006468: status `immortal` via `all_invertible` -/
+namespace K2_0006468
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨1, 1, 1, 2⟩
@@ -2980,10 +1424,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006548
+end K2_0006468
 
-/-! ### K2_0006549: status `immortal` via `all_invertible` -/
-namespace K2_0006549
+/-! ### K2_0006469: status `immortal` via `all_invertible` -/
+namespace K2_0006469
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, -2, -2, -2⟩
@@ -2999,10 +1443,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006549
+end K2_0006469
 
-/-! ### K2_0006550: status `immortal` via `arcs` -/
-namespace K2_0006550
+/-! ### K2_0006470: status `immortal` via `arcs` -/
+namespace K2_0006470
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, -2, -2, 2⟩
@@ -3027,10 +1471,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0006550
+end K2_0006470
 
-/-! ### K2_0006551: status `immortal` via `all_invertible` -/
-namespace K2_0006551
+/-! ### K2_0006471: status `immortal` via `all_invertible` -/
+namespace K2_0006471
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, -2, -1, -2⟩
@@ -3046,10 +1490,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006551
+end K2_0006471
 
-/-! ### K2_0006552: status `immortal` via `all_invertible` -/
-namespace K2_0006552
+/-! ### K2_0006472: status `immortal` via `all_invertible` -/
+namespace K2_0006472
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, -2, -1, 2⟩
@@ -3065,10 +1509,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006552
+end K2_0006472
 
-/-! ### K2_0006553: status `immortal` via `all_invertible` -/
-namespace K2_0006553
+/-! ### K2_0006473: status `immortal` via `all_invertible` -/
+namespace K2_0006473
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, -2, 0, -2⟩
@@ -3084,10 +1528,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006553
+end K2_0006473
 
-/-! ### K2_0006554: status `immortal` via `all_invertible` -/
-namespace K2_0006554
+/-! ### K2_0006474: status `immortal` via `all_invertible` -/
+namespace K2_0006474
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, -2, 0, 2⟩
@@ -3103,10 +1547,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006554
+end K2_0006474
 
-/-! ### K2_0006555: status `immortal` via `all_invertible` -/
-namespace K2_0006555
+/-! ### K2_0006475: status `immortal` via `all_invertible` -/
+namespace K2_0006475
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, -2, 1, -2⟩
@@ -3122,10 +1566,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006555
+end K2_0006475
 
-/-! ### K2_0006556: status `immortal` via `all_invertible` -/
-namespace K2_0006556
+/-! ### K2_0006476: status `immortal` via `all_invertible` -/
+namespace K2_0006476
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, -2, 1, 2⟩
@@ -3141,10 +1585,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006556
+end K2_0006476
 
-/-! ### K2_0006557: status `mortal` via `orbit_bfs` -/
-namespace K2_0006557
+/-! ### K2_0006477: status `mortal` via `orbit_bfs` -/
+namespace K2_0006477
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, -2, 2, -2⟩
@@ -3155,10 +1599,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1] = ⟨2, -2, 2, -2⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K2_0006557
+end K2_0006477
 
-/-! ### K2_0006558: status `immortal` via `all_invertible` -/
-namespace K2_0006558
+/-! ### K2_0006478: status `immortal` via `all_invertible` -/
+namespace K2_0006478
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, -2, 2, 2⟩
@@ -3174,10 +1618,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006558
+end K2_0006478
 
-/-! ### K2_0006559: status `immortal` via `all_invertible` -/
-namespace K2_0006559
+/-! ### K2_0006479: status `immortal` via `all_invertible` -/
+namespace K2_0006479
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, -1, -1, -2⟩
@@ -3193,10 +1637,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006559
+end K2_0006479
 
-/-! ### K2_0006560: status `immortal` via `all_invertible` -/
-namespace K2_0006560
+/-! ### K2_0006480: status `immortal` via `all_invertible` -/
+namespace K2_0006480
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, -1, -1, 1⟩
@@ -3212,10 +1656,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006560
+end K2_0006480
 
-/-! ### K2_0006561: status `immortal` via `all_invertible` -/
-namespace K2_0006561
+/-! ### K2_0006481: status `immortal` via `all_invertible` -/
+namespace K2_0006481
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, -1, -1, 2⟩
@@ -3231,10 +1675,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006561
+end K2_0006481
 
-/-! ### K2_0006562: status `immortal` via `all_invertible` -/
-namespace K2_0006562
+/-! ### K2_0006482: status `immortal` via `all_invertible` -/
+namespace K2_0006482
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, -1, 0, -2⟩
@@ -3250,10 +1694,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006562
+end K2_0006482
 
-/-! ### K2_0006563: status `immortal` via `all_invertible` -/
-namespace K2_0006563
+/-! ### K2_0006483: status `immortal` via `all_invertible` -/
+namespace K2_0006483
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, -1, 0, -1⟩
@@ -3269,10 +1713,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006563
+end K2_0006483
 
-/-! ### K2_0006564: status `immortal` via `all_invertible` -/
-namespace K2_0006564
+/-! ### K2_0006484: status `immortal` via `all_invertible` -/
+namespace K2_0006484
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, -1, 0, 1⟩
@@ -3288,10 +1732,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006564
+end K2_0006484
 
-/-! ### K2_0006565: status `immortal` via `all_invertible` -/
-namespace K2_0006565
+/-! ### K2_0006485: status `immortal` via `all_invertible` -/
+namespace K2_0006485
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, -1, 0, 2⟩
@@ -3307,10 +1751,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006565
+end K2_0006485
 
-/-! ### K2_0006566: status `immortal` via `all_invertible` -/
-namespace K2_0006566
+/-! ### K2_0006486: status `immortal` via `all_invertible` -/
+namespace K2_0006486
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, -1, 1, -2⟩
@@ -3326,10 +1770,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006566
+end K2_0006486
 
-/-! ### K2_0006567: status `immortal` via `all_invertible` -/
-namespace K2_0006567
+/-! ### K2_0006487: status `immortal` via `all_invertible` -/
+namespace K2_0006487
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, -1, 1, -1⟩
@@ -3345,10 +1789,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006567
+end K2_0006487
 
-/-! ### K2_0006568: status `immortal` via `all_invertible` -/
-namespace K2_0006568
+/-! ### K2_0006488: status `immortal` via `all_invertible` -/
+namespace K2_0006488
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, -1, 1, 1⟩
@@ -3364,10 +1808,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006568
+end K2_0006488
 
-/-! ### K2_0006569: status `immortal` via `all_invertible` -/
-namespace K2_0006569
+/-! ### K2_0006489: status `immortal` via `all_invertible` -/
+namespace K2_0006489
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, -1, 1, 2⟩
@@ -3383,10 +1827,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006569
+end K2_0006489
 
-/-! ### K2_0006570: status `immortal` via `all_invertible` -/
-namespace K2_0006570
+/-! ### K2_0006490: status `immortal` via `all_invertible` -/
+namespace K2_0006490
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, -1, 2, -2⟩
@@ -3402,10 +1846,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006570
+end K2_0006490
 
-/-! ### K2_0006571: status `immortal` via `all_invertible` -/
-namespace K2_0006571
+/-! ### K2_0006491: status `immortal` via `all_invertible` -/
+namespace K2_0006491
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, -1, 2, 2⟩
@@ -3421,10 +1865,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006571
+end K2_0006491
 
-/-! ### K2_0006572: status `immortal` via `all_invertible` -/
-namespace K2_0006572
+/-! ### K2_0006492: status `immortal` via `all_invertible` -/
+namespace K2_0006492
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, 0, 0, -2⟩
@@ -3440,10 +1884,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006572
+end K2_0006492
 
-/-! ### K2_0006573: status `immortal` via `all_invertible` -/
-namespace K2_0006573
+/-! ### K2_0006493: status `immortal` via `all_invertible` -/
+namespace K2_0006493
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, 0, 0, -1⟩
@@ -3459,10 +1903,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006573
+end K2_0006493
 
-/-! ### K2_0006574: status `immortal` via `all_invertible` -/
-namespace K2_0006574
+/-! ### K2_0006494: status `immortal` via `all_invertible` -/
+namespace K2_0006494
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, 0, 0, 1⟩
@@ -3478,10 +1922,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006574
+end K2_0006494
 
-/-! ### K2_0006575: status `immortal` via `all_invertible` -/
-namespace K2_0006575
+/-! ### K2_0006495: status `immortal` via `all_invertible` -/
+namespace K2_0006495
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, 0, 0, 2⟩
@@ -3497,10 +1941,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006575
+end K2_0006495
 
-/-! ### K2_0006576: status `immortal` via `all_invertible` -/
-namespace K2_0006576
+/-! ### K2_0006496: status `immortal` via `all_invertible` -/
+namespace K2_0006496
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, 0, 1, -2⟩
@@ -3516,10 +1960,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006576
+end K2_0006496
 
-/-! ### K2_0006577: status `immortal` via `all_invertible` -/
-namespace K2_0006577
+/-! ### K2_0006497: status `immortal` via `all_invertible` -/
+namespace K2_0006497
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, 0, 1, -1⟩
@@ -3535,10 +1979,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006577
+end K2_0006497
 
-/-! ### K2_0006578: status `immortal` via `all_invertible` -/
-namespace K2_0006578
+/-! ### K2_0006498: status `immortal` via `all_invertible` -/
+namespace K2_0006498
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, 0, 1, 1⟩
@@ -3554,10 +1998,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006578
+end K2_0006498
 
-/-! ### K2_0006579: status `immortal` via `all_invertible` -/
-namespace K2_0006579
+/-! ### K2_0006499: status `immortal` via `all_invertible` -/
+namespace K2_0006499
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, 0, 1, 2⟩
@@ -3573,10 +2017,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006579
+end K2_0006499
 
-/-! ### K2_0006580: status `immortal` via `all_invertible` -/
-namespace K2_0006580
+/-! ### K2_0006500: status `immortal` via `all_invertible` -/
+namespace K2_0006500
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, 0, 2, -2⟩
@@ -3592,10 +2036,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006580
+end K2_0006500
 
-/-! ### K2_0006581: status `immortal` via `all_invertible` -/
-namespace K2_0006581
+/-! ### K2_0006501: status `immortal` via `all_invertible` -/
+namespace K2_0006501
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, 0, 2, 2⟩
@@ -3611,10 +2055,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006581
+end K2_0006501
 
-/-! ### K2_0006582: status `immortal` via `all_invertible` -/
-namespace K2_0006582
+/-! ### K2_0006502: status `immortal` via `all_invertible` -/
+namespace K2_0006502
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, 1, 1, -2⟩
@@ -3630,10 +2074,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006582
+end K2_0006502
 
-/-! ### K2_0006583: status `immortal` via `all_invertible` -/
-namespace K2_0006583
+/-! ### K2_0006503: status `immortal` via `all_invertible` -/
+namespace K2_0006503
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, 1, 1, 1⟩
@@ -3649,10 +2093,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006583
+end K2_0006503
 
-/-! ### K2_0006584: status `immortal` via `all_invertible` -/
-namespace K2_0006584
+/-! ### K2_0006504: status `immortal` via `all_invertible` -/
+namespace K2_0006504
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, 1, 1, 2⟩
@@ -3668,10 +2112,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006584
+end K2_0006504
 
-/-! ### K2_0006585: status `immortal` via `all_invertible` -/
-namespace K2_0006585
+/-! ### K2_0006505: status `immortal` via `all_invertible` -/
+namespace K2_0006505
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, 1, 2, -2⟩
@@ -3687,10 +2131,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006585
+end K2_0006505
 
-/-! ### K2_0006586: status `immortal` via `all_invertible` -/
-namespace K2_0006586
+/-! ### K2_0006506: status `immortal` via `all_invertible` -/
+namespace K2_0006506
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, 1, 2, 2⟩
@@ -3706,10 +2150,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006586
+end K2_0006506
 
-/-! ### K2_0006587: status `immortal` via `all_invertible` -/
-namespace K2_0006587
+/-! ### K2_0006507: status `immortal` via `all_invertible` -/
+namespace K2_0006507
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, 2, 2, -2⟩
@@ -3725,10 +2169,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006587
+end K2_0006507
 
-/-! ### K2_0006588: status `immortal` via `arcs` -/
-namespace K2_0006588
+/-! ### K2_0006508: status `immortal` via `arcs` -/
+namespace K2_0006508
 
 def M0 : Mat2 := ⟨1, -1, -1, 2⟩
 def M1 : Mat2 := ⟨2, 2, 2, 2⟩
@@ -3753,10 +2197,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0006588
+end K2_0006508
 
-/-! ### K2_0006589: status `immortal` via `all_invertible` -/
-namespace K2_0006589
+/-! ### K2_0006509: status `immortal` via `all_invertible` -/
+namespace K2_0006509
 
 def M0 : Mat2 := ⟨1, -1, 0, -2⟩
 def M1 : Mat2 := ⟨1, -1, 0, -1⟩
@@ -3772,10 +2216,10 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
-end K2_0006589
+end K2_0006509
 
-/-! ### K2_0006590: status `immortal` via `all_invertible` -/
-namespace K2_0006590
+/-! ### K2_0006510: status `immortal` via `all_invertible` -/
+namespace K2_0006510
 
 def M0 : Mat2 := ⟨1, -1, 0, -2⟩
 def M1 : Mat2 := ⟨1, -1, 0, 1⟩
@@ -3791,13 +2235,1509 @@ theorem immortal : Immortal S := by
   rcases hM with rfl | rfl <;>
   · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
+end K2_0006510
+
+/-! ### K2_0006511: status `immortal` via `all_invertible` -/
+namespace K2_0006511
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨1, -1, 0, 2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006511
+
+/-! ### K2_0006512: status `immortal` via `all_invertible` -/
+namespace K2_0006512
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨1, -1, 1, -2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006512
+
+/-! ### K2_0006513: status `mortal` via `orbit_bfs` -/
+namespace K2_0006513
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨1, -1, 1, -1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M1, M1], by decide, ?_⟩
+  have h1 : prod [M1] = ⟨1, -1, 1, -1⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0006513
+
+/-! ### K2_0006514: status `immortal` via `all_invertible` -/
+namespace K2_0006514
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨1, -1, 1, 1⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006514
+
+/-! ### K2_0006515: status `immortal` via `all_invertible` -/
+namespace K2_0006515
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨1, -1, 1, 2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006515
+
+/-! ### K2_0006516: status `immortal` via `all_invertible` -/
+namespace K2_0006516
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨1, 0, -1, -2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006516
+
+/-! ### K2_0006517: status `immortal` via `all_invertible` -/
+namespace K2_0006517
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨1, 0, -1, -1⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006517
+
+/-! ### K2_0006518: status `immortal` via `all_invertible` -/
+namespace K2_0006518
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨1, 0, -1, 1⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006518
+
+/-! ### K2_0006519: status `immortal` via `all_invertible` -/
+namespace K2_0006519
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨1, 0, -1, 2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006519
+
+/-! ### K2_0006520: status `immortal` via `all_invertible` -/
+namespace K2_0006520
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨1, 0, 0, -2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006520
+
+/-! ### K2_0006521: status `immortal` via `all_invertible` -/
+namespace K2_0006521
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨1, 0, 0, -1⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006521
+
+/-! ### K2_0006522: status `immortal` via `all_invertible` -/
+namespace K2_0006522
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨1, 0, 0, 1⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006522
+
+/-! ### K2_0006523: status `immortal` via `all_invertible` -/
+namespace K2_0006523
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨1, 0, 0, 2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006523
+
+/-! ### K2_0006524: status `immortal` via `all_invertible` -/
+namespace K2_0006524
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨1, 0, 1, -2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006524
+
+/-! ### K2_0006525: status `immortal` via `all_invertible` -/
+namespace K2_0006525
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨1, 0, 1, -1⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006525
+
+/-! ### K2_0006526: status `immortal` via `all_invertible` -/
+namespace K2_0006526
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨1, 0, 1, 1⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006526
+
+/-! ### K2_0006527: status `immortal` via `all_invertible` -/
+namespace K2_0006527
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨1, 0, 1, 2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006527
+
+/-! ### K2_0006528: status `immortal` via `all_invertible` -/
+namespace K2_0006528
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨1, 1, -1, -2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006528
+
+/-! ### K2_0006529: status `mortal` via `orbit_bfs` -/
+namespace K2_0006529
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨1, 1, -1, -1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M1, M1], by decide, ?_⟩
+  have h1 : prod [M1] = ⟨1, 1, -1, -1⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0006529
+
+/-! ### K2_0006530: status `immortal` via `all_invertible` -/
+namespace K2_0006530
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨1, 1, -1, 1⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006530
+
+/-! ### K2_0006531: status `immortal` via `all_invertible` -/
+namespace K2_0006531
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨1, 1, -1, 2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006531
+
+/-! ### K2_0006532: status `immortal` via `all_invertible` -/
+namespace K2_0006532
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨1, 1, 0, -2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006532
+
+/-! ### K2_0006533: status `immortal` via `all_invertible` -/
+namespace K2_0006533
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨1, 1, 0, -1⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006533
+
+/-! ### K2_0006534: status `immortal` via `all_invertible` -/
+namespace K2_0006534
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨1, 1, 0, 1⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006534
+
+/-! ### K2_0006535: status `immortal` via `all_invertible` -/
+namespace K2_0006535
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨1, 1, 0, 2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006535
+
+/-! ### K2_0006536: status `immortal` via `all_invertible` -/
+namespace K2_0006536
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, -2, -2, -2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006536
+
+/-! ### K2_0006537: status `mortal` via `orbit_bfs` -/
+namespace K2_0006537
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, -2, -2, 2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M1, M0, M1], by decide, ?_⟩
+  have h2 : prod [M1] = ⟨2, -2, -2, 2⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  have h1 : prod [M0, M1] = ⟨4, -4, 4, -4⟩ := prod_cons_eq h2 (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0006537
+
+/-! ### K2_0006538: status `immortal` via `all_invertible` -/
+namespace K2_0006538
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, -2, -1, -2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006538
+
+/-! ### K2_0006539: status `immortal` via `all_invertible` -/
+namespace K2_0006539
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, -2, -1, 2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006539
+
+/-! ### K2_0006540: status `immortal` via `all_invertible` -/
+namespace K2_0006540
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, -2, 0, -2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006540
+
+/-! ### K2_0006541: status `immortal` via `all_invertible` -/
+namespace K2_0006541
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, -2, 0, 2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006541
+
+/-! ### K2_0006542: status `immortal` via `all_invertible` -/
+namespace K2_0006542
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, -2, 1, -2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006542
+
+/-! ### K2_0006543: status `immortal` via `all_invertible` -/
+namespace K2_0006543
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, -2, 1, 2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006543
+
+/-! ### K2_0006544: status `mortal` via `orbit_bfs` -/
+namespace K2_0006544
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, -2, 2, -2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M1, M1], by decide, ?_⟩
+  have h1 : prod [M1] = ⟨2, -2, 2, -2⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0006544
+
+/-! ### K2_0006545: status `immortal` via `all_invertible` -/
+namespace K2_0006545
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, -2, 2, 2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006545
+
+/-! ### K2_0006546: status `immortal` via `all_invertible` -/
+namespace K2_0006546
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, -1, -2, -2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006546
+
+/-! ### K2_0006547: status `immortal` via `all_invertible` -/
+namespace K2_0006547
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, -1, -2, 2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006547
+
+/-! ### K2_0006548: status `immortal` via `all_invertible` -/
+namespace K2_0006548
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, -1, -1, -2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006548
+
+/-! ### K2_0006549: status `immortal` via `all_invertible` -/
+namespace K2_0006549
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, -1, -1, 2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006549
+
+/-! ### K2_0006550: status `immortal` via `all_invertible` -/
+namespace K2_0006550
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, -1, 0, -2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006550
+
+/-! ### K2_0006551: status `immortal` via `all_invertible` -/
+namespace K2_0006551
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, -1, 0, -1⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006551
+
+/-! ### K2_0006552: status `immortal` via `all_invertible` -/
+namespace K2_0006552
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, -1, 0, 1⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006552
+
+/-! ### K2_0006553: status `immortal` via `all_invertible` -/
+namespace K2_0006553
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, -1, 0, 2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006553
+
+/-! ### K2_0006554: status `immortal` via `all_invertible` -/
+namespace K2_0006554
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, -1, 1, -2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006554
+
+/-! ### K2_0006555: status `immortal` via `all_invertible` -/
+namespace K2_0006555
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, -1, 1, -1⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006555
+
+/-! ### K2_0006556: status `immortal` via `all_invertible` -/
+namespace K2_0006556
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, -1, 1, 1⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006556
+
+/-! ### K2_0006557: status `immortal` via `all_invertible` -/
+namespace K2_0006557
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, -1, 1, 2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006557
+
+/-! ### K2_0006558: status `immortal` via `all_invertible` -/
+namespace K2_0006558
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, -1, 2, -2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006558
+
+/-! ### K2_0006559: status `immortal` via `all_invertible` -/
+namespace K2_0006559
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, -1, 2, 2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006559
+
+/-! ### K2_0006560: status `immortal` via `all_invertible` -/
+namespace K2_0006560
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 0, -2, -2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006560
+
+/-! ### K2_0006561: status `immortal` via `all_invertible` -/
+namespace K2_0006561
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 0, -2, 2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006561
+
+/-! ### K2_0006562: status `immortal` via `all_invertible` -/
+namespace K2_0006562
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 0, -1, -2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006562
+
+/-! ### K2_0006563: status `immortal` via `all_invertible` -/
+namespace K2_0006563
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 0, -1, -1⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006563
+
+/-! ### K2_0006564: status `immortal` via `all_invertible` -/
+namespace K2_0006564
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 0, -1, 1⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006564
+
+/-! ### K2_0006565: status `immortal` via `all_invertible` -/
+namespace K2_0006565
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 0, -1, 2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006565
+
+/-! ### K2_0006566: status `immortal` via `all_invertible` -/
+namespace K2_0006566
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 0, 0, -2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006566
+
+/-! ### K2_0006567: status `immortal` via `all_invertible` -/
+namespace K2_0006567
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 0, 0, -1⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006567
+
+/-! ### K2_0006568: status `immortal` via `all_invertible` -/
+namespace K2_0006568
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 0, 0, 1⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006568
+
+/-! ### K2_0006569: status `immortal` via `all_invertible` -/
+namespace K2_0006569
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 0, 0, 2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006569
+
+/-! ### K2_0006570: status `immortal` via `all_invertible` -/
+namespace K2_0006570
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 0, 1, -2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006570
+
+/-! ### K2_0006571: status `immortal` via `all_invertible` -/
+namespace K2_0006571
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 0, 1, -1⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006571
+
+/-! ### K2_0006572: status `immortal` via `all_invertible` -/
+namespace K2_0006572
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 0, 1, 1⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006572
+
+/-! ### K2_0006573: status `immortal` via `all_invertible` -/
+namespace K2_0006573
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 0, 1, 2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006573
+
+/-! ### K2_0006574: status `immortal` via `all_invertible` -/
+namespace K2_0006574
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 0, 2, -2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006574
+
+/-! ### K2_0006575: status `immortal` via `all_invertible` -/
+namespace K2_0006575
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 0, 2, 2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006575
+
+/-! ### K2_0006576: status `immortal` via `all_invertible` -/
+namespace K2_0006576
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 1, -2, -2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006576
+
+/-! ### K2_0006577: status `immortal` via `all_invertible` -/
+namespace K2_0006577
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 1, -2, 2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006577
+
+/-! ### K2_0006578: status `immortal` via `all_invertible` -/
+namespace K2_0006578
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 1, -1, -2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006578
+
+/-! ### K2_0006579: status `immortal` via `all_invertible` -/
+namespace K2_0006579
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 1, -1, -1⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006579
+
+/-! ### K2_0006580: status `immortal` via `all_invertible` -/
+namespace K2_0006580
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 1, -1, 1⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006580
+
+/-! ### K2_0006581: status `immortal` via `all_invertible` -/
+namespace K2_0006581
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 1, -1, 2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006581
+
+/-! ### K2_0006582: status `immortal` via `all_invertible` -/
+namespace K2_0006582
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 1, 0, -2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006582
+
+/-! ### K2_0006583: status `immortal` via `all_invertible` -/
+namespace K2_0006583
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 1, 0, -1⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006583
+
+/-! ### K2_0006584: status `immortal` via `all_invertible` -/
+namespace K2_0006584
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 1, 0, 1⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006584
+
+/-! ### K2_0006585: status `immortal` via `all_invertible` -/
+namespace K2_0006585
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 1, 0, 2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006585
+
+/-! ### K2_0006586: status `immortal` via `all_invertible` -/
+namespace K2_0006586
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 1, 1, -2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006586
+
+/-! ### K2_0006587: status `immortal` via `all_invertible` -/
+namespace K2_0006587
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 1, 1, 2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006587
+
+/-! ### K2_0006588: status `immortal` via `all_invertible` -/
+namespace K2_0006588
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 1, 2, -2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006588
+
+/-! ### K2_0006589: status `immortal` via `all_invertible` -/
+namespace K2_0006589
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 1, 2, 2⟩
+def S : List Mat2 := [M0, M1]
+
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+
+end K2_0006589
+
+/-! ### K2_0006590: status `mortal` via `orbit_bfs` -/
+namespace K2_0006590
+
+def M0 : Mat2 := ⟨1, -1, 0, -2⟩
+def M1 : Mat2 := ⟨2, 2, -2, -2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M1, M1], by decide, ?_⟩
+  have h1 : prod [M1] = ⟨2, 2, -2, -2⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
 end K2_0006590
 
 /-! ### K2_0006591: status `immortal` via `all_invertible` -/
 namespace K2_0006591
 
 def M0 : Mat2 := ⟨1, -1, 0, -2⟩
-def M1 : Mat2 := ⟨1, -1, 0, 2⟩
+def M1 : Mat2 := ⟨2, 2, -2, 2⟩
 def S : List Mat2 := [M0, M1]
 
 def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
@@ -3816,7 +3756,7 @@ end K2_0006591
 namespace K2_0006592
 
 def M0 : Mat2 := ⟨1, -1, 0, -2⟩
-def M1 : Mat2 := ⟨1, -1, 1, -2⟩
+def M1 : Mat2 := ⟨2, 2, -1, -2⟩
 def S : List Mat2 := [M0, M1]
 
 def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
@@ -3831,17 +3771,22 @@ theorem immortal : Immortal S := by
 
 end K2_0006592
 
-/-! ### K2_0006593: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0006593: status `immortal` via `all_invertible` -/
 namespace K2_0006593
 
 def M0 : Mat2 := ⟨1, -1, 0, -2⟩
-def M1 : Mat2 := ⟨1, -1, 1, -1⟩
+def M1 : Mat2 := ⟨2, 2, -1, 2⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M1, M1], by decide, ?_⟩
-  have h1 : prod [M1] = ⟨1, -1, 1, -1⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl <;>
+  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
 
 end K2_0006593
 
@@ -3849,7 +3794,7 @@ end K2_0006593
 namespace K2_0006594
 
 def M0 : Mat2 := ⟨1, -1, 0, -2⟩
-def M1 : Mat2 := ⟨1, -1, 1, 1⟩
+def M1 : Mat2 := ⟨2, 2, 0, -2⟩
 def S : List Mat2 := [M0, M1]
 
 def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
@@ -3868,7 +3813,7 @@ end K2_0006594
 namespace K2_0006595
 
 def M0 : Mat2 := ⟨1, -1, 0, -2⟩
-def M1 : Mat2 := ⟨1, -1, 1, 2⟩
+def M1 : Mat2 := ⟨2, 2, 0, 2⟩
 def S : List Mat2 := [M0, M1]
 
 def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
@@ -3887,7 +3832,7 @@ end K2_0006595
 namespace K2_0006596
 
 def M0 : Mat2 := ⟨1, -1, 0, -2⟩
-def M1 : Mat2 := ⟨1, 0, -1, -2⟩
+def M1 : Mat2 := ⟨2, 2, 1, -2⟩
 def S : List Mat2 := [M0, M1]
 
 def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
@@ -3906,7 +3851,7 @@ end K2_0006596
 namespace K2_0006597
 
 def M0 : Mat2 := ⟨1, -1, 0, -2⟩
-def M1 : Mat2 := ⟨1, 0, -1, -1⟩
+def M1 : Mat2 := ⟨2, 2, 1, 2⟩
 def S : List Mat2 := [M0, M1]
 
 def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
@@ -3925,7 +3870,7 @@ end K2_0006597
 namespace K2_0006598
 
 def M0 : Mat2 := ⟨1, -1, 0, -2⟩
-def M1 : Mat2 := ⟨1, 0, -1, 1⟩
+def M1 : Mat2 := ⟨2, 2, 2, -2⟩
 def S : List Mat2 := [M0, M1]
 
 def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
@@ -3940,22 +3885,31 @@ theorem immortal : Immortal S := by
 
 end K2_0006598
 
-/-! ### K2_0006599: status `immortal` via `all_invertible` -/
+/-! ### K2_0006599: status `immortal` via `arcs` -/
 namespace K2_0006599
 
 def M0 : Mat2 := ⟨1, -1, 0, -2⟩
-def M1 : Mat2 := ⟨1, 0, -1, 2⟩
+def M1 : Mat2 := ⟨2, 2, 2, 2⟩
 def S : List Mat2 := [M0, M1]
 
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    ((0 ≤ -x + y ∧ 0 ≤ x)
+      ∨ (0 ≤ x - y ∧ 0 ≤ -x))
 
 set_option maxHeartbeats 1000000 in
 theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (1) (0) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  refine immortal_of_invariant S P (1) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
   intro M hM
   simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl <;>
-  · intro x y h; simp only [P, M0, M1] at h ⊢; omega
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0006599
 

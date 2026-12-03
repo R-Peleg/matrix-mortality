@@ -3,6 +3,6 @@
 # Python
 __pycache__/
 *.pyc
-# K=3 classification results: 143 MB, regenerate with pipeline/generate.py --k 3
+# K=3 classification results: 141 MB, regenerate with pipeline/generate.py --k 3
 out/K3_results.jsonl
 *.tmp

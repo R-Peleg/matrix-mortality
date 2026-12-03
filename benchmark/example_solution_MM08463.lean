@@ -1,4 +1,4 @@
-/-! Example solution for benchmark task MM08463 (pipeline holdout K3_0587351).
+/-! Example solution for benchmark task MM08463 (pipeline holdout K3_0580059).
 Assembled as preamble + helpers + definitions + theorems + postamble; only `vc-helpers`
 and the two `sorry`s were filled in. -/
 

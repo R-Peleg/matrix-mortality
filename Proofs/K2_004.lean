@@ -10,1764 +10,6 @@ open Mortality
 namespace K2_0000800
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -2, -1, -1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    ((0 ≤ -x ∧ 0 ≤ -x + 2 * y)
-      ∨ (0 ≤ x ∧ 0 ≤ x - 2 * y))
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000800
-
-/-! ### K2_0000801: status `immortal` via `arcs` -/
-namespace K2_0000801
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -2, -1, 0⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    ((0 ≤ -x ∧ 0 ≤ y)
-      ∨ (0 ≤ x ∧ 0 ≤ -y))
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000801
-
-/-! ### K2_0000802: status `immortal` via `lines` -/
-namespace K2_0000802
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -2, -1, 1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0
-      ∨ -x - 2 * y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000802
-
-/-! ### K2_0000803: status `immortal` via `arcs` -/
-namespace K2_0000803
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -2, -1, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    ((0 ≤ -64 * x + y ∧ 0 ≤ 2 * x + 3 * y)
-      ∨ (0 ≤ 64 * x - y ∧ 0 ≤ -2 * x - 3 * y))
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000803
-
-/-! ### K2_0000804: status `mortal` via `orbit_bfs` -/
-namespace K2_0000804
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -2, 0, -2⟩
-def S : List Mat2 := [M0, M1]
-
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M1, M0], by decide, ?_⟩
-  have h2 : prod [M0] = ⟨0, 0, 1, -1⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  have h1 : prod [M1, M0] = ⟨-2, 2, -2, 2⟩ := prod_cons_eq h2 (by decide)
-  exact prod_cons_eq h1 (by decide)
-
-end K2_0000804
-
-/-! ### K2_0000805: status `immortal` via `arcs` -/
-namespace K2_0000805
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -2, 0, -1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    ((0 ≤ -x ∧ 0 ≤ -x + 2 * y)
-      ∨ (0 ≤ x ∧ 0 ≤ x - 2 * y))
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000805
-
-/-! ### K2_0000806: status `immortal` via `lines` -/
-namespace K2_0000806
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -2, 0, 0⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0
-      ∨ y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000806
-
-/-! ### K2_0000807: status `immortal` via `arcs` -/
-namespace K2_0000807
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -2, 0, 1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    ((0 ≤ -64 * x + y ∧ 0 ≤ -x + 64 * y)
-      ∨ (0 ≤ 64 * x - y ∧ 0 ≤ x - 64 * y))
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000807
-
-/-! ### K2_0000808: status `immortal` via `arcs` -/
-namespace K2_0000808
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -2, 0, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    ((0 ≤ -x ∧ 0 ≤ y)
-      ∨ (0 ≤ x ∧ 0 ≤ -y))
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000808
-
-/-! ### K2_0000809: status `mortal` via `orbit_bfs` -/
-namespace K2_0000809
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -2, 1, -2⟩
-def S : List Mat2 := [M0, M1]
-
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M1, M0], by decide, ?_⟩
-  have h2 : prod [M0] = ⟨0, 0, 1, -1⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  have h1 : prod [M1, M0] = ⟨-2, 2, -2, 2⟩ := prod_cons_eq h2 (by decide)
-  exact prod_cons_eq h1 (by decide)
-
-end K2_0000809
-
-/-! ### K2_0000810: status `immortal` via `lines` -/
-namespace K2_0000810
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -2, 1, -1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0
-      ∨ -x + 2 * y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000810
-
-/-! ### K2_0000811: status `mortal` via `orbit_bfs` -/
-namespace K2_0000811
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -2, 1, 0⟩
-def S : List Mat2 := [M0, M1]
-
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M1, M1, M1, M0], by decide, ?_⟩
-  have h4 : prod [M0] = ⟨0, 0, 1, -1⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  have h3 : prod [M1, M0] = ⟨-2, 2, 0, 0⟩ := prod_cons_eq h4 (by decide)
-  have h2 : prod [M1, M1, M0] = ⟨-4, 4, -2, 2⟩ := prod_cons_eq h3 (by decide)
-  have h1 : prod [M1, M1, M1, M0] = ⟨-4, 4, -4, 4⟩ := prod_cons_eq h2 (by decide)
-  exact prod_cons_eq h1 (by decide)
-
-end K2_0000811
-
-/-! ### K2_0000812: status `immortal` via `mod` -/
-namespace K2_0000812
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -2, 1, 1⟩
-def S : List Mat2 := [M0, M1]
-
-theorem immortal : Immortal S :=
-  immortal_of_mod S [.rank1 (0, 1) (1, -1), .lin 1 ⟨2, -2, 1, 1⟩] 2
-    [(0, 1)]
-    (0) (1) (by decide) (by decide) (by decide) (by decide)
-
-end K2_0000812
-
-/-! ### K2_0000813: status `immortal` via `mod` -/
-namespace K2_0000813
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -2, 1, 2⟩
-def S : List Mat2 := [M0, M1]
-
-theorem immortal : Immortal S :=
-  immortal_of_mod S [.rank1 (0, 1) (1, -1), .lin 1 ⟨2, -2, 1, 2⟩] 3
-    [(0, 1), (1, 2)]
-    (0) (1) (by decide) (by decide) (by decide) (by decide)
-
-end K2_0000813
-
-/-! ### K2_0000814: status `mortal` via `orbit_bfs` -/
-namespace K2_0000814
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -2, 2, -2⟩
-def S : List Mat2 := [M0, M1]
-
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M1], by decide, ?_⟩
-  have h1 : prod [M1] = ⟨2, -2, 2, -2⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
-
-end K2_0000814
-
-/-! ### K2_0000815: status `immortal` via `mod` -/
-namespace K2_0000815
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -2, 2, -1⟩
-def S : List Mat2 := [M0, M1]
-
-theorem immortal : Immortal S :=
-  immortal_of_mod S [.rank1 (0, 1) (1, -1), .lin 1 ⟨2, -2, 2, -1⟩] 2
-    [(0, 1)]
-    (0) (1) (by decide) (by decide) (by decide) (by decide)
-
-end K2_0000815
-
-/-! ### K2_0000816: status `mortal` via `orbit_bfs` -/
-namespace K2_0000816
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -2, 2, 0⟩
-def S : List Mat2 := [M0, M1]
-
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M1, M1, M0], by decide, ?_⟩
-  have h3 : prod [M0] = ⟨0, 0, 1, -1⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  have h2 : prod [M1, M0] = ⟨-2, 2, 0, 0⟩ := prod_cons_eq h3 (by decide)
-  have h1 : prod [M1, M1, M0] = ⟨-4, 4, -4, 4⟩ := prod_cons_eq h2 (by decide)
-  exact prod_cons_eq h1 (by decide)
-
-end K2_0000816
-
-/-! ### K2_0000817: status `immortal` via `mod` -/
-namespace K2_0000817
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -2, 2, 1⟩
-def S : List Mat2 := [M0, M1]
-
-theorem immortal : Immortal S :=
-  immortal_of_mod S [.rank1 (0, 1) (1, -1), .lin 1 ⟨2, -2, 2, 1⟩] 2
-    [(0, 1)]
-    (0) (1) (by decide) (by decide) (by decide) (by decide)
-
-end K2_0000817
-
-/-! ### K2_0000818: status `mortal` via `orbit_bfs` -/
-namespace K2_0000818
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -2, 2, 2⟩
-def S : List Mat2 := [M0, M1]
-
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M1, M1, M1, M0], by decide, ?_⟩
-  have h4 : prod [M0] = ⟨0, 0, 1, -1⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  have h3 : prod [M1, M0] = ⟨-2, 2, 2, -2⟩ := prod_cons_eq h4 (by decide)
-  have h2 : prod [M1, M1, M0] = ⟨-8, 8, 0, 0⟩ := prod_cons_eq h3 (by decide)
-  have h1 : prod [M1, M1, M1, M0] = ⟨-16, 16, -16, 16⟩ := prod_cons_eq h2 (by decide)
-  exact prod_cons_eq h1 (by decide)
-
-end K2_0000818
-
-/-! ### K2_0000819: status `immortal` via `lines` -/
-namespace K2_0000819
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -1, -2, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0
-      ∨ -2 * x + y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000819
-
-/-! ### K2_0000820: status `mortal` via `orbit_bfs` -/
-namespace K2_0000820
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -1, -2, -1⟩
-def S : List Mat2 := [M0, M1]
-
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M1, M0], by decide, ?_⟩
-  have h2 : prod [M0] = ⟨0, 0, 1, -1⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  have h1 : prod [M1, M0] = ⟨-1, 1, -1, 1⟩ := prod_cons_eq h2 (by decide)
-  exact prod_cons_eq h1 (by decide)
-
-end K2_0000820
-
-/-! ### K2_0000821: status `immortal` via `arcs` -/
-namespace K2_0000821
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -1, -2, 0⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    ((0 ≤ -x ∧ 0 ≤ y)
-      ∨ (0 ≤ x ∧ 0 ≤ -y))
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000821
-
-/-! ### K2_0000822: status `immortal` via `lines` -/
-namespace K2_0000822
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -1, -2, 1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0
-      ∨ -x - y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000822
-
-/-! ### K2_0000823: status `immortal` via `arcs` -/
-namespace K2_0000823
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -1, -2, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    ((0 ≤ -64 * x + y ∧ 0 ≤ 13 * x + 10 * y)
-      ∨ (0 ≤ 64 * x - y ∧ 0 ≤ -13 * x - 10 * y))
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000823
-
-/-! ### K2_0000824: status `immortal` via `lines` -/
-namespace K2_0000824
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -1, -1, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0
-      ∨ -2 * x + y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000824
-
-/-! ### K2_0000825: status `mortal` via `orbit_bfs` -/
-namespace K2_0000825
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -1, -1, -1⟩
-def S : List Mat2 := [M0, M1]
-
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M1, M0], by decide, ?_⟩
-  have h2 : prod [M0] = ⟨0, 0, 1, -1⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  have h1 : prod [M1, M0] = ⟨-1, 1, -1, 1⟩ := prod_cons_eq h2 (by decide)
-  exact prod_cons_eq h1 (by decide)
-
-end K2_0000825
-
-/-! ### K2_0000826: status `immortal` via `arcs` -/
-namespace K2_0000826
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -1, -1, 0⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    ((0 ≤ -x ∧ 0 ≤ y)
-      ∨ (0 ≤ x ∧ 0 ≤ -y))
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000826
-
-/-! ### K2_0000827: status `immortal` via `arcs` -/
-namespace K2_0000827
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -1, -1, 1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    ((0 ≤ -64 * x + y ∧ 0 ≤ 4 * x + 7 * y)
-      ∨ (0 ≤ 64 * x - y ∧ 0 ≤ -4 * x - 7 * y))
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000827
-
-/-! ### K2_0000828: status `immortal` via `colines` -/
-namespace K2_0000828
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -1, -1, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x + y ≠ 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    exact ⟨by omega, by pick_omega⟩
-
-end K2_0000828
-
-/-! ### K2_0000829: status `immortal` via `lines` -/
-namespace K2_0000829
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -1, 0, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0
-      ∨ -2 * x + y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000829
-
-/-! ### K2_0000830: status `mortal` via `orbit_bfs` -/
-namespace K2_0000830
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -1, 0, -1⟩
-def S : List Mat2 := [M0, M1]
-
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M1, M0], by decide, ?_⟩
-  have h2 : prod [M0] = ⟨0, 0, 1, -1⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  have h1 : prod [M1, M0] = ⟨-1, 1, -1, 1⟩ := prod_cons_eq h2 (by decide)
-  exact prod_cons_eq h1 (by decide)
-
-end K2_0000830
-
-/-! ### K2_0000831: status `immortal` via `colines` -/
-namespace K2_0000831
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -1, 0, 1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x + y ≠ 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    exact ⟨by omega, by pick_omega⟩
-
-end K2_0000831
-
-/-! ### K2_0000832: status `immortal` via `arcs` -/
-namespace K2_0000832
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -1, 0, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    ((0 ≤ -16 * x + y ∧ 0 ≤ y)
-      ∨ (0 ≤ 16 * x - y ∧ 0 ≤ -y))
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000832
-
-/-! ### K2_0000833: status `immortal` via `lines` -/
-namespace K2_0000833
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -1, 1, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0
-      ∨ -2 * x + y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000833
-
-/-! ### K2_0000834: status `mortal` via `orbit_bfs` -/
-namespace K2_0000834
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -1, 1, -1⟩
-def S : List Mat2 := [M0, M1]
-
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M1, M0], by decide, ?_⟩
-  have h2 : prod [M0] = ⟨0, 0, 1, -1⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  have h1 : prod [M1, M0] = ⟨-1, 1, -1, 1⟩ := prod_cons_eq h2 (by decide)
-  exact prod_cons_eq h1 (by decide)
-
-end K2_0000834
-
-/-! ### K2_0000835: status `immortal` via `colines` -/
-namespace K2_0000835
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -1, 1, 0⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x + y ≠ 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    exact ⟨by omega, by pick_omega⟩
-
-end K2_0000835
-
-/-! ### K2_0000836: status `mortal` via `orbit_bfs` -/
-namespace K2_0000836
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -1, 1, 1⟩
-def S : List Mat2 := [M0, M1]
-
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M1, M1, M1, M1, M0], by decide, ?_⟩
-  have h5 : prod [M0] = ⟨0, 0, 1, -1⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  have h4 : prod [M1, M0] = ⟨-1, 1, 1, -1⟩ := prod_cons_eq h5 (by decide)
-  have h3 : prod [M1, M1, M0] = ⟨-3, 3, 0, 0⟩ := prod_cons_eq h4 (by decide)
-  have h2 : prod [M1, M1, M1, M0] = ⟨-6, 6, -3, 3⟩ := prod_cons_eq h3 (by decide)
-  have h1 : prod [M1, M1, M1, M1, M0] = ⟨-9, 9, -9, 9⟩ := prod_cons_eq h2 (by decide)
-  exact prod_cons_eq h1 (by decide)
-
-end K2_0000836
-
-/-! ### K2_0000837: status `immortal` via `mod` -/
-namespace K2_0000837
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -1, 1, 2⟩
-def S : List Mat2 := [M0, M1]
-
-theorem immortal : Immortal S :=
-  immortal_of_mod S [.rank1 (0, 1) (1, -1), .lin 1 ⟨2, -1, 1, 2⟩] 2
-    [(0, 1), (1, 0)]
-    (0) (1) (by decide) (by decide) (by decide) (by decide)
-
-end K2_0000837
-
-/-! ### K2_0000838: status `immortal` via `lines` -/
-namespace K2_0000838
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -1, 2, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0
-      ∨ -2 * x + y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000838
-
-/-! ### K2_0000839: status `mortal` via `orbit_bfs` -/
-namespace K2_0000839
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -1, 2, -1⟩
-def S : List Mat2 := [M0, M1]
-
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M1], by decide, ?_⟩
-  have h1 : prod [M1] = ⟨2, -1, 2, -1⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
-
-end K2_0000839
-
-/-! ### K2_0000840: status `mortal` via `orbit_bfs` -/
-namespace K2_0000840
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -1, 2, 0⟩
-def S : List Mat2 := [M0, M1]
-
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M1, M1, M0], by decide, ?_⟩
-  have h3 : prod [M0] = ⟨0, 0, 1, -1⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  have h2 : prod [M1, M0] = ⟨-1, 1, 0, 0⟩ := prod_cons_eq h3 (by decide)
-  have h1 : prod [M1, M1, M0] = ⟨-2, 2, -2, 2⟩ := prod_cons_eq h2 (by decide)
-  exact prod_cons_eq h1 (by decide)
-
-end K2_0000840
-
-/-! ### K2_0000841: status `immortal` via `mod` -/
-namespace K2_0000841
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -1, 2, 1⟩
-def S : List Mat2 := [M0, M1]
-
-theorem immortal : Immortal S :=
-  immortal_of_mod S [.rank1 (0, 1) (1, -1), .lin 1 ⟨2, -1, 2, 1⟩] 3
-    [(0, 1), (0, 2), (1, 2), (2, 1)]
-    (0) (1) (by decide) (by decide) (by decide) (by decide)
-
-end K2_0000841
-
-/-! ### K2_0000842: status `immortal` via `mod` -/
-namespace K2_0000842
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, -1, 2, 2⟩
-def S : List Mat2 := [M0, M1]
-
-theorem immortal : Immortal S :=
-  immortal_of_mod S [.rank1 (0, 1) (1, -1), .lin 1 ⟨2, -1, 2, 2⟩] 5
-    [(0, 1), (1, 2), (4, 2)]
-    (0) (1) (by decide) (by decide) (by decide) (by decide)
-
-end K2_0000842
-
-/-! ### K2_0000843: status `immortal` via `lines` -/
-namespace K2_0000843
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 0, -2, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000843
-
-/-! ### K2_0000844: status `immortal` via `lines` -/
-namespace K2_0000844
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 0, -2, -1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000844
-
-/-! ### K2_0000845: status `mortal` via `orbit_bfs` -/
-namespace K2_0000845
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 0, -2, 0⟩
-def S : List Mat2 := [M0, M1]
-
-theorem mortal : Mortal S := by
-  refine ⟨[M1, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, -1⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
-
-end K2_0000845
-
-/-! ### K2_0000846: status `immortal` via `lines` -/
-namespace K2_0000846
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 0, -2, 1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000846
-
-/-! ### K2_0000847: status `immortal` via `lines` -/
-namespace K2_0000847
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 0, -2, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000847
-
-/-! ### K2_0000848: status `immortal` via `lines` -/
-namespace K2_0000848
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 0, -1, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000848
-
-/-! ### K2_0000849: status `immortal` via `lines` -/
-namespace K2_0000849
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 0, -1, -1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000849
-
-/-! ### K2_0000850: status `immortal` via `lines` -/
-namespace K2_0000850
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 0, -1, 1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000850
-
-/-! ### K2_0000851: status `immortal` via `lines` -/
-namespace K2_0000851
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 0, -1, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000851
-
-/-! ### K2_0000852: status `immortal` via `lines` -/
-namespace K2_0000852
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 0, 0, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000852
-
-/-! ### K2_0000853: status `immortal` via `lines` -/
-namespace K2_0000853
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 0, 0, -1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000853
-
-/-! ### K2_0000854: status `immortal` via `lines` -/
-namespace K2_0000854
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 0, 0, 1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000854
-
-/-! ### K2_0000855: status `immortal` via `lines` -/
-namespace K2_0000855
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 0, 0, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000855
-
-/-! ### K2_0000856: status `immortal` via `lines` -/
-namespace K2_0000856
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 0, 1, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000856
-
-/-! ### K2_0000857: status `immortal` via `lines` -/
-namespace K2_0000857
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 0, 1, -1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000857
-
-/-! ### K2_0000858: status `immortal` via `lines` -/
-namespace K2_0000858
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 0, 1, 1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000858
-
-/-! ### K2_0000859: status `immortal` via `lines` -/
-namespace K2_0000859
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 0, 1, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000859
-
-/-! ### K2_0000860: status `immortal` via `lines` -/
-namespace K2_0000860
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 0, 2, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000860
-
-/-! ### K2_0000861: status `immortal` via `lines` -/
-namespace K2_0000861
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 0, 2, -1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000861
-
-/-! ### K2_0000862: status `mortal` via `orbit_bfs` -/
-namespace K2_0000862
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 0, 2, 0⟩
-def S : List Mat2 := [M0, M1]
-
-theorem mortal : Mortal S := by
-  refine ⟨[M1, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, -1⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
-
-end K2_0000862
-
-/-! ### K2_0000863: status `immortal` via `lines` -/
-namespace K2_0000863
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 0, 2, 1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000863
-
-/-! ### K2_0000864: status `immortal` via `lines` -/
-namespace K2_0000864
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 0, 2, 2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000864
-
-/-! ### K2_0000865: status `immortal` via `lines` -/
-namespace K2_0000865
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 1, -2, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0
-      ∨ -2 * x - y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000865
-
-/-! ### K2_0000866: status `immortal` via `lines` -/
-namespace K2_0000866
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 1, -2, -1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0
-      ∨ -x - y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000866
-
-/-! ### K2_0000867: status `immortal` via `lines` -/
-namespace K2_0000867
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 1, -2, 0⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0
-      ∨ y = 0
-      ∨ -x - y = 0
-      ∨ -2 * x - y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h | h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h | h | h
-    · first | exact ⟨by omega, Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| Or.inr <| Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000867
-
-/-! ### K2_0000868: status `mortal` via `orbit_bfs` -/
-namespace K2_0000868
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 1, -2, 1⟩
-def S : List Mat2 := [M0, M1]
-
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M1, M0], by decide, ?_⟩
-  have h2 : prod [M0] = ⟨0, 0, 1, -1⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  have h1 : prod [M1, M0] = ⟨1, -1, 1, -1⟩ := prod_cons_eq h2 (by decide)
-  exact prod_cons_eq h1 (by decide)
-
-end K2_0000868
-
-/-! ### K2_0000869: status `immortal` via `mod` -/
-namespace K2_0000869
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 1, -2, 2⟩
-def S : List Mat2 := [M0, M1]
-
-theorem immortal : Immortal S :=
-  immortal_of_mod S [.rank1 (0, 1) (1, -1), .lin 1 ⟨2, 1, -2, 2⟩] 3
-    [(0, 1), (1, 2)]
-    (0) (1) (by decide) (by decide) (by decide) (by decide)
-
-end K2_0000869
-
-/-! ### K2_0000870: status `immortal` via `lines` -/
-namespace K2_0000870
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 1, -1, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0
-      ∨ -2 * x - y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000870
-
-/-! ### K2_0000871: status `immortal` via `arcs` -/
-namespace K2_0000871
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 1, -1, -1⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    ((0 ≤ -x - y ∧ 0 ≤ y)
-      ∨ (0 ≤ x + y ∧ 0 ≤ -y)
-      ∨ -x = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h | h
-    · first | exact ⟨by omega, Or.inr <| Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · rcases Int.le_total 0 (y) with hs | hs <;> first | exact ⟨by omega, Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000871
-
-/-! ### K2_0000872: status `immortal` via `arcs` -/
-namespace K2_0000872
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 1, -1, 0⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    ((0 ≤ -x - y ∧ 0 ≤ y)
-      ∨ (0 ≤ x + y ∧ 0 ≤ -y)
-      ∨ -x = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h | h
-    · first | exact ⟨by omega, Or.inr <| Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · rcases Int.le_total 0 (y) with hs | hs <;> first | exact ⟨by omega, Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000872
-
-/-! ### K2_0000873: status `mortal` via `orbit_bfs` -/
-namespace K2_0000873
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 1, -1, 1⟩
-def S : List Mat2 := [M0, M1]
-
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M1, M0], by decide, ?_⟩
-  have h2 : prod [M0] = ⟨0, 0, 1, -1⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  have h1 : prod [M1, M0] = ⟨1, -1, 1, -1⟩ := prod_cons_eq h2 (by decide)
-  exact prod_cons_eq h1 (by decide)
-
-end K2_0000873
-
-/-! ### K2_0000874: status `immortal` via `mod` -/
-namespace K2_0000874
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 1, -1, 2⟩
-def S : List Mat2 := [M0, M1]
-
-theorem immortal : Immortal S :=
-  immortal_of_mod S [.rank1 (0, 1) (1, -1), .lin 1 ⟨2, 1, -1, 2⟩] 2
-    [(0, 1), (1, 0)]
-    (0) (1) (by decide) (by decide) (by decide) (by decide)
-
-end K2_0000874
-
-/-! ### K2_0000875: status `immortal` via `lines` -/
-namespace K2_0000875
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 1, 0, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0
-      ∨ -2 * x - y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000875
-
-/-! ### K2_0000876: status `mortal` via `orbit_bfs` -/
-namespace K2_0000876
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 1, 0, -1⟩
-def S : List Mat2 := [M0, M1]
-
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M1, M1, M0], by decide, ?_⟩
-  have h3 : prod [M0] = ⟨0, 0, 1, -1⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  have h2 : prod [M1, M0] = ⟨1, -1, -1, 1⟩ := prod_cons_eq h3 (by decide)
-  have h1 : prod [M1, M1, M0] = ⟨1, -1, 1, -1⟩ := prod_cons_eq h2 (by decide)
-  exact prod_cons_eq h1 (by decide)
-
-end K2_0000876
-
-/-! ### K2_0000877: status `mortal` via `orbit_bfs` -/
-namespace K2_0000877
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 1, 0, 1⟩
-def S : List Mat2 := [M0, M1]
-
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M1, M0], by decide, ?_⟩
-  have h2 : prod [M0] = ⟨0, 0, 1, -1⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  have h1 : prod [M1, M0] = ⟨1, -1, 1, -1⟩ := prod_cons_eq h2 (by decide)
-  exact prod_cons_eq h1 (by decide)
-
-end K2_0000877
-
-/-! ### K2_0000878: status `mortal` via `orbit_bfs` -/
-namespace K2_0000878
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 1, 0, 2⟩
-def S : List Mat2 := [M0, M1]
-
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M1, M1, M0], by decide, ?_⟩
-  have h3 : prod [M0] = ⟨0, 0, 1, -1⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  have h2 : prod [M1, M0] = ⟨1, -1, 2, -2⟩ := prod_cons_eq h3 (by decide)
-  have h1 : prod [M1, M1, M0] = ⟨4, -4, 4, -4⟩ := prod_cons_eq h2 (by decide)
-  exact prod_cons_eq h1 (by decide)
-
-end K2_0000878
-
-/-! ### K2_0000879: status `immortal` via `lines` -/
-namespace K2_0000879
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
-def M1 : Mat2 := ⟨2, 1, 1, -2⟩
-def S : List Mat2 := [M0, M1]
-
-def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
-    (-x = 0
-      ∨ -2 * x - y = 0)
-
-set_option maxHeartbeats 1000000 in
-theorem immortal : Immortal S := by
-  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
-  intro M hM
-  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
-  rcases hM with rfl | rfl
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
-    rcases h with h | h
-    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
-
-end K2_0000879
-
-/-! ### K2_0000880: status `immortal` via `arcs` -/
-namespace K2_0000880
-
-def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 1, 1, -1⟩
 def S : List Mat2 := [M0, M1]
 
@@ -1799,10 +41,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| Or.inr <| Or.inr <| Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · rcases Int.le_total 0 (x + 2 * y) with hs | hs <;> first | exact ⟨by omega, Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0000880
+end K2_0000800
 
-/-! ### K2_0000881: status `immortal` via `arcs` -/
-namespace K2_0000881
+/-! ### K2_0000801: status `immortal` via `arcs` -/
+namespace K2_0000801
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 1, 1, 0⟩
@@ -1830,10 +72,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · rcases Int.le_total 0 (y) with hs | hs <;> first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0000881
+end K2_0000801
 
-/-! ### K2_0000882: status `mortal` via `orbit_bfs` -/
-namespace K2_0000882
+/-! ### K2_0000802: status `mortal` via `orbit_bfs` -/
+namespace K2_0000802
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 1, 1, 1⟩
@@ -1845,10 +87,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1, M0] = ⟨1, -1, 1, -1⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K2_0000882
+end K2_0000802
 
-/-! ### K2_0000883: status `immortal` via `colines` -/
-namespace K2_0000883
+/-! ### K2_0000803: status `immortal` via `colines` -/
+namespace K2_0000803
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 1, 1, 2⟩
@@ -1868,10 +110,10 @@ theorem immortal : Immortal S := by
   · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
     exact ⟨by omega, by pick_omega⟩
 
-end K2_0000883
+end K2_0000803
 
-/-! ### K2_0000884: status `immortal` via `lines` -/
-namespace K2_0000884
+/-! ### K2_0000804: status `immortal` via `lines` -/
+namespace K2_0000804
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 1, 2, -2⟩
@@ -1896,10 +138,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0000884
+end K2_0000804
 
-/-! ### K2_0000885: status `immortal` via `arcs` -/
-namespace K2_0000885
+/-! ### K2_0000805: status `immortal` via `arcs` -/
+namespace K2_0000805
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 1, 2, -1⟩
@@ -1939,10 +181,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| Or.inr <| Or.inr <| Or.inr <| Or.inr <| Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · rcases Int.le_total 0 (9 * x + 11 * y) with hs | hs <;> first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0000885
+end K2_0000805
 
-/-! ### K2_0000886: status `mortal` via `orbit_bfs` -/
-namespace K2_0000886
+/-! ### K2_0000806: status `mortal` via `orbit_bfs` -/
+namespace K2_0000806
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 1, 2, 0⟩
@@ -1955,10 +197,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1, M1, M0] = ⟨2, -2, 2, -2⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K2_0000886
+end K2_0000806
 
-/-! ### K2_0000887: status `mortal` via `orbit_bfs` -/
-namespace K2_0000887
+/-! ### K2_0000807: status `mortal` via `orbit_bfs` -/
+namespace K2_0000807
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 1, 2, 1⟩
@@ -1969,10 +211,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1] = ⟨2, 1, 2, 1⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K2_0000887
+end K2_0000807
 
-/-! ### K2_0000888: status `immortal` via `arcs` -/
-namespace K2_0000888
+/-! ### K2_0000808: status `immortal` via `arcs` -/
+namespace K2_0000808
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 1, 2, 2⟩
@@ -1997,10 +239,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0000888
+end K2_0000808
 
-/-! ### K2_0000889: status `mortal` via `orbit_bfs` -/
-namespace K2_0000889
+/-! ### K2_0000809: status `mortal` via `orbit_bfs` -/
+namespace K2_0000809
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 2, -2, -2⟩
@@ -2011,10 +253,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1] = ⟨2, 2, -2, -2⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K2_0000889
+end K2_0000809
 
-/-! ### K2_0000890: status `immortal` via `mod` -/
-namespace K2_0000890
+/-! ### K2_0000810: status `immortal` via `mod` -/
+namespace K2_0000810
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 2, -2, -1⟩
@@ -2025,10 +267,10 @@ theorem immortal : Immortal S :=
     [(0, 1)]
     (0) (1) (by decide) (by decide) (by decide) (by decide)
 
-end K2_0000890
+end K2_0000810
 
-/-! ### K2_0000891: status `immortal` via `lines` -/
-namespace K2_0000891
+/-! ### K2_0000811: status `immortal` via `lines` -/
+namespace K2_0000811
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 2, -2, 0⟩
@@ -2056,10 +298,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0000891
+end K2_0000811
 
-/-! ### K2_0000892: status `immortal` via `mod` -/
-namespace K2_0000892
+/-! ### K2_0000812: status `immortal` via `mod` -/
+namespace K2_0000812
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 2, -2, 1⟩
@@ -2070,10 +312,10 @@ theorem immortal : Immortal S :=
     [(0, 1)]
     (0) (1) (by decide) (by decide) (by decide) (by decide)
 
-end K2_0000892
+end K2_0000812
 
-/-! ### K2_0000893: status `mortal` via `orbit_bfs` -/
-namespace K2_0000893
+/-! ### K2_0000813: status `mortal` via `orbit_bfs` -/
+namespace K2_0000813
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 2, -2, 2⟩
@@ -2085,10 +327,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1, M0] = ⟨2, -2, 2, -2⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K2_0000893
+end K2_0000813
 
-/-! ### K2_0000894: status `immortal` via `lines` -/
-namespace K2_0000894
+/-! ### K2_0000814: status `immortal` via `lines` -/
+namespace K2_0000814
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 2, -1, -2⟩
@@ -2113,10 +355,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0000894
+end K2_0000814
 
-/-! ### K2_0000895: status `immortal` via `lines` -/
-namespace K2_0000895
+/-! ### K2_0000815: status `immortal` via `lines` -/
+namespace K2_0000815
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 2, -1, -1⟩
@@ -2141,10 +383,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0000895
+end K2_0000815
 
-/-! ### K2_0000896: status `immortal` via `lines` -/
-namespace K2_0000896
+/-! ### K2_0000816: status `immortal` via `lines` -/
+namespace K2_0000816
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 2, -1, 0⟩
@@ -2175,10 +417,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| Or.inr <| Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0000896
+end K2_0000816
 
-/-! ### K2_0000897: status `immortal` via `mod` -/
-namespace K2_0000897
+/-! ### K2_0000817: status `immortal` via `mod` -/
+namespace K2_0000817
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 2, -1, 1⟩
@@ -2189,10 +431,10 @@ theorem immortal : Immortal S :=
     [(0, 1)]
     (0) (1) (by decide) (by decide) (by decide) (by decide)
 
-end K2_0000897
+end K2_0000817
 
-/-! ### K2_0000898: status `mortal` via `orbit_bfs` -/
-namespace K2_0000898
+/-! ### K2_0000818: status `mortal` via `orbit_bfs` -/
+namespace K2_0000818
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 2, -1, 2⟩
@@ -2204,10 +446,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1, M0] = ⟨2, -2, 2, -2⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K2_0000898
+end K2_0000818
 
-/-! ### K2_0000899: status `immortal` via `lines` -/
-namespace K2_0000899
+/-! ### K2_0000819: status `immortal` via `lines` -/
+namespace K2_0000819
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 2, 0, -2⟩
@@ -2232,10 +474,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0000899
+end K2_0000819
 
-/-! ### K2_0000900: status `immortal` via `arcs` -/
-namespace K2_0000900
+/-! ### K2_0000820: status `immortal` via `arcs` -/
+namespace K2_0000820
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 2, 0, -1⟩
@@ -2263,10 +505,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · rcases Int.le_total 0 (y) with hs | hs <;> first | exact ⟨by omega, Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0000900
+end K2_0000820
 
-/-! ### K2_0000901: status `immortal` via `lines` -/
-namespace K2_0000901
+/-! ### K2_0000821: status `immortal` via `lines` -/
+namespace K2_0000821
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 2, 0, 0⟩
@@ -2291,10 +533,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0000901
+end K2_0000821
 
-/-! ### K2_0000902: status `immortal` via `arcs` -/
-namespace K2_0000902
+/-! ### K2_0000822: status `immortal` via `arcs` -/
+namespace K2_0000822
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 2, 0, 1⟩
@@ -2322,10 +564,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · rcases Int.le_total 0 (y) with hs | hs <;> first | exact ⟨by omega, Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0000902
+end K2_0000822
 
-/-! ### K2_0000903: status `mortal` via `orbit_bfs` -/
-namespace K2_0000903
+/-! ### K2_0000823: status `mortal` via `orbit_bfs` -/
+namespace K2_0000823
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 2, 0, 2⟩
@@ -2337,10 +579,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1, M0] = ⟨2, -2, 2, -2⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K2_0000903
+end K2_0000823
 
-/-! ### K2_0000904: status `immortal` via `lines` -/
-namespace K2_0000904
+/-! ### K2_0000824: status `immortal` via `lines` -/
+namespace K2_0000824
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 2, 1, -2⟩
@@ -2365,10 +607,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0000904
+end K2_0000824
 
-/-! ### K2_0000905: status `immortal` via `arcs` -/
-namespace K2_0000905
+/-! ### K2_0000825: status `immortal` via `arcs` -/
+namespace K2_0000825
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 2, 1, -1⟩
@@ -2402,10 +644,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| Or.inr <| Or.inr <| Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · rcases Int.le_total 0 (2 * x + 3 * y) with hs | hs <;> first | exact ⟨by omega, Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0000905
+end K2_0000825
 
-/-! ### K2_0000906: status `immortal` via `arcs` -/
-namespace K2_0000906
+/-! ### K2_0000826: status `immortal` via `arcs` -/
+namespace K2_0000826
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 2, 1, 0⟩
@@ -2433,10 +675,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · rcases Int.le_total 0 (y) with hs | hs <;> first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0000906
+end K2_0000826
 
-/-! ### K2_0000907: status `immortal` via `lines` -/
-namespace K2_0000907
+/-! ### K2_0000827: status `immortal` via `lines` -/
+namespace K2_0000827
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 2, 1, 1⟩
@@ -2461,10 +703,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0000907
+end K2_0000827
 
-/-! ### K2_0000908: status `mortal` via `orbit_bfs` -/
-namespace K2_0000908
+/-! ### K2_0000828: status `mortal` via `orbit_bfs` -/
+namespace K2_0000828
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 2, 1, 2⟩
@@ -2476,10 +718,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1, M0] = ⟨2, -2, 2, -2⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K2_0000908
+end K2_0000828
 
-/-! ### K2_0000909: status `immortal` via `lines` -/
-namespace K2_0000909
+/-! ### K2_0000829: status `immortal` via `lines` -/
+namespace K2_0000829
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 2, 2, -2⟩
@@ -2504,10 +746,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0000909
+end K2_0000829
 
-/-! ### K2_0000910: status `immortal` via `arcs` -/
-namespace K2_0000910
+/-! ### K2_0000830: status `immortal` via `arcs` -/
+namespace K2_0000830
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 2, 2, -1⟩
@@ -2547,10 +789,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| Or.inr <| Or.inr <| Or.inr <| Or.inr <| Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · rcases Int.le_total 0 (26 * x + 29 * y) with hs | hs <;> first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0000910
+end K2_0000830
 
-/-! ### K2_0000911: status `mortal` via `orbit_bfs` -/
-namespace K2_0000911
+/-! ### K2_0000831: status `mortal` via `orbit_bfs` -/
+namespace K2_0000831
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 2, 2, 0⟩
@@ -2563,10 +805,10 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1, M1, M0] = ⟨4, -4, 4, -4⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
-end K2_0000911
+end K2_0000831
 
-/-! ### K2_0000912: status `immortal` via `arcs` -/
-namespace K2_0000912
+/-! ### K2_0000832: status `immortal` via `arcs` -/
+namespace K2_0000832
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 2, 2, 1⟩
@@ -2594,10 +836,10 @@ theorem immortal : Immortal S := by
     · first | exact ⟨by omega, Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
     · rcases Int.le_total 0 (y) with hs | hs <;> first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
-end K2_0000912
+end K2_0000832
 
-/-! ### K2_0000913: status `mortal` via `orbit_bfs` -/
-namespace K2_0000913
+/-! ### K2_0000833: status `mortal` via `orbit_bfs` -/
+namespace K2_0000833
 
 def M0 : Mat2 := ⟨0, 0, 1, -1⟩
 def M1 : Mat2 := ⟨2, 2, 2, 2⟩
@@ -2608,13 +850,1133 @@ theorem mortal : Mortal S := by
   have h1 : prod [M1] = ⟨2, 2, 2, 2⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
   exact prod_cons_eq h1 (by decide)
 
+end K2_0000833
+
+/-! ### K2_0000834: status `mortal` via `orbit_bfs` -/
+namespace K2_0000834
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 0, 2, -2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000834
+
+/-! ### K2_0000835: status `mortal` via `orbit_bfs` -/
+namespace K2_0000835
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 0, 2, -1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000835
+
+/-! ### K2_0000836: status `mortal` via `orbit_bfs` -/
+namespace K2_0000836
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 0, 2, 0⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000836
+
+/-! ### K2_0000837: status `mortal` via `orbit_bfs` -/
+namespace K2_0000837
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 1, -2, -2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000837
+
+/-! ### K2_0000838: status `mortal` via `orbit_bfs` -/
+namespace K2_0000838
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 1, -2, -1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000838
+
+/-! ### K2_0000839: status `mortal` via `orbit_bfs` -/
+namespace K2_0000839
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 1, -2, 0⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000839
+
+/-! ### K2_0000840: status `mortal` via `orbit_bfs` -/
+namespace K2_0000840
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 1, -1, -2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000840
+
+/-! ### K2_0000841: status `mortal` via `orbit_bfs` -/
+namespace K2_0000841
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 1, -1, -1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000841
+
+/-! ### K2_0000842: status `mortal` via `orbit_bfs` -/
+namespace K2_0000842
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 1, -1, 0⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000842
+
+/-! ### K2_0000843: status `mortal` via `orbit_bfs` -/
+namespace K2_0000843
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 1, 0, 0⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000843
+
+/-! ### K2_0000844: status `mortal` via `orbit_bfs` -/
+namespace K2_0000844
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 1, 1, -2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000844
+
+/-! ### K2_0000845: status `mortal` via `orbit_bfs` -/
+namespace K2_0000845
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 1, 1, -1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000845
+
+/-! ### K2_0000846: status `mortal` via `orbit_bfs` -/
+namespace K2_0000846
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 1, 1, 0⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000846
+
+/-! ### K2_0000847: status `mortal` via `orbit_bfs` -/
+namespace K2_0000847
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 1, 2, -2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000847
+
+/-! ### K2_0000848: status `mortal` via `orbit_bfs` -/
+namespace K2_0000848
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 1, 2, -1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000848
+
+/-! ### K2_0000849: status `mortal` via `orbit_bfs` -/
+namespace K2_0000849
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 1, 2, 0⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000849
+
+/-! ### K2_0000850: status `mortal` via `orbit_bfs` -/
+namespace K2_0000850
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 2, -2, -2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000850
+
+/-! ### K2_0000851: status `mortal` via `orbit_bfs` -/
+namespace K2_0000851
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 2, -2, -1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000851
+
+/-! ### K2_0000852: status `mortal` via `orbit_bfs` -/
+namespace K2_0000852
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 2, -2, 0⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000852
+
+/-! ### K2_0000853: status `mortal` via `orbit_bfs` -/
+namespace K2_0000853
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 2, -1, -2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000853
+
+/-! ### K2_0000854: status `mortal` via `orbit_bfs` -/
+namespace K2_0000854
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 2, -1, -1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000854
+
+/-! ### K2_0000855: status `mortal` via `orbit_bfs` -/
+namespace K2_0000855
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 2, -1, 0⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000855
+
+/-! ### K2_0000856: status `mortal` via `orbit_bfs` -/
+namespace K2_0000856
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 2, 0, -2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000856
+
+/-! ### K2_0000857: status `mortal` via `orbit_bfs` -/
+namespace K2_0000857
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 2, 0, -1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000857
+
+/-! ### K2_0000858: status `mortal` via `orbit_bfs` -/
+namespace K2_0000858
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 2, 0, 0⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000858
+
+/-! ### K2_0000859: status `mortal` via `orbit_bfs` -/
+namespace K2_0000859
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 2, 1, -2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000859
+
+/-! ### K2_0000860: status `mortal` via `orbit_bfs` -/
+namespace K2_0000860
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 2, 1, -1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000860
+
+/-! ### K2_0000861: status `mortal` via `orbit_bfs` -/
+namespace K2_0000861
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 2, 1, 0⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000861
+
+/-! ### K2_0000862: status `mortal` via `orbit_bfs` -/
+namespace K2_0000862
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 2, 2, -2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000862
+
+/-! ### K2_0000863: status `mortal` via `orbit_bfs` -/
+namespace K2_0000863
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 2, 2, -1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000863
+
+/-! ### K2_0000864: status `mortal` via `orbit_bfs` -/
+namespace K2_0000864
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨0, 2, 2, 0⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000864
+
+/-! ### K2_0000865: status `mortal` via `orbit_bfs` -/
+namespace K2_0000865
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -2, -2, -2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000865
+
+/-! ### K2_0000866: status `mortal` via `orbit_bfs` -/
+namespace K2_0000866
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -2, -2, -1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000866
+
+/-! ### K2_0000867: status `mortal` via `orbit_bfs` -/
+namespace K2_0000867
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -2, -2, 1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000867
+
+/-! ### K2_0000868: status `mortal` via `orbit_bfs` -/
+namespace K2_0000868
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -2, -2, 2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000868
+
+/-! ### K2_0000869: status `mortal` via `orbit_bfs` -/
+namespace K2_0000869
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -2, -1, -2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000869
+
+/-! ### K2_0000870: status `mortal` via `orbit_bfs` -/
+namespace K2_0000870
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -2, -1, -1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000870
+
+/-! ### K2_0000871: status `mortal` via `orbit_bfs` -/
+namespace K2_0000871
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -2, -1, 1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000871
+
+/-! ### K2_0000872: status `mortal` via `orbit_bfs` -/
+namespace K2_0000872
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -2, -1, 2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000872
+
+/-! ### K2_0000873: status `mortal` via `orbit_bfs` -/
+namespace K2_0000873
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -2, 0, -2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000873
+
+/-! ### K2_0000874: status `mortal` via `orbit_bfs` -/
+namespace K2_0000874
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -2, 0, -1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000874
+
+/-! ### K2_0000875: status `mortal` via `orbit_bfs` -/
+namespace K2_0000875
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -2, 0, 1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000875
+
+/-! ### K2_0000876: status `mortal` via `orbit_bfs` -/
+namespace K2_0000876
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -2, 0, 2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000876
+
+/-! ### K2_0000877: status `mortal` via `orbit_bfs` -/
+namespace K2_0000877
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -2, 1, -2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000877
+
+/-! ### K2_0000878: status `mortal` via `orbit_bfs` -/
+namespace K2_0000878
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -2, 1, -1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000878
+
+/-! ### K2_0000879: status `mortal` via `orbit_bfs` -/
+namespace K2_0000879
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -2, 1, 1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000879
+
+/-! ### K2_0000880: status `mortal` via `orbit_bfs` -/
+namespace K2_0000880
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -2, 1, 2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000880
+
+/-! ### K2_0000881: status `mortal` via `orbit_bfs` -/
+namespace K2_0000881
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -2, 2, -2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000881
+
+/-! ### K2_0000882: status `mortal` via `orbit_bfs` -/
+namespace K2_0000882
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -2, 2, -1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000882
+
+/-! ### K2_0000883: status `mortal` via `orbit_bfs` -/
+namespace K2_0000883
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -2, 2, 1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000883
+
+/-! ### K2_0000884: status `mortal` via `orbit_bfs` -/
+namespace K2_0000884
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -2, 2, 2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000884
+
+/-! ### K2_0000885: status `mortal` via `orbit_bfs` -/
+namespace K2_0000885
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -1, -2, -2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000885
+
+/-! ### K2_0000886: status `mortal` via `orbit_bfs` -/
+namespace K2_0000886
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -1, -2, -1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000886
+
+/-! ### K2_0000887: status `mortal` via `orbit_bfs` -/
+namespace K2_0000887
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -1, -2, 1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000887
+
+/-! ### K2_0000888: status `mortal` via `orbit_bfs` -/
+namespace K2_0000888
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -1, -2, 2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000888
+
+/-! ### K2_0000889: status `mortal` via `orbit_bfs` -/
+namespace K2_0000889
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -1, -1, -2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000889
+
+/-! ### K2_0000890: status `mortal` via `orbit_bfs` -/
+namespace K2_0000890
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -1, -1, -1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000890
+
+/-! ### K2_0000891: status `mortal` via `orbit_bfs` -/
+namespace K2_0000891
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -1, -1, 1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000891
+
+/-! ### K2_0000892: status `mortal` via `orbit_bfs` -/
+namespace K2_0000892
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -1, -1, 2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000892
+
+/-! ### K2_0000893: status `mortal` via `orbit_bfs` -/
+namespace K2_0000893
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -1, 0, -2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000893
+
+/-! ### K2_0000894: status `mortal` via `orbit_bfs` -/
+namespace K2_0000894
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -1, 0, -1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000894
+
+/-! ### K2_0000895: status `mortal` via `orbit_bfs` -/
+namespace K2_0000895
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -1, 0, 1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000895
+
+/-! ### K2_0000896: status `mortal` via `orbit_bfs` -/
+namespace K2_0000896
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -1, 0, 2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000896
+
+/-! ### K2_0000897: status `mortal` via `orbit_bfs` -/
+namespace K2_0000897
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -1, 1, -2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000897
+
+/-! ### K2_0000898: status `mortal` via `orbit_bfs` -/
+namespace K2_0000898
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -1, 1, -1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000898
+
+/-! ### K2_0000899: status `mortal` via `orbit_bfs` -/
+namespace K2_0000899
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -1, 1, 1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000899
+
+/-! ### K2_0000900: status `mortal` via `orbit_bfs` -/
+namespace K2_0000900
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -1, 1, 2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000900
+
+/-! ### K2_0000901: status `mortal` via `orbit_bfs` -/
+namespace K2_0000901
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -1, 2, -2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000901
+
+/-! ### K2_0000902: status `mortal` via `orbit_bfs` -/
+namespace K2_0000902
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -1, 2, -1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000902
+
+/-! ### K2_0000903: status `mortal` via `orbit_bfs` -/
+namespace K2_0000903
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -1, 2, 1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000903
+
+/-! ### K2_0000904: status `mortal` via `orbit_bfs` -/
+namespace K2_0000904
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, -1, 2, 2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000904
+
+/-! ### K2_0000905: status `mortal` via `orbit_bfs` -/
+namespace K2_0000905
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, 0, -2, -2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000905
+
+/-! ### K2_0000906: status `mortal` via `orbit_bfs` -/
+namespace K2_0000906
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, 0, -2, -1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000906
+
+/-! ### K2_0000907: status `mortal` via `orbit_bfs` -/
+namespace K2_0000907
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, 0, -2, 1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000907
+
+/-! ### K2_0000908: status `mortal` via `orbit_bfs` -/
+namespace K2_0000908
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, 0, -2, 2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000908
+
+/-! ### K2_0000909: status `mortal` via `orbit_bfs` -/
+namespace K2_0000909
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, 0, -1, -2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000909
+
+/-! ### K2_0000910: status `mortal` via `orbit_bfs` -/
+namespace K2_0000910
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, 0, -1, -1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000910
+
+/-! ### K2_0000911: status `mortal` via `orbit_bfs` -/
+namespace K2_0000911
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, 0, -1, 1⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000911
+
+/-! ### K2_0000912: status `mortal` via `orbit_bfs` -/
+namespace K2_0000912
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, 0, -1, 2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
+end K2_0000912
+
+/-! ### K2_0000913: status `mortal` via `orbit_bfs` -/
+namespace K2_0000913
+
+def M0 : Mat2 := ⟨0, 0, 1, 0⟩
+def M1 : Mat2 := ⟨1, 0, 0, -2⟩
+def S : List Mat2 := [M0, M1]
+
+theorem mortal : Mortal S := by
+  refine ⟨[M0, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  exact prod_cons_eq h1 (by decide)
+
 end K2_0000913
 
 /-! ### K2_0000914: status `mortal` via `orbit_bfs` -/
 namespace K2_0000914
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨1, 0, 0, -1⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -2628,7 +1990,7 @@ end K2_0000914
 namespace K2_0000915
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 0, 2, -1⟩
+def M1 : Mat2 := ⟨1, 0, 0, 1⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -2642,7 +2004,7 @@ end K2_0000915
 namespace K2_0000916
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 0, 2, 0⟩
+def M1 : Mat2 := ⟨1, 0, 0, 2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -2656,7 +2018,7 @@ end K2_0000916
 namespace K2_0000917
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 1, -2, -2⟩
+def M1 : Mat2 := ⟨2, -2, -2, -2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -2670,7 +2032,7 @@ end K2_0000917
 namespace K2_0000918
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 1, -2, -1⟩
+def M1 : Mat2 := ⟨2, -2, -2, 2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -2684,7 +2046,7 @@ end K2_0000918
 namespace K2_0000919
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 1, -2, 0⟩
+def M1 : Mat2 := ⟨2, -2, -1, -2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -2698,7 +2060,7 @@ end K2_0000919
 namespace K2_0000920
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 1, -1, -2⟩
+def M1 : Mat2 := ⟨2, -2, -1, 2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -2712,7 +2074,7 @@ end K2_0000920
 namespace K2_0000921
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 1, -1, -1⟩
+def M1 : Mat2 := ⟨2, -2, 0, -2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -2726,7 +2088,7 @@ end K2_0000921
 namespace K2_0000922
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 1, -1, 0⟩
+def M1 : Mat2 := ⟨2, -2, 0, 2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -2740,7 +2102,7 @@ end K2_0000922
 namespace K2_0000923
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 1, 0, 0⟩
+def M1 : Mat2 := ⟨2, -2, 1, -2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -2754,7 +2116,7 @@ end K2_0000923
 namespace K2_0000924
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 1, 1, -2⟩
+def M1 : Mat2 := ⟨2, -2, 1, 2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -2768,7 +2130,7 @@ end K2_0000924
 namespace K2_0000925
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 1, 1, -1⟩
+def M1 : Mat2 := ⟨2, -2, 2, -2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -2782,7 +2144,7 @@ end K2_0000925
 namespace K2_0000926
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 1, 1, 0⟩
+def M1 : Mat2 := ⟨2, -2, 2, 2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -2796,7 +2158,7 @@ end K2_0000926
 namespace K2_0000927
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 1, 2, -2⟩
+def M1 : Mat2 := ⟨2, -1, -2, -2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -2810,7 +2172,7 @@ end K2_0000927
 namespace K2_0000928
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 1, 2, -1⟩
+def M1 : Mat2 := ⟨2, -1, -2, 2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -2824,7 +2186,7 @@ end K2_0000928
 namespace K2_0000929
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 1, 2, 0⟩
+def M1 : Mat2 := ⟨2, -1, -1, -2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -2838,7 +2200,7 @@ end K2_0000929
 namespace K2_0000930
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 2, -2, -2⟩
+def M1 : Mat2 := ⟨2, -1, -1, 2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -2852,7 +2214,7 @@ end K2_0000930
 namespace K2_0000931
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 2, -2, -1⟩
+def M1 : Mat2 := ⟨2, -1, 0, -2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -2866,7 +2228,7 @@ end K2_0000931
 namespace K2_0000932
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 2, -2, 0⟩
+def M1 : Mat2 := ⟨2, -1, 0, 2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -2880,7 +2242,7 @@ end K2_0000932
 namespace K2_0000933
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 2, -1, -2⟩
+def M1 : Mat2 := ⟨2, -1, 1, -2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -2894,7 +2256,7 @@ end K2_0000933
 namespace K2_0000934
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 2, -1, -1⟩
+def M1 : Mat2 := ⟨2, -1, 1, 2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -2908,7 +2270,7 @@ end K2_0000934
 namespace K2_0000935
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 2, -1, 0⟩
+def M1 : Mat2 := ⟨2, -1, 2, -2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -2922,7 +2284,7 @@ end K2_0000935
 namespace K2_0000936
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 2, 0, -2⟩
+def M1 : Mat2 := ⟨2, -1, 2, 2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -2936,7 +2298,7 @@ end K2_0000936
 namespace K2_0000937
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 2, 0, -1⟩
+def M1 : Mat2 := ⟨2, 0, -2, -2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -2950,7 +2312,7 @@ end K2_0000937
 namespace K2_0000938
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 2, 0, 0⟩
+def M1 : Mat2 := ⟨2, 0, -2, 2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -2964,7 +2326,7 @@ end K2_0000938
 namespace K2_0000939
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 2, 1, -2⟩
+def M1 : Mat2 := ⟨2, 0, -1, -2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -2978,7 +2340,7 @@ end K2_0000939
 namespace K2_0000940
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 2, 1, -1⟩
+def M1 : Mat2 := ⟨2, 0, -1, 2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -2992,7 +2354,7 @@ end K2_0000940
 namespace K2_0000941
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 2, 1, 0⟩
+def M1 : Mat2 := ⟨2, 0, 0, -2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -3006,7 +2368,7 @@ end K2_0000941
 namespace K2_0000942
 
 def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 2, 2, -2⟩
+def M1 : Mat2 := ⟨2, 0, 0, 2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
@@ -3016,114 +2378,178 @@ theorem mortal : Mortal S := by
 
 end K2_0000942
 
-/-! ### K2_0000943: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000943: status `immortal` via `lines` -/
 namespace K2_0000943
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 2, 2, -1⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 0, 2, -1⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    (-x = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000943
 
 /-! ### K2_0000944: status `mortal` via `orbit_bfs` -/
 namespace K2_0000944
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨0, 2, 2, 0⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 0, 2, 0⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  refine ⟨[M1, M0], by decide, ?_⟩
+  have h1 : prod [M0] = ⟨0, 0, 2, -2⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
   exact prod_cons_eq h1 (by decide)
 
 end K2_0000944
 
-/-! ### K2_0000945: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000945: status `immortal` via `lines` -/
 namespace K2_0000945
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -2, -2, -2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 0, 2, 1⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    (-x = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000945
 
-/-! ### K2_0000946: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000946: status `immortal` via `lines` -/
 namespace K2_0000946
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -2, -2, -1⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 0, 2, 2⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    (-x = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    first | exact ⟨by omega, by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000946
 
-/-! ### K2_0000947: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000947: status `immortal` via `lines` -/
 namespace K2_0000947
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -2, -2, 1⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 1, -2, -2⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    (-x = 0
+      ∨ -2 * x - y = 0
+      ∨ -x - y = 0
+      ∨ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h | h | h
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h | h | h
+    · first | exact ⟨by omega, Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inr <| Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inr <| Or.inr <| Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000947
 
 /-! ### K2_0000948: status `mortal` via `orbit_bfs` -/
 namespace K2_0000948
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -2, -2, 2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 1, -2, -1⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  refine ⟨[M0, M1, M1, M0], by decide, ?_⟩
+  have h3 : prod [M0] = ⟨0, 0, 2, -2⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  have h2 : prod [M1, M0] = ⟨2, -2, -2, 2⟩ := prod_cons_eq h3 (by decide)
+  have h1 : prod [M1, M1, M0] = ⟨-2, 2, -2, 2⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
 end K2_0000948
 
-/-! ### K2_0000949: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000949: status `immortal` via `lines` -/
 namespace K2_0000949
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -2, -1, -2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 1, -2, 0⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    (-x = 0
+      ∨ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000949
 
 /-! ### K2_0000950: status `mortal` via `orbit_bfs` -/
 namespace K2_0000950
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -2, -1, -1⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 1, -2, 1⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  refine ⟨[M0, M1, M0], by decide, ?_⟩
+  have h2 : prod [M0] = ⟨0, 0, 2, -2⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  have h1 : prod [M1, M0] = ⟨2, -2, 2, -2⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
 end K2_0000950
@@ -3131,573 +2557,969 @@ end K2_0000950
 /-! ### K2_0000951: status `mortal` via `orbit_bfs` -/
 namespace K2_0000951
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -2, -1, 1⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 1, -2, 2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  refine ⟨[M0, M1, M1, M0], by decide, ?_⟩
+  have h3 : prod [M0] = ⟨0, 0, 2, -2⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  have h2 : prod [M1, M0] = ⟨2, -2, 4, -4⟩ := prod_cons_eq h3 (by decide)
+  have h1 : prod [M1, M1, M0] = ⟨4, -4, 4, -4⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
 end K2_0000951
 
-/-! ### K2_0000952: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000952: status `immortal` via `arcs` -/
 namespace K2_0000952
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -2, -1, 2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 1, -1, -2⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    ((0 ≤ -x ∧ 0 ≤ x + y)
+      ∨ (0 ≤ x ∧ 0 ≤ -x - y))
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000952
 
-/-! ### K2_0000953: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000953: status `immortal` via `lines` -/
 namespace K2_0000953
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -2, 0, -2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 1, -1, -1⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    (-x = 0
+      ∨ -x - y = 0
+      ∨ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h | h
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h | h
+    · first | exact ⟨by omega, Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inr <| Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000953
 
-/-! ### K2_0000954: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000954: status `immortal` via `lines` -/
 namespace K2_0000954
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -2, 0, -1⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 1, -1, 0⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    (-x = 0
+      ∨ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000954
 
 /-! ### K2_0000955: status `mortal` via `orbit_bfs` -/
 namespace K2_0000955
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -2, 0, 1⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 1, -1, 1⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  refine ⟨[M0, M1, M0], by decide, ?_⟩
+  have h2 : prod [M0] = ⟨0, 0, 2, -2⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  have h1 : prod [M1, M0] = ⟨2, -2, 2, -2⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
 end K2_0000955
 
-/-! ### K2_0000956: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000956: status `immortal` via `colines` -/
 namespace K2_0000956
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -2, 0, 2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 1, -1, 2⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    (-x + y ≠ 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    exact ⟨by omega, by pick_omega⟩
 
 end K2_0000956
 
-/-! ### K2_0000957: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000957: status `immortal` via `arcs` -/
 namespace K2_0000957
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -2, 1, -2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 1, 1, -2⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    ((0 ≤ -x ∧ 0 ≤ 2 * x + y)
+      ∨ (0 ≤ x ∧ 0 ≤ -2 * x - y))
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000957
 
-/-! ### K2_0000958: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000958: status `immortal` via `arcs` -/
 namespace K2_0000958
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -2, 1, -1⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 1, 1, -1⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    ((0 ≤ -x ∧ 0 ≤ x + y)
+      ∨ (0 ≤ x ∧ 0 ≤ -x - y))
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000958
 
-/-! ### K2_0000959: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000959: status `immortal` via `lines` -/
 namespace K2_0000959
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -2, 1, 1⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 1, 1, 0⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    (-x = 0
+      ∨ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000959
 
 /-! ### K2_0000960: status `mortal` via `orbit_bfs` -/
 namespace K2_0000960
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -2, 1, 2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 1, 1, 1⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  refine ⟨[M0, M1, M0], by decide, ?_⟩
+  have h2 : prod [M0] = ⟨0, 0, 2, -2⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  have h1 : prod [M1, M0] = ⟨2, -2, 2, -2⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
 end K2_0000960
 
-/-! ### K2_0000961: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000961: status `immortal` via `arcs` -/
 namespace K2_0000961
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -2, 2, -2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 1, 1, 2⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    ((0 ≤ -2 * x + y ∧ 0 ≤ x)
+      ∨ (0 ≤ 2 * x - y ∧ 0 ≤ -x))
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000961
 
-/-! ### K2_0000962: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000962: status `immortal` via `arcs` -/
 namespace K2_0000962
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -2, 2, -1⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 1, 2, -2⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    ((0 ≤ -x ∧ 0 ≤ 2 * x + y)
+      ∨ (0 ≤ x ∧ 0 ≤ -2 * x - y))
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000962
 
-/-! ### K2_0000963: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000963: status `immortal` via `colines` -/
 namespace K2_0000963
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -2, 2, 1⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 1, 2, -1⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    (-x + y ≠ 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    exact ⟨by omega, by pick_omega⟩
 
 end K2_0000963
 
-/-! ### K2_0000964: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000964: status `immortal` via `lines` -/
 namespace K2_0000964
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -2, 2, 2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 1, 2, 0⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    (-x = 0
+      ∨ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000964
 
 /-! ### K2_0000965: status `mortal` via `orbit_bfs` -/
 namespace K2_0000965
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -1, -2, -2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 1, 2, 1⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  refine ⟨[M0, M1, M0], by decide, ?_⟩
+  have h2 : prod [M0] = ⟨0, 0, 2, -2⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  have h1 : prod [M1, M0] = ⟨2, -2, 2, -2⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
 end K2_0000965
 
-/-! ### K2_0000966: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000966: status `immortal` via `arcs` -/
 namespace K2_0000966
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -1, -2, -1⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 1, 2, 2⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    ((0 ≤ -2 * x + y ∧ 0 ≤ x)
+      ∨ (0 ≤ 2 * x - y ∧ 0 ≤ -x))
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000966
 
-/-! ### K2_0000967: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000967: status `immortal` via `lines` -/
 namespace K2_0000967
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -1, -2, 1⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 2, -2, -2⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    (-x = 0
+      ∨ -x - y = 0
+      ∨ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h | h
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h | h
+    · first | exact ⟨by omega, Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inr <| Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000967
 
-/-! ### K2_0000968: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000968: status `immortal` via `mod` -/
 namespace K2_0000968
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -1, -2, 2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 2, -2, -1⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+theorem immortal : Immortal S :=
+  immortal_of_mod S [.rank1 (0, 1) (2, -2), .lin 1 ⟨0, 2, -2, -1⟩] 4
+    [(0, 1), (2, 1), (2, 3)]
+    (0) (1) (by decide) (by decide) (by decide) (by decide)
 
 end K2_0000968
 
-/-! ### K2_0000969: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000969: status `immortal` via `lines` -/
 namespace K2_0000969
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -1, -1, -2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 2, -2, 0⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    (-x = 0
+      ∨ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000969
 
-/-! ### K2_0000970: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000970: status `immortal` via `mod` -/
 namespace K2_0000970
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -1, -1, -1⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 2, -2, 1⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+theorem immortal : Immortal S :=
+  immortal_of_mod S [.rank1 (0, 1) (2, -2), .lin 1 ⟨0, 2, -2, 1⟩] 3
+    [(0, 1), (0, 2), (1, 0), (1, 2), (2, 0), (2, 1)]
+    (0) (1) (by decide) (by decide) (by decide) (by decide)
 
 end K2_0000970
 
 /-! ### K2_0000971: status `mortal` via `orbit_bfs` -/
 namespace K2_0000971
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -1, -1, 1⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 2, -2, 2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  refine ⟨[M0, M1, M0], by decide, ?_⟩
+  have h2 : prod [M0] = ⟨0, 0, 2, -2⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  have h1 : prod [M1, M0] = ⟨4, -4, 4, -4⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
 end K2_0000971
 
-/-! ### K2_0000972: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000972: status `immortal` via `lines` -/
 namespace K2_0000972
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -1, -1, 2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 2, -1, -2⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    (-x = 0
+      ∨ -x - y = 0
+      ∨ -x - 2 * y = 0
+      ∨ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h | h | h
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h | h | h
+    · first | exact ⟨by omega, Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inr <| Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inr <| Or.inr <| Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000972
 
-/-! ### K2_0000973: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000973: status `immortal` via `mod` -/
 namespace K2_0000973
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -1, 0, -2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 2, -1, -1⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+theorem immortal : Immortal S :=
+  immortal_of_mod S [.rank1 (0, 1) (2, -2), .lin 1 ⟨0, 2, -1, -1⟩] 4
+    [(0, 1), (2, 3)]
+    (0) (1) (by decide) (by decide) (by decide) (by decide)
 
 end K2_0000973
 
-/-! ### K2_0000974: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000974: status `immortal` via `lines` -/
 namespace K2_0000974
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -1, 0, -1⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 2, -1, 0⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    (-x = 0
+      ∨ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000974
 
-/-! ### K2_0000975: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000975: status `immortal` via `mod` -/
 namespace K2_0000975
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -1, 0, 1⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 2, -1, 1⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+theorem immortal : Immortal S :=
+  immortal_of_mod S [.rank1 (0, 1) (2, -2), .lin 1 ⟨0, 2, -1, 1⟩] 4
+    [(0, 1), (2, 1), (2, 3)]
+    (0) (1) (by decide) (by decide) (by decide) (by decide)
 
 end K2_0000975
 
 /-! ### K2_0000976: status `mortal` via `orbit_bfs` -/
 namespace K2_0000976
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -1, 0, 2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 2, -1, 2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  refine ⟨[M0, M1, M0], by decide, ?_⟩
+  have h2 : prod [M0] = ⟨0, 0, 2, -2⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  have h1 : prod [M1, M0] = ⟨4, -4, 4, -4⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
 end K2_0000976
 
-/-! ### K2_0000977: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000977: status `immortal` via `lines` -/
 namespace K2_0000977
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -1, 1, -2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 2, 0, -2⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    (-x = 0
+      ∨ -x - y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000977
 
-/-! ### K2_0000978: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000978: status `immortal` via `lines` -/
 namespace K2_0000978
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -1, 1, -1⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 2, 0, -1⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    (-x = 0
+      ∨ -x - 2 * y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000978
 
 /-! ### K2_0000979: status `mortal` via `orbit_bfs` -/
 namespace K2_0000979
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -1, 1, 1⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 2, 0, 0⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  refine ⟨[M1, M1], by decide, ?_⟩
+  have h1 : prod [M1] = ⟨0, 2, 0, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
   exact prod_cons_eq h1 (by decide)
 
 end K2_0000979
 
-/-! ### K2_0000980: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000980: status `immortal` via `lines` -/
 namespace K2_0000980
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -1, 1, 2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 2, 0, 1⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    (-x = 0
+      ∨ -x + 2 * y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000980
 
 /-! ### K2_0000981: status `mortal` via `orbit_bfs` -/
 namespace K2_0000981
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -1, 2, -2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 2, 0, 2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  refine ⟨[M0, M1], by decide, ?_⟩
+  have h1 : prod [M1] = ⟨0, 2, 0, 2⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
   exact prod_cons_eq h1 (by decide)
 
 end K2_0000981
 
-/-! ### K2_0000982: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000982: status `immortal` via `arcs` -/
 namespace K2_0000982
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -1, 2, -1⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 2, 1, -2⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    ((0 ≤ -x ∧ 0 ≤ x + y)
+      ∨ (0 ≤ x ∧ 0 ≤ -x - y))
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000982
 
-/-! ### K2_0000983: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000983: status `immortal` via `arcs` -/
 namespace K2_0000983
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -1, 2, 1⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 2, 1, -1⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    ((0 ≤ -x ∧ 0 ≤ x + 2 * y)
+      ∨ (0 ≤ x ∧ 0 ≤ -x - 2 * y))
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000983
 
-/-! ### K2_0000984: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000984: status `immortal` via `lines` -/
 namespace K2_0000984
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, -1, 2, 2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 2, 1, 0⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    (-x = 0
+      ∨ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000984
 
-/-! ### K2_0000985: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000985: status `immortal` via `colines` -/
 namespace K2_0000985
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, 0, -2, -2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 2, 1, 1⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    (-x + y ≠ 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    exact ⟨by omega, by pick_omega⟩
 
 end K2_0000985
 
 /-! ### K2_0000986: status `mortal` via `orbit_bfs` -/
 namespace K2_0000986
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, 0, -2, -1⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 2, 1, 2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  refine ⟨[M0, M1, M0], by decide, ?_⟩
+  have h2 : prod [M0] = ⟨0, 0, 2, -2⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  have h1 : prod [M1, M0] = ⟨4, -4, 4, -4⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
 end K2_0000986
 
-/-! ### K2_0000987: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000987: status `immortal` via `arcs` -/
 namespace K2_0000987
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, 0, -2, 1⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 2, 2, -2⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    ((0 ≤ -x ∧ 0 ≤ x + y)
+      ∨ (0 ≤ x ∧ 0 ≤ -x - y))
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000987
 
-/-! ### K2_0000988: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000988: status `immortal` via `arcs` -/
 namespace K2_0000988
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, 0, -2, 2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 2, 2, -1⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    ((0 ≤ -x ∧ 0 ≤ x + 2 * y)
+      ∨ (0 ≤ x ∧ 0 ≤ -x - 2 * y))
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000988
 
-/-! ### K2_0000989: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000989: status `immortal` via `lines` -/
 namespace K2_0000989
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, 0, -1, -2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 2, 2, 0⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    (-x = 0
+      ∨ y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000989
 
-/-! ### K2_0000990: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000990: status `immortal` via `arcs` -/
 namespace K2_0000990
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, 0, -1, -1⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 2, 2, 1⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    ((0 ≤ -65 * x + 58 * y ∧ 0 ≤ 29 * x - 18 * y)
+      ∨ (0 ≤ 65 * x - 58 * y ∧ 0 ≤ -29 * x + 18 * y)
+      ∨ -x = 0
+      ∨ -x + 2 * y = 0
+      ∨ -5 * x + 2 * y = 0
+      ∨ -9 * x + 10 * y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h | h | h | h | h
+    · first | exact ⟨by omega, Or.inr <| Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inr <| Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inr <| Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inr <| Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inr <| Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inr <| Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h | h | h | h | h
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inr <| Or.inr <| Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inr <| Or.inr <| Or.inr <| Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inr <| Or.inr <| Or.inr <| Or.inr <| Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · rcases Int.le_total 0 (10 * x + 9 * y) with hs | hs <;> first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, Or.inr <| Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000990
 
 /-! ### K2_0000991: status `mortal` via `orbit_bfs` -/
 namespace K2_0000991
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, 0, -1, 1⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨0, 2, 2, 2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  refine ⟨[M0, M1, M0], by decide, ?_⟩
+  have h2 : prod [M0] = ⟨0, 0, 2, -2⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  have h1 : prod [M1, M0] = ⟨4, -4, 4, -4⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
 end K2_0000991
@@ -3705,112 +3527,188 @@ end K2_0000991
 /-! ### K2_0000992: status `mortal` via `orbit_bfs` -/
 namespace K2_0000992
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, 0, -1, 2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨1, -2, -2, -2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  refine ⟨[M0, M1, M0], by decide, ?_⟩
+  have h2 : prod [M0] = ⟨0, 0, 2, -2⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  have h1 : prod [M1, M0] = ⟨-4, 4, -4, 4⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
 end K2_0000992
 
-/-! ### K2_0000993: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000993: status `immortal` via `lines` -/
 namespace K2_0000993
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, 0, 0, -2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨1, -2, -2, -1⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    (-x = 0
+      ∨ -x + 2 * y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000993
 
-/-! ### K2_0000994: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000994: status `immortal` via `arcs` -/
 namespace K2_0000994
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, 0, 0, -1⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨1, -2, -2, 0⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    ((0 ≤ -x ∧ 0 ≤ y)
+      ∨ (0 ≤ x ∧ 0 ≤ -y))
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000994
 
-/-! ### K2_0000995: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000995: status `immortal` via `colines` -/
 namespace K2_0000995
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, 0, 0, 1⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨1, -2, -2, 1⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    (-x + y ≠ 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    exact ⟨by omega, by pick_omega⟩
 
 end K2_0000995
 
-/-! ### K2_0000996: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000996: status `immortal` via `arcs` -/
 namespace K2_0000996
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨1, 0, 0, 2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨1, -2, -2, 2⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    ((0 ≤ -x ∧ 0 ≤ x + y)
+      ∨ (0 ≤ x ∧ 0 ≤ -x - y))
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000996
 
 /-! ### K2_0000997: status `mortal` via `orbit_bfs` -/
 namespace K2_0000997
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨2, -2, -2, -2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨1, -2, -1, -2⟩
 def S : List Mat2 := [M0, M1]
 
 theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  refine ⟨[M0, M1, M0], by decide, ?_⟩
+  have h2 : prod [M0] = ⟨0, 0, 2, -2⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
+  have h1 : prod [M1, M0] = ⟨-4, 4, -4, 4⟩ := prod_cons_eq h2 (by decide)
   exact prod_cons_eq h1 (by decide)
 
 end K2_0000997
 
-/-! ### K2_0000998: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000998: status `immortal` via `lines` -/
 namespace K2_0000998
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨2, -2, -2, 2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨1, -2, -1, -1⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    (-x = 0
+      ∨ -x + 2 * y = 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    rcases h with h | h
+    · first | exact ⟨by omega, Or.inr <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
+    · first | exact ⟨by omega, Or.inl <| by omega⟩ | exact ⟨by omega, by pick_omega⟩
 
 end K2_0000998
 
-/-! ### K2_0000999: status `mortal` via `orbit_bfs` -/
+/-! ### K2_0000999: status `immortal` via `colines` -/
 namespace K2_0000999
 
-def M0 : Mat2 := ⟨0, 0, 1, 0⟩
-def M1 : Mat2 := ⟨2, -2, -1, -2⟩
+def M0 : Mat2 := ⟨0, 0, 2, -2⟩
+def M1 : Mat2 := ⟨1, -2, -1, 0⟩
 def S : List Mat2 := [M0, M1]
 
-theorem mortal : Mortal S := by
-  refine ⟨[M0, M0], by decide, ?_⟩
-  have h1 : prod [M0] = ⟨0, 0, 1, 0⟩ := prod_cons_eq (P := Mat2.one) rfl (by decide)
-  exact prod_cons_eq h1 (by decide)
+def P (x y : Int) : Prop := ¬(x = 0 ∧ y = 0) ∧
+    (-x + y ≠ 0)
+
+set_option maxHeartbeats 1000000 in
+theorem immortal : Immortal S := by
+  refine immortal_of_invariant S P (0) (1) (by simp only [P]; omega) (fun x y h => by simp only [P] at h; omega) ?_
+  intro M hM
+  simp only [S, List.mem_cons, List.not_mem_nil, or_false] at hM
+  rcases hM with rfl | rfl
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    exact ⟨by omega, by pick_omega⟩
+  · intro x y h; simp only [P, M0, M1] at h ⊢; obtain ⟨hnz, h⟩ := h
+    exact ⟨by omega, by pick_omega⟩
 
 end K2_0000999
 
