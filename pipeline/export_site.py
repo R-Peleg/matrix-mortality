@@ -4,6 +4,10 @@
 Writes
   site/data/site.json      stats, worked examples per method, warm-up puzzles, mortal words
   site/data/holdouts.json  every holdout set (the "try it" puzzles), compact rows
+  site/data/preamble.lean  Mortality/Basic.lean + Tactic.lean, inlined, so that a snippet plus
+                           this preamble is one self-contained file for the Lean playground
+
+Every curated record carries `lean`: its proof exactly as `emit_lean.py --prove` writes it.
 
 The site never reads out/K3_results.jsonl itself (it is large and not committed), so run
 this again whenever the results change:
@@ -21,6 +25,7 @@ import sys
 from collections import Counter, defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from emit_lean import emit_object  # noqa: E402
 from mort.rp1 import irrational_rotation  # noqa: E402
 from mort.symmetry import sign_classes  # noqa: E402
 
@@ -88,13 +93,44 @@ def grammar_size(word) -> int:
         rules += 1
 
 
+def lean_snippet(rec) -> str:
+    """The record's Lean proof, without the module header (the site adds the preamble)."""
+    return emit_object(rec, prove=True).strip() + "\n"
+
+
 def slim(rec, **extra) -> dict:
     out = {"id": rec["id"], "mats": rec["mats"], "weight": rec["weight"], "method": rec["method"]}
     for key in ("word", "cert"):
         if key in rec:
             out[key] = rec[key]
+    out["lean"] = lean_snippet(rec)
     out.update(extra)
     return out
+
+
+def preamble() -> str:
+    """Mortality/Basic.lean and Mortality/Tactic.lean as one import-free block."""
+    parts = []
+    for name in ("Basic", "Tactic"):
+        with open(os.path.join(ROOT, "Mortality", name + ".lean")) as fh:
+            parts.append("".join(l for l in fh if not l.startswith("import ")).strip())
+    return "\n\n".join(parts) + "\n\nopen Mortality\n"
+
+
+# The determinant card's example: invertible matrices send nonzero vectors to nonzero vectors,
+# which is the cone certificate with a single empty piece (P = all nonzero vectors).
+DET_EXAMPLE = {"id": "Determinant_example", "mats": [[1, 1, 0, 1], [0, -1, 1, 0], [2, 1, 0, 1]],
+               "status": "immortal", "method": "all_invertible",
+               "cert": {"kind": "cone", "start": [1, 0], "pieces": [[]]}}
+
+HAND_PROOF = "Scratch/K3_0300641.lean"
+
+
+def hand_snippet() -> str:
+    """The hand-proved holdout, renamed out of the `Mortality.` namespace."""
+    with open(os.path.join(ROOT, HAND_PROOF)) as fh:
+        text = "".join(l for l in fh if not l.startswith("import "))
+    return text.replace("Mortality.K3_", "K3_").strip() + "\n"
 
 
 def pick(cands, key, n):
@@ -203,9 +239,12 @@ def main():
         "holdout_reps": len(holdouts),
     }
     os.makedirs(a.out, exist_ok=True)
-    site = {"stats": stats, "examples": ex, "warmups": warm, "sequences": seqs}
+    lean = {"determinant": lean_snippet(DET_EXAMPLE), "hand": hand_snippet(), "hand_file": HAND_PROOF}
+    site = {"stats": stats, "examples": ex, "warmups": warm, "sequences": seqs, "lean": lean}
     with open(os.path.join(a.out, "site.json"), "w") as fh:
         json.dump(site, fh, separators=(",", ":"))
+    with open(os.path.join(a.out, "preamble.lean"), "w") as fh:
+        fh.write(preamble())
     with open(os.path.join(a.out, "holdouts.json"), "w") as fh:
         json.dump({"fields": ["id", "weight", "mats", "rotation"], "rows": hold_rows}, fh,
                   separators=(",", ":"))

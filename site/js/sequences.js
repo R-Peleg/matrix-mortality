@@ -1,6 +1,7 @@
 // Mortal words: as a train of products, or as a compact DAG of shared sub-products.
 import * as X from "./mat.js";
 import { el, sv, matEl, nameEl, makeDial, NAMES } from "./ui.js";
+import { leanPanel, mortalSnippet } from "./lean.js";
 
 const SUB = "₀₁₂₃₄₅₆₇₈₉";
 const sub = (n) => String(n).split("").map((d) => SUB[+d]).join("");
@@ -18,7 +19,8 @@ export function initSequences(root, { sequences }) {
   viewBar.append(btnTrain, btnDag);
   const head = el("div", { class: "seq-head" });
   const body = el("div", { class: "seq-body" });
-  root.append(picker, el("div", { class: "row spread" }, head, viewBar), body);
+  const leanBox = el("div");
+  root.append(picker, el("div", { class: "row spread" }, head, viewBar), body, leanBox);
 
   function drawPicker() {
     picker.replaceChildren(...list.map((s, i) => el("button", {
@@ -38,6 +40,8 @@ export function initSequences(root, { sequences }) {
       el("p", { class: "small muted" }, "Set ", el("code", {}, s.id), s.why === "yours" ? " (your solution)" : "", `: a zero product of ${s.word.length} matrices.`),
     );
     body.replaceChildren(state.view === "train" ? trainView(mats, app) : dagView(mats, app));
+    const lean = s.lean ?? mortalSnippet(s.id, s.mats, s.word, `### ${s.id}: mortal, by your word of length ${s.word.length}`);
+    leanBox.replaceChildren(leanPanel(lean, { title: `Lean 4 proof of this word (${s.word.length} steps)` }).el);
   }
 
   draw();

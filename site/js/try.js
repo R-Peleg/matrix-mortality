@@ -1,6 +1,7 @@
 // "Try it": build a product of the set's matrices by dragging, and try to reach zero.
 import * as X from "./mat.js";
 import { el, matEl, nameEl, formulaEl, makeDial, lineGap, NAMES, nf } from "./ui.js";
+import { leanPanel, challengeSnippet, mortalStatement, mortalSnippet } from "./lean.js";
 
 const MAX_EXP = 999;
 const store = {
@@ -63,6 +64,7 @@ export function initTry(root, { holdouts, warmups, stats, onSolved }) {
   const dial = makeDial({ size: 250 });
   const dialRead = el("div", { class: "dial-read" });
   const banner = el("div", { class: "banner", hidden: true });
+  const lean = leanPanel("", { title: "This challenge in Lean 4" });
 
   root.append(
     modeBar,
@@ -76,6 +78,7 @@ export function initTry(root, { holdouts, warmups, stats, onSolved }) {
       el("div", { class: "card dial-card" },
         el("h4", {}, "Where it points"),
         el("div", { class: "dial-row" }, dial.svg, dialRead))),
+    lean.el,
   );
 
   // ---------------------------------------------------------------- sets
@@ -373,8 +376,27 @@ export function initTry(root, { holdouts, warmups, stats, onSolved }) {
     }
   }
 
+  let leanKey = null;
+  function updateLean(word) {
+    const s = state.set;
+    const key = s.id + "|" + (word ? word.join(",") : state.mode);
+    if (key === leanKey) return;
+    leanKey = key;
+    if (word) {
+      lean.update(mortalSnippet(s.id, s.mats, word, `### ${s.id}: mortal, by a word found on the site (${word.length} matrices)`),
+        { title: "Your word, as a Lean 4 proof" });
+      lean.el.open = true;
+    } else if (state.mode === "unsolved") {
+      lean.update(challengeSnippet(s.id, s.mats), { title: "This open problem in Lean 4: prove one of two theorems" });
+    } else {
+      lean.update(mortalStatement(s.id, s.mats), { title: "This puzzle in Lean 4" });
+    }
+  }
+
   function checkWin(P, steps) {
-    if (!X.isZero(P) || !steps) { banner.hidden = true; return; }
+    const won = X.isZero(P) && steps > 0;
+    updateLean(won ? carsToWord(state.cars) : null);
+    if (!won) { banner.hidden = true; return; }
     const word = carsToWord(state.cars);
     banner.hidden = false;
     banner.replaceChildren();

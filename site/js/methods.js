@@ -1,9 +1,10 @@
 // One card per decision method, each with a worked example from the data.
 import * as X from "./mat.js";
 import { el, sv, matEl, nameEl, makeDial, tabs, pct, nf, NAMES } from "./ui.js";
+import { leanPanel } from "./lean.js";
 import { certFeatures, mapFeature, sectorPath, rimArrowPath, pt, norm } from "./geometry.js";
 
-export function initMethods(root, { examples, stats }) {
+export function initMethods(root, { examples, stats, lean }) {
   const total = stats.raw_total;
   const share = (keys) => {
     const n = keys.reduce((s, k) => s + (stats.raw[k] || 0), 0);
@@ -11,14 +12,14 @@ export function initMethods(root, { examples, stats }) {
   };
 
   const cards = [
-    { label: "Determinant", build: () => detCard(share(["all_invertible"])) },
+    { label: "Determinant", build: () => detCard(share(["all_invertible"]), lean.determinant) },
     { label: "Word search", build: () => exampleCard(examples.orbit_bfs, (r) => searchFigure(r), searchText, share(["orbit_bfs"])) },
     { label: "Finite orbit", build: () => exampleCard(examples.lines, coneFigure, linesText, share(["lines"])) },
     { label: "Avoided lines", build: () => exampleCard(examples.colines, coneFigure, colinesText, share(["colines"])) },
     { label: "Invariant cones", build: () => exampleCard(examples.arcs, coneFigure, arcsText, share(["arcs"])) },
     { label: "Mod n", build: () => exampleCard(examples.mod, modFigure, modText, share(["mod"])) },
     { label: "Meet in the middle", build: () => exampleCard(examples.mitm, mitmFigure, mitmText, share(["mitm"])) },
-    { label: "By hand", build: () => handCard() },
+    { label: "By hand", build: () => handCard(lean) },
   ];
   const body = el("div", { class: "method-body" });
   const built = new Map();
@@ -48,7 +49,8 @@ function exampleCard(list, figure, text, shareEl) {
           el("span", { class: "muted small" }, `Example ${i + 1} of ${list.length}: set `, el("code", {}, r.id)),
           list.length > 1 ? el("button", { type: "button", class: "btn small", onclick: () => { i = (i + 1) % list.length; draw(); } }, "Another example →") : null),
         setRow(r.mats),
-        figure(r)),
+        figure(r),
+        leanPanel(r.lean, { title: "Lean 4 proof of this example", note: leanNote(r) }).el),
     );
   };
   if (!list?.length) return el("p", { class: "muted" }, "No example in the exported data.");
@@ -68,7 +70,7 @@ function rank1Info(mats) {
 const vec = (v) => `(${v.map((x) => String(x).replace("-", "−")).join(", ")})`;
 
 // ---------------------------------------------------------------- determinant
-function detCard(shareEl) {
+function detCard(shareEl, leanText) {
   const mats = [[1, 1, 0, 1], [0, -1, 1, 0], [2, 1, 0, 1]];
   const out = el("div", { class: "word-demo" });
   const roll = () => {
@@ -94,7 +96,9 @@ function detCard(shareEl) {
     el("div", { class: "method-example" },
       el("div", { class: "example-head" }, el("span", { class: "muted small" }, "A set of three invertible matrices"),
         el("button", { type: "button", class: "btn small", onclick: roll }, "Random word ↻")),
-      setRow(mats), out));
+      setRow(mats), out,
+      leanPanel(leanText, { title: "Lean 4 proof of this example",
+        note: "P = all nonzero vectors. An invertible matrix never sends a nonzero vector to 0, and omega checks that for each matrix." }).el));
 }
 
 // ---------------------------------------------------------------- word search (mortal)
@@ -373,7 +377,7 @@ function mitmFigure(r) {
 }
 
 // ---------------------------------------------------------------- by hand
-function handCard() {
+function handCard(lean) {
   const mats = [[1, -2, 0, 1], [1, 2, -2, -2], [2, -2, -2, 2]];
   const P = (x, y) => (mod2(x) === 1 && mod2(y) === 0) || (y === -1 && x >= 1 && mod2(x) === 1);
   const N = 7, S = 17;
@@ -411,7 +415,14 @@ function handCard() {
       el("p", {}, "Thousands of sets are still waiting for an argument like this. The ", el("a", { href: "#try", "data-try-mode": "unsolved" }, "unsolved sets"), " in the Try it section above are exactly those."),
     ),
     el("div", { class: "method-example" }, setRow(mats),
-      el("div", { class: "figure" }, el("div", { class: "row" }, buttons), el("div", { class: "fig-row" }, svg, caption))));
+      el("div", { class: "figure" }, el("div", { class: "row" }, buttons), el("div", { class: "fig-row" }, svg, caption)),
+      leanPanel(lean.hand, { title: "Lean 4 proof, written by hand", note: `From ${lean.hand_file}.` }).el));
 }
 
 const mod2 = (x) => ((x % 2) + 2) % 2;
+
+function leanNote(r) {
+  if (r.word) return "The word is checked one multiplication at a time; each step is a `decide` on a literal product.";
+  if (r.cert?.kind === "mod") return "Every side condition is a finite computation mod n, closed by `decide`.";
+  return "P is written as linear (in)equalities. For each matrix and each piece of P, `omega` checks that the image lands in P.";
+}

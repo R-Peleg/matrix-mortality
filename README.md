@@ -154,7 +154,10 @@ problem. It has a short explanation; a "try it" view where you drag the matrices
 K = 3 set into a product and try to reach zero (with solvable warm-up puzzles); one illustrated
 card per method (determinant, word search, finite orbit, avoided lines, cones, mod n,
 meet-in-the-middle, the hand proof); and mortal words shown as a train of partial products or as
-a compact DAG of powers and shared sub-products.
+a compact DAG of powers and shared sub-products. Each example, zero word and unsolved set also
+has a Lean 4 panel (the `emit_lean.py --prove` proof, or the open `Mortal`/`Immortal` statement)
+with a link that opens it in the Lean web playground, with `Mortality/Basic.lean` inlined
+(`site/data/preamble.lean`), so the file there needs nothing beyond Lean core.
 
 ```bash
 python3 pipeline/export_site.py out/K3_results.jsonl   # refresh site/data after a new run

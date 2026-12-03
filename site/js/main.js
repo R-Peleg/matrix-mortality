@@ -3,6 +3,7 @@ import { el, matEl, nf, pct } from "./ui.js";
 import { initTry } from "./try.js";
 import { initMethods } from "./methods.js";
 import { initSequences } from "./sequences.js";
+import { setPreamble } from "./lean.js";
 
 async function load(path) {
   const res = await fetch(path);
@@ -37,7 +38,11 @@ function intro(stats) {
 }
 
 async function main() {
-  const [site, holdouts] = await Promise.all([load("data/site.json"), load("data/holdouts.json")]);
+  const [site, holdouts, preamble] = await Promise.all([
+    load("data/site.json"), load("data/holdouts.json"),
+    fetch("data/preamble.lean").then((r) => (r.ok ? r.text() : "")),
+  ]);
+  setPreamble(preamble);
   intro(site.stats);
   const seq = initSequences(document.getElementById("sequences-root"), site);
   initTry(document.getElementById("try-root"), {
