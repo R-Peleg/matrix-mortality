@@ -6,6 +6,10 @@ with exact certificates, checks those certificates in Lean 4, and exports whatev
 left as `sorry` templates for an LLM or prover. The leftover sets are also packed as a
 Vericoding-style benchmark (`benchmark/mortality_holdouts.jsonl`).
 
+**Try it in the browser: <https://r-peleg.github.io/matrix-mortality/>.** Play with a set
+nobody has solved, see how each method proves its sets, and open any proof in the Lean
+playground.
+
 ```
 pipeline/generate.py     enumerate + classify          -> out/K*_results.jsonl, out/summary.json
 pipeline/mort/           the classifier (numpy), one module per decision method:
@@ -162,6 +166,8 @@ and `Quot.sound`):
 the bidirectional search, so it needs no `--rerun-holdouts` pass afterwards.
 
 ## Site
+
+Live at <https://r-peleg.github.io/matrix-mortality/>.
 
 `site/` is a static page (plain HTML/CSS/ES modules, no build step) meant to draw people into the
 problem. It has a short explanation; a "try it" view where you drag the matrices of an unsolved
