@@ -32,7 +32,8 @@ import random
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from mortlib import det, irrational_rotation, rank1  # noqa: E402
+from mort.linalg import as_mats, det, rank1_factors  # noqa: E402
+from mort.rp1 import irrational_rotation  # noqa: E402
 
 PREAMBLE_DEFS = """namespace MatrixMortality
 
@@ -103,16 +104,18 @@ def lean_mat(m) -> str:
 
 def kind(m) -> str:
     """Short structural description used in source-notes."""
-    if det(m) == 0:
-        u, w = rank1(m)
+    M = as_mats(m)[0]
+    d = det(M)
+    if d == 0:
+        u, w = rank1_factors(M)
         return f"rank 1 (image line through {u}, kernel line through {(-w[1], w[0])})"
-    t, d = m[0] + m[3], det(m)
+    t = m[0] + m[3]
     disc = t * t - 4 * d
     if disc > 0:
         return f"det {d}, hyperbolic"
     if disc == 0:
         return f"det {d}, parabolic"
-    return f"det {d}, elliptic ({'irrational rotation' if irrational_rotation(m) else 'finite order'})"
+    return f"det {d}, elliptic ({'irrational rotation' if irrational_rotation(M) else 'finite order'})"
 
 
 def task(rec, n: int, source: str) -> dict:

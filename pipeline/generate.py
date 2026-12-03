@@ -35,13 +35,8 @@ from collections import Counter
 from multiprocessing import Pool
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from mortlib import TRANSFORMS, classify, sign_norm  # noqa: E402
-
-
-def sign_classes(bound: int) -> list[tuple]:
-    """Nonzero matrices with entries in [-bound, bound], one per pair {A, -A}."""
-    rng = range(-bound, bound + 1)
-    return sorted({sign_norm(A) for A in itertools.product(rng, repeat=4) if any(A)})
+from mort import classify  # noqa: E402
+from mort.symmetry import sign_classes, transform_table  # noqa: E402
 
 
 _CLASSES: list[tuple] = []
@@ -51,8 +46,7 @@ _TABLE: list[list[int]] = []
 def _init(bound: int):
     global _CLASSES, _TABLE
     _CLASSES = sign_classes(bound)
-    index = {A: i for i, A in enumerate(_CLASSES)}
-    _TABLE = [[index[sign_norm(f(A))] for A in _CLASSES] for f in TRANSFORMS]
+    _TABLE = transform_table(_CLASSES)
 
 
 def _canon(combo: tuple[int, ...]) -> tuple[int, ...]:

@@ -8,6 +8,13 @@ leftover sets are also packed as a Vericoding-style benchmark
 
 ```
 pipeline/generate.py     enumerate + classify          -> out/K*_results.jsonl, out/summary.json
+pipeline/mort/           the classifier (numpy), one module per decision method:
+  linalg.py                exact 2×2 integer algebra (int64, Python ints on overflow risk)
+  symmetry.py              sign classes, the order-8 symmetry group, canonical forms
+  orbit.py                 reduction to ℝℙ¹ (`Problem`) and the forward orbit BFS
+  rp1.py                   angles, rational directions, arcs (double cones), `check_arcs`
+  methods/                 all_invertible, orbit_bfs, lines, colines, arcs, modn, mitm
+  classify.py              runs the methods in order
 pipeline/emit_lean.py    results -> Lean (--sorry templates | --prove filled proofs)
 pipeline/export_bench.py holdouts -> Vericoding-style JSONL benchmark
 pipeline/check_lean.py   compile generated modules one at a time under a memory cap
@@ -21,6 +28,8 @@ Scratch/K3_0580059.lean  hand-proved K = 3 holdout (parity + inequality invarian
 ## Quick start
 
 ```bash
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt   # once
+. .venv/bin/activate                                                # python3 = venv python
 MEM=3G pipeline/capped.sh python3 pipeline/generate.py --k 2 3 --workers 4
 MEM=3G pipeline/capped.sh python3 pipeline/generate.py --k 3 --rerun-holdouts   # only re-search holdouts
 pipeline/capped.sh lake build Mortality
